@@ -32,7 +32,7 @@ chiffres:
 encadre_titre: En bref
 encadre_note: Comme toute la série, un jeu destiné aux adultes.
 une: true
-une_ordre: 3
+une_ordre: 5
 une_titre: 'GTA VI : des électriques partout à Vice City, et des bornes de recharge'
 une_texte: 'Le jeu est sorti. Plus de 300 véhicules, des électriques dans le trafic et un réseau de recharge parodique.'
 ---
