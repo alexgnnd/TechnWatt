@@ -1,22 +1,26 @@
 ---
 titre: "Android recule : sa plus faible part de marché pour un troisième trimestre"
 rubrique: tech-smartphones
-date: '2026-11-28'
+date: 2026-11-28
 categorie: Marché
 image: img/android-robot.jpg
 credit: Google
+chapo: Entre juillet et septembre, Android n'a représenté que 74 % des
+  smartphones vendus dans le monde. Un record à la baisse pour un troisième
+  trimestre, pendant que l'iPhone signe un record à la hausse !
+reperes:
+  - "Android : 74 %"
+  - "iOS : 21 %"
+  - "Ventes : -16 %"
+sources:
+  - nom: Counterpoint Research
+    url: https://www.counterpointresearch.com/insights/global-smartphone-os-market-share/
 une: true
 une_ordre: 2
-une_titre: "Android recule à 74 %, l'iPhone progresse"
-une_texte: "La pénurie de mémoire fait chuter Android à son plus bas niveau pour un troisième trimestre."
+une_titre: Android recule, iOS progresse
+une_texte: La pénurie de mémoire fait chuter Android à son plus bas niveau pour
+  un troisième trimestre.
 une_image: img/android-robot.jpg
-chapo: "Entre juillet et septembre, Android n'a représenté que 74 % des smartphones vendus dans le monde. Un record à la baisse pour un troisième trimestre, pendant que l'iPhone signe un record à la hausse !"
-reperes:
-- "Android : 74 %"
-- "iOS : 21 %"
-- "Ventes : -16 %"
-sources:
-  - { nom: "Counterpoint Research", url: "https://www.counterpointresearch.com/insights/global-smartphone-os-market-share/" }
 ---
 
 Le cabinet Counterpoint Research a publié le 25 novembre ses chiffres du troisième trimestre 2026. Ils mesurent la part de chaque système d'exploitation dans les ventes mondiales de smartphones.
