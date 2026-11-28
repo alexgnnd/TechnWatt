@@ -414,7 +414,7 @@ ${o.date ? `<meta property="article:published_time" content="${esc(o.date)}"/>\n
 <link rel="apple-touch-icon" href="/img/apple-touch-icon.png"/>
 <script type="application/ld+json">${ld}</script>
 ${ADS ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${esc(ADS)}" crossorigin="anonymous"></script><script>window.TW_ADS=1</script>` : ''}
-${GA ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});gtag('js',new Date());gtag('config','${esc(GA)}');window.TW_GA='${esc(GA)}';</script><script async src="https://www.googletagmanager.com/gtag/js?id=${esc(GA)}"></script>` : ''}`;
+${GA ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});gtag('js',new Date());gtag('config','${esc(GA)}');window.TW_GA='${esc(GA)}';window.googlefc=window.googlefc||{};googlefc.callbackQueue=googlefc.callbackQueue||[];googlefc.callbackQueue.push({CONSENT_DATA_READY:function(){document.querySelectorAll('a.tw-consent').forEach(function(a){a.hidden=false;a.addEventListener('click',function(e){e.preventDefault();googlefc.showRevocationMessage();});});}});</script><script async src="https://www.googletagmanager.com/gtag/js?id=${esc(GA)}"></script>` : ''}`;
 }
 
 const PUB = { '@type': 'Organization', name: 'TechnWatt', url: SITE + '/', logo: { '@type': 'ImageObject', url: SITE + '/img/logo-512.png' } };
@@ -457,6 +457,7 @@ function build() {
     }
   }
   // Ancienne adresse de la version anglaise
+  fs.writeFileSync(path.join(OUT, 'confidentialite.html'), '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Politique de confidentialité | TechnWatt</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/#confidentialite"><link rel="canonical" href="https://technwatt.com/#confidentialite"></head><body><p><a href="/#confidentialite">Politique de confidentialité de TechnWatt</a></p></body></html>');
   fs.writeFileSync(path.join(OUT, '_redirects'), '/en.html / 301\n/en/* /:splat 301\n/index.html / 301\n');
   const ia = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'anthropic-ai', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'CCBot', 'meta-externalagent'].map((b) => `User-agent: ${b}\nAllow: /\n`).join('\n');
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\n\n${ia}\nSitemap: ${SITE}/sitemap.xml\n`);
