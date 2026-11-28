@@ -6,13 +6,16 @@ categorie: Objet tech · Auto
 credit: Constructeur
 picto: cle
 chapo: "Ouvrir sa voiture, la démarrer, la prêter à un proche : la clé numérique
-  transforme le smartphone en clé de voiture. Voici comment elle fonctionne."
+  transforme le smartphone en clé de voiture. Voici comment elle fonctionne !"
 plus: Le confort du préchauffage, des économies sur la recharge, une clé de moins.
 moins: "Batterie du téléphone à plat, voiture fermée : gardez la carte de secours."
 reperes:
   - CCC Digital Key
   - UWB · NFC · Bluetooth
   - Apple Wallet · Google Wallet
+sources:
+  - { nom: "Car Connectivity Consortium", url: "https://carconnectivity.org/" }
+  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
 ---
 Le petit rituel du matin change de visage. On s'approche de la voiture, elle se déverrouille ; on s'assoit, elle démarre, sans jamais sortir de clé. De plus en plus de constructeurs proposent une clé numérique stockée dans le smartphone ou la montre connectée.
 

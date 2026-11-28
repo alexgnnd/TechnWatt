@@ -35,6 +35,9 @@ une: true
 une_ordre: 5
 une_titre: 'GTA VI : des électriques partout à Vice City, et des bornes de recharge'
 une_texte: 'Le jeu est sorti. Plus de 300 véhicules, des électriques dans le trafic et un réseau de recharge parodique.'
+sources:
+  - { nom: "Rockstar Games", url: "https://www.rockstargames.com/newswire" }
+  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
 ---
 On a cru qu'il n'arriverait jamais. Annoncé pour 2025, repoussé au 26 mai 2026 puis au 19 novembre, le sixième épisode de Grand Theft Auto est sorti jeudi 19 novembre sur PlayStation 5 et Xbox Series X|S. Aucune date n'est encore fixée pour la version PC. Conseil d'ami : faites de la place sur votre console, le jeu réclame plus de 200 Go.
 

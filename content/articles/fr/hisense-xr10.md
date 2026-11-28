@@ -5,12 +5,15 @@ rubrique: tech-videoprojecteurs
 date: '2026-11-13'
 categorie: Vidéoprojecteur
 credit: Hisense
-chapo: Imaginez une image de plus de sept mètres de diagonale sur votre mur. C'est ce que permet le Hisense XR10, un projecteur triple laser réservé aux grands espaces… et aux gros budgets.
+chapo: Imaginez une image de plus de sept mètres de diagonale sur votre mur. C'est ce que permet le Hisense XR10, un projecteur triple laser réservé aux grands espaces… et aux gros budgets !
 plus: Une image immense, une luminosité de compétition.
 moins: Le prix d'une petite voiture d'occasion, une grande pièce obligatoire.
 reperes:
 - Jusqu'à 300 pouces
 - 5 999 €
+sources:
+  - { nom: "Hisense", url: "https://global.hisense.com/press" }
+  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
 ---
 Dévoilé au CES de Las Vegas en janvier 2026, le Hisense XR10 est disponible en France depuis l'été, au prix de 5 999 €. C'est le vidéoprojecteur le plus ambitieux de la marque.
 

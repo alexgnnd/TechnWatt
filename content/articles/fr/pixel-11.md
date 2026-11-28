@@ -6,7 +6,7 @@ categorie: Smartphone
 image: img/pixel11-couleurs.jpg
 credit: Google
 asin: B0H62LV77B
-chapo: 'Quatre modèles, la nouvelle puce Tensor G6 et beaucoup d''intelligence artificielle : la cuvée 2026 de Google mise tout sur la photo et Gemini.'
+chapo: 'Quatre modèles, la nouvelle puce Tensor G6 et beaucoup d''intelligence artificielle : la cuvée 2026 de Google mise tout sur la photo et Gemini !'
 plus: Photo de nuit très prometteuse, stockage généreux, traduction instantanée.
 moins: Des prix en hausse, les meilleures fonctions réservées aux Pro.
 reperes:
@@ -17,6 +17,9 @@ galerie:
 - img/pixel11-pistache.jpg
 - img/pixel11-givre.jpg
 - img/pixel11-hibiscus.jpg
+sources:
+  - { nom: "Google", url: "https://blog.google/intl/fr-fr/" }
+  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
 ---
 Google a présenté la gamme Pixel 11 le 12 août 2026. Elle compte quatre modèles : Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL et Pixel 11 Pro Fold. Tous partagent la même nouvelle puce maison, la Google Tensor G6, et démarrent désormais avec 256 Go de stockage.
 

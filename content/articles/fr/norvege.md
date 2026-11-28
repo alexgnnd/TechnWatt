@@ -5,6 +5,8 @@ rubrique: watt-actualites
 date: '2026-11-06'
 categorie: Société · Marché
 chapo: En octobre, 41,5 % des voitures neuves vendues en France étaient électriques. Un record national… qui reste loin des 98 % de la Norvège.
+sources:
+  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
 ---
 Le chiffre a de quoi rendre fier : en octobre 2026, 41,5 % des voitures neuves immatriculées en France étaient 100 % électriques. Un an plus tôt, elles n'en représentaient que 24 %. Sur un marché en hausse de 7 %, avec 149 341 immatriculations, l'électrique a même progressé de plus de 80 % sur un an.
 

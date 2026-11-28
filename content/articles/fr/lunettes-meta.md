@@ -5,13 +5,16 @@ date: '2026-11-14'
 categorie: Objet tech
 image: img/meta-display-bracelet.jpg
 credit: Meta
-chapo: 'Lire ses messages sans sortir son téléphone, suivre un itinéraire sans baisser les yeux : depuis le 13 octobre, c''est possible en France avec les Meta Ray-Ban Display.'
+chapo: 'Lire ses messages sans sortir son téléphone, suivre un itinéraire sans baisser les yeux : depuis le 13 octobre, c''est possible en France avec les Meta Ray-Ban Display !'
 plus: Un affichage discret, une commande au geste futuriste, une version sans caméra.
 moins: Près de 900 €, des fonctions bridées en France, l'entourage pas toujours ravi.
 reperes:
 - Display 899 €
 - Gen 3 449 €
 - Audio 349 €
+sources:
+  - { nom: "Meta Newsroom", url: "https://about.fb.com/fr/news/" }
+  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
 ---
 Vendues aux États-Unis depuis fin septembre 2025, les Meta Ray-Ban Display sont arrivées en France le 13 octobre 2026, en même temps qu'en Italie et en Allemagne. Prix : 899 €, bracelet Meta Neural Band compris.
 

@@ -7,7 +7,7 @@ image: img/id3-avant.jpg
 credit: Volkswagen
 chapo: "Nouveau nom, nouveau moteur APP350 et enfin de vrais boutons : l'ID.3
   Neo corrige les défauts de la première génération et frôle les 630 km
-  d'autonomie."
+  d'autonomie !"
 reperes:
   - Dès 34 990 €
   - Jusqu'à 629 km
@@ -20,6 +20,9 @@ galerie:
   - img/id3-arriere.jpg
   - img/id3-batiment.jpg
   - img/id3-route.jpg
+sources:
+  - { nom: "Volkswagen France", url: "https://media.volkswagen.fr" }
+  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
 ---
 Rebaptisée ID.3 Neo, la compacte électrique de Volkswagen passe sur la plateforme MEB+ et corrige la plupart des défauts qu'on lui reprochait depuis son lancement. Nouveau moteur, nouvelles batteries, intérieur revu : la plus grande version atteint désormais 629 km d'autonomie. Prix d'appel en France : 34 990 €.
 

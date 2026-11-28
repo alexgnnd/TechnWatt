@@ -6,13 +6,16 @@ date: '2026-11-09'
 categorie: Vidéoprojecteur
 credit: XGIMI
 asin: B0HJGC6KRD
-chapo: 'Triple laser RVB, 4K à 120 Hz et jusqu''à 6 000 lumens : la nouvelle gamme Horizon 30 de XGIMI vise autant les cinéphiles que les joueurs.'
+chapo: 'Triple laser RVB, 4K à 120 Hz et jusqu''à 6 000 lumens : la nouvelle gamme Horizon 30 de XGIMI vise autant les cinéphiles que les joueurs !'
 plus: Image fluide pour jouer, lumineuse, installation en deux minutes.
 moins: Il faut une console récente pour en profiter, des tarifs qui piquent.
 reperes:
 - 4K à 120 Hz
 - Triple laser
 - Max 2 799 €
+sources:
+  - { nom: "XGIMI", url: "https://www.xgimi.com/" }
+  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
 ---
 Aperçue à l'IFA de Berlin en septembre, la série XGIMI Horizon 30 a été officialisée le 12 octobre 2026. Elle compte trois vidéoprojecteurs 4K : Horizon 30 Pro, Horizon 30 Max et Horizon 30 Ultra Max. Tous reposent sur une source triple laser RVB, avec des lasers rouge, vert et bleu séparés.
 

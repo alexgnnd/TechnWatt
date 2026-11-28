@@ -6,7 +6,7 @@ categorie: Nouveau modèle
 image: img/a2-avant-vert.jpg
 credit: Audi
 chapo: Vingt-six ans après l'originale, l'A2 revient en 100 % électrique. Avec
-  un Cx de 0,24 et 12,8 kWh/100 km, c'est l'Audi la plus sobre jamais produite.
+  un Cx de 0,24 et 12,8 kWh/100 km, c'est l'Audi la plus sobre jamais produite !
 reperes:
   - Dès 38 600 €
   - Jusqu'à 646 km
@@ -23,6 +23,9 @@ une_ordre: 7
 une_titre: "Audi A2 e-tron : le retour d’un nom culte"
 une_texte: Jusqu'à 646 km, une consommation record et un prix d'appel de 38 600 €.
 une_image: img/a2-route-face.jpg
+sources:
+  - { nom: "Audi MediaCenter", url: "https://www.audi-mediacenter.com/fr" }
+  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
 ---
 Présentée à Paris début septembre, la nouvelle Audi A2 e-tron démarre à 38 600 € en France. Vingt-six ans après l'originale en aluminium, Audi reprend le nom et la même obsession : consommer le moins possible. Avec 12,8 kWh/100 km en cycle WLTP, c'est le modèle de série le plus sobre de toute l'histoire de la marque.
 

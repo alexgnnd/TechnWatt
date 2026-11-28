@@ -6,12 +6,15 @@ date: '2026-11-10'
 categorie: Montre connectée
 credit: Google
 asin: B0H62QD6KF
-chapo: Vous avez un téléphone Android et vous lorgnez sur l'Apple Watch ? Voici l'alternative de Google, pensée pour le sport, le sommeil et la santé.
+chapo: Vous avez un téléphone Android et vous lorgnez sur l'Apple Watch ? Voici l'alternative de Google, pensée pour le sport, le sommeil et la santé !
 plus: Le choix de la taille, un look rond plus classique, un prix contenu.
 moins: Ne fonctionne pas avec un iPhone, peu de vraies nouveautés.
 reperes:
 - 41 ou 45 mm
 - Dès 419 €
+sources:
+  - { nom: "Google", url: "https://blog.google/intl/fr-fr/" }
+  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
 ---
 Présentée le 12 août 2026 en même temps que les Pixel 11, la Google Pixel Watch 5 est livrée depuis le 21 août. Elle garde le design rond en goutte d'eau de la génération précédente, en deux tailles : 41 et 45 mm.
 

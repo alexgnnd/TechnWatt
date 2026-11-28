@@ -19,6 +19,9 @@ galerie:
   - img/iphone-duo-montage.jpg
   - img/iphone-duo-messagerie.jpg
   - img/iphone-duo-visio.jpg
+sources:
+  - { nom: "Apple Newsroom", url: "https://www.apple.com/fr/newsroom/" }
+  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
 ---
 Apple a présenté l'iPhone Duo le 9 septembre 2026, et il est arrivé en boutique le 23 octobre, France comprise. Fermé, c'est un iPhone compact avec un écran de 5,4 pouces. Ouvert, on se retrouve avec une mini-tablette de 7,6 pouces. Les deux dalles OLED affichent jusqu'à 120 Hz.
 

@@ -6,7 +6,7 @@ categorie: Restylage
 image: img/megane-avant.jpg
 credit: Renault
 chapo: Pour sa mise à jour, la Megane E-Tech adopte une batterie LFP de 67 kWh,
-  dépasse les 500 km d'autonomie, recharge plus vite… et baisse son prix.
+  dépasse les 500 km d'autonomie, recharge plus vite… et baisse son prix !
 reperes:
   - Dès 37 900 €
   - 501 km WLTP
@@ -18,6 +18,9 @@ galerie:
   - img/megane-arriere.jpg
   - img/megane-route-arriere.jpg
   - img/megane-route-avant.jpg
+sources:
+  - { nom: "Renault Media", url: "https://media.renault.com" }
+  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
 ---
 Quatre ans après son lancement, la Renault Megane E-Tech s'offre une mise à jour de mi-carrière. La nouveauté principale ne se voit pas : une nouvelle batterie qui fait passer l'autonomie au-dessus des 500 km. Et, chose rare, le prix baisse au passage.
 
