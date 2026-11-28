@@ -19,7 +19,7 @@ sources:
     url: https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/354230-xpeng-annonce-larrivee-de-la-nouvelle-et-belle-p7-en-europe-en-2027/
 une: true
 une_ordre: 1
-une_titre: "XPeng P7 : la belle berline électrique arrive en Europe en 2027 !"
+une_titre: "XPeng P7 : la berline électrique arrive en Europe en 2027 !"
 une_texte: "Premier marché hors de Chine, version adaptée au continent :
   rendez-vous au deuxième trimestre 2027."
 une_image: img/xpeng-p7.jpg
