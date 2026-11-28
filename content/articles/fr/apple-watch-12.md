@@ -6,7 +6,7 @@ categorie: Montre connectée
 image: img/aw12-titane.jpg
 credit: Apple
 asin: B0HJB2742X
-chapo: 'Nouveau système de capteurs, puce S11, recharge plus rapide et retour de la céramique : la montre d''Apple se prend de plus en plus pour un coach santé.'
+chapo: 'Nouveau système de capteurs, puce S11, recharge plus rapide et retour de la céramique : la montre d''Apple se prend de plus en plus pour un coach santé !'
 plus: Un suivi santé plus fin, une meilleure endurance, une recharge éclair.
 moins: Toujours réservée aux utilisateurs d'iPhone, la fonction d'écoute fera débat.
 reperes:
@@ -26,6 +26,9 @@ une_ordre: 8
 une_titre: 'Apple Watch Series 12 : votre coach a pris du galon'
 une_texte: 'Indice de forme du jour, constantes de la nuit, natation : ce qui change vraiment au poignet.'
 une_image: img/aw12-natation.jpg
+sources:
+  - { nom: "Apple Newsroom", url: "https://www.apple.com/fr/newsroom/" }
+  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
 ---
 Présentée en septembre et disponible depuis le 18 septembre 2026, l'Apple Watch Series 12 garde son prix de départ de 449 €. Elle mise sur un nouveau système de capteurs au dos, la puce S11 et watchOS 27, qui nécessite un iPhone sous iOS 27.
 

@@ -5,12 +5,15 @@ date: '2026-11-08'
 categorie: Nouveau modèle
 image: img/ev2-avant.jpg
 credit: Kia
-chapo: "Le plus petit SUV électrique de Kia est assemblé en Slovaquie et reprend la technologie de ses grands frères. Deux batteries, jusqu'à 453 km d'autonomie et un prix d'appel de 26 670 €."
+chapo: "Le plus petit SUV électrique de Kia est assemblé en Slovaquie et reprend la technologie de ses grands frères. Deux batteries, jusqu'à 453 km d'autonomie et un prix d'appel de 26 670 € !"
 reperes:
 - "Dès 26 670 €"
 - "Jusqu’à 453 km"
 - "Made in Slovaquie"
 lien_abord: modele-ev2
+sources:
+  - { nom: "Kia Press", url: "https://press.kia.com/eu" }
+  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
 ---
 
 Avec l'EV2, Kia descend d'un cran dans sa gamme électrique. Ce SUV de 4,06 m se glisse sous l'EV3 et démarre à 26 670 € en finition Light. Il reprend pourtant une bonne partie de la technologie des modèles plus chers de la marque.

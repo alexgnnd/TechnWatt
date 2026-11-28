@@ -1,5 +1,5 @@
 ---
-titre: "À bord de Renault Twingo E-Tech : la reine de la ville a-t-elle des limites ?"
+titre: "À bord de la Renault Twingo E-Tech : la reine de la ville a-t-elle des limites ?"
 rubrique: watt-a-bord
 date: 2026-11-10
 categorie: Renault
@@ -8,7 +8,7 @@ image: img/twingo-dessus.jpg
 credit: Renault
 chapo: Moins de 20 000 euros pour une électrique neuve, une bouille qui rappelle
   des souvenirs à toute une génération, et beaucoup plus de technologie qu'on ne
-  l'imagine.
+  l'imagine !
 plus: Un prix canon, Google intégré, une liste d'aides digne d'une voiture plus
   grande, une vraie modularité.
 moins: Recharge rapide en option, autonomie juste hors de la ville, OpenR Link
@@ -42,6 +42,9 @@ une_ordre: 3
 une_titre: "Twingo E-Tech : la petite qui casse les prix"
 une_texte: Moins de 20 000 €, 263 km d'autonomie et deux sièges arrière coulissants.
 une_image: img/twingo-route-avant.jpg
+sources:
+  - { nom: "Renault Media", url: "https://media.renault.com" }
+  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
 ---
 
 C'est d'abord son prix qui fait tourner les têtes. Affichée 19 490 €, la Twingo tombe autour de 15 000 € une fois la prime déduite pour les foyers qui y ont droit. À ce tarif, il y a peu de concurrence sérieuse. Renault l'a mise au point en moins de deux ans, un record maison.

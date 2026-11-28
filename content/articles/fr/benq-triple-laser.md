@@ -5,12 +5,15 @@ rubrique: tech-videoprojecteurs
 date: '2026-11-07'
 categorie: Vidéoprojecteur
 credit: BenQ
-chapo: 'Habitué des projecteurs sages, BenQ passe au triple laser RVB avec deux modèles : le TK715i pour le salon et le W4200 pour les cinéphiles.'
+chapo: 'Habitué des projecteurs sages, BenQ passe au triple laser RVB avec deux modèles : le TK715i pour le salon et le W4200 pour les cinéphiles !'
 plus: Ultra-réactif en jeu, couleurs fidèles, compatible maison connectée.
 moins: Moins lumineux que la concurrence, tarifs encore inconnus.
 reperes:
 - Triple laser
 - Google TV
+sources:
+  - { nom: "BenQ", url: "https://www.benq.eu" }
+  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
 ---
 Au salon IFA de Berlin, en septembre 2026, BenQ a présenté ses premiers vidéoprojecteurs 4K triple laser : le TK715i et le W4200. Un vrai tournant pour la marque taïwanaise.
 

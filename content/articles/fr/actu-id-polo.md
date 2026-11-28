@@ -7,13 +7,16 @@ image: img/polo-route-avant.jpg
 credit: Volkswagen
 chapo: La citadine la plus connue de Volkswagen passe à l'électrique sur la
   nouvelle plateforme MEB+. Deux batteries, jusqu'à 453 km d'autonomie, un prix
-  d'appel à 24 995 € et, pour les nostalgiques, une ID. Polo GTI de 226 ch.
+  d'appel à 24 995 € et, pour les nostalgiques, une ID. Polo GTI de 226 ch !
 reperes:
   - Dès 24 995 €
   - Jusqu’à 453 km
   - Coffre 441 L
   - GTI 226 ch
 lien_abord: modele-id-polo
+sources:
+  - { nom: "Volkswagen France", url: "https://media.volkswagen.fr" }
+  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
 ---
 
 Affichée à partir de 24 995 € en finition Trend, l'ID. Polo s'aligne pile sur la Renault 5 E-Tech electric. Volkswagen ne se contente pas de brancher sa Polo : elle inaugure la plateforme MEB+, une évolution de la base des ID.3 et ID.4 pensée pour les petits modèles à traction avant.

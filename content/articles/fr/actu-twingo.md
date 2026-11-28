@@ -8,12 +8,15 @@ credit: Renault
 chapo: Trente-trois ans après la première, la Twingo revient en 100 %
   électrique. Avec sa bouille rétro, ses 263 km d'autonomie et son prix de
   départ sous les 20 000 €, elle vise ceux qui n'avaient pas encore franchi le
-  pas.
+  pas !
 reperes:
   - 19 490 €
   - 263 km
   - Made in Slovénie
 lien_abord: modele-twingo
+sources:
+  - { nom: "Renault Media", url: "https://media.renault.com" }
+  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
 ---
 
 Affichée à partir de 19 490 € avant aides, la Renault Twingo E-Tech electric se place d'emblée parmi les voitures électriques neuves les moins chères du marché. Une fois la prime déduite, les foyers qui y ont droit la paient autour de 15 000 €. Renault l'a développée en moins de deux ans, un record pour la marque, et l'assemble en Slovénie.

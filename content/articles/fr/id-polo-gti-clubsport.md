@@ -7,7 +7,7 @@ image: /img/clubsport-piste-haut.jpg
 credit: Volkswagen
 chapo: "Volkswagen dévoile l'ID. Polo GTI Clubsport Concept : deux places, un
   arceau, des Recaro à harnais et plus la moindre distraction à bord. La GTI de
-  piste entre dans l'ère électrique."
+  piste entre dans l'ère électrique !"
 reperes:
   - 367 ch
   - 0 à 100 en 4,7 s
@@ -20,6 +20,9 @@ une_titre: "ID. Polo GTI Clubsport : 2 baquets, 1 arceau, 0 compromis !"
 une_texte: 367 ch sur les roues avant, des Recaro à harnais et plus
   d'infodivertissement à bord.
 une_image: img/clubsport-avant.jpg
+sources:
+  - { nom: "Volkswagen France", url: "https://media.volkswagen.fr" }
+  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
 ---
 Il y a des concepts qui annoncent un modèle, et d'autres qui affirment une intention. Celui-ci est du second type. Pour les 50 ans de la GTI, Volkswagen a présenté le 20 novembre l'**ID. Polo GTI Clubsport Concept**, une étude de piste entièrement électrique dérivée de l'ID. Polo GTI de série. Et le cahier des charges est limpide : tout ce qui ne sert pas à aller vite a été retiré.
 
