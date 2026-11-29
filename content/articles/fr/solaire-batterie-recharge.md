@@ -58,7 +58,13 @@ Recharger sa voiture avec l'énergie tombée sur son toit : sur le papier, diffi
 
 ![Schéma : où va l'électricité à midi, le soir et la nuit dans une maison avec panneaux solaires, batterie domestique et voiture électrique](img/schema-solaire-recharge.jpg "TechnWatt")
 
-Le principe est simple. À midi, les panneaux produisent : la maison se sert en premier, puis la voiture si elle est branchée, puis la batterie. Le soir, la batterie prend le relais pour la maison. La nuit, ce qui manque à la voiture vient du réseau, aux heures creuses.
+Le principe est simple, et il se joue en trois temps.
+
+**À midi**, les panneaux produisent. La maison se sert en premier : réfrigérateur, box internet, lave-linge… Ensuite vient la voiture, si elle est branchée. Ce qui reste remplit la batterie domestique. Et quand tout est plein, le surplus part sur le réseau, pour presque rien.
+
+**Le soir**, le soleil se couche mais la maison consomme toujours. La batterie prend le relais pour la cuisine, l'éclairage ou la télé, au moment où l'électricité du réseau coûte le plus cher.
+
+**La nuit**, ce qui manque à la voiture se recharge sur le réseau, aux heures creuses, au tarif le plus bas. Au matin, elle est prête à partir !
 
 ## Ce qui a changé en 2026
 
