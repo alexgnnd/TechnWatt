@@ -82,6 +82,7 @@ collections:
       - { label: "Titre dans le carrousel", name: une_titre, widget: string, required: false }
       - { label: "Texte dans le carrousel", name: une_texte, widget: text, required: false }
       - { label: "Photo du carrousel (paysage, sans fond blanc)", name: une_image, widget: image, required: false }
+      - { label: "Afficher la mention liens affiliés en haut de l'article", name: note_affiliation, widget: boolean, required: false, default: true }
       - { label: "Brouillon (ne pas publier)", name: brouillon, widget: boolean, required: false, default: false }
 
   - name: comparatifs
