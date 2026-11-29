@@ -568,6 +568,12 @@ footer a{color:#424245}
 @media (max-width:600px){.inl img{aspect-ratio:4/3}}
 .inl .zoom:hover img{transform:scale(1.02)}
 .inl.full img{aspect-ratio:auto;object-fit:contain}
+.inl.full .zoom{background:transparent}
+.duo{display:grid;grid-template-columns:1fr 42%;gap:28px;align-items:start}
+.duo .inl{margin:4px 0 0}
+@media(min-width:641px){.duo{align-items:stretch}.duo .inl.full{position:relative;min-height:300px}.duo .inl.full .zoom{position:absolute;inset:0}.duo .inl.full img{width:100%;height:100%;object-fit:contain;object-position:center top}.duo .inl.full figcaption{display:none}}
+.duo-txt p{margin:0 0 14px}
+@media(max-width:640px){.duo{display:block}.duo .inl.full{width:82%;margin:6px auto 10px}}
 .inl figcaption{font-size:.65rem;color:var(--muted);opacity:.65;margin-top:5px}
 .gal-title{font-size:.8rem;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:10px 0 -2px}
 .gal-end{grid-template-columns:repeat(4,1fr)}
@@ -582,6 +588,9 @@ footer a{color:#424245}
 .slide-txt{position:absolute;left:0;right:0;bottom:0;z-index:2;align-items:flex-start;text-align:left;padding:0 48px 46px;gap:10px}
 .slide-cat{color:var(--vert)}
 .slide.c-phone .slide-cat,.slide.c-watch .slide-cat,.slide.c-gadget .slide-cat,.slide.c-proj .slide-cat{color:var(--bleu)}
+.slide-cat{display:inline-flex;align-items:center;gap:7px;align-self:flex-start;width:fit-content;color:rgba(255,255,255,.95)!important;background:rgba(0,0,0,.32);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);padding:4px 12px 4px 10px;border-radius:999px;font-size:.8rem;font-weight:600;letter-spacing:.02em}
+.slide-cat::before{content:"";width:7px;height:7px;border-radius:50%;background:#30d158}
+.slide.c-phone .slide-cat::before,.slide.c-watch .slide-cat::before,.slide.c-gadget .slide-cat::before,.slide.c-proj .slide-cat::before{background:#5ab0ff}
 .slide.c-phone .cta,.slide.c-watch .cta,.slide.c-gadget .cta,.slide.c-proj .cta{color:var(--bleu)}
 .slide h2{color:#fff;max-width:20ch;font-size:clamp(1.8rem,4vw,3.2rem)}
 .slide p{color:rgba(255,255,255,.82);max-width:52ch;font-size:1.08rem}
