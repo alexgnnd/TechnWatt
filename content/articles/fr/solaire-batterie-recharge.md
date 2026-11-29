@@ -36,7 +36,7 @@ sources:
     url: "https://particulier.edf.fr/fr/accueil/guide-energie/electricite/prix-kwh-electricite.html"
 une: true
 une_ordre: 0
-une_titre: "Rouler au soleil : le vrai calcul !"
+une_titre: "Rouler au soleil : le vrai calcul !"
 une_texte: "Panneaux, batterie domestique, kit de balcon : ce qui est rentable pour recharger sa voiture, et ce qui ne l'est pas."
 une_image: img/solaire-maison-une.jpg
 note_affiliation: false
