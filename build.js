@@ -106,6 +106,7 @@ function affNote(lang) {
 function bodyHtml(md, cr, note = true) {
   const pre = String(md || '').replace(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?[^)]*\)\s*$/gm, (_, alt, src, t) => '\n' + figInl(src, t === undefined ? cr : (t === '-' ? '' : t), alt) + '\n');
   let out = marked.parse(pre).replace(/<h[123]>/g, '<h4>').replace(/<\/h[123]>/g, '</h4>');
+  out = out.replace(/(<figure class="inl full">[\s\S]*?<\/figure>)\s*((?:<p>[\s\S]*?<\/p>\s*)+)/g, (_, fig, txt) => `<div class="duo"><div class="duo-txt">${txt}</div>${fig}</div>`);
   const a = affLinks(out);
   return a.found && note ? affNote(LANG) + a.html : a.html;
 }
