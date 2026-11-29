@@ -81,8 +81,8 @@ const RUBS_EN = JSON.parse(JSON.stringify(RUBS_FR));
 RUBS_EN['watt-actualites'].label = 'News'; RUBS_EN['watt-a-bord'].label = 'On board'; RUBS_EN['tech-objets'].label = 'Connected devices'; RUBS_EN['tech-videoprojecteurs'].label = 'Projectors';
 let RUBS = RUBS_FR;
 
-function figInl(src, cr) {
-  return `<figure class="inl"><button aria-label="${L.zoom}" class="zoom" data-cap="" data-cr="${esc(cr)}" data-full="${esc(rel(src))}" type="button"><img alt="" loading="lazy" src="${esc(rel(src))}"/></button>${cr ? `<figcaption>© ${esc(cr)}</figcaption>` : ''}</figure>`;
+function figInl(src, cr, alt = '') {
+  return `<figure class="inl"><button aria-label="${L.zoom}" class="zoom" data-cap="" data-cr="${esc(cr)}" data-full="${esc(rel(src))}" type="button"><img alt="${esc(alt)}" loading="lazy" src="${esc(rel(src))}"/></button>${cr ? `<figcaption>© ${esc(cr)}</figcaption>` : ''}</figure>`;
 }
 const AFF_TAG = String(CFG.amazon_tag || '').trim();
 const AFF_HOSTS = /(^|\.)(amazon\.[a-z.]+|fnac\.com|darty\.com|boulanger\.com|cdiscount\.com|ledenicheur\.fr)$/i;
@@ -102,11 +102,11 @@ function affNote(lang) {
     ? 'Some links in this article are affiliate links. If you buy through them, TechnWatt earns a commission, at no extra cost to you. This never influences our editorial choices.'
     : 'Certains liens de cet article sont des liens affiliés. Si vous achetez via ces liens, TechnWatt touche une commission, sans surcoût pour vous. Cela n’influence jamais nos choix éditoriaux.'}</p>`;
 }
-function bodyHtml(md, cr) {
-  const pre = String(md || '').replace(/^!\[[^\]]*\]\(([^)\s]+)[^)]*\)\s*$/gm, (_, src) => '\n' + figInl(src, cr) + '\n');
+function bodyHtml(md, cr, note = true) {
+  const pre = String(md || '').replace(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?[^)]*\)\s*$/gm, (_, alt, src, t) => '\n' + figInl(src, t === undefined ? cr : (t === '-' ? '' : t), alt) + '\n');
   let out = marked.parse(pre).replace(/<h[123]>/g, '<h4>').replace(/<\/h[123]>/g, '</h4>');
   const a = affLinks(out);
-  return a.found ? affNote(LANG) + a.html : a.html;
+  return a.found && note ? affNote(LANG) + a.html : a.html;
 }
 function mainFig(a, lazy = true) {
   if (!a.image && a.picto) return `<figure class="photo has-img picto"><img alt="${esc(a.titre)}"${lazy ? ' loading="lazy"' : ''} src="${esc(pic(a))}"/></figure>`;
@@ -170,7 +170,7 @@ function renderArticle(a, all) {
   const inner = `${headLine(a)}
 <h3>${esc(a.titre)}</h3>
 ${a.chapo ? `<p class="${a.chiffres && a.chiffres.length ? 'chapo' : 'lede'}">${esc(a.chapo)}</p>` : ''}
-${bodyHtml(a.body, a.credit)}
+${bodyHtml(a.body, a.credit, a.note_affiliation !== false)}
 ${gallery(a.galerie, a.credit, a.titre)}
 ${verdict(a)}
 ${keys(a.reperes)}
@@ -254,7 +254,7 @@ function buildLang(lang) {
   page = page.replace('<!--RUB:comparatif-->', cmps.map(renderComparatif).join('\n'));
 
   // À la une : carrousel
-  const une = arts.filter((a) => a.une).sort((a, b) => (a.une_ordre || 99) - (b.une_ordre || 99));
+  const une = arts.filter((a) => a.une).sort((a, b) => (a.une_ordre ?? 99) - (b.une_ordre ?? 99));
   const slides = une.map((a, i) => {
     const R = RUBS[a.rubrique] || {};
     const img = a.une_image || a.image;
