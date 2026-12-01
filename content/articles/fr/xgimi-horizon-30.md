@@ -3,6 +3,7 @@ titre: 'XGIMI Horizon 30 : un écran géant en 4K 120 Hz pour les gamers'
 picto: videoprojecteur
 rubrique: tech-videoprojecteurs
 date: '2026-11-09'
+image: img/xgimi-horizon-30-salon.jpg
 categorie: Vidéoprojecteur
 credit: XGIMI
 asin: B0HJGC6KRD
@@ -23,6 +24,8 @@ Aperçue à l'IFA de Berlin en septembre, la série XGIMI Horizon 30 a été off
 
 C'est la grande nouveauté : les trois modèles affichent la 4K à 120 Hz, contre 60 Hz sur la génération précédente. Un mode 1080p à 240 Hz est aussi proposé, avec la compatibilité VRR, AMD FreeSync Premium et ALLM. Le délai d'affichage descend à 1,9 ms en 4K à 120 Hz : les mouvements restent nets, manette en main.
 
+![](img/xgimi-horizon-30-nuit.jpg)
+
 ## Une image de cinéma
 
 La source triple laser couvre 110 % de l'espace colorimétrique BT.2020. Un double iris ajuste la lumière scène par scène, et l'objectif X-Master Red Ring limite les pertes de lumière. Les trois modèles gèrent le Dolby Vision, le HDR10+ et l'IMAX Enhanced. L'image est produite par une puce DLP DMD de 0,47 pouce, et l'interface Google TV donne accès aux applications de streaming.
@@ -32,6 +35,8 @@ La source triple laser couvre 110 % de l'espace colorimétrique BT.2020. Un doub
 - **Horizon 30 Pro :** 4 800 lumens ISO, contraste natif 8 000:1, 2 499 €
 - **Horizon 30 Max :** 5 300 lumens ISO, contraste natif 9 000:1, 2 799 €
 - **Horizon 30 Ultra Max :** jusqu'à 6 000 lumens ISO, contraste natif 10 000:1
+
+![](img/xgimi-horizon-30.jpg)
 
 Le plus puissant peut s'utiliser sans plonger la pièce dans le noir complet.
 

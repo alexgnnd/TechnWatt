@@ -4,6 +4,8 @@ picto: carte
 rubrique: watt-actualites
 date: '2026-11-06'
 categorie: Société · Marché
+image: img/twingo-ville.jpg
+credit: Renault
 chapo: En octobre, 41,5 % des voitures neuves vendues en France étaient électriques. Un record national… qui reste loin des 98 % de la Norvège.
 sources:
   - { nom: "Bevolt", url: "https://www.bevolt.com/" }

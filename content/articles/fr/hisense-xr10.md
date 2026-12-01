@@ -3,6 +3,7 @@ titre: 'Hisense XR10 : jusqu''à 300 pouces d''image, un cinéma à la maison'
 picto: videoprojecteur
 rubrique: tech-videoprojecteurs
 date: '2026-11-13'
+image: img/hisense-xr10-salon.jpg
 categorie: Vidéoprojecteur
 credit: Hisense
 chapo: Imaginez une image de plus de sept mètres de diagonale sur votre mur. C'est ce que permet le Hisense XR10, un projecteur triple laser réservé aux grands espaces… et aux gros budgets !
@@ -24,6 +25,8 @@ Le XR10 projette une image 4K Ultra HD de 80 à 300 pouces, soit de 2 à 7,6 mè
 ## Une optique haut de gamme
 
 Son objectif compte 17 lentilles en verre. Le zoom optique 2,38x et le décalage d'objectif motorisé (lens shift) permettent de l'installer sans être pile en face de l'écran. Un iris réglable sur sept niveaux améliore le contraste, et un système de refroidissement liquide le rend très silencieux.
+
+![](img/hisense-xr10.jpg)
 
 ## Tous les formats
 
