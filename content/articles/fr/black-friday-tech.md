@@ -4,7 +4,7 @@ rubrique: tech-objets
 date: '2026-11-24'
 categorie: Sélection · Bons plans
 image: img/black-friday-tech.svg
-credit: TechnWatt
+credit: "Tech ⓝ Watt"
 lien_amazon: "https://www.amazon.fr/dp/B09SBJJ4JW?tag=technwatt-21"
 chapo: "Stockage rapide, chargeur compact : deux accessoires utiles à surveiller pendant la Black Friday Week. L’essentiel reste de comparer le prix réel et de choisir selon ses besoins."
 brouillon: true
@@ -35,4 +35,4 @@ La Black Friday Week d’Amazon se déroule du 19 au 30 novembre 2026. Les tarif
 
 Notre conseil : si vous avez réellement besoin d’un SSD ou d’un chargeur, profitez de cette période pour comparer. Si l’achat n’était pas prévu, la meilleure économie reste parfois de ne rien ajouter au panier.
 
-*TechnWatt peut percevoir une commission sur les achats réalisés via certains liens, sans surcoût pour l’acheteur. Les prix et la disponibilité sont susceptibles de changer.*
+*Tech ⓝ Watt peut percevoir une commission sur les achats réalisés via certains liens, sans surcoût pour l’acheteur. Les prix et la disponibilité sont susceptibles de changer.*

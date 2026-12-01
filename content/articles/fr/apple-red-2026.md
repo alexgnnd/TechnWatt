@@ -70,4 +70,4 @@ Pas d'iPhone rouge cette fois ! Les derniers iPhone (RED) remontent à 2022, ave
 
 **À voir :** les [AirPods Max 2 sur Amazon.fr](https://www.amazon.fr/dp/B0GSS17FT7?tag=technwatt-21), en version classique. L'édition (RED) est vendue chez Apple.
 
-*En tant que Partenaire Amazon, TechnWatt réalise un bénéfice sur les achats remplissant les conditions requises. Les prix et la disponibilité sont susceptibles de changer.*
+*En tant que Partenaire Amazon, Tech ⓝ Watt réalise un bénéfice sur les achats remplissant les conditions requises. Les prix et la disponibilité sont susceptibles de changer.*

@@ -56,7 +56,7 @@ Recharger sa voiture avec l'énergie tombée sur son toit : sur le papier, diffi
 
 ## Comment ça marche, en un coup d'œil
 
-![Schéma : où va l'électricité à midi, le soir et la nuit dans une maison avec panneaux solaires, batterie domestique et voiture électrique](img/schema-solaire-recharge.jpg "TechnWatt")
+![Schéma : où va l'électricité à midi, le soir et la nuit dans une maison avec panneaux solaires, batterie domestique et voiture électrique](img/schema-solaire-recharge.jpg "Tech ⓝ Watt")
 
 Le principe est simple, et il se joue en trois temps.
 
@@ -308,8 +308,8 @@ Vendue ici par deux (**3,84 kWh** au total), extensible jusqu'à 11,52 kWh. Deux
 
 **À voir :** l'[EcoFlow STREAM Ultra (pack de deux) sur Amazon.fr](https://www.amazon.fr/dp/B0GHXMZTSM?tag=technwatt-21).
 
-## Le verdict TechnWatt
+## Le verdict Tech ⓝ Watt
 
 Pour rouler au soleil, l'ordre des priorités est clair. D'abord des panneaux bien dimensionnés, ensuite une borne capable de suivre le surplus, et la voiture branchée le plus souvent possible en journée. Le reste du temps, une recharge programmée en heures creuses fait très bien le travail. La batterie domestique vient en dernier : c'est un confort, rarement un placement. Exception faite des modèles « plug and play » bien utilisés, qui commencent à tenir la route !
 
-*En tant que Partenaire Amazon, TechnWatt réalise un bénéfice sur les achats remplissant les conditions requises. Les prix et la disponibilité sont susceptibles de changer.*
+*En tant que Partenaire Amazon, Tech ⓝ Watt réalise un bénéfice sur les achats remplissant les conditions requises. Les prix et la disponibilité sont susceptibles de changer.*
