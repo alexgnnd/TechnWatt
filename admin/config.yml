@@ -1,5 +1,6 @@
 backend:
-  name: git-gateway
+  name: github
+  repo: alexgnnd/TechnWatt
   branch: main
   commit_messages:
     create: "Nouvel article : {{slug}}"
