@@ -120,7 +120,7 @@ function bodyHtml(md, cr, note = true) {
   out = out.replace(/(<figure class="inl full">[\s\S]*?<\/figure>)\s*((?:<p>[\s\S]*?<\/p>\s*)+)/g, (_, fig, txt) => `<div class="duo"><div class="duo-txt">${txt}</div>${fig}</div>`);
   const a = affLinks(out);
   const h = affCards(a.html);
-  return a.found && note ? affNote(LANG) + h : h;
+  return a.found && note ? h + affNote(LANG) : h;
 }
 function mainFig(a, lazy = true) {
   if (!a.image && a.picto) return `<figure class="photo has-img picto"><img alt="${esc(a.titre)}"${lazy ? ' loading="lazy"' : ''} src="${esc(pic(a))}"/></figure>`;
