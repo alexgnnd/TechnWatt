@@ -31,6 +31,16 @@ jobs:
         run: |
           echo "technwatt.com" > public/CNAME
           touch public/.nojekyll
+          # Anciennes adresses anglaises (/en/...) : redirection vers la page française
+          mkdir -p public/en
+          for f in public/*.html; do
+            n=$(basename "$f" .html)
+            [ "$n" = "index" ] && t="/" || t="/$n"
+            printf '<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><title>TechnWatt</title><link rel="canonical" href="https://technwatt.com%s"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=%s"></head><body><a href="%s">TechnWatt</a></body></html>' "$t" "$t" "$t" > "public/en/$n.html"
+          done
+          cp public/en/index.html public/en.html
+          # Page 404
+          [ -f public/404.html ] || printf '<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page introuvable | TechnWatt</title><meta name="robots" content="noindex"><style>body{font-family:system-ui,sans-serif;text-align:center;padding:15vh 20px;color:#1d1d1f}a{color:#0058b8}</style></head><body><h1>Page introuvable</h1><p>Cette page n’existe pas ou a été déplacée.</p><p><a href="/">Retour à l’accueil de TechnWatt</a></p></body></html>' > public/404.html
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
