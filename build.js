@@ -111,8 +111,8 @@ function affLinks(html) {
 }
 function affNote(lang) {
   return `<p class="aff-note">${lang === 'en'
-    ? 'Some links in this article are affiliate links. If you buy through them, TechnWatt earns a commission, at no extra cost to you. This never influences our editorial choices.'
-    : 'Certains liens de cet article sont des liens affiliés. Si vous achetez via ces liens, TechnWatt touche une commission, sans surcoût pour vous. Cela n’influence jamais nos choix éditoriaux.'}</p>`;
+    ? 'Some links in this article are affiliate links. If you buy through them, Tech ⓝ Watt earns a commission, at no extra cost to you. This never influences our editorial choices.'
+    : 'Certains liens de cet article sont des liens affiliés. Si vous achetez via ces liens, Tech ⓝ Watt touche une commission, sans surcoût pour vous. Cela n’influence jamais nos choix éditoriaux.'}</p>`;
 }
 function bodyHtml(md, cr, note = true) {
   const pre = String(md || '').replace(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?[^)]*\)\s*$/gm, (_, alt, src, t) => '\n' + figInl(src, t === undefined ? cr : (t === '-' ? '' : t), alt) + '\n');
@@ -177,7 +177,7 @@ function amazon(a) {
   const w = R.univers === 'Watt' ? ' affil-watt' : '';
   const img = amzImg(asin || asinOf(url));
   const th = img ? `<a class="affil-thumb" href="${h}" rel="sponsored nofollow noopener" target="_blank" aria-hidden="true" tabindex="-1"><img alt="" loading="lazy" src="${img}"/></a>` : '';
-  return `<div class="affil${img ? ' affil-has-img' : ''}" data-affil>${th}<a class="affil-btn${w}" href="${h}" rel="sponsored nofollow noopener" target="_blank">Voir ce produit sur Amazon</a><p class="affil-note">En tant que Partenaire Amazon, TechnWatt r\u00e9alise un b\u00e9n\u00e9fice sur les achats remplissant les conditions requises.</p></div>
+  return `<div class="affil${img ? ' affil-has-img' : ''}" data-affil>${th}<a class="affil-btn${w}" href="${h}" rel="sponsored nofollow noopener" target="_blank">Voir ce produit sur Amazon</a><p class="affil-note">En tant que Partenaire Amazon, Tech ⓝ Watt r\u00e9alise un b\u00e9n\u00e9fice sur les achats remplissant les conditions requises.</p></div>
 <a class="affil-float${w}" data-affil-float href="${h}" rel="sponsored nofollow noopener" target="_blank" hidden><span class="affil-float-txt">Voir sur Amazon</span><span class="affil-float-note">Lien affili\u00e9</span></a>`;
 }
 
@@ -329,24 +329,24 @@ function legalView(lang) {
   const view = (id, html) => `<div class="view" data-view="infos" hidden="" id="${id}"><section class="alt"><div class="wrap legal">${html}</div></section></div>`;
 
   const mentions = L ? `<h2>Legal notice</h2>
-<h4>Publisher</h4><p>TechnWatt is an independent news website about electric cars and new technology, published on a non-commercial basis by a private individual. In line with French law, the publisher's identity is held by the host and can be disclosed to the judicial authorities on request. Any request may be sent through the <a href="#contact">contact form</a>.</p>
+<h4>Publisher</h4><p>Tech ⓝ Watt is an independent news website about electric cars and new technology, published on a non-commercial basis by a private individual. In line with French law, the publisher's identity is held by the host and can be disclosed to the judicial authorities on request. Any request may be sent through the <a href="#contact">contact form</a>.</p>
 <h4>Hosting</h4><p>Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, United States · netlify.com</p>
-<h4>Content</h4><p>The texts and page layouts belong to TechnWatt and may not be reproduced without permission. Photos remain the property of the brands or photographers named in the credits.</p>
+<h4>Content</h4><p>The texts and page layouts belong to Tech ⓝ Watt and may not be reproduced without permission. Photos remain the property of the brands or photographers named in the credits.</p>
 <h4>Liability</h4><p>Figures, prices and availability are given for information only and reflect the sources available when the article was written. They may change at any time.</p>` : `<h2>Mentions légales</h2>
-<h4>Éditeur</h4><p>TechnWatt est un site d'information indépendant consacré à la voiture électrique et aux nouvelles technologies, édité à titre non professionnel par une personne physique. Conformément à la loi pour la confiance dans l'économie numérique, l'identité de l'éditeur est conservée par l'hébergeur et peut être communiquée à l'autorité judiciaire sur demande. Toute demande peut être adressée via le <a href="#contact">formulaire de contact</a>.</p>
+<h4>Éditeur</h4><p>Tech ⓝ Watt est un site d'information indépendant consacré à la voiture électrique et aux nouvelles technologies, édité à titre non professionnel par une personne physique. Conformément à la loi pour la confiance dans l'économie numérique, l'identité de l'éditeur est conservée par l'hébergeur et peut être communiquée à l'autorité judiciaire sur demande. Toute demande peut être adressée via le <a href="#contact">formulaire de contact</a>.</p>
 <h4>Hébergement</h4><p>Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis · netlify.com</p>
-<h4>Contenus</h4><p>Les textes et la mise en page sont la propriété de TechnWatt et ne peuvent être reproduits sans autorisation. Les photos restent la propriété des marques ou des photographes mentionnés en crédit.</p>
+<h4>Contenus</h4><p>Les textes et la mise en page sont la propriété de Tech ⓝ Watt et ne peuvent être reproduits sans autorisation. Les photos restent la propriété des marques ou des photographes mentionnés en crédit.</p>
 <h4>Responsabilité</h4><p>Les chiffres, prix et disponibilités sont donnés à titre indicatif, d'après les sources disponibles au moment de la rédaction. Ils peuvent évoluer à tout moment.</p>`;
 
   const cgu = L ? `<h2>Terms of use</h2>
-<h4>Purpose</h4><p>These terms govern the use of the TechnWatt website. Browsing the site implies full acceptance of them.</p>
+<h4>Purpose</h4><p>These terms govern the use of the Tech ⓝ Watt website. Browsing the site implies full acceptance of them.</p>
 <h4>Access</h4><p>The site is free to use and requires no account. It is available around the clock, except during maintenance or in the event of a technical failure. Access may be suspended without notice and without any right to compensation.</p>
 <h4>Editorial content</h4><p>Articles are written from manufacturers' press releases and official sources. They are informational and never constitute a purchase recommendation or professional advice.</p>
 <h4>Affiliate links</h4><p>Some articles contain affiliate links. A purchase made through such a link may earn the site a commission, at no extra cost to the reader. Any article concerned states this clearly.</p>
 <h4>Intellectual property</h4><p>Reproducing all or part of the site without written permission is prohibited. Brand names and logos belong to their respective owners.</p>
 <h4>Changes</h4><p>These terms may be amended at any time. The version online is the one that applies.</p>
 <h4>Applicable law</h4><p>These terms are governed by French law.</p>` : `<h2>Conditions générales d'utilisation</h2>
-<h4>Objet</h4><p>Les présentes conditions régissent l'utilisation du site TechnWatt. Le fait de naviguer sur le site vaut acceptation pleine et entière de ces conditions.</p>
+<h4>Objet</h4><p>Les présentes conditions régissent l'utilisation du site Tech ⓝ Watt. Le fait de naviguer sur le site vaut acceptation pleine et entière de ces conditions.</p>
 <h4>Accès</h4><p>Le site est d'accès libre et gratuit et ne nécessite aucun compte. Il est accessible en permanence, sauf pendant les opérations de maintenance ou en cas de panne technique. L'accès peut être suspendu sans préavis et sans ouvrir droit à indemnité.</p>
 <h4>Contenu éditorial</h4><p>Les articles sont rédigés à partir des communiqués de presse des constructeurs et de sources officielles. Ils ont une valeur d'information et ne constituent jamais un conseil d'achat ni un avis professionnel.</p>
 <h4>Liens affiliés</h4><p>Certains articles contiennent des liens affiliés. Un achat effectué via ces liens peut donner lieu à une commission pour le site, sans surcoût pour le lecteur. Les articles concernés le signalent explicitement.</p>
@@ -355,13 +355,13 @@ function legalView(lang) {
 <h4>Droit applicable</h4><p>Les présentes conditions sont soumises au droit français.</p>`;
 
   const conf = L ? `<h2>Privacy policy</h2>
-<h4>Principle</h4><p>TechnWatt asks for no account and no sign-up. No personal data is collected to read the site.</p>
+<h4>Principle</h4><p>Tech ⓝ Watt asks for no account and no sign-up. No personal data is collected to read the site.</p>
 <h4>Audience measurement</h4><p>The site uses Google Analytics to count visits and see which pages are read. Measurement only starts once you have accepted it in the consent banner; until then no analytics cookie is placed.</p>
 <h4>Advertising</h4><p>The site may display ads served by Google AdSense. Google and its partners may use cookies to show ads suited to your interests, again only after you have given consent. You can change your mind at any time through the <a href="#" class="tw-consent">cookie settings</a> link in the footer.</p>
 <h4>Contact form</h4><p>Messages sent through the contact form are processed by Netlify Forms and forwarded to the publisher's mailbox. The name, email address and message are used solely to reply, and are kept for a maximum of twelve months.</p>
 <h4>Your rights</h4><p>You may ask to access, correct or erase data about you, or object to its use, through the <a href="#contact">contact form</a>. You may also lodge a complaint with the CNIL, the French data protection authority.</p>
 <h4>Hosting</h4><p>The site is hosted by Netlify, Inc., in the United States. Netlify keeps technical connection logs for its own security needs.</p>` : `<h2>Politique de confidentialité</h2>
-<h4>Principe</h4><p>TechnWatt ne demande ni compte ni inscription. Aucune donnée personnelle n'est collectée pour lire le site.</p>
+<h4>Principe</h4><p>Tech ⓝ Watt ne demande ni compte ni inscription. Aucune donnée personnelle n'est collectée pour lire le site.</p>
 <h4>Mesure d'audience</h4><p>Le site utilise Google Analytics pour compter les visites et savoir quelles pages sont lues. La mesure ne démarre qu'après votre accord dans le bandeau de consentement : tant que vous n'avez pas accepté, aucun cookie de mesure n'est déposé.</p>
 <h4>Publicité</h4><p>Le site peut afficher des publicités fournies par Google AdSense. Google et ses partenaires peuvent utiliser des cookies pour proposer des annonces adaptées à vos centres d'intérêt, là encore uniquement après votre consentement. Vous pouvez changer d'avis à tout moment via le lien <a href="#" class="tw-consent">Gérer les cookies</a> en bas de page.</p>
 <h4>Formulaire de contact</h4><p>Les messages envoyés via le formulaire de contact sont traités par Netlify Forms et transmis à la boîte de l'éditeur. Le nom, l'adresse e-mail et le message servent uniquement à vous répondre et sont conservés douze mois au maximum.</p>
@@ -392,7 +392,7 @@ function legalView(lang) {
 
 
   const apropos = `<h2>À propos</h2>
-<p>TechnWatt parle de tech et de voiture électrique, en toute simplicité.</p>
+<p>Tech ⓝ Watt parle de tech et de voiture électrique, en toute simplicité.</p>
 <h4>Qui écrit</h4><p>Moi, Alex, et personne d'autre. J'écris parce que ces sujets me passionnent et que j'ai envie de les partager.</p>
 <h4>Et l'intelligence artificielle ?</h4><p>Autant le dire franchement : je me fais aider par Claude, l'IA d'Anthropic. Je lui dicte quoi écrire, elle reformule et met en page. Le sujet, les informations et la validation finale viennent de moi : un article n'est jamais mis en ligne sans avoir été relu et corrigé.</p>
 <h4>Je me trompe parfois</h4><p>Ça arrive, et je préfère le corriger vite. Si vous voyez une erreur, écrivez-moi par le <a href="#contact">formulaire de contact</a> : je vérifie et je rectifie.</p>`;
@@ -433,7 +433,7 @@ ${ADS ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsb
 ${GA ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});gtag('js',new Date());gtag('config','${esc(GA)}');window.TW_GA='${esc(GA)}';window.googlefc=window.googlefc||{};googlefc.callbackQueue=googlefc.callbackQueue||[];(function(){var K='tw_consent',fcSeen=false;function get(){try{return localStorage.getItem(K)}catch(e){return null}}function set(v){try{localStorage.setItem(K,v)}catch(e){}}function apply(v){gtag('consent','update',{analytics_storage:v==='granted'?'granted':'denied'});}var c=get();if(c)apply(c);function hide(){var b=document.getElementById('tw-cb');if(b)b.remove();}function show(){if(fcSeen||document.getElementById('tw-cb'))return;var d=document.createElement('div');d.id='tw-cb';d.setAttribute('role','dialog');d.setAttribute('aria-label','Cookies');d.style.cssText='position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:#1d1d1f;border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,.18);padding:18px 20px;font:15px/1.45 Inter,system-ui,sans-serif';d.innerHTML='<p style=\"margin:0 0 14px\">TechnWatt utilise Google Analytics pour mesurer l’audience, uniquement avec votre accord. <a href=\"/#confidentialite\" style=\"color:#0058b8\">En savoir plus</a></p><div style=\"display:flex;gap:10px\"><button type=\"button\" data-v=\"denied\" style=\"flex:1;padding:11px;border-radius:999px;border:1.5px solid #1d1d1f;background:#fff;color:#1d1d1f;font:600 15px Inter,system-ui,sans-serif;cursor:pointer\">Refuser</button><button type=\"button\" data-v=\"granted\" style=\"flex:1;padding:11px;border-radius:999px;border:1.5px solid #1d1d1f;background:#1d1d1f;color:#fff;font:600 15px Inter,system-ui,sans-serif;cursor:pointer\">Accepter</button></div>';d.addEventListener('click',function(e){var v=e.target&&e.target.getAttribute('data-v');if(v){set(v);apply(v);hide();}});document.body.appendChild(d);}new MutationObserver(function(){if(document.querySelector('.fc-consent-root')){fcSeen=true;hide();}}).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a.tw-consent').forEach(function(a){a.hidden=false;a.addEventListener('click',function(e){e.preventDefault();if(fcSeen&&window.googlefc&&googlefc.showRevocationMessage){googlefc.showRevocationMessage();}else{show();}});});if(!get())setTimeout(show,2500);});})();</script><script async src="https://www.googletagmanager.com/gtag/js?id=${esc(GA)}"></script>` : ''}`;
 }
 
-const PUB = { '@type': 'Organization', name: 'TechnWatt', alternateName: ['Tech n Watt', 'Technwatt'], url: SITE + '/', sameAs: ['https://www.instagram.com/technwatt/'], logo: { '@type': 'ImageObject', url: SITE + '/img/logo-512.png' } };
+const PUB = { '@type': 'Organization', name: 'TechnWatt', alternateName: ['Tech ⓝ Watt', 'Tech n Watt', 'Technwatt'], url: SITE + '/', sameAs: ['https://www.instagram.com/technwatt/'], logo: { '@type': 'ImageObject', url: SITE + '/img/logo-512.png' } };
 
 function finalize(page, lang, o) {
   page = page.replace(/<title>[^<]*<\/title>/, headTags(lang, o));
