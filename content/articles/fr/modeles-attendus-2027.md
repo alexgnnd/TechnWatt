@@ -5,7 +5,7 @@ date: '2026-12-01'
 categorie: Nouveautés 2027
 image: img/renault-5-turbo-3e.jpg
 credit: Renault
-chapo: "Une citadine à 20 000 €, la future 208, l'arrivée de Xiaomi, une petite bombe de 540 ch... L'année 2027 s'annonce riche en nouveautés électriques ! Voici notre top 10 des modèles les plus attendus, avec ce qui est déjà officiel et ce qui ne l'est pas encore."
+chapo: "La future 208, une citadine à 20 000 €, l'arrivée de Xiaomi, une petite bombe de 540 ch... L'année 2027 s'annonce riche en nouveautés électriques ! Voici notre top 10 des modèles les plus attendus, avec ce qui est déjà officiel et ce qui ne l'est pas encore."
 sources:
   - { nom: "Volkswagen Newsroom", url: "https://www.volkswagen-newsroom.com/en/id-every1-concept-car-19010" }
   - { nom: "Mondial de l'Auto (Peugeot E-T16)", url: "https://mondial.paris/actualites/peugeot-e-t16-concept-le-mythe-reinvente-au-mondial-de-lauto-96602.html" }
@@ -21,15 +21,7 @@ sources:
 ---
 Petites citadines abordables, sportives de rêve, nouveaux venus chinois : 2027 va gâter les amateurs de voitures électriques ! Certains modèles sont déjà presque prêts, d'autres n'existent encore que sous forme de concept, voire de rumeur. Voici notre classement des dix plus attendus.
 
-## 1. Volkswagen ID. Every1 : l'électrique à 20 000 €
-
-![Le concept Volkswagen ID. Every1](img/vw-id-every1.jpg "Volkswagen")
-
-Voici la petite électrique que beaucoup attendent ! L'ID. Every1, présentée en concept en mars 2025, sera la moins chère des Volkswagen électriques, avec un prix annoncé autour de 20 000 €.
-
-Elle mesure 3,88 m de long, accueille quatre adultes et offre un coffre de 305 litres. Son moteur de 95 ch lui permet d'atteindre 130 km/h, et Volkswagen promet au moins 250 km d'autonomie. Elle sera fabriquée au Portugal. Son nom définitif reste encore à confirmer.
-
-## 2. Peugeot e-208 : la nouvelle génération
+## 1. Peugeot e-208 : la nouvelle génération
 
 ![Le concept Peugeot E-T16, présenté au Mondial de l'Auto 2026](img/peugeot-e-t16.jpg "Peugeot")
 
@@ -38,6 +30,14 @@ La 208 est l'une des citadines les plus vendues d'Europe, et sa troisième gén�
 Pour la découvrir, il faut regarder l'E-T16, la star du stand Peugeot au Mondial de l'Auto 2026. Ce concept rend hommage à la 205 Turbo 16, double championne du monde des rallyes en 1985 et 1986, avec 816 ch et trois moteurs électriques ! Surtout, Peugeot le présente comme une vision de la future e-208 : sa signature lumineuse, son poste de conduite et son volant rectangulaire Hypersquare annoncent la version de série, bien plus sage.
 
 Le prix et la date exacte de sortie ne sont pas encore connus.
+
+## 2. Volkswagen ID. Every1 : l'électrique à 20 000 €
+
+![Le concept Volkswagen ID. Every1](img/vw-id-every1.jpg "Volkswagen")
+
+Voici la petite électrique que beaucoup attendent ! L'ID. Every1, présentée en concept en mars 2025, sera la moins chère des Volkswagen électriques, avec un prix annoncé autour de 20 000 €.
+
+Elle mesure 3,88 m de long, accueille quatre adultes et offre un coffre de 305 litres. Son moteur de 95 ch lui permet d'atteindre 130 km/h, et Volkswagen promet au moins 250 km d'autonomie. Elle sera fabriquée au Portugal. Son nom définitif reste encore à confirmer.
 
 ## 3. Xiaomi : le géant des smartphones arrive
 
