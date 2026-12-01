@@ -5,7 +5,7 @@ date: '2026-11-24'
 categorie: Sélection · Bons plans
 image: img/black-friday-tech.svg
 credit: TechnWatt
-lien_amazon: "https://www.amazon.fr/s?k=Samsung+T7+Shield+1To"
+lien_amazon: "https://www.amazon.fr/dp/B09SBJJ4JW?tag=technwatt-21"
 chapo: "Stockage rapide, chargeur compact : deux accessoires utiles à surveiller pendant la Black Friday Week. L’essentiel reste de comparer le prix réel et de choisir selon ses besoins."
 brouillon: true
 ---
@@ -19,7 +19,7 @@ Le Samsung T7 Shield est un SSD externe pensé pour celles et ceux qui transport
 
 En pratique, c’est un compagnon intéressant pour les photographes, les vidéastes, les étudiants ou simplement pour conserver une copie de ses documents importants. Un téraoctet offre déjà une bonne marge pour les sauvegardes courantes. Attention toutefois : les débits annoncés sont des valeurs maximales, pas une vitesse garantie sur tous les ordinateurs.
 
-**À surveiller :** le [Samsung T7 Shield 1 To sur Amazon.fr](https://www.amazon.fr/s?k=Samsung+T7+Shield+1To).
+**À surveiller :** le [Samsung T7 Shield 1 To sur Amazon.fr](https://www.amazon.fr/dp/B09SBJJ4JW?tag=technwatt-21).
 
 ## Anker Nano 45 W : le petit chargeur qui remplace le bloc fourni
 
@@ -27,7 +27,7 @@ Le chargeur Anker Nano 45 W délivre jusqu’à 45 W sur son port USB-C et est p
 
 Un chargeur de 45 W ne remplacera pas forcément le bloc d’un ordinateur portable plus puissant. Vérifiez la puissance demandée par votre appareil, ainsi que la présence des protocoles de charge rapide compatibles, avant de choisir.
 
-**À surveiller :** le [chargeur Anker Nano 45 W sur Amazon.fr](https://www.amazon.fr/s?k=Anker+Nano+45W+USB-C).
+**À surveiller :** le [chargeur Anker Nano 45 W sur Amazon.fr](https://www.amazon.fr/dp/B0GQLJN5TB?tag=technwatt-21).
 
 ## Le bon prix, c’est d’abord le bon prix de référence
 

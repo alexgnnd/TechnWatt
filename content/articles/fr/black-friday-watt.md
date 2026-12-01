@@ -5,7 +5,7 @@ date: '2026-11-24'
 categorie: Sélection · Bons plans
 image: img/black-friday-watt.svg
 credit: TechnWatt
-lien_amazon: "https://www.amazon.fr/s?k=BLUETTI+Elite+100+V2"
+lien_amazon: "https://www.amazon.fr/dp/B0FF9X6QCK?tag=technwatt-21"
 chapo: "Station électrique portable, prise connectée avec mesure de consommation : deux équipements à regarder de près pendant le Black Friday, à condition de bien cerner leur usage."
 brouillon: true
 ---
@@ -21,7 +21,7 @@ Elle peut servir en camping, dans un véhicule aménagé, sur un chantier ou com
 
 La recharge secteur peut atteindre 1 200 W et l’entrée solaire accepte jusqu’à 1 000 W, avec un panneau compatible vendu séparément. Avant l’achat, vérifiez les prises disponibles dans la version européenne, la puissance nécessaire à vos appareils et les conditions de garantie.
 
-**À surveiller :** la [BLUETTI Elite 100 V2 sur Amazon.fr](https://www.amazon.fr/s?k=BLUETTI+Elite+100+V2).
+**À surveiller :** la [BLUETTI Elite 100 V2 sur Amazon.fr](https://www.amazon.fr/dp/B0FF9X6QCK?tag=technwatt-21).
 
 ## Sonoff S60ZBTPF : mesurer la consommation d’un appareil
 
@@ -29,7 +29,7 @@ La prise connectée Sonoff S60ZBTPF ajoute une fonction intéressante à une pri
 
 Cette prise communique en Zigbee. Elle nécessite donc un coordinateur ou une passerelle compatible : ce point est à vérifier avant de l’ajouter au panier. Elle ne mesure que la consommation de l’équipement branché dessus, pas celle de toute la maison. Elle ne remplace pas non plus un compteur électrique ni un dispositif de mesure installé au tableau.
 
-**À surveiller :** la [Sonoff S60ZBTPF sur Amazon.fr](https://www.amazon.fr/s?k=SONOFF+S60ZBTPF).
+**À surveiller :** la [Sonoff S60ZBTPF sur Amazon.fr](https://www.amazon.fr/dp/B0FDWG2R1F?tag=technwatt-21).
 
 ## Deux achats, deux logiques
 
