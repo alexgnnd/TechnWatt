@@ -37,7 +37,7 @@ La même exigence se retrouve dans les roadtrips, qui sont la partie spectaculai
 
 ## Pourquoi en parler ici
 
-TechnWatt n'a pas la prétention de refaire ce travail. Mesurer une consommation sur un parcours normalisé demande du temps, du matériel et une voiture à disposition pendant plusieurs jours. En revanche, quand un chiffre d'autonomie réelle est nécessaire pour comprendre un modèle, autant aller le chercher chez ceux qui l'ont mesuré.
+Tech ⓝ Watt n'a pas la prétention de refaire ce travail. Mesurer une consommation sur un parcours normalisé demande du temps, du matériel et une voiture à disposition pendant plusieurs jours. En revanche, quand un chiffre d'autonomie réelle est nécessaire pour comprendre un modèle, autant aller le chercher chez ceux qui l'ont mesuré.
 
 C'est aussi une source d'inspiration assumée. L'idée qu'un passionné puisse construire, vidéo après vidéo, une base de données plus utile que bien des communiqués de presse, c'est exactement le genre de chose qui donne envie de s'y mettre.
 

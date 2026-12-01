@@ -4,7 +4,7 @@ rubrique: watt-actualites
 date: '2026-11-24'
 categorie: Sélection · Bons plans
 image: img/black-friday-watt.svg
-credit: TechnWatt
+credit: "Tech ⓝ Watt"
 lien_amazon: "https://www.amazon.fr/dp/B0FF9X6QCK?tag=technwatt-21"
 chapo: "Station électrique portable, prise connectée avec mesure de consommation : deux équipements à regarder de près pendant le Black Friday, à condition de bien cerner leur usage."
 brouillon: true
@@ -37,4 +37,4 @@ La station électrique répond à un besoin de mobilité ou de secours ponctuel.
 
 La Black Friday Week d’Amazon court du 19 au 30 novembre 2026. Les prix et stocks évoluent pendant l’opération : comparez le tarif affiché avec les prix pratiqués avant la promotion, vérifiez les caractéristiques de la référence exacte et ne vous fiez pas uniquement au pourcentage de remise.
 
-*TechnWatt peut percevoir une commission sur les achats réalisés via certains liens, sans surcoût pour l’acheteur. Les prix et la disponibilité sont susceptibles de changer.*
+*Tech ⓝ Watt peut percevoir une commission sur les achats réalisés via certains liens, sans surcoût pour l’acheteur. Les prix et la disponibilité sont susceptibles de changer.*
