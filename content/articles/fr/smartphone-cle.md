@@ -3,7 +3,8 @@ titre: "Clé numérique : votre smartphone remplace la clé de votre voiture"
 rubrique: tech-objets
 date: 2026-11-08
 categorie: Objet tech · Auto
-credit: Constructeur
+image: img/cle-numerique-montre.jpg
+credit: Google
 picto: cle
 chapo: "Ouvrir sa voiture, la démarrer, la prêter à un proche : la clé numérique
   transforme le smartphone en clé de voiture. Voici comment elle fonctionne !"
@@ -30,6 +31,8 @@ Trois technologies travaillent ensemble. Le Bluetooth Low Energy assure la commu
 ## Dans le portefeuille du téléphone
 
 La clé se range directement dans Apple Wallet ou Google Wallet, à côté de sa carte bancaire. Le mode Express permet même de l'utiliser sans Face ID, Touch ID ni code, une option que l'on peut désactiver. On peut aussi prêter sa voiture à distance en envoyant une clé à un proche, puis la révoquer à tout moment.
+
+![](img/cle-numerique-partage.jpg)
 
 ## Qui la propose ?
 

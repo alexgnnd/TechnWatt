@@ -4,6 +4,7 @@ picto: videoprojecteur
 rubrique: tech-videoprojecteurs
 date: '2026-11-07'
 categorie: Vidéoprojecteur
+image: img/benq-tk715i.jpg
 credit: BenQ
 chapo: 'Habitué des projecteurs sages, BenQ passe au triple laser RVB avec deux modèles : le TK715i pour le salon et le W4200 pour les cinéphiles !'
 plus: Ultra-réactif en jeu, couleurs fidèles, compatible maison connectée.

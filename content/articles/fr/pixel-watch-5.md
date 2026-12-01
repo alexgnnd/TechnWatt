@@ -3,6 +3,7 @@ titre: 'Google Pixel Watch 5 : la meilleure montre pour les utilisateurs Android
 picto: montre
 rubrique: tech-objets
 date: '2026-11-10'
+image: img/pixel-watch-5-duo.jpg
 categorie: Montre connectée
 credit: Google
 asin: B0H62QD6KF
@@ -22,9 +23,13 @@ Présentée le 12 août 2026 en même temps que les Pixel 11, la Google Pixel Wa
 
 L'écran Actua 360 bombé atteint jusqu'à 3 000 nits de luminosité, pour rester lisible en plein soleil. Il est protégé par un verre Corning Gorilla Glass 5 3D. La montre résiste à l'eau jusqu'à 5 ATM et répond à la norme IP68. Le boîtier est en aluminium 100 % recyclé.
 
+![](img/pixel-watch-5-cadran.jpg)
+
 ## Autonomie et recharge
 
 Google annonce jusqu'à 30 heures pour le modèle de 41 mm et jusqu'à 40 heures pour le 45 mm. En mode économie d'énergie, on monte à 48 et 72 heures. Avec la station de recharge rapide Quick Charge Dock, 15 minutes suffisent pour récupérer 15 heures d'autonomie.
+
+![](img/pixel-watch-5-charge.jpg)
 
 ## Le suivi santé
 
