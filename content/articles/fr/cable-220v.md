@@ -17,6 +17,7 @@ sources:
   - { nom: "Legrand", url: "https://www.legrand.fr/questions-frequentes/avec-quelle-prise-recharger-rapidement-ma-voiture-electrique" }
   - { nom: "Bevolt", url: "https://www.automobile-propre.com/articles/on-a-teste-une-prise-renforcee-est-elle-si-differente-dune-prise-classique/" }
   - { nom: "ENGIE", url: "https://particuliers.engie.fr/electricite/conseils-electricite/conseils-mobilite-electrique/recharge-voiture-electrique-rallonge" }
+  - { nom: "Peugeot (guide des véhicules électrifiés)", url: "https://www.peugeot.fr/content/dam/peugeot/france/b2c/electric-and-hybrid/electrique-pour-tous/Guide_Peugeot_Vehicules_Electrifies_0222.pdf" }
   - { nom: "Kia (manuel du propriétaire)", url: "https://ownersmanual.kia.com/" }
 ---
 Il porte plusieurs noms : câble de recharge occasionnelle, câble domestique ou câble « mode 2 ». Mais c'est toujours le même objet ! D'un côté, une fiche de prise classique. Au milieu, un boîtier de contrôle qui surveille la recharge. De l'autre, le connecteur qui se branche sur la voiture. Avec lui, chaque prise électrique devient un point de recharge : au garage, dans une maison de vacances ou chez des amis.
@@ -31,6 +32,8 @@ Sur une prise classique, la puissance plafonne à 2,3 kW, soit 10 ampères. C'es
 
 Beaucoup de câbles sont même bridés plus bas, à 8 A (1,8 kW) ou 10 A selon les modèles, pour ménager l'installation électrique.
 
+Peugeot en donne un bon exemple : son câble fourni de série est limité à 1,8 kW (8 A). Résultat, sur une prise classique, le constructeur annonce 31 heures pour recharger entièrement une batterie de 50 kWh ! Peugeot prévient d'ailleurs que l'usage régulier d'une prise domestique n'est pas conseillé.
+
 ## Pour qui ?
 
 Pour les petits rouleurs, c'est parfait ! Avec moins de 50 km par jour, une nuit branchée suffit largement à remettre la batterie à niveau. C'est aussi une excellente solution de dépannage, à glisser dans le coffre pour les vacances.
@@ -41,7 +44,21 @@ En revanche, pour un usage quotidien et intensif, Legrand déconseille fortement
 
 Une prise renforcée ressemble à une prise classique, mais elle est pensée pour la recharge. La plus connue, la Green'Up de Legrand, monte jusqu'à 3,7 kW (16 A), à condition d'utiliser un câble compatible. Elle indique à la voiture qu'elle peut tirer plus de courant en toute sécurité. Renault annonce alors jusqu'à 220 km récupérés en 10 heures environ !
 
-Son installation reste simple, mais elle demande un disjoncteur différentiel dédié dans le tableau électrique : un électricien s'en charge en peu de temps.
+Chez Peugeot aussi, la prise renforcée Green'Up monte à 3,7 kW, avec un câble 16 A vendu en accessoire.
+
+Son installation reste simple, mais elle demande une ligne dédiée et un disjoncteur différentiel dans le tableau électrique : un électricien s'en charge en peu de temps. Legrand vend un kit prêt à poser qui réunit la prise, le disjoncteur et un support pour suspendre le boîtier du câble.
+
+**À voir :** le [kit Legrand Green'Up Access prêt à poser sur Amazon.fr](https://www.amazon.fr/dp/B0CKXXVG7M?tag=technwatt-21).
+
+## Quel câble acheter ?
+
+Le bon réflexe : un câble **réglable de 6 à 16 A**. Réglé sur 8 ou 10 A, il fonctionne sur une prise classique. Poussé à 16 A, il profite de toute la puissance d'une prise renforcée, jusqu'à 3,7 kW ! Vérifiez aussi la présence d'une protection différentielle intégrée et d'un boîtier étanche (IP66).
+
+**À voir :** l'un des câbles 3,7 kW les mieux notés, le [chargeur dé Type 2 3,7 kW réglable 6-16 A sur Amazon.fr](https://www.amazon.fr/dp/B0C8SFXJHM?tag=technwatt-21).
+
+**À voir :** un câble 3,7 kW présenté comme compatible avec les prises Green'Up de Legrand et Schneider, le [chargeur Type 2 Green'Up 16 A sur Amazon.fr](https://www.amazon.fr/dp/B0F6NPSB5P?tag=technwatt-21).
+
+Avant d'acheter, vérifiez dans la notice de la voiture qu'elle accepte bien un câble d'une autre marque : certains modèles refusent de lancer la recharge.
 
 ## Les bons réflexes
 
