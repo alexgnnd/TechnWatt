@@ -47,19 +47,13 @@ Oui, la marque de vos téléphones fabrique aussi des voitures ! Et elles carton
 
 Pour adapter ses modèles aux goûts et aux règles européennes, la marque a ouvert un centre de recherche à Munich, dirigé par un ancien cadre de BMW. Les modèles, les prix et la date d'arrivée en France ne sont pas encore annoncés.
 
-## 4. La petite Tesla : la rumeur qui revient
-
-C'est la seule rumeur de ce classement, mais elle fait rêver beaucoup de monde ! Selon l'agence Reuters, Tesla aurait relancé les discussions avec ses fournisseurs pour un nouveau modèle plus petit et plus abordable, souvent surnommé « Model 2 » par la presse.
-
-Elle serait d'abord produite en Chine, à Shanghai, avant peut-être l'Europe et les États-Unis. Attention : Tesla n'a rien confirmé, ni le nom, ni le prix, ni la date. Elon Musk avait même enterré le projet en 2024 au profit de son robotaxi, le Cybercab. À suivre de très près !
-
-## 5. Renault 5 Turbo 3E : la supercar de poche
+## 4. Renault 5 Turbo 3E : la supercar de poche
 
 C'est la plus folle de la liste ! La Renault 5 Turbo 3E fait revivre la mythique R5 Turbo des années 80, en version 100 % électrique. Ses deux moteurs logés dans les roues arrière délivrent 540 ch. Résultat : moins de 3,5 secondes pour passer de 0 à 100 km/h et 270 km/h en pointe !
 
 Sa batterie de 70 kWh annonce environ 400 km d'autonomie, et elle se recharge jusqu'à 350 kW sur les bornes les plus puissantes. Le rêve a un prix : Renault annonce un tarif prévisionnel à partir de 160 000 €, pour seulement 1 980 exemplaires numérotés. Premières livraisons dans le courant de l'année.
 
-## 6. Alpine A110 : la berlinette passe à l'électrique
+## 5. Alpine A110 : la berlinette passe à l'électrique
 
 ![La sculpture qui annonce la future Alpine A110](img/alpine-a110-sculpture.jpg "Alpine")
 
@@ -67,28 +61,34 @@ Pour l'instant, la future A110 se cache sous un voile ! Au Mondial de l'Auto de 
 
 Ce qui est officiel : la troisième génération de l'A110 sera 100 % électrique. Elle reposera sur une nouvelle plateforme Alpine en 800 volts, avec deux batteries placées à l'avant et à l'arrière pour bien répartir le poids. Elle sera fabriquée à Dieppe, comme ses aînées. La puissance, l'autonomie, le prix et la date de vente restent secrets : la voiture définitive doit être dévoilée en 2027.
 
-## 7. Porsche Boxster et Cayman : la sportive passe au 100 % électrique
+## 6. Porsche Boxster et Cayman : la sportive passe au 100 % électrique
 
 Après des mois de doutes, c'est officiel : le patron de Porsche a confirmé en août 2026 que les futurs Boxster et Cayman seront 100 % électriques, avec une sortie prévue en 2027. Le projet a pris près de deux ans de retard, notamment à cause de la faillite de Northvolt, le fabricant de batteries qui devait les fournir.
 
 Pour garder l'esprit de ces sportives à moteur central, une partie des batteries sera placée derrière les sièges, là où se trouvait le moteur. La puissance, l'autonomie et les prix ne sont pas encore connus.
 
-## 8. Nissan Juke : le SUV qui ose tout
+## 7. Nissan Juke : le SUV qui ose tout
 
 Le Juke n'a jamais fait dans la discrétion, et sa troisième génération ne déroge pas à la règle ! Dévoilé au Japon en avril 2026, le nouveau Juke passe pour la première fois au 100 % électrique, avec un style très anguleux.
 
 Il partage sa base technique avec la Nissan Leaf et sera fabriqué au Royaume-Uni, à Sunderland. Il pourra aussi renvoyer de l'électricité vers le réseau (une technologie appelée V2G). Son lancement est prévu au printemps 2027. L'autonomie et le prix seront dévoilés plus tard.
 
-## 9. XPeng P7 : la belle berline chinoise
+## 8. XPeng P7 : la belle berline chinoise
 
 ![La XPeng P7](img/xpeng-p7.jpg "XPeng")
 
 XPeng a choisi l'Europe comme premier marché hors de Chine pour sa nouvelle P7. Cette grande berline au look de coupé, dessinée sous la direction du designer français Rafik Ferrag, est attendue au deuxième trimestre 2027, dans une version adaptée au continent. Fiche technique et prix seront annoncés début 2027.
 
-## 10. XPeng L05 : le SUV familial
+## 9. XPeng L05 : le SUV familial
 
 ![Le XPeng L05](img/xpeng-l05.jpg "XPeng")
 
 Dévoilé en Chine le 30 octobre 2026, le L05 est un grand SUV familial de 4,87 m et cinq places, placé au-dessus du L03 déjà vendu en France. XPeng mise sur son intelligence artificielle, avec une puce maison qui analyse la route en temps réel pour faciliter la conduite.
 
 Son arrivée en Europe est prévue début 2027. XPeng dévoilera tous les détails au salon de Bruxelles, du 8 au 17 janvier 2027. Prix, autonomie et date pour la France : il faudra encore patienter !
+
+## 10. La petite Tesla : la rumeur qui revient
+
+Pour finir, la seule rumeur de ce classement, mais elle fait rêver beaucoup de monde ! Selon l'agence Reuters, Tesla aurait relancé les discussions avec ses fournisseurs pour un nouveau modèle plus petit et plus abordable, souvent surnommé « Model 2 » par la presse.
+
+Elle serait d'abord produite en Chine, à Shanghai, avant peut-être l'Europe et les États-Unis. Attention : Tesla n'a rien confirmé, ni le nom, ni le prix, ni la date. Elon Musk avait même enterré le projet en 2024 au profit de son robotaxi, le Cybercab. À suivre de très près !
