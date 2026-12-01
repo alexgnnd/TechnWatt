@@ -86,6 +86,17 @@ function figInl(src, cr, alt = '') {
   return `<figure class="inl${full ? ' full' : ''}"><button aria-label="${L.zoom}" class="zoom" data-cap="" data-cr="${esc(cr)}" data-full="${esc(rel(src))}" type="button"><img alt="${esc(alt)}" loading="lazy" src="${esc(rel(src))}"/></button>${cr ? `<figcaption>© ${esc(cr)}</figcaption>` : ''}</figure>`;
 }
 const AFF_TAG = String(CFG.amazon_tag || '').trim();
+const AMZ_IMG_FILE = path.join(ROOT, 'content', 'amazon-images.json');
+const AMZ_IMG = fs.existsSync(AMZ_IMG_FILE) ? JSON.parse(fs.readFileSync(AMZ_IMG_FILE, 'utf8')) : {};
+function asinOf(url) { const m = String(url || '').match(/amazon\.[a-z.]+\/(?:[^?#]*\/)?dp\/([A-Z0-9]{10})/i); return m ? m[1].toUpperCase() : ''; }
+function amzImg(asin) { const id = AMZ_IMG[asin]; return id ? `https://m.media-amazon.com/images/I/${encodeURIComponent(id).replace(/%2B/g, '+')}._AC_SL300_.jpg` : ''; }
+function affCards(html) {
+  return html.replace(/<p>((?:(?!<\/p>)[\s\S])*?<a class="aff" href="([^"]+)"[\s\S]*?)<\/p>/g, (m, inner, href) => {
+    const img = amzImg(asinOf(href.replace(/&amp;/g, '&')));
+    if (!img) return m;
+    return `<p class="aff-card"><a class="aff-thumb" href="${href}" rel="sponsored nofollow noopener" target="_blank" aria-hidden="true" tabindex="-1"><img alt="" loading="lazy" src="${img}"/></a><span>${inner}</span></p>`;
+  });
+}
 const AFF_HOSTS = /(^|\.)(amazon\.[a-z.]+|fnac\.com|darty\.com|boulanger\.com|cdiscount\.com|ledenicheur\.fr)$/i;
 function affLinks(html) {
   let found = false;
@@ -108,7 +119,8 @@ function bodyHtml(md, cr, note = true) {
   let out = marked.parse(pre).replace(/<h[123]>/g, '<h4>').replace(/<\/h[123]>/g, '</h4>');
   out = out.replace(/(<figure class="inl full">[\s\S]*?<\/figure>)\s*((?:<p>[\s\S]*?<\/p>\s*)+)/g, (_, fig, txt) => `<div class="duo"><div class="duo-txt">${txt}</div>${fig}</div>`);
   const a = affLinks(out);
-  return a.found && note ? affNote(LANG) + a.html : a.html;
+  const h = affCards(a.html);
+  return a.found && note ? affNote(LANG) + h : h;
 }
 function mainFig(a, lazy = true) {
   if (!a.image && a.picto) return `<figure class="photo has-img picto"><img alt="${esc(a.titre)}"${lazy ? ' loading="lazy"' : ''} src="${esc(pic(a))}"/></figure>`;
@@ -163,7 +175,9 @@ function amazon(a) {
   const h = esc(url);
   const R = RUBS[a.rubrique] || {};
   const w = R.univers === 'Watt' ? ' affil-watt' : '';
-  return `<div class="affil" data-affil><a class="affil-btn${w}" href="${h}" rel="sponsored nofollow noopener" target="_blank">Voir ce produit sur Amazon</a><p class="affil-note">En tant que Partenaire Amazon, TechnWatt r\u00e9alise un b\u00e9n\u00e9fice sur les achats remplissant les conditions requises.</p></div>
+  const img = amzImg(asin || asinOf(url));
+  const th = img ? `<a class="affil-thumb" href="${h}" rel="sponsored nofollow noopener" target="_blank" aria-hidden="true" tabindex="-1"><img alt="" loading="lazy" src="${img}"/></a>` : '';
+  return `<div class="affil${img ? ' affil-has-img' : ''}" data-affil>${th}<a class="affil-btn${w}" href="${h}" rel="sponsored nofollow noopener" target="_blank">Voir ce produit sur Amazon</a><p class="affil-note">En tant que Partenaire Amazon, TechnWatt r\u00e9alise un b\u00e9n\u00e9fice sur les achats remplissant les conditions requises.</p></div>
 <a class="affil-float${w}" data-affil-float href="${h}" rel="sponsored nofollow noopener" target="_blank" hidden><span class="affil-float-txt">Voir sur Amazon</span><span class="affil-float-note">Lien affili\u00e9</span></a>`;
 }
 
