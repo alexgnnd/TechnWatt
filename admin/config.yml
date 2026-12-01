@@ -10,8 +10,8 @@ backend:
     deleteMedia: "Photo supprimée : {{path}}"
 
 locale: fr
-site_url: /
-display_url: /
+site_url: https://technwatt.com
+display_url: https://technwatt.com
 logo_url: /img/logo-admin.svg
 media_folder: img
 public_folder: /img
