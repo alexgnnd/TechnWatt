@@ -1,35 +1,48 @@
 ---
 titre: 'Apple Watch Series 12 : de nouveaux capteurs pour veiller sur votre santé'
 rubrique: tech-objets
-date: '2026-11-16'
+date: 2026-11-16
 categorie: Montre connectée
+infos: ''
 image: img/aw12-titane.jpg
 credit: Apple
-asin: B0HJB2742X
-chapo: 'Nouveau système de capteurs, puce S11, recharge plus rapide et retour de la céramique : la montre d''Apple se prend de plus en plus pour un coach santé !'
+picto: ''
+chapo: "Nouveau système de capteurs, puce S11, recharge plus rapide et retour de la céramique : la montre d'Apple se prend de plus en plus pour un coach santé !"
 plus: Un suivi santé plus fin, une meilleure endurance, une recharge éclair.
 moins: Toujours réservée aux utilisateurs d'iPhone, la fonction d'écoute fera débat.
 reperes:
-- 42 ou 46 mm
-- 24 h
-- Dès 449 €
+  - 42 ou 46 mm
+  - 24 h
+  - Dès 449 €
+sources:
+  - nom: Apple Newsroom
+    url: https://www.apple.com/fr/newsroom/
+  - nom: Les Numériques
+    url: https://www.lesnumeriques.com/
+asin: B0HJB2742X
+lien_abord: ''
 galerie:
-- img/aw12-bronze.jpg
-- img/aw12-blanc.jpg
-- img/aw12-nuit.jpg
-- img/aw12-jour.jpg
-- img/aw12-forme.jpg
-- img/aw12-pas.jpg
-- img/aw12-natation.jpg
-une: true
+  - img/aw12-bronze.jpg
+  - img/aw12-blanc.jpg
+  - img/aw12-nuit.jpg
+  - img/aw12-jour.jpg
+  - img/aw12-forme.jpg
+  - img/aw12-pas.jpg
+  - img/aw12-natation.jpg
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une: false
 une_ordre: 8
 une_titre: 'Apple Watch Series 12 : votre coach a pris du galon'
 une_texte: 'Indice de forme du jour, constantes de la nuit, natation : ce qui change vraiment au poignet.'
 une_image: img/aw12-natation.jpg
-sources:
-  - { nom: "Apple Newsroom", url: "https://www.apple.com/fr/newsroom/" }
-  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
+note_affiliation: true
+brouillon: false
 ---
+
 Présentée en septembre et disponible depuis le 18 septembre 2026, l'Apple Watch Series 12 garde son prix de départ de 449 €. Elle mise sur un nouveau système de capteurs au dos, la puce S11 et watchOS 27, qui nécessite un iPhone sous iOS 27.
 
 ![](img/aw12-capteur.jpg)
