@@ -1,38 +1,48 @@
 ---
 titre: "À bord du BMW iX3 : Panoramic iDrive, 400 kW et une vraie autonomie d'autoroute"
 rubrique: watt-a-bord
-date: '2026-11-14'
+date: 2026-11-14
 categorie: BMW
 infos: SUV premium · Neue Klasse
 image: img/ix3-avant.jpg
 credit: BMW Group
-chapo: '800 km d''autonomie, une pause café pour refaire le plein et un cerveau électronique entièrement nouveau : avec l''iX3, BMW ouvre une nouvelle ère !'
+picto: ''
+chapo: "800 km d'autonomie, une pause café pour refaire le plein et un cerveau électronique entièrement nouveau : avec l'iX3, BMW ouvre une nouvelle ère !"
 plus: Autonomie et recharge au sommet, affichage au pare-brise, conduite assistée très avancée.
 moins: Plus de 70 000 €, bornes ultra-rapides rares, assistant vocal pas encore en France.
-encadre_titre: Les chiffres
+reperes: []
+sources:
+  - nom: BMW Group PressClub
+    url: https://www.press.bmwgroup.com/global
+  - nom: Bevolt
+    url: https://www.bevolt.com/
+asin: ''
+lien_abord: ''
+galerie: []
 chiffres:
-- label: 0 à 100 km/h
-  valeur: 4,9 s
-- label: Conso. homologuée
-  valeur: 15,1 à 17,9 kWh
-- label: Sur autoroute
-  valeur: ≈ 22 à 23 kWh
-- label: Empattement
-  valeur: 2,90 m
-- label: Longueur
-  valeur: 4,78 m
-- label: Coffre
-  valeur: 520 L + 58 L
+  - label: 0 à 100 km/h
+    valeur: 4,9 s
+  - label: Conso. homologuée
+    valeur: 15,1 à 17,9 kWh
+  - label: Sur autoroute
+    valeur: ≈ 22 à 23 kWh
+  - label: Empattement
+    valeur: 2,90 m
+  - label: Longueur
+    valeur: 4,78 m
+  - label: Coffre
+    valeur: 520 L + 58 L
+encadre_titre: Les chiffres
 prix: 71 950 €
 prix_note: prix de départ, version 50 xDrive
-une: true
+encadre_note: ''
+une: false
 une_ordre: 6
 une_titre: 'BMW iX3 : 800 km et dix minutes à la borne'
 une_texte: Le premier modèle de la Neue Klasse promet 805 km d'autonomie et une recharge à 400 kW.
 une_image: img/ix3-avant.jpg
-sources:
-  - { nom: "BMW Group PressClub", url: "https://www.press.bmwgroup.com/global" }
-  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
+note_affiliation: true
+brouillon: false
 ---
 
 Jusqu'à 805 km annoncés : sur le papier, un Nantes-Lyon d'une traite. Premier modèle de la Neue Klasse, il inaugure la sixième génération de BMW eDrive et une architecture 800 V. Il est assemblé à Debrecen, en Hongrie, dans une usine conçue pour la Neue Klasse et alimentée à 100 % en électricité renouvelable.
