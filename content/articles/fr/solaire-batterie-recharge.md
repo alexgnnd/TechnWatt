@@ -300,7 +300,7 @@ Avec **5,12 kWh** en lithium fer phosphate (LFP, la technologie la plus sûre et
 
 Une batterie LFP de **1,92 kWh**, extensible jusqu'à 11,52 kWh. Sortie de 800 W, recharge depuis le réseau jusqu'à 1 000 W et gestion de l'énergie par intelligence artificielle.
 
-**À voir :** la [Zendure SolarFlow 800 Pro sur Amazon.fr](https://www.amazon.fr/dp/B0F21KW5W6?tag=technwatt-21).
+**À voir :** la [Zendure SolarFlow 800 Pro sur Amazon.fr](https://www.amazon.fr/dp/B0F1TPR48C?tag=technwatt-21).
 
 ### EcoFlow STREAM Ultra : la plus puissante en sortie
 
