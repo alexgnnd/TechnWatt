@@ -1,24 +1,56 @@
 ---
-titre: "Top 10 des nouveautés 2027"
+titre: Top 10 des nouveautés 2027
 rubrique: watt-actualites
-date: '2026-12-01'
+date: 2026-12-01
 categorie: Nouveautés 2027
+infos: ''
 image: img/renault-5-turbo-3e.jpg
 credit: Renault
-chapo: "La future 208, une citadine à 20 000 €, l'arrivée de Xiaomi, une petite bombe de 540 ch... L'année 2027 s'annonce riche en nouveautés électriques ! Voici notre top 10 des modèles les plus attendus, avec ce qui est déjà officiel et ce qui ne l'est pas encore."
+picto: ''
+chapo: La future 208, une citadine à 20 000 €, l'arrivée de Xiaomi, une petite bombe de 540 ch... L'année 2027 s'annonce riche en nouveautés électriques ! Voici notre top 10 des modèles les plus attendus, avec ce qui est déjà officiel et ce qui ne l'est pas encore.
+plus: ''
+moins: ''
+reperes: []
 sources:
-  - { nom: "Volkswagen Newsroom", url: "https://www.volkswagen-newsroom.com/en/id-every1-concept-car-19010" }
-  - { nom: "Mondial de l'Auto (Peugeot E-T16)", url: "https://mondial.paris/actualites/peugeot-e-t16-concept-le-mythe-reinvente-au-mondial-de-lauto-96602.html" }
-  - { nom: "Euronews (Xiaomi)", url: "https://fr.euronews.com/2026/05/02/fabrique-en-chine-concu-en-allemagne-xiaomi-prepare-son-offensive-electrique-en-europe-pou" }
-  - { nom: "Automobile Propre (Tesla)", url: "https://www.automobile-propre.com/articles/finalement-la-model-2-serait-de-nouveau-a-lordre-du-jour-chez-tesla/" }
-  - { nom: "Renault", url: "https://www.renault.fr/vehicules-electriques/renault-5-turbo-3e/comment-reserver.html" }
-  - { nom: "Bevolt", url: "https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/262807-renault-5-turbo-3e-la-plus-petite-des-grandes-supercars-electriques/" }
-  - { nom: "Motor1 (Alpine)", url: "https://fr.motor1.com/news/809793/alpine-devoile-sculpture-montre-formes-nouvelle-alpine-a110-2027/" }
-  - { nom: "Caradisiac (Porsche)", url: "https://www.caradisiac.com/porsche-officialise-le-lancement-du-roadster-718-en-version-electrique-223460.htm" }
-  - { nom: "Just Auto (Nissan)", url: "https://www.just-auto.com/news/nissan-unveils-next-gen-electric-juke/" }
-  - { nom: "XPeng (P7)", url: "https://www.globenewswire.com/news-release/2026/11/27/3411092/0/en/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition.html" }
-  - { nom: "XPeng Newsroom (L05)", url: "https://xpeng-newsroom.pr.co/de-DE/273966-xpeng-l05-intelligentes-familien-suv-der-nachsten-generation/" }
+  - nom: Volkswagen Newsroom
+    url: https://www.volkswagen-newsroom.com/en/id-every1-concept-car-19010
+  - nom: Mondial de l'Auto (Peugeot E-T16)
+    url: https://mondial.paris/actualites/peugeot-e-t16-concept-le-mythe-reinvente-au-mondial-de-lauto-96602.html
+  - nom: Euronews (Xiaomi)
+    url: https://fr.euronews.com/2026/05/02/fabrique-en-chine-concu-en-allemagne-xiaomi-prepare-son-offensive-electrique-en-europe-pou
+  - nom: Automobile Propre (Tesla)
+    url: https://www.automobile-propre.com/articles/finalement-la-model-2-serait-de-nouveau-a-lordre-du-jour-chez-tesla/
+  - nom: Renault
+    url: https://www.renault.fr/vehicules-electriques/renault-5-turbo-3e/comment-reserver.html
+  - nom: Bevolt
+    url: https://www.bevolt.com/fr-fr/automobile/actualites/voitures-electriques/262807-renault-5-turbo-3e-la-plus-petite-des-grandes-supercars-electriques/
+  - nom: Motor1 (Alpine)
+    url: https://fr.motor1.com/news/809793/alpine-devoile-sculpture-montre-formes-nouvelle-alpine-a110-2027/
+  - nom: Caradisiac (Porsche)
+    url: https://www.caradisiac.com/porsche-officialise-le-lancement-du-roadster-718-en-version-electrique-223460.htm
+  - nom: Just Auto (Nissan)
+    url: https://www.just-auto.com/news/nissan-unveils-next-gen-electric-juke/
+  - nom: XPeng (P7)
+    url: https://www.globenewswire.com/news-release/2026/11/27/3411092/0/en/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition.html
+  - nom: XPeng Newsroom (L05)
+    url: https://xpeng-newsroom.pr.co/de-DE/273966-xpeng-l05-intelligentes-familien-suv-der-nachsten-generation/
+asin: ''
+lien_abord: ''
+galerie: []
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une: true
+une_ordre: null
+une_titre: ''
+une_texte: ''
+une_image: ''
+note_affiliation: true
+brouillon: false
 ---
+
 Petites citadines abordables, sportives de rêve, nouveaux venus chinois : 2027 va gâter les amateurs de voitures électriques ! Certains modèles sont déjà presque prêts, d'autres n'existent encore que sous forme de concept, voire de rumeur. Voici notre classement des dix plus attendus.
 
 ## 1. Peugeot e-208 : la nouvelle génération
