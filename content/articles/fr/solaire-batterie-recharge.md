@@ -34,6 +34,10 @@ sources:
     url: "https://dailygeekshow.com/kit-solaire-plug-and-play-ce-quil-rapporte-vraiment-depuis-la-reforme-de-juin/"
   - nom: "EDF (Tarif Bleu)"
     url: "https://particulier.edf.fr/fr/accueil/guide-energie/electricite/prix-kwh-electricite.html"
+  - nom: "BLUETTI (communiqué Balco)"
+    url: "https://www.prnewswire.com/fr/communiques-de-presse/alors-que-leurope-est-en-proie-a-des-vagues-de-chaleur-alimentez-votre-climatiseur-grace-a-des-panneaux-solaires-gratuits-installes-sur-votre-balcon-302824543.html"
+  - nom: "pv magazine (Balco)"
+    url: "https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/"
 une: true
 une_ordre: 0
 une_titre: "Rouler au soleil : le vrai calcul !"
@@ -278,7 +282,7 @@ Pas d'obligation de déclarer ses panneaux ou sa batterie à son assureur, mais 
 - **Regarder sa consommation réelle** sur l'espace client Enedis ou l'application de son fournisseur, avant de choisir la taille de l'installation.
 - **Viser juste** : une autonomie de 60 à 80 % est réaliste. Le 100 % solaire toute l'année n'existe pas, surtout en hiver.
 
-## Quatre batteries domestiques à regarder
+## Cinq batteries domestiques à regarder
 
 Ces modèles sont des batteries « plug and play », qui fonctionnent avec des panneaux de balcon ou s'ajoutent à une installation existante. Elles ne rechargent pas la voiture directement : elles alimentent la maison le soir, ce qui laisse plus d'énergie solaire pour la voiture en journée. Toutes peuvent aussi se recharger sur le réseau en heures creuses.
 
@@ -307,6 +311,12 @@ Une batterie LFP de **1,92 kWh**, extensible jusqu'à 11,52 kWh. Sortie de 800 W
 Vendue ici par deux (**3,84 kWh** au total), extensible jusqu'à 11,52 kWh. Deux prises en courant alternatif jusqu'à 2 300 W et quatre entrées solaires pour 2 800 W de panneaux.
 
 **À voir :** l'[EcoFlow STREAM Ultra (pack de deux) sur Amazon.fr](https://www.amazon.fr/dp/B0GHXMZTSM?tag=technwatt-21).
+
+### BLUETTI Balco 260 : tout-en-un pour le balcon
+
+Tout tient dans un seul boîtier : les régulateurs solaires, l'onduleur et une batterie LFP de **2,56 kWh**, extensible jusqu'à 15 kWh environ avec des batteries additionnelles. Ses quatre entrées solaires acceptent jusqu'à 2 400 W de panneaux, et une prise intégrée continue d'alimenter vos appareils en cas de coupure de courant !
+
+**À voir :** le [BLUETTI Balco 260 sur Amazon.fr](https://www.amazon.fr/dp/B0H8M6CTMK?tag=technwatt-21).
 
 ## Le verdict Tech ⓝ Watt
 

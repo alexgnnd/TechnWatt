@@ -95,11 +95,15 @@ Ce qui est officiel : la troisième génération de l'A110 sera 100 % électriqu
 
 ## 6. Porsche Boxster et Cayman : la sportive passe au 100 % électrique
 
+![Un prototype de la future Porsche Boxster électrique en essai sur circuit](img/porsche-boxster-prototype.jpg "Porsche")
+
 Après des mois de doutes, c'est officiel : le patron de Porsche a confirmé en août 2026 que les futurs Boxster et Cayman seront 100 % électriques, avec une sortie prévue en 2027. Le projet a pris près de deux ans de retard, notamment à cause de la faillite de Northvolt, le fabricant de batteries qui devait les fournir.
 
 Pour garder l'esprit de ces sportives à moteur central, une partie des batteries sera placée derrière les sièges, là où se trouvait le moteur. La puissance, l'autonomie et les prix ne sont pas encore connus.
 
 ## 7. Nissan Juke : le SUV qui ose tout
+
+![Le nouveau Nissan Juke électrique](img/nissan-juke.jpg "Nissan")
 
 Le Juke n'a jamais fait dans la discrétion, et sa troisième génération ne déroge pas à la règle ! Dévoilé au Japon en avril 2026, le nouveau Juke passe pour la première fois au 100 % électrique, avec un style très anguleux.
 
@@ -120,6 +124,8 @@ Dévoilé en Chine le 30 octobre 2026, le L05 est un grand SUV familial de 4,87 
 Son arrivée en Europe est prévue début 2027. XPeng dévoilera tous les détails au salon de Bruxelles, du 8 au 17 janvier 2027. Prix, autonomie et date pour la France : il faudra encore patienter !
 
 ## 10. La petite Tesla : la rumeur qui revient
+
+![Le Cybercab, le robotaxi de Tesla](img/tesla-cybercab.jpg "Tesla")
 
 Pour finir, la seule rumeur de ce classement, mais elle fait rêver beaucoup de monde ! Selon l'agence Reuters, Tesla aurait relancé les discussions avec ses fournisseurs pour un nouveau modèle plus petit et plus abordable, souvent surnommé « Model 2 » par la presse.
 
