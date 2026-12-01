@@ -1,5 +1,5 @@
 ---
-titre: "Galaxy A18 : le petit Samsung qui joue la durée"
+titre: "Galaxy A18 : fait pour durer"
 rubrique: tech-smartphones
 date: '2026-12-01'
 categorie: Smartphone

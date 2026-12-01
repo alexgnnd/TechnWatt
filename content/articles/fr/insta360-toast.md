@@ -1,5 +1,5 @@
 ---
-titre: "Insta360 Toast : le cadre photo de poche"
+titre: "Un cadre photo de poche !"
 rubrique: tech-objets
 date: '2026-12-01'
 categorie: Cadre photo

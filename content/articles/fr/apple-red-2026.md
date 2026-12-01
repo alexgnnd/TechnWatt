@@ -1,5 +1,5 @@
 ---
-titre: "Apple (RED) : cinq produits rouges pour la bonne cause"
+titre: "Apple voit rouge !"
 rubrique: tech-objets
 date: '2026-12-01'
 categorie: Édition spéciale
@@ -8,7 +8,7 @@ credit: Apple
 note_affiliation: false
 une: true
 une_ordre: -1
-une_titre: "Apple voit rouge pour la bonne cause !"
+une_titre: "Apple voit rouge !"
 une_texte: "HomePod mini 2, AirPods Max 2, Apple Watch : cinq éditions (RED) pour les 20 ans du partenariat contre le sida."
 une_image: img/apple-red-collection.jpg
 chapo: "Le rouge revient chez Apple ! Pour les 20 ans de son partenariat avec (RED) et la Journée mondiale de lutte contre le sida, la marque sort cinq éditions spéciales, de l'AirTag au casque AirPods Max 2. Une partie de chaque achat part au Fonds mondial."
