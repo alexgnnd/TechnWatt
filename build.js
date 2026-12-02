@@ -189,7 +189,6 @@ ${a.chapo ? `<p class="${a.chiffres && a.chiffres.length ? 'chapo' : 'lede'}">${
 ${bodyHtml(a.body, a.credit, a.note_affiliation !== false)}
 ${gallery(a.galerie, a.credit, a.titre)}
 ${verdict(a)}
-${keys(a.reperes)}
 ${sources(a)}
 ${amazon(a)}
 ${ad(CFG.pub_article)}
