@@ -6,8 +6,8 @@ categorie: Guide · Recharge
 image: img/twingo-ecran-batterie.jpg
 credit: Renault
 chapo: "Pas de borne à la maison ? Pas de panique : un simple câble branché sur une prise 220 V suffit pour recharger une voiture électrique. Lentement, mais sûrement ! Voici tout ce qu'il faut savoir avant de se lancer."
-plus: Aucune installation, se branche partout, idéal pour les petits trajets.
-moins: Très lent, déconseillé au quotidien sur une prise classique.
+plus: Aucune installation, se branche partout, suffit pour les trajets du quotidien.
+moins: "Recharge lente : une nuit pour une centaine de kilomètres."
 reperes:
   - "Prise classique : 2,3 kW (10 A)"
   - "Prise renforcée : jusqu'à 3,7 kW"
@@ -18,6 +18,7 @@ sources:
   - { nom: "Bevolt", url: "https://www.automobile-propre.com/articles/on-a-teste-une-prise-renforcee-est-elle-si-differente-dune-prise-classique/" }
   - { nom: "ENGIE", url: "https://particuliers.engie.fr/electricite/conseils-electricite/conseils-mobilite-electrique/recharge-voiture-electrique-rallonge" }
   - { nom: "Peugeot (guide des véhicules électrifiés)", url: "https://www.peugeot.fr/content/dam/peugeot/france/b2c/electric-and-hybrid/electrique-pour-tous/Guide_Peugeot_Vehicules_Electrifies_0222.pdf" }
+  - { nom: "SDES, ministère de la Transition écologique", url: "https://www.statistiques.developpement-durable.gouv.fr/40-millions-de-voitures-en-circulation-en-france-au-1er-janvier-2026" }
   - { nom: "Kia (manuel du propriétaire)", url: "https://ownersmanual.kia.com/" }
 ---
 Il porte plusieurs noms : câble de recharge occasionnelle, câble domestique ou câble « mode 2 ». Mais c'est toujours le même objet ! D'un côté, une fiche de prise classique. Au milieu, un boîtier de contrôle qui surveille la recharge. De l'autre, le connecteur qui se branche sur la voiture. Avec lui, chaque prise électrique devient un point de recharge : au garage, dans une maison de vacances ou chez des amis.
@@ -32,15 +33,21 @@ Sur une prise classique, la puissance plafonne à 2,3 kW, soit 10 ampères. C'es
 
 Beaucoup de câbles sont même bridés plus bas, à 8 A (1,8 kW) ou 10 A selon les modèles, pour ménager l'installation électrique.
 
-Peugeot en donne un bon exemple : son câble fourni de série est limité à 1,8 kW (8 A). Résultat, sur une prise classique, le constructeur annonce 31 heures pour recharger entièrement une batterie de 50 kWh ! Peugeot prévient d'ailleurs que l'usage régulier d'une prise domestique n'est pas conseillé.
+Peugeot en donne un bon exemple : son câble fourni de série est limité à 1,8 kW (8 A). Résultat, sur une prise classique, le constructeur annonce 31 heures pour recharger entièrement une batterie de 50 kWh !
 
-## Pour qui ?
+## Tous les jours sur une prise classique ? Ça marche !
 
-Pour les petits rouleurs, c'est parfait ! Avec moins de 50 km par jour, une nuit branchée suffit largement à remettre la batterie à niveau. C'est aussi une excellente solution de dépannage, à glisser dans le coffre pour les vacances.
+Lent, oui. Gênant, rarement ! En France, une voiture roule en moyenne 11 600 km par an, soit environ 220 km par semaine. Au rythme annoncé par Renault (100 km en 7 heures), une nuit en heures creuses, soit 8 heures, redonne environ 110 km. Résultat : une à deux recharges par semaine suffisent pour la plupart des gens !
 
-En revanche, pour un usage quotidien et intensif, Legrand déconseille fortement la prise domestique classique : elle n'est pas conçue pour fournir autant de courant pendant des heures, tous les jours.
+Le secret : brancher la voiture le soir et programmer la recharge sur les heures creuses, depuis la voiture ou son application. L'électricité y coûte moins cher, et la voiture repart le matin avec une batterie bien remplie, sans aucun effort.
 
-## La prise renforcée, le bon compromis
+Avec une installation électrique récente et aux normes, une prise classique fait parfaitement l'affaire. Il suffit de régler le câble sur 8 ou 10 A. Une fiche tiède pendant la recharge est normale ; si elle devient brûlante, mieux vaut faire vérifier la prise.
+
+C'est aussi une excellente solution de dépannage, à glisser dans le coffre pour les vacances !
+
+## La prise renforcée : pour aller plus vite, ou rassurer une installation ancienne
+
+Une prise renforcée devient intéressante dans deux cas : pour recharger plus vite, ou quand l'installation électrique a quelques années. Legrand et Peugeot appellent en effet à la prudence avec une prise ordinaire utilisée régulièrement, surtout si son état est incertain : un contrôle par un électricien s'impose alors.
 
 Une prise renforcée ressemble à une prise classique, mais elle est pensée pour la recharge. La plus connue, la Green'Up de Legrand, monte jusqu'à 3,7 kW (16 A), à condition d'utiliser un câble compatible. Elle indique à la voiture qu'elle peut tirer plus de courant en toute sécurité. Renault annonce alors jusqu'à 220 km récupérés en 10 heures environ !
 
