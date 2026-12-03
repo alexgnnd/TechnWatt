@@ -140,6 +140,21 @@ function keys(list, prefix = '') {
   if (!list || !list.length) return '';
   return `<div class="keys">${list.map((k) => `<span>${esc(prefix + k)}</span>`).join('')}</div>`;
 }
+function readMore(a, all) {
+  const others = all.filter((x) => x.slug !== a.slug && x.found !== false);
+  const words = (x) => String(x.categorie || '').toLowerCase().split(/[^a-zà-ÿ0-9]+/).filter((w) => w.length > 3);
+  const mine = words(a);
+  const score = (x) => words(x).filter((w) => mine.includes(w)).length * 2 + (x.rubrique === a.rubrique ? 1 : 0);
+  const pick = others.map((x, i) => ({ x, s: score(x), i })).filter((o) => o.s > 0).sort((p, q) => q.s - p.s || p.i - q.i).slice(0, 3).map((o) => o.x);
+  for (const x of others) { if (pick.length >= 3) break; if (!pick.includes(x)) pick.push(x); }
+  if (!pick.length) return '';
+  const cards = pick.map((t) => {
+    const R = RUBS[t.rubrique] || {};
+    const img = pic(t) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(t)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
+    return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(t.slug)}">${img}<span class="m-txt"><span class="cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(t.titre)}</b></span></a>`;
+  }).join('');
+  return `<section class="read-more"><h3>À lire aussi</h3><div class="latest">${cards}</div></section>`;
+}
 function toAbord(a, all) {
   if (!a.lien_abord) return '';
   const t = all.find((x) => x.slug === a.lien_abord);
@@ -192,7 +207,8 @@ ${verdict(a)}
 ${sources(a)}
 ${amazon(a)}
 ${ad(CFG.pub_article)}
-${toAbord(a, all)}`;
+${toAbord(a, all)}
+${readMore(a, all)}`;
   if (a.chiffres && a.chiffres.length) {
     const dl = a.chiffres.map((c) => `<div><dt>${esc(c.label)}</dt><dd>${esc(c.valeur)}</dd></div>`).join('');
     const price = a.prix ? `<div class="price">${esc(a.prix)}<small>${esc(a.prix_note || '')}</small></div>` : '';
