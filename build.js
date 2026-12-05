@@ -197,12 +197,14 @@ function amazon(a) {
 
 function renderArticle(a, all) {
   const R = RUBS[a.rubrique] || RUBS['watt-actualites'];
+  const fiche = a.chiffres && a.chiffres.length ? `<aside class="fiche"><h4>Fiche technique</h4><dl>${a.chiffres.map((c) => `<div><dt>${esc(c.label)}</dt><dd>${esc(c.valeur)}</dd></div>`).join('')}</dl>${a.prix ? `<div class="price">${esc(a.prix)}<small>${esc(a.prix_note || '')}</small></div>` : ''}${a.encadre_note ? `<p class="mag-note">${esc(a.encadre_note)}</p>` : ''}</aside>` : '';
   const inner = `${headLine(a)}
 <h3>${esc(a.titre)}</h3>
 ${a.chapo ? `<p class="${a.chiffres && a.chiffres.length ? 'chapo' : 'lede'}">${esc(a.chapo)}</p>` : ''}
 ${bodyHtml(a.body, a.credit, a.note_affiliation !== false)}
 ${gallery(a.galerie, a.credit, a.titre)}
 ${verdict(a)}
+${fiche}
 ${sources(a)}
 ${amazon(a)}
 ${ad(CFG.pub_article)}
@@ -217,7 +219,6 @@ ${mainFig(a)}
 <article>
 ${inner}
 </article>
-<aside><h4>${esc(a.encadre_titre || L.fig)}</h4><dl>${dl}</dl>${price}${note}</aside>
 </div></div>`;
   }
   return `<div class="news"><article class="${R.cls}" id="${esc(a.slug)}">
