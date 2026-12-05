@@ -1,16 +1,26 @@
 ---
-titre: "Audi A2 e-tron : le retour de la compacte culte !"
+titre: 'Audi A2 e-tron : le retour de la compacte culte !'
 rubrique: watt-actualites
 date: 2026-11-17
 categorie: Nouveau modèle
+infos: ''
 image: img/a2-avant-vert.jpg
 credit: Audi
-chapo: Vingt-six ans après l'originale, l'A2 revient en 100 % électrique. Avec
-  un Cx de 0,24 et 12,8 kWh/100 km, c'est l'Audi la plus sobre jamais produite !
+picto: ''
+chapo: Vingt-six ans après l'originale, l'A2 revient en 100 % électrique. Avec un Cx de 0,24 et 12,8 kWh/100 km, c'est l'Audi la plus sobre jamais produite !
+plus: ''
+moins: ''
 reperes:
   - Dès 38 600 €
   - Jusqu'à 646 km
   - Cx 0,24
+sources:
+  - nom: Audi MediaCenter
+    url: https://www.audi-mediacenter.com/fr
+  - nom: Bevolt
+    url: https://www.bevolt.com/
+asin: ''
+lien_abord: ''
 galerie:
   - img/a2-places-arriere.jpg
   - img/a2-coffre.jpg
@@ -18,15 +28,20 @@ galerie:
   - img/a2-route-face.jpg
   - img/a2-route-avant.jpg
   - img/a2-route-arriere.jpg
-une: true
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une: false
 une_ordre: 7
-une_titre: "Audi A2 e-tron : le retour d’un nom culte"
+une_titre: 'Audi A2 e-tron : le retour d’un nom culte'
 une_texte: Jusqu'à 646 km, une consommation record et un prix d'appel de 38 600 €.
 une_image: img/a2-route-face.jpg
-sources:
-  - { nom: "Audi MediaCenter", url: "https://www.audi-mediacenter.com/fr" }
-  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
+note_affiliation: true
+brouillon: false
 ---
+
 Présentée à Paris début septembre, la nouvelle Audi A2 e-tron démarre à 38 600 € en France. Vingt-six ans après l'originale en aluminium, Audi reprend le nom et la même obsession : consommer le moins possible. Avec 12,8 kWh/100 km en cycle WLTP, c'est le modèle de série le plus sobre de toute l'histoire de la marque.
 
 ![](img/a2-route-face.jpg)
