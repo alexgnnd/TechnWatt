@@ -1,5 +1,5 @@
 ---
-titre: 'À bord de la Hyundai Ioniq 3 : une citadine qui voit grand'
+titre: 'À bord de la Ioniq 3 : une citadine qui voit grand'
 rubrique: watt-a-bord
 date: 2026-12-05
 heure: '19:06'
@@ -45,7 +45,7 @@ chiffres:
     valeur: 4,16 m
   - label: Coffre
     valeur: 441 L
-encadre_titre: 'À bord de la Hyundai Ioniq 3 : une citadine qui voit grand ?'
+encadre_titre: 'À bord de la Ioniq 3 : une citadine qui voit grand ?'
 prix: 29 995 €
 prix_note: prix de départ, avant aides
 encadre_note: ''
