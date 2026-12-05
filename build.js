@@ -285,7 +285,7 @@ function buildLang(lang) {
   page = page.replace('<!--RUB:comparatif-->', cmps.map(renderComparatif).join('\n'));
 
   // À la une : carrousel
-  const une = arts.filter((a) => a.une).sort((a, b) => (a.une_ordre ?? 99) - (b.une_ordre ?? 99));
+  const une = arts.filter((a) => a.une);
   const slides = une.map((a, i) => {
     const R = RUBS[a.rubrique] || {};
     const img = a.une_image || a.image;
