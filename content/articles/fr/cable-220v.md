@@ -2,6 +2,7 @@
 titre: 'Recharger sur une prise 220 V'
 rubrique: watt-actualites
 date: '2026-12-01'
+heure: '19:54'
 categorie: Guide · Recharge
 image: img/twingo-ecran-batterie.jpg
 credit: Renault

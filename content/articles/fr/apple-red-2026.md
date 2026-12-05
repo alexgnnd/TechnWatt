@@ -2,6 +2,7 @@
 titre: "Apple voit rouge !"
 rubrique: tech-objets
 date: '2026-12-01'
+heure: '12:21'
 categorie: Édition spéciale
 image: img/apple-red-collection.jpg
 credit: Apple

@@ -2,6 +2,7 @@
 titre: Top 10 des nouveautés 2027
 rubrique: watt-actualites
 date: 2026-12-01
+heure: '12:57'
 categorie: Nouveautés 2027
 infos: ''
 image: img/renault-5-turbo-3e.jpg
