@@ -67,7 +67,7 @@ function load(dir, lang) {
     }
     x.date = dateStr(x.date);
     return x;
-  }).filter((a) => !a.brouillon).sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : 0));
+  }).filter((a) => !a.brouillon).sort((a, b) => { const ka = a.date + ' ' + (a.heure || '00:00'), kb = b.date + ' ' + (b.heure || '00:00'); return ka < kb ? 1 : ka > kb ? -1 : 0; });
 }
 
 const RUBS_FR = {
