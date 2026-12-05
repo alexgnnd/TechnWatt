@@ -423,8 +423,8 @@ function legalView(lang) {
 }
 
 const TXT = {
-  fr: { home: 'TechnWatt · Voiture électrique et nouvelles technologies', desc: "Actualités de la voiture électrique et des nouvelles technologies : nouveaux modèles, analyses à bord, comparatifs, smartphones, objets connectés et vidéoprojecteurs.", loc: 'fr_FR' },
-  en: { home: 'TechnWatt · Electric cars and new technology', desc: 'News on electric cars and new technology: new models, on-board analyses, comparisons, smartphones, connected devices and projectors.', loc: 'en_GB' },
+  fr: { home: 'Tech ⓝ Watt · Voiture électrique et nouvelles technologies', desc: "Actualités de la voiture électrique et des nouvelles technologies : nouveaux modèles, analyses à bord, comparatifs, smartphones, objets connectés et vidéoprojecteurs.", loc: 'fr_FR' },
+  en: { home: 'Tech ⓝ Watt · Electric cars and new technology', desc: 'News on electric cars and new technology: new models, on-board analyses, comparisons, smartphones, connected devices and projectors.', loc: 'en_GB' },
 };
 const clip = (t, n = 158) => { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : t; };
 const abs = (p) => (/^https?:/.test(p) ? p : SITE + '/' + rel(p));
@@ -438,7 +438,7 @@ function headTags(lang, o) {
 <meta name="description" content="${esc(o.desc)}"/>
 <link rel="canonical" href="${alt(lang)}"/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
-<meta property="og:site_name" content="TechnWatt"/>
+<meta property="og:site_name" content="Tech ⓝ Watt"/>
 <meta property="og:locale" content="${TXT[lang].loc}"/>
 <meta property="og:type" content="${o.slug ? 'article' : 'website'}"/>
 <meta property="og:title" content="${esc(o.ogTitle || o.title)}"/>
@@ -455,7 +455,7 @@ ${ADS ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsb
 ${GA ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});gtag('js',new Date());gtag('config','${esc(GA)}');window.TW_GA='${esc(GA)}';window.googlefc=window.googlefc||{};googlefc.callbackQueue=googlefc.callbackQueue||[];(function(){var K='tw_consent',fcSeen=false;function get(){try{return localStorage.getItem(K)}catch(e){return null}}function set(v){try{localStorage.setItem(K,v)}catch(e){}}function apply(v){gtag('consent','update',{analytics_storage:v==='granted'?'granted':'denied'});}var c=get();if(c)apply(c);function hide(){var b=document.getElementById('tw-cb');if(b)b.remove();}function show(){if(fcSeen||document.getElementById('tw-cb'))return;var d=document.createElement('div');d.id='tw-cb';d.setAttribute('role','dialog');d.setAttribute('aria-label','Cookies');d.style.cssText='position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:#1d1d1f;border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,.18);padding:18px 20px;font:15px/1.45 Inter,system-ui,sans-serif';d.innerHTML='<p style=\"margin:0 0 14px\">TechnWatt utilise Google Analytics pour mesurer l’audience, uniquement avec votre accord. <a href=\"/#confidentialite\" style=\"color:#0058b8\">En savoir plus</a></p><div style=\"display:flex;gap:10px\"><button type=\"button\" data-v=\"denied\" style=\"flex:1;padding:11px;border-radius:999px;border:1.5px solid #1d1d1f;background:#fff;color:#1d1d1f;font:600 15px Inter,system-ui,sans-serif;cursor:pointer\">Refuser</button><button type=\"button\" data-v=\"granted\" style=\"flex:1;padding:11px;border-radius:999px;border:1.5px solid #1d1d1f;background:#1d1d1f;color:#fff;font:600 15px Inter,system-ui,sans-serif;cursor:pointer\">Accepter</button></div>';d.addEventListener('click',function(e){var v=e.target&&e.target.getAttribute('data-v');if(v){set(v);apply(v);hide();}});document.body.appendChild(d);}new MutationObserver(function(){if(document.querySelector('.fc-consent-root')){fcSeen=true;hide();}}).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a.tw-consent').forEach(function(a){a.hidden=false;a.addEventListener('click',function(e){e.preventDefault();if(fcSeen&&window.googlefc&&googlefc.showRevocationMessage){googlefc.showRevocationMessage();}else{show();}});});if(!get())setTimeout(show,2500);});})();</script><script async src="https://www.googletagmanager.com/gtag/js?id=${esc(GA)}"></script>` : ''}`;
 }
 
-const PUB = { '@type': 'Organization', name: 'TechnWatt', alternateName: ['Tech ⓝ Watt', 'Tech n Watt', 'Technwatt'], url: SITE + '/', sameAs: ['https://www.instagram.com/technwatt/'], logo: { '@type': 'ImageObject', url: SITE + '/img/logo-512.png' } };
+const PUB = { '@type': 'Organization', name: 'Tech ⓝ Watt', alternateName: ['Tech n Watt', 'TechnWatt', 'Technwatt'], url: SITE + '/', sameAs: ['https://www.instagram.com/technwatt/'], logo: { '@type': 'ImageObject', url: SITE + '/img/logo-512.png' } };
 
 const FOCUS = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'image-focus.json'), 'utf8')); } catch (e) { return {}; } })();
 function focusImgs(html) {
@@ -477,7 +477,7 @@ function finalize(page, lang, o) {
 }
 
 function articleLd(lang, a, url, img) {
-  return { '@context': 'https://schema.org', '@type': a.rubrique === 'watt-actualites' ? 'NewsArticle' : 'Article', headline: clip(a.titre, 110), description: clip(a.chapo), image: [abs(img || 'img/og-default.jpg')], datePublished: a.date, dateModified: a.date, inLanguage: lang, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'TechnWatt', url: SITE + '/' }, publisher: PUB };
+  return { '@context': 'https://schema.org', '@type': a.rubrique === 'watt-actualites' ? 'NewsArticle' : 'Article', headline: clip(a.titre, 110), description: clip(a.chapo), image: [abs(img || 'img/og-default.jpg')], datePublished: a.date, dateModified: a.date, inLanguage: lang, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'Tech ⓝ Watt', url: SITE + '/' }, publisher: PUB };
 }
 
 function build() {
@@ -488,26 +488,26 @@ function build() {
   for (const lang of ['fr']) {
     const b = out[lang], X = TXT[lang];
     const dir = OUT;
-    const home = { slug: '', title: X.home, desc: X.desc, ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'TechnWatt', url: urlOf(lang, ''), inLanguage: lang, publisher: PUB } };
+    const home = { slug: '', title: X.home, desc: X.desc, ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Tech ⓝ Watt', alternateName: ['Tech n Watt', 'TechnWatt'], url: urlOf(lang, ''), inLanguage: lang, publisher: PUB } };
     fs.writeFileSync(path.join(dir, 'index.html'), finalize(b.page, lang, home));
-    fs.writeFileSync(path.join(dir, 'actualites.html'), finalize(b.page, lang, { slug: 'actualites', title: 'Toutes les actualités tech et watt | TechnWatt', ogTitle: 'Toutes les actualités', desc: 'Toutes les actualités TechnWatt, voiture électrique et nouvelles technologies, de la plus récente à la plus ancienne.', ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Toutes les actualités', url: urlOf(lang, 'actualites'), inLanguage: lang } }));
+    fs.writeFileSync(path.join(dir, 'actualites.html'), finalize(b.page, lang, { slug: 'actualites', title: 'Toutes les actualités tech et watt | Tech ⓝ Watt', ogTitle: 'Toutes les actualités', desc: 'Toutes les actualités TechnWatt, voiture électrique et nouvelles technologies, de la plus récente à la plus ancienne.', ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Toutes les actualités', url: urlOf(lang, 'actualites'), inLanguage: lang } }));
     urls.push({ slug: 'actualites', date: (b.arts[0] || {}).date, titre: 'Toutes les actualités' });
     if (lang === 'fr') urls.push({ slug: '', date: (b.arts[0] || {}).date, titre: 'TechnWatt, accueil' });
     for (const a of b.arts) {
       const img = pic(a);
-      const o = { slug: a.slug, title: `${a.titre} | TechnWatt`, ogTitle: a.titre, desc: clip(a.chapo || a.titre), image: img, date: a.date, ld: articleLd(lang, a, urlOf(lang, a.slug), img) };
+      const o = { slug: a.slug, title: `${a.titre} | Tech ⓝ Watt`, ogTitle: a.titre, desc: clip(a.chapo || a.titre), image: img, date: a.date, ld: articleLd(lang, a, urlOf(lang, a.slug), img) };
       fs.writeFileSync(path.join(dir, a.slug + '.html'), finalize(b.page, lang, o));
       if (lang === 'fr') urls.push({ slug: a.slug, date: a.date, titre: a.titre });
     }
     for (const c of b.cmps) {
       const img = ((c.modeles || [])[0] || {}).image;
-      const o = { slug: c.slug, title: `${c.titre} | TechnWatt`, ogTitle: c.titre, desc: clip(c.chapo || c.titre), image: img, date: c.date, ld: articleLd(lang, c, urlOf(lang, c.slug), img) };
+      const o = { slug: c.slug, title: `${c.titre} | Tech ⓝ Watt`, ogTitle: c.titre, desc: clip(c.chapo || c.titre), image: img, date: c.date, ld: articleLd(lang, c, urlOf(lang, c.slug), img) };
       fs.writeFileSync(path.join(dir, c.slug + '.html'), finalize(b.page, lang, o));
       if (lang === 'fr') urls.push({ slug: c.slug, date: c.date, titre: c.titre });
     }
   }
   // Ancienne adresse de la version anglaise
-  fs.writeFileSync(path.join(OUT, 'confidentialite.html'), '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Politique de confidentialité | TechnWatt</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/#confidentialite"><link rel="canonical" href="https://technwatt.com/#confidentialite"></head><body><p><a href="/#confidentialite">Politique de confidentialité de TechnWatt</a></p></body></html>');
+  fs.writeFileSync(path.join(OUT, 'confidentialite.html'), '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Politique de confidentialité | Tech ⓝ Watt</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/#confidentialite"><link rel="canonical" href="https://technwatt.com/#confidentialite"></head><body><p><a href="/#confidentialite">Politique de confidentialité de TechnWatt</a></p></body></html>');
   fs.writeFileSync(path.join(OUT, '_redirects'), '/en.html / 301\n/en/* /:splat 301\n/index.html / 301\n');
   const ia = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'anthropic-ai', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'CCBot', 'meta-externalagent'].map((b) => `User-agent: ${b}\nAllow: /\n`).join('\n');
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\n\n${ia}\nSitemap: ${SITE}/sitemap.xml\n`);
