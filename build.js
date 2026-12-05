@@ -165,8 +165,7 @@ function toAbord(a, all) {
 }
 function headLine(a) {
   if (a.infos) {
-    const parts = String(a.infos).split('·').map((x) => x.trim()).filter(Boolean);
-    return `<div class="meta"><span class="brand">${esc(a.categorie || '')}</span>${parts.map((p) => `<span>·</span><span>${esc(p)}</span>`).join('')}</div>`;
+    return `<div class="meta"><span class="brand">${esc(a.categorie || '')}</span></div>`;
   }
   return a.categorie ? `<span class="cat">${esc(a.categorie)}</span>` : '';
 }
