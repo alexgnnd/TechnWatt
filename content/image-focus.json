@@ -1,0 +1,330 @@
+{
+ "img/a2-arriere-vert.jpg": {
+  "pos": "50% 100%"
+ },
+ "img/a2-avant-vert.jpg": {
+  "pos": "50% 0%"
+ },
+ "img/a2-habitacle.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/a2-places-arriere.jpg": {
+  "pos": "15% 50%"
+ },
+ "img/a2-planche.jpg": {
+  "pos": "50% 100%"
+ },
+ "img/alpine-a110-sculpture.jpg": {
+  "fit": "contain",
+  "bg": "#000001"
+ },
+ "img/android-robot.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/android-t3-2026.jpg": {
+  "fit": "contain",
+  "bg": "#fefefe"
+ },
+ "img/apple-red-airpods-max.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/apple-red-collection.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/apple-red-homepod-mini.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/apple-red-watch.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/aw12-blanc.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/aw12-bronze.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/aw12-capteur.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/aw12-forme.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/aw12-jour.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/aw12-nuit.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/aw12-pas.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/aw12-titane.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/benq-tk715i.jpg": {
+  "fit": "contain",
+  "bg": "#b7b7b7"
+ },
+ "img/cle-numerique-montre.jpg": {
+  "pos": "50% 3%"
+ },
+ "img/cle-numerique-partage.jpg": {
+  "pos": "50% 100%"
+ },
+ "img/dma-homeview.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/dma-mac.jpg": {
+  "pos": "41% 50%"
+ },
+ "img/dma-siri-conversation.jpg": {
+  "pos": "50% 20%"
+ },
+ "img/dma-siri-une.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/gta-affiche.jpg": {
+  "fit": "contain",
+  "bg": "#1d002e"
+ },
+ "img/gta-garage.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/gta-jason-lucia.jpg": {
+  "pos": "37% 50%"
+ },
+ "img/gta-pickup.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/gta-roadster.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/gta-supercar.jpg": {
+  "pos": "50% 50%"
+ },
+ "img/gta-tout-terrain.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/gta-vice-city.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/hisense-xr10-salon.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/hisense-xr10.jpg": {
+  "fit": "contain",
+  "bg": "#ffffff"
+ },
+ "img/id3-batiment.jpg": {
+  "pos": "50% 0%"
+ },
+ "img/id3-route.jpg": {
+  "pos": "50% 100%"
+ },
+ "img/id3-sieges.jpg": {
+  "pos": "50% 0%"
+ },
+ "img/insta360-toast-bureau.jpg": {
+  "pos": "50% 100%"
+ },
+ "img/insta360-toast-frigo.jpg": {
+  "pos": "50% 0%"
+ },
+ "img/ioniq3-arriere-places.jpg": {
+  "pos": "75% 50%"
+ },
+ "img/ioniq3-arriere.jpg": {
+  "fit": "contain",
+  "bg": "#fcfbfc"
+ },
+ "img/ioniq3-avant.jpg": {
+  "fit": "contain",
+  "bg": "#fdfcfd"
+ },
+ "img/ioniq3-megabox.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/ioniq3-planche.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/ioniq3-route-2.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/ioniq3-route-3.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/ioniq3-route-blanche.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/ioniq3-route.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/ioniq3-virage.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/iphone-duo-couleurs.jpg": {
+  "fit": "contain",
+  "bg": "#fafafc"
+ },
+ "img/iphone-duo-tailles.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/megane-arriere.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/megane-avant.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/megane-compteur.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/megane-phare.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/megane-planche.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/megane-profil.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/megane-route-arriere.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/megane-route-avant.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/megane-sieges.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/mercedes-lunettes-meta.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/meta-display-bracelet.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/meta-display-eclate.jpg": {
+  "pos": "50% 44%"
+ },
+ "img/muse-charm.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/nissan-juke.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/peugeot-e-t16.jpg": {
+  "pos": "50% 50%"
+ },
+ "img/picoflix-chambre.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/picoflix-main.jpg": {
+  "pos": "50% 100%"
+ },
+ "img/picoflix-ventilateur.jpg": {
+  "fit": "contain",
+  "bg": "#000000"
+ },
+ "img/pixel-watch-5-cadran.jpg": {
+  "pos": "50% 0%"
+ },
+ "img/pixel-watch-5-charge.jpg": {
+  "pos": "50% 32%"
+ },
+ "img/pixel-watch-5-duo.jpg": {
+  "pos": "50% 100%"
+ },
+ "img/pixel11-couleurs.jpg": {
+  "fit": "contain",
+  "bg": "#ffffff"
+ },
+ "img/pixel11-givre.jpg": {
+  "fit": "contain",
+  "bg": "#ffffff"
+ },
+ "img/pixel11-hibiscus.jpg": {
+  "fit": "contain",
+  "bg": "#ffffff"
+ },
+ "img/pixel11-obsidienne.jpg": {
+  "fit": "contain",
+  "bg": "#ffffff"
+ },
+ "img/pixel11-pistache.jpg": {
+  "fit": "contain",
+  "bg": "#ffffff"
+ },
+ "img/porsche-boxster-prototype.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/renault-5-turbo-3e.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/schema-solaire-recharge.jpg": {
+  "fit": "contain",
+  "bg": "#ffffff"
+ },
+ "img/solaire-batterie-murale.jpg": {
+  "pos": "55% 50%"
+ },
+ "img/solaire-batterie-prise.jpg": {
+  "pos": "50% 100%"
+ },
+ "img/solaire-borne.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/solaire-maison-une.jpg": {
+  "pos": "2% 50%"
+ },
+ "img/switch-2.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/tesla-conduite-assistee.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/tesla-cybercab.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/twingo-arriere.jpg": {
+  "pos": "50% 62%"
+ },
+ "img/xgimi-horizon-30-nuit.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/xgimi-horizon-30-salon.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/xgimi-horizon-30.jpg": {
+  "fit": "contain",
+  "bg": "#ffffff"
+ },
+ "img/xiaomi-yu7.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/xpeng-l05.jpg": {
+  "pos": "50% 100%"
+ },
+ "img/xpeng-p7-arriere.jpg": {
+  "pos": "100% 50%"
+ },
+ "img/xpeng-p7-face.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/xpeng-p7-habitacle.jpg": {
+  "pos": "0% 50%"
+ },
+ "img/xpeng-p7.jpg": {
+  "pos": "0% 50%"
+ }
+}
