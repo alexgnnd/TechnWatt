@@ -1,51 +1,64 @@
 ---
-titre: "Rouler au soleil : panneaux, batterie domestique et recharge, le vrai calcul"
+titre: 'Rouler au soleil : panneaux, batterie domestique et recharge, le vrai calcul'
 rubrique: watt-actualites
-date: '2026-11-29'
+date: 2026-11-29
 categorie: Guide · Recharge
+infos: ''
 image: img/solaire-maison-une.jpg
 credit: Tuya
+picto: ''
 chapo: "Faire le plein avec ses propres panneaux solaires, c'est le rêve de beaucoup de conducteurs. Depuis juin 2026, revendre son surplus ne rapporte presque plus rien : autant le mettre dans la voiture ! Mais faut-il une batterie domestique ? Le guide pour tout comprendre, même sans rien y connaître, chiffres en main."
+plus: ''
+moins: ''
 reperes:
-  - "Rachat du surplus : 1,1 c€/kWh HT depuis juin 2026"
-  - "kWh acheté au réseau : 20,01 c€ TTC (Tarif Bleu Base)"
-  - "6 kWc posés : environ 10 000 à 13 000 €"
-  - "Batterie posée : 800 à 1 200 €/kWh"
+  - 'Rachat du surplus : 1,1 c€/kWh HT depuis juin 2026'
+  - 'kWh acheté au réseau : 20,01 c€ TTC (Tarif Bleu Base)'
+  - '6 kWc posés : environ 10 000 à 13 000 €'
+  - 'Batterie posée : 800 à 1 200 €/kWh'
 sources:
-  - nom: "Bevolt"
-    url: "https://www.automobile-propre.com/articles/hausse-du-prix-de-lelectricite-au-1er-aout-quel-impact-sur-la-recharge-de-votre-voiture-electrique/"
-  - nom: "UFC-Que Choisir"
-    url: "https://www.quechoisir.org/guide-d-achat-stockage-d-electricite-n178026/"
-  - nom: "Selectra (réforme 2026)"
-    url: "https://selectra.info/energie/actualites/renovation-energetique/surplus-solaire-quatre-usages-chauffe-eau-batterie-voiture-2026"
-  - nom: "Selectra (enquête Enedis sur la recharge)"
-    url: "https://selectra.info/energie/actualites/marche/voiture-electrique-recharge-retour-soir-61-pct"
-  - nom: "Selectra (production par kWc)"
-    url: "https://selectra.info/energie/solaire/kwc"
-  - nom: "La Prime Énergie (prix 2026)"
-    url: "https://www.laprimeenergie.fr/les-travaux/le-panneau-solaire/prix"
-  - nom: "JeChange (prix des batteries)"
-    url: "https://www.jechange.fr/energie/electricite/news/prix-batteries-stationnaires-chute-45-pourcent-un-an-batterie-maison"
-  - nom: "Service-Public.fr"
-    url: "https://www.service-public.gouv.fr/particuliers/vosdroits/F36798"
-  - nom: "Connaissance des Énergies (borne et IRVE)"
-    url: "https://www.connaissancedesenergies.org/borne-recharge-domicile-installation-assurance"
-  - nom: "Daily Geek Show (kits plug and play)"
-    url: "https://dailygeekshow.com/kit-solaire-plug-and-play-ce-quil-rapporte-vraiment-depuis-la-reforme-de-juin/"
-  - nom: "EDF (Tarif Bleu)"
-    url: "https://particulier.edf.fr/fr/accueil/guide-energie/electricite/prix-kwh-electricite.html"
-  - nom: "BLUETTI (communiqué Balco)"
-    url: "https://www.prnewswire.com/fr/communiques-de-presse/alors-que-leurope-est-en-proie-a-des-vagues-de-chaleur-alimentez-votre-climatiseur-grace-a-des-panneaux-solaires-gratuits-installes-sur-votre-balcon-302824543.html"
-  - nom: "pv magazine (Balco)"
-    url: "https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/"
+  - nom: Bevolt
+    url: https://www.automobile-propre.com/articles/hausse-du-prix-de-lelectricite-au-1er-aout-quel-impact-sur-la-recharge-de-votre-voiture-electrique/
+  - nom: UFC-Que Choisir
+    url: https://www.quechoisir.org/guide-d-achat-stockage-d-electricite-n178026/
+  - nom: Selectra (réforme 2026)
+    url: https://selectra.info/energie/actualites/renovation-energetique/surplus-solaire-quatre-usages-chauffe-eau-batterie-voiture-2026
+  - nom: Selectra (enquête Enedis sur la recharge)
+    url: https://selectra.info/energie/actualites/marche/voiture-electrique-recharge-retour-soir-61-pct
+  - nom: Selectra (production par kWc)
+    url: https://selectra.info/energie/solaire/kwc
+  - nom: La Prime Énergie (prix 2026)
+    url: https://www.laprimeenergie.fr/les-travaux/le-panneau-solaire/prix
+  - nom: JeChange (prix des batteries)
+    url: https://www.jechange.fr/energie/electricite/news/prix-batteries-stationnaires-chute-45-pourcent-un-an-batterie-maison
+  - nom: Service-Public.fr
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F36798
+  - nom: Connaissance des Énergies (borne et IRVE)
+    url: https://www.connaissancedesenergies.org/borne-recharge-domicile-installation-assurance
+  - nom: Daily Geek Show (kits plug and play)
+    url: https://dailygeekshow.com/kit-solaire-plug-and-play-ce-quil-rapporte-vraiment-depuis-la-reforme-de-juin/
+  - nom: EDF (Tarif Bleu)
+    url: https://particulier.edf.fr/fr/accueil/guide-energie/electricite/prix-kwh-electricite.html
+  - nom: BLUETTI (communiqué Balco)
+    url: https://www.prnewswire.com/fr/communiques-de-presse/alors-que-leurope-est-en-proie-a-des-vagues-de-chaleur-alimentez-votre-climatiseur-grace-a-des-panneaux-solaires-gratuits-installes-sur-votre-balcon-302824543.html
+  - nom: pv magazine (Balco)
+    url: https://www.pv-magazine.com/2026/05/19/bluetti-launches-new-storage-systems-for-balcony-pv/
+asin: ''
+lien_abord: ''
+galerie: []
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
 une: true
-une_ordre: 0
-une_titre: "Rouler au soleil : le vrai calcul !"
+une_ordre: 3
+une_titre: 'Rouler au soleil : le vrai calcul'
 une_texte: "Panneaux, batterie domestique, kit de balcon : ce qui est rentable pour recharger sa voiture, et ce qui ne l'est pas."
 une_image: img/solaire-maison-une.jpg
 note_affiliation: false
 brouillon: false
 ---
+
 Recharger sa voiture avec l'énergie tombée sur son toit : sur le papier, difficile de faire plus séduisant. Pas de station, pas de facture, et un plein qui vient littéralement du ciel ! Dans la réalité, tout dépend de trois choses : ce que produisent les panneaux, le moment où la voiture est branchée, et ce que coûte le stockage. Pas besoin d'être électricien pour s'y retrouver : on reprend tout depuis le début.
 
 ## Les mots à connaître
