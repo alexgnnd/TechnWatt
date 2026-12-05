@@ -3,7 +3,7 @@
   "pos": "50% 100%"
  },
  "img/a2-avant-vert.jpg": {
-  "pos": "50% 0%"
+  "pos": "50% 100%"
  },
  "img/a2-habitacle.jpg": {
   "pos": "100% 50%"
@@ -19,7 +19,7 @@
   "bg": "#000001"
  },
  "img/android-robot.jpg": {
-  "pos": "0% 50%"
+  "pos": "50% 35%"
  },
  "img/android-t3-2026.jpg": {
   "fit": "contain",
@@ -326,5 +326,9 @@
  },
  "img/xpeng-p7.jpg": {
   "pos": "0% 50%"
+ },
+ "img/galaxy-a18-bleu.jpg": {
+  "fit": "contain",
+  "bg": "#ffffff"
  }
 }
