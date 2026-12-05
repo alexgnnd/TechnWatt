@@ -1,17 +1,41 @@
 ---
 titre: "Muse Charm : l'IA de Meta dans la poche"
 rubrique: tech-objets
-date: '2026-12-05'
+date: 2026-12-05
 heure: '19:19'
 categorie: Objet connecté · Meta
+infos: ''
 image: img/muse-charm.jpg
 credit: Meta
-chapo: "Un petit boîtier à écran, à accrocher à son sac ou à ses clés, entièrement dédié à son assistant IA : Meta lance Muse Charm aux États-Unis. Un Tamagotchi version 2026 ?"
+picto: ''
+chapo: 'Un petit boîtier à écran, à accrocher à son sac ou à ses clés, entièrement dédié à son assistant IA : Meta lance Muse Charm aux États-Unis. Un Tamagotchi version 2026 ?'
+plus: ''
+moins: ''
+reperes: []
 sources:
-  - { nom: "Meta", url: "https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/" }
-  - { nom: "Digital Trends", url: "https://www.digitaltrends.com/wearables/metas-muse-charm-puts-an-ai-assistant-on-your-keychain-no-phone-required/" }
-  - { nom: "OLED-Info", url: "https://www.oled-info.com/meta-muse-charm" }
+  - nom: Meta
+    url: https://about.fb.com/news/2026/12/meet-muse-charm-the-on-the-go-device-made-just-for-your-muse/
+  - nom: Digital Trends
+    url: https://www.digitaltrends.com/wearables/metas-muse-charm-puts-an-ai-assistant-on-your-keychain-no-phone-required/
+  - nom: OLED-Info
+    url: https://www.oled-info.com/meta-muse-charm
+asin: ''
+lien_abord: ''
+galerie: []
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une: true
+une_ordre: 3
+une_titre: ''
+une_texte: ''
+une_image: ''
+note_affiliation: true
+brouillon: false
 ---
+
 Présenté en septembre, le Muse Charm est en vente depuis cette semaine aux États-Unis. C'est le premier appareil de Meta conçu uniquement pour Muse, son assistant personnel à intelligence artificielle. Avec une idée simple : parler à son IA sans sortir son téléphone !
 
 ## C'est quoi, Muse ?
