@@ -1,18 +1,24 @@
 ---
-titre: "À bord de la Renault Twingo E-Tech : la reine de la ville a-t-elle des limites ?"
+titre: 'À bord de la Twingo E-Tech : la reine de la ville a-t-elle des limites ?'
 rubrique: watt-a-bord
 date: 2026-11-10
+heure: ''
 categorie: Renault
 infos: Citadine · Made in Slovénie
 image: img/twingo-dessus.jpg
 credit: Renault
-chapo: Moins de 20 000 euros pour une électrique neuve, une bouille qui rappelle
-  des souvenirs à toute une génération, et beaucoup plus de technologie qu'on ne
-  l'imagine !
-plus: Un prix canon, Google intégré, une liste d'aides digne d'une voiture plus
-  grande, une vraie modularité.
-moins: Recharge rapide en option, autonomie juste hors de la ville, OpenR Link
-  réservé à la finition Techno.
+picto: ''
+chapo: Moins de 20 000 euros pour une électrique neuve, une bouille qui rappelle des souvenirs à toute une génération, et beaucoup plus de technologie qu'on ne l'imagine !
+plus: Un prix canon, Google intégré, une liste d'aides digne d'une voiture plus grande, une vraie modularité.
+moins: Recharge rapide en option, autonomie juste hors de la ville, OpenR Link réservé à la finition Techno.
+reperes: []
+sources:
+  - nom: Renault Media
+    url: https://media.renault.com
+  - nom: Bevolt
+    url: https://www.bevolt.com/
+asin: ''
+lien_abord: ''
 galerie:
   - img/twingo-planche-cote.jpg
   - img/twingo-planche-detail.jpg
@@ -37,14 +43,14 @@ chiffres:
 encadre_titre: Les chiffres
 prix: 19 490 €
 prix_note: prix de départ, avant aides
+encadre_note: ''
 une: false
 une_ordre: 3
-une_titre: "Twingo E-Tech : la petite qui casse les prix"
+une_titre: 'Twingo E-Tech : la petite qui casse les prix'
 une_texte: Moins de 20 000 €, 263 km d'autonomie et deux sièges arrière coulissants.
 une_image: img/twingo-route-avant.jpg
-sources:
-  - { nom: "Renault Media", url: "https://media.renault.com" }
-  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
+note_affiliation: true
+brouillon: false
 ---
 
 C'est d'abord son prix qui fait tourner les têtes. Affichée 19 490 €, la Twingo tombe autour de 15 000 € une fois la prime déduite pour les foyers qui y ont droit. À ce tarif, il y a peu de concurrence sérieuse. Renault l'a mise au point en moins de deux ans, un record maison.
