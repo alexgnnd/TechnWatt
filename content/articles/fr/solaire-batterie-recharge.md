@@ -2,6 +2,7 @@
 titre: 'Rouler au soleil : panneaux, batterie domestique et recharge, le vrai calcul'
 rubrique: watt-actualites
 date: 2026-11-29
+heure: ''
 categorie: Guide · Recharge
 infos: ''
 image: img/solaire-maison-une.jpg
@@ -51,7 +52,7 @@ prix: ''
 prix_note: ''
 encadre_note: ''
 une: true
-une_ordre: 3
+une_ordre: 5
 une_titre: 'Rouler au soleil : le vrai calcul'
 une_texte: "Panneaux, batterie domestique, kit de balcon : ce qui est rentable pour recharger sa voiture, et ce qui ne l'est pas."
 une_image: img/solaire-maison-une.jpg
