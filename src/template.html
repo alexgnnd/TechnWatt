@@ -141,7 +141,7 @@ section{padding:88px 0}
 /* Essais */
 .essais{display:flex;flex-direction:column;gap:36px}
 .essai{display:grid;grid-template-columns:1fr 300px;background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
-.essai .photo{grid-column:1/-1;aspect-ratio:16/9;max-height:520px;width:100%;border-width:0 0 1.5px 0}
+.essai .photo{grid-column:1/-1;aspect-ratio:3/2;max-height:none;width:100%;border-width:0 0 1.5px 0}
 .essai article{padding:36px 40px;display:flex;flex-direction:column;gap:14px}
 .essai .meta{display:flex;flex-wrap:wrap;gap:8px;font-size:.82rem;color:var(--muted)}
 .essai .meta .brand{color:var(--accent);font-weight:600}
@@ -174,7 +174,7 @@ section{padding:88px 0}
 .news article{background:#fff;border-radius:24px;padding:22px 24px 26px;display:flex;flex-direction:column;gap:12px;box-shadow:var(--shadow);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
 .news article:hover{transform:translateY(-4px);box-shadow:var(--shadow-up)}
 .news article[hidden]{display:none}
-.news .photo{aspect-ratio:16/9;border-radius:16px;margin:-6px -8px 6px}
+.news .photo{aspect-ratio:3/2;border-radius:16px;margin:-6px -8px 6px}
 .news h3{font-size:1.4rem;font-weight:700}
 .news p{color:#424245;font-size:.98rem}
 .news .lede{color:var(--ink);font-weight:500}
@@ -316,7 +316,7 @@ details p{padding:0 0 18px 30px;color:var(--muted)}
 .mag-head{padding-bottom:0}
 .view>section.mag-body-wrap{background:var(--bg);padding-top:10px}
 .mag-feature{background:#fff;border-radius:28px;overflow:hidden;box-shadow:var(--shadow)}
-.mag-feature .photo{aspect-ratio:16/9;max-height:520px;width:100%;border-width:0 0 1.5px 0}
+.mag-feature .photo{aspect-ratio:3/2;max-height:none;width:100%;border-width:0 0 1.5px 0}
 .mag-grid{display:grid;grid-template-columns:1fr 290px}
 .mag-txt{padding:38px 42px;display:flex;flex-direction:column;gap:14px}
 .mag-txt .cat,.chron-card .cat{font-size:.8rem;font-weight:600;color:var(--accent);text-transform:uppercase;letter-spacing:.06em}
@@ -369,7 +369,7 @@ details p{padding:0 0 18px 30px;color:var(--muted)}
 .mini.c-design{--mc:#9a4a1f}.mini.c-mag{--mc:#1d1d1f}
 .mini{flex-direction:row;align-items:center;gap:16px;padding:14px 18px 14px 14px}
 .mini .m-txt{display:flex;flex-direction:column;gap:6px;min-width:0}
-.mini-ph{flex:0 0 96px;width:96px;height:96px;border-radius:14px;border-width:1.5px}
+.mini-ph{flex:0 0 108px;width:108px;height:72px;border-radius:14px;border-width:1.5px}
 .mini-ph span{padding:0;width:34px;height:34px;display:grid;place-items:center;box-shadow:none;background:rgba(255,255,255,.8)}
 .mini-ph span::before{margin:0}
 .back{display:inline-block;margin-bottom:22px;font-weight:500}
@@ -550,8 +550,8 @@ footer a{color:#424245}
 .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:6px 0 4px}
 .gal2{grid-template-columns:repeat(2,1fr);margin:2px 0 6px}
 .gal3{grid-template-columns:repeat(3,1fr);margin:4px 0 14px}
-.gal button{padding:0;border:0;border-radius:12px;overflow:hidden;aspect-ratio:16/9;cursor:zoom-in;background:#e8e8ed}
-.gal img{width:100%;height:100%;object-fit:contain;transition:transform .4s var(--ease)}
+.gal button{padding:0;border:0;border-radius:12px;overflow:hidden;aspect-ratio:3/2;cursor:zoom-in;background:#e8e8ed}
+.gal img{width:100%;height:100%;object-fit:cover;transition:transform .4s var(--ease)}
 .gal button:hover img{transform:scale(1.06)}
 .lb{position:fixed;inset:0;z-index:100;background:rgba(0,0,0,.88);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:30px}
 .lb[hidden]{display:none}
@@ -569,8 +569,8 @@ footer a{color:#424245}
 .slide.active .photo img:not(.bg){animation:kb 7s var(--ease) both}
 .inl{margin:6px 0 10px}
 .inl .zoom{display:block;width:100%;padding:0;border:0;background:#f2f2f5;border-radius:16px;overflow:hidden;cursor:zoom-in}
-.inl img{display:block;width:100%;height:auto;aspect-ratio:auto;object-fit:contain;transition:transform .5s var(--ease)}
-@media (max-width:600px){.inl img{aspect-ratio:auto}}
+.inl img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;transition:transform .5s var(--ease)}
+@media (max-width:600px){.inl img{aspect-ratio:3/2}}
 .inl .zoom:hover img{transform:scale(1.02)}
 .inl.full img{aspect-ratio:auto;object-fit:contain}
 .inl.full .zoom{background:transparent}
@@ -615,7 +615,7 @@ footer a{color:#424245}
 .cards-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:8px}
 .card-a{display:flex;flex-direction:column;background:#fff;border-radius:22px;overflow:hidden;color:var(--ink);box-shadow:var(--shadow);transition:transform .45s var(--ease),box-shadow .45s var(--ease)}
 .card-a:hover{transform:translateY(-5px);box-shadow:var(--shadow-up);text-decoration:none}
-.ca-img{display:block;position:relative;aspect-ratio:16/10;background:#eef0f2;overflow:hidden}
+.ca-img{display:block;position:relative;aspect-ratio:3/2;background:#eef0f2;overflow:hidden}
 .ca-cr{position:absolute;right:8px;bottom:6px;font-size:.58rem;color:rgba(255,255,255,.65);text-shadow:0 1px 2px rgba(0,0,0,.45)}
 .ca-img img{width:100%;height:100%;object-fit:cover;transition:transform .8s var(--ease)}
 .card-a:hover .ca-img img{transform:scale(1.04)}
@@ -683,7 +683,7 @@ a.aff{font-weight:600}
 .tc-tot em{display:block;font-style:normal;font-size:.82rem;color:rgba(255,255,255,.55);margin-top:8px}
 @media(max-width:560px){.tc-g,.tc-out{grid-template-columns:1fr}}
 .legal{max-width:760px}.legal h2{font-size:2rem;margin-bottom:18px}.legal h4{margin:26px 0 6px;font-size:1.05rem}.legal p{color:#424245;line-height:1.65}
-.photo.fit{position:relative;overflow:hidden;background:#f5f5f7}.photo.fit img{object-fit:contain!important;z-index:1}.photo.fit figcaption{z-index:2}.essai .photo.fit,.mag-feature .photo.fit{aspect-ratio:auto;max-height:none;height:auto}.essai .photo.fit img,.mag-feature .photo.fit img{position:static;display:block;width:100%;height:auto}.mini-ph.fit{flex:0 0 128px;width:128px;height:72px}.slide .photo.fit{background:#111}@media (max-width:700px){.slide .photo.fit img{object-position:50% 0}}</style>
+</style>
 <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
 <script>if(window.netlifyIdentity){netlifyIdentity.on("init",u=>{if(!u){netlifyIdentity.on("login",()=>{document.location.href="/admin/";});}});}</script>
 </head>
