@@ -2,6 +2,7 @@
 titre: "FSD de Tesla : la France dit oui"
 rubrique: watt-actualites
 date: '2026-12-04'
+heure: '18:30'
 categorie: Tesla
 image: img/tesla-conduite-assistee.jpg
 credit: Tesla

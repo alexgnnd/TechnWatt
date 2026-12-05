@@ -2,6 +2,7 @@
 titre: "Switch 2 : la nouvelle version en promo !"
 rubrique: tech-objets
 date: '2026-12-05'
+heure: '18:40'
 categorie: Bon plan · Console
 image: img/switch-2.jpg
 credit: Nintendo

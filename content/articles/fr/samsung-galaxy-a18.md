@@ -2,6 +2,7 @@
 titre: "Galaxy A18 : fait pour durer"
 rubrique: tech-smartphones
 date: '2026-12-01'
+heure: '12:21'
 categorie: Smartphone
 image: img/galaxy-a18-bleu.jpg
 credit: Samsung

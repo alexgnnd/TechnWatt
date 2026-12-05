@@ -2,6 +2,7 @@
 titre: "Un cadre photo de poche !"
 rubrique: tech-objets
 date: '2026-12-01'
+heure: '12:21'
 categorie: Cadre photo
 image: img/insta360-toast-bureau.jpg
 credit: Insta360
