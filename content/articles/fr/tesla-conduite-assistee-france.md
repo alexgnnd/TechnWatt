@@ -1,18 +1,43 @@
 ---
-titre: "FSD de Tesla : la France dit oui"
+titre: 'FSD de Tesla : la France dit oui'
 rubrique: watt-actualites
-date: '2026-12-04'
-heure: '18:30'
+date: 2026-12-04
 categorie: Tesla
+infos: ''
 image: img/tesla-conduite-assistee.jpg
 credit: Tesla
-chapo: "Revirement ! Après des mois de refus, la France votera le 15 décembre en faveur du FSD de Tesla, rebaptisé « Conduite Assistée » en Europe. Une étape décisive, mais pas encore le feu vert définitif."
+picto: ''
+chapo: Revirement ! Après des mois de refus, la France votera le 15 décembre en faveur du FSD de Tesla, rebaptisé « Conduite Assistée » en Europe. Une étape décisive, mais pas encore le feu vert définitif.
+plus: ''
+moins: ''
+reperes: []
 sources:
-  - { nom: "AFP via Bourse Direct", url: "https://www.boursedirect.fr/fr/actualites/categorie/economie/la-france-favorable-au-systeme-de-conduite-assistee-de-tesla-en-europe-afp-f84994f6ad1e481aef1aec842286b957466be13f" }
-  - { nom: "Next", url: "https://next.ink/272345/la-france-votera-en-faveur-de-la-conduite-assistee-de-tesla/" }
-  - { nom: "Bevolt", url: "https://www.automobile-propre.com/articles/tesla-fsd-conduite-autonome-europe-france/" }
-  - { nom: "Tesla Mag", url: "https://www.tesla-mag.com/fsd-france-vote-favorable-15-decembre-tabarot/" }
+  - nom: AFP via Bourse Direct
+    url: https://www.boursedirect.fr/fr/actualites/categorie/economie/la-france-favorable-au-systeme-de-conduite-assistee-de-tesla-en-europe-afp-f84994f6ad1e481aef1aec842286b957466be13f
+  - nom: Next
+    url: https://next.ink/272345/la-france-votera-en-faveur-de-la-conduite-assistee-de-tesla/
+  - nom: Bevolt
+    url: https://www.automobile-propre.com/articles/tesla-fsd-conduite-autonome-europe-france/
+  - nom: Tesla Mag
+    url: https://www.tesla-mag.com/fsd-france-vote-favorable-15-decembre-tabarot/
+asin: ''
+lien_abord: ''
+galerie: []
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une: true
+une_ordre: 1
+une_titre: ''
+une_texte: ''
+une_image: ''
+note_affiliation: true
+brouillon: false
+heure: '18:30'
 ---
+
 C'est un vrai changement de cap ! Ce vendredi 4 décembre, le ministre des Transports Philippe Tabarot a annoncé que la France votera **pour** le déploiement du système de conduite assistée de Tesla dans l'Union européenne. Le vote aura lieu le 15 décembre à Bruxelles.
 
 ## C'est quoi, le FSD ?
