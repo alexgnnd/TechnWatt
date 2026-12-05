@@ -3,17 +3,21 @@ titre: 'GTA VI : des électriques partout à Vice City, et des bornes de recharg
 rubrique: watt-actualites
 date: 2026-11-21
 categorie: Jeu vidéo · L'événement
+infos: ''
 image: img/gta-supercar.jpg
 credit: Rockstar Games
+picto: ''
+chapo: 'Le jeu est sorti jeudi, et la réponse est tombée avec lui : il y a bien des voitures électriques dans le trafic de Vice City, et même tout un réseau de bornes de recharge.'
+plus: Un amour évident pour l'automobile, une circulation incroyablement variée, une carte immense.
+moins: Pas de vraies marques, un téléchargement monstre, pas de version PC pour l'instant.
+reperes: []
+sources:
+  - nom: Rockstar Games
+    url: https://www.rockstargames.com/newswire
+  - nom: Les Numériques
+    url: https://www.lesnumeriques.com/
 asin: B0GZW5D8YF
-chapo: >-
-  Le jeu est sorti jeudi, et la réponse est tombée avec lui : il y a bien des
-  voitures électriques dans le trafic de Vice City, et même tout un réseau de
-  bornes de recharge.
-plus: Un amour évident pour l'automobile, une circulation incroyablement variée,
-  une carte immense.
-moins: Pas de vraies marques, un téléchargement monstre, pas de version PC pour
-  l'instant.
+lien_abord: ''
 galerie:
   - img/gta-roadster.jpg
   - img/gta-affiche.jpg
@@ -28,17 +32,20 @@ chiffres:
   - label: Terrain de jeu
     valeur: Leonida, Vice City
   - label: Véhicules recensés
-    valeur: 317
+    valeur: '317'
 encadre_titre: En bref
+prix: ''
+prix_note: ''
 encadre_note: Comme toute la série, un jeu destiné aux adultes.
-une: true
+une: false
 une_ordre: 5
 une_titre: 'GTA VI : des électriques partout à Vice City, et des bornes de recharge'
-une_texte: 'Le jeu est sorti. Plus de 300 véhicules, des électriques dans le trafic et un réseau de recharge parodique.'
-sources:
-  - { nom: "Rockstar Games", url: "https://www.rockstargames.com/newswire" }
-  - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
+une_texte: Le jeu est sorti. Plus de 300 véhicules, des électriques dans le trafic et un réseau de recharge parodique.
+une_image: ''
+note_affiliation: true
+brouillon: false
 ---
+
 On a cru qu'il n'arriverait jamais. Annoncé pour 2025, repoussé au 26 mai 2026 puis au 19 novembre, le sixième épisode de Grand Theft Auto est sorti jeudi 19 novembre sur PlayStation 5 et Xbox Series X|S. Aucune date n'est encore fixée pour la version PC. Conseil d'ami : faites de la place sur votre console, le jeu réclame plus de 200 Go.
 
 ## Lucia et Jason, un duo inédit
