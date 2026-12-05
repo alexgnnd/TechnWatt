@@ -125,7 +125,7 @@ function bodyHtml(md, cr, note = true) {
 function mainFig(a, lazy = true) {
   if (!a.image && a.picto) return `<figure class="photo has-img picto"><img alt="${esc(a.titre)}"${lazy ? ' loading="lazy"' : ''} src="${esc(pic(a))}"/></figure>`;
   if (!a.image) return `<figure class="photo"><span>${L.photo}${esc(a.titre)}</span></figure>`;
-  return `<figure class="photo has-img"><img alt="${esc(a.titre)}"${lazy ? ' loading="lazy"' : ''} src="${esc(rel(a.image))}"/>${a.credit ? `<figcaption>© ${esc(a.credit)}</figcaption>` : ''}</figure>`;
+  return `<figure class="photo has-img fit" style="--bg:url('${esc(rel(a.image))}')"><img alt="${esc(a.titre)}"${lazy ? ' loading="lazy"' : ''} src="${esc(rel(a.image))}"/>${a.credit ? `<figcaption>© ${esc(a.credit)}</figcaption>` : ''}</figure>`;
 }
 function gallery(list, cr, label, end = true) {
   if (!list || !list.length) return '';
@@ -150,7 +150,7 @@ function readMore(a, all) {
   if (!pick.length) return '';
   const cards = pick.map((t) => {
     const R = RUBS[t.rubrique] || {};
-    const img = pic(t) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(t)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
+    const img = pic(t) ? `<figure aria-hidden="true" class="photo mini-ph has-img fit" style="--bg:url('${esc(rel(pic(t)))}')"><img alt="" loading="lazy" src="${esc(rel(pic(t)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
     return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(t.slug)}">${img}<span class="m-txt"><span class="cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(t.titre)}</b></span></a>`;
   }).join('');
   return `<section class="read-more"><h3>À lire aussi</h3><div class="latest">${cards}</div></section>`;
@@ -232,7 +232,7 @@ function renderComparatif(c) {
   const rows = (c.tableau || []).map((r) => `<tr><th>${esc(r.critere)}</th>${(r.valeurs || []).map((v) => `<td${v.meilleur ? ' class="best"' : ''}>${esc(v.v)}</td>`).join('')}</tr>`).join('');
   const cards = (c.modeles || []).map((m, i) => `<article class="cmp-card" id="${esc(c.slug)}-${i + 1}">
 <div class="cmp-rank">${i + 1}</div>
-${m.image ? `<figure class="photo has-img"><img alt="${esc(m.nom)}" loading="lazy" src="${esc(rel(m.image))}"/>${m.credit ? `<figcaption>© ${esc(m.credit)}</figcaption>` : ''}</figure>` : `<figure class="photo"><span>${L.photo}${esc(m.nom)}</span></figure>`}
+${m.image ? `<figure class="photo has-img fit" style="--bg:url('${esc(rel(m.image))}')"><img alt="${esc(m.nom)}" loading="lazy" src="${esc(rel(m.image))}"/>${m.credit ? `<figcaption>© ${esc(m.credit)}</figcaption>` : ''}</figure>` : `<figure class="photo"><span>${L.photo}${esc(m.nom)}</span></figure>`}
 <div class="cmp-body">
 ${m.etiquette ? `<span class="cat">${esc(m.etiquette)}</span>` : ''}
 <h3>${esc(m.nom)}</h3>
@@ -300,7 +300,7 @@ function buildLang(lang) {
   const latest = arts.slice(0, 9).map((a) => {
     const R = RUBS[a.rubrique] || {};
     const meta = (a.reperes || []).slice(0, 2).join(' · ') || (a.prix ? a.prix : '');
-    const img = pic(a) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(a)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
+    const img = pic(a) ? `<figure aria-hidden="true" class="photo mini-ph has-img fit" style="--bg:url('${esc(rel(pic(a)))}')"><img alt="" loading="lazy" src="${esc(rel(pic(a)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
     return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(a.slug)}">${img}<span class="m-txt"><span class="cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(a.titre)}</b></span></a>`;
   }).join('\n');
   page = page.replace('<!--LATEST-->', latest);
