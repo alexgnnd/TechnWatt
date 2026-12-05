@@ -45,6 +45,7 @@ collections:
           - { label: "Tech · Objets connectés", value: tech-objets }
           - { label: "Tech · Vidéoprojecteurs", value: tech-videoprojecteurs }
       - { label: "Date de publication", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, hint: "Les articles les plus récents s'affichent en premier." }
+      - { label: "Heure de publication", name: heure, widget: string, required: false, pattern: ['^([01][0-9]|2[0-3]):[0-5][0-9]$', "Format HH:MM, par exemple 18:30"], hint: "Facultatif. Départage les articles publiés le même jour (le plus tard s'affiche en premier)." }
       - { label: "Catégorie (ou marque pour À bord)", name: categorie, widget: string, required: false, hint: "Ex. : Nouveau modèle, Smartphone, Renault…" }
       - { label: "Infos sous le titre (À bord)", name: infos, widget: string, required: false, hint: "Ex. : Citadine · Made in Slovénie" }
       - { label: "Photo principale", name: image, widget: image, required: false }
