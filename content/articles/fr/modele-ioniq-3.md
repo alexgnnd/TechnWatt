@@ -5,7 +5,7 @@ date: 2026-12-05
 heure: '19:06'
 categorie: Hyundai
 infos: Citadine électrique · Made in Turquie
-image: img/ioniq3-avant.jpg
+image: img/ioniq3-route.jpg
 credit: Hyundai
 picto: ''
 chapo: "L'espace d'une compacte dans 4,16 m, près de 500 km d'autonomie et un tout nouveau système multimédia : la première citadine électrique de Hyundai a de sérieux arguments !"
@@ -24,6 +24,10 @@ sources:
 asin: ''
 lien_abord: ''
 galerie:
+  - img/ioniq3-route-2.jpg
+  - img/ioniq3-route-3.jpg
+  - img/ioniq3-route-blanche.jpg
+  - img/ioniq3-avant.jpg
   - img/ioniq3-arriere.jpg
   - img/ioniq3-planche.jpg
   - img/ioniq3-arriere-places.jpg
@@ -60,7 +64,7 @@ Première Hyundai 100 % électrique de la catégorie des citadines, la Ioniq 3 a
 
 Moteur de 108 kW (147 ch) avec la petite batterie, 100 kW (136 ch) avec la grande : la Ioniq 3 abat le 0 à 100 km/h en 9,0 à 9,6 secondes. Selon les premiers essais de la presse auto, la direction est précise et les suspensions plutôt souples, avec un peu de roulis et une certaine fermeté sur route dégradée. La conduite est agréable mais sage, moins amusante que certaines rivales. Les youtubeurs relèvent aussi une insonorisation perfectible sur certaines versions. Les palettes au volant règlent la régénération sur quatre niveaux, et un mode une pédale arrête complètement la voiture.
 
-![](img/ioniq3-arriere.jpg)
+![](img/ioniq3-virage.jpg)
 
 ## Consommation
 
