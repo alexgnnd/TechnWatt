@@ -304,6 +304,13 @@ function buildLang(lang) {
     return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(a.slug)}">${img}<span class="m-txt"><span class="cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(a.titre)}</b></span></a>`;
   }).join('\n');
   page = page.replace('<!--LATEST-->', latest);
+  const allNews = arts.map((a) => {
+    const R = RUBS[a.rubrique] || {};
+    const img = pic(a) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(a)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
+    const d = new Date(a.date + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
+    return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(a.slug)}">${img}<span class="m-txt"><span class="cat">${esc(R.univers || '')}</span><b>${esc(a.titre)}</b><span class="m-date">${d}</span></span></a>`;
+  }).join('\n');
+  page = page.replace('<div class="view" data-view="guide"', `<div class="view" data-view="actualites" hidden="" id="actualites"><section class="home-block"><div class="wrap"><div class="block-head"><h2>Toutes les actualités</h2></div><div class="latest all-news">${allNews}</div></div></section></div>\n<div class="view" data-view="guide"`);
   page = page.replace('<section class="home-block" id="derniers">', ad(CFG.pub_accueil, 'wrap') + '\n<section class="home-block" id="derniers">');
   page = page.replace('<div class="view" data-view="identite"', legalView(lang) + '\n<div class="view" data-view="identite"');
   const fl = lang === 'en'
@@ -483,6 +490,8 @@ function build() {
     const dir = OUT;
     const home = { slug: '', title: X.home, desc: X.desc, ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'TechnWatt', url: urlOf(lang, ''), inLanguage: lang, publisher: PUB } };
     fs.writeFileSync(path.join(dir, 'index.html'), finalize(b.page, lang, home));
+    fs.writeFileSync(path.join(dir, 'actualites.html'), finalize(b.page, lang, { slug: 'actualites', title: 'Toutes les actualités tech et watt | TechnWatt', ogTitle: 'Toutes les actualités', desc: 'Toutes les actualités TechnWatt, voiture électrique et nouvelles technologies, de la plus récente à la plus ancienne.', ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Toutes les actualités', url: urlOf(lang, 'actualites'), inLanguage: lang } }));
+    urls.push({ slug: 'actualites', date: (b.arts[0] || {}).date, titre: 'Toutes les actualités' });
     if (lang === 'fr') urls.push({ slug: '', date: (b.arts[0] || {}).date, titre: 'TechnWatt, accueil' });
     for (const a of b.arts) {
       const img = pic(a);
