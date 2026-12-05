@@ -1,5 +1,5 @@
 ---
-titre: 'À bord de la Hyundai Ioniq 3 : une citadine qui voit grand ?'
+titre: 'À bord de la Hyundai Ioniq 3 : une citadine qui voit grand'
 rubrique: watt-a-bord
 date: 2026-12-05
 heure: '19:06'
@@ -49,8 +49,8 @@ encadre_titre: 'À bord de la Hyundai Ioniq 3 : une citadine qui voit grand ?'
 prix: 29 995 €
 prix_note: prix de départ, avant aides
 encadre_note: ''
-une: false
-une_ordre: null
+une: true
+une_ordre: 2
 une_titre: ''
 une_texte: ''
 une_image: ''
