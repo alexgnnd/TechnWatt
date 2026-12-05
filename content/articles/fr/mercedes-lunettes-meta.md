@@ -1,5 +1,5 @@
 ---
-titre: "Mercedes branche les lunettes Meta"
+titre: "Des lunettes Meta pour conduire sa Mercedes"
 rubrique: watt-actualites
 date: '2026-12-05'
 heure: '19:18'
