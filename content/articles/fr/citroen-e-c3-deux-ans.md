@@ -1,5 +1,5 @@
 ---
-titre: 'Citroën ë-C3 : deux ans de galères… et une révélation'
+titre: 'Citroën ë-C3 : deux ans de galères… et une révélation !'
 rubrique: watt-temoignages
 date: 2026-12-06
 heure: '09:50'
@@ -47,11 +47,11 @@ Commençons par les bonnes nouvelles, car il y en a ! L'ë-C3 est confortable et
 
 Le petit volant est un vrai plaisir à manier : il rend la conduite plus vive et facilite les manœuvres. L'affichage placé haut, dans l'axe de la route, tombe parfaitement sous les yeux, sans avoir à baisser le regard. Le coffre est bien dimensionné pour une citadine et accueille sans peine les courses de la semaine. Quant à la prise USB-C, elle est placée exactement là où il faut, juste à côté du support de téléphone. Des détails, mais bien pensés !
 
-![](img/ec3-volant.jpg)
+
 
 Le tableau se gâte un peu en dehors de la ville. À haute vitesse, la direction devient floue et demande quelques corrections. Rien de dangereux, mais l'ë-C3 rappelle clairement qu'elle a été pensée pour la ville et ses alentours, pas pour enchaîner les kilomètres.
 
-![](/img/ec3-profil.jpg)
+
 
 ## Autonomie : le grand suspense
 
@@ -63,7 +63,7 @@ Le salut est venu d'ABRP (A Better Routeplanner), devenu indispensable dès qu'i
 
 Et la recharge sur borne rapide ? Un peu la loterie. Certaines bornes répondent du premier coup, d'autres refusent obstinément de lancer la charge, sans raison apparente.
 
-![](img/ec3-virage.jpg)
+
 
 ## La liste (presque) interminable des bugs
 
@@ -83,7 +83,7 @@ Cerise sur le gâteau, deux rappels constructeur sont venus s'ajouter au tableau
 
 Et visiblement, ce n'est pas un cas isolé : d'autres propriétaires d'ë-C3 décrivent les mêmes déboires.
 
-![](img/ec3-boutons.jpg)
+
 
 ## Six passages en concession, zéro solution
 
@@ -105,7 +105,7 @@ Et surtout, les économies et le confort de recharger à la maison. Brancher le 
 
 Au passage, un grand merci à [La Chaîne EV](https://www.lachaineev.fr/), une vraie mine d'or pour les débutants. Ses vidéos m'ont permis de comprendre la recharge, l'autonomie et les petites astuces du quotidien bien plus vite que la notice du véhicule !
 
-![](/img/ec3-arriere.jpg)
+
 
 ## La suite : la prochaine sera…
 
