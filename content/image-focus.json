@@ -330,5 +330,8 @@
  "img/galaxy-a18-bleu.jpg": {
   "fit": "contain",
   "bg": "#ffffff"
+ },
+ "img/ec3-route.jpg": {
+  "pos": "51% 50%"
  }
 }
