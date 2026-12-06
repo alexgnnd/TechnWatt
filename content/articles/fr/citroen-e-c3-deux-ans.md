@@ -52,11 +52,13 @@ Le petit volant est un vrai plaisir à manier : il rend la conduite plus vive et
 
 Le tableau se gâte un peu en dehors de la ville. À haute vitesse, la direction devient floue et demande quelques corrections. Rien de dangereux, mais l'ë-C3 rappelle clairement qu'elle a été pensée pour la ville et ses alentours, pas pour enchaîner les kilomètres.
 
+Côté pratique, un point vraiment pénible : l'installation d'un siège auto. Les fixations ISOFIX sont si difficiles d'accès qu'elles ont forcément été imaginées par des gens qui n'ont pas d'enfants… ou qui aiment galérer et finir les mains en sang !
+
 ![](img/ec3-profil.jpg)
 
 ## Autonomie : le grand suspense
 
-Neuve, l'ë-C3 promettait 320 km d'autonomie. Quelques mois plus tard, elle était déjà tombée à 298 km. Aujourd'hui, l'ordinateur de bord annonce 289 km. Une baisse sensible, et surtout rapide au début.
+Neuve, l'ë-C3 promettait 320 km d'autonomie. Quelques mois plus tard, elle était déjà tombée à 298 km. Aujourd'hui, l'ordinateur de bord annonce 285 km. Une baisse sensible, et surtout rapide au début.
 
 Le vrai problème, c'est que cette estimation ne tient pas compte de la consommation réelle. Peu importe la vitesse, la température ou le relief : le chiffre annoncé reste optimiste. Résultat, chaque sortie de la ville ajoute une bonne dose de suspense ! Les premiers déplacements sur route rapide se sont faits les yeux rivés sur le pourcentage de batterie, à se demander s'il fallait s'arrêter maintenant ou tenter la borne suivante.
 
@@ -72,9 +74,11 @@ C'est là que les choses se corsent sérieusement. La liste est si longue qu'il 
 
 L'application MyCitroën, d'abord, ne s'est jamais connectée à la voiture. Pas une seule fois ! Impossible d'obtenir la moindre information de consommation, ou de programmer et contrôler la charge à distance. Le support téléphone est pourtant censé lancer automatiquement l'application dès que le téléphone y est posé. Raté, là aussi.
 
-Les aides à la conduite, elles, se coupent au bout d'une vingtaine de minutes à 110 km/h. Elles restent aussi aux abonnés absents après une recharge à 100 %. Pratique pour partir en vacances… Les limitations de vitesse annoncées au tableau de bord sont régulièrement fausses, et des messages d'alerte signalent des problèmes de traction, de quoi faire monter la tension à chaque apparition.
+Les aides à la conduite, elles, se coupent au bout d'une vingtaine de minutes à 110 km/h. Elles restent aussi aux abonnés absents après une recharge à 100 %. Pratique pour partir en vacances… Les limitations de vitesse annoncées au tableau de bord sont régulièrement fausses, et des messages d'alerte signalent des problèmes de traction, de quoi faire monter la tension à chaque apparition. Mention spéciale à ce jour où, batterie chargée à 50 %, l'ordinateur de bord annonçait… 23 km d'autonomie !
 
 Le Bluetooth se connecte… puis se déconnecte, de manière totalement aléatoire, en pleine conversation ou au milieu d'une chanson. Le radar de recul bipe un peu n'importe comment, avec ou sans obstacle. Les essuie-glaces continuent parfois de balayer le pare-brise, même après les avoir arrêtés au commodo ! Et la nuit, les lumières des boutons se reflètent dans le rétroviseur gauche, au point de le rendre presque inutilisable au moment de changer de file.
+
+![](img/ec3-bugs.jpg)
 
 Autre mystère : l'heure. Elle n'apparaît nulle part sur le compteur derrière le volant. Les mises à jour successives n'y ont rien changé. Afficher l'heure, ça ne doit pourtant pas être bien compliqué...
 
