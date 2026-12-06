@@ -5,7 +5,7 @@ date: 2026-12-06
 heure: '09:50'
 categorie: Citroën
 infos: ''
-image: img/ec3-route.jpg
+image: img/ec3-route-zoom.jpg
 credit: Citroën
 picto: ''
 chapo: Leasing social, deux petites filles, une seule voiture pour toute la famille… et une ë-C3 bourrée de bugs. Récit de deux ans au volant d'une citadine attachante mais exaspérante.
@@ -30,7 +30,8 @@ une: true
 une_ordre: 1
 une_titre: ''
 une_texte: ''
-une_image: ''
+une_image: img/ec3-route.jpg
+une_image_ordi: img/ec3-route-zoom.jpg
 note_affiliation: true
 brouillon: false
 ---
