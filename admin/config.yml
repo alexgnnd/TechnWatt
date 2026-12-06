@@ -86,6 +86,7 @@ collections:
       - { label: "Titre dans le carrousel", name: une_titre, widget: string, required: false }
       - { label: "Texte dans le carrousel", name: une_texte, widget: text, required: false }
       - { label: "Photo du carrousel (paysage, sans fond blanc)", name: une_image, widget: image, required: false }
+      - { label: "Photo du carrousel sur ordinateur (facultatif)", name: une_image_ordi, widget: image, required: false, hint: "Si remplie, remplace la photo du carrousel sur grand écran (par exemple une version zoomée)." }
       - { label: "Afficher la mention liens affiliés en haut de l'article", name: note_affiliation, widget: boolean, required: false, default: true }
       - { label: "Brouillon (ne pas publier)", name: brouillon, widget: boolean, required: false, default: false }
 
