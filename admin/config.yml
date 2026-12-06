@@ -28,6 +28,7 @@ collections:
     view_filters:
       - { label: "Watt · Actualités", field: rubrique, pattern: watt-actualites }
       - { label: "Watt · À bord", field: rubrique, pattern: watt-a-bord }
+      - { label: "Watt · Témoignages", field: rubrique, pattern: watt-temoignages }
       - { label: "Tech · Smartphones", field: rubrique, pattern: tech-smartphones }
       - { label: "Tech · Objets connectés", field: rubrique, pattern: tech-objets }
       - { label: "Tech · Vidéoprojecteurs", field: rubrique, pattern: tech-videoprojecteurs }
@@ -41,6 +42,7 @@ collections:
         options:
           - { label: "Watt · Actualités", value: watt-actualites }
           - { label: "Watt · À bord", value: watt-a-bord }
+          - { label: "Watt · Témoignages", value: watt-temoignages }
           - { label: "Tech · Smartphones", value: tech-smartphones }
           - { label: "Tech · Objets connectés", value: tech-objets }
           - { label: "Tech · Vidéoprojecteurs", value: tech-videoprojecteurs }
