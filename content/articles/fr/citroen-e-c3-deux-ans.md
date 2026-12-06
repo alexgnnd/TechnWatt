@@ -87,7 +87,7 @@ Et visiblement, ce n'est pas un cas isolé : d'autres propriétaires d'ë-C3 dé
 
 ## Six passages en concession, zéro solution
 
-Au total, six passages en concession, rappels compris, dont un mois complet d'immobilisation. Pendant ce temps, le garage a prêté une voiture… essence. À chaque retour, les bugs étaient toujours là, et aucun correctif n'a jamais été proposé.
+Au total, six passages en concession, rappels compris, dont un mois complet d'immobilisation. Pendant ce temps, le garage m'a prêté une voiture… essence. À chaque retour, les bugs étaient toujours là, et aucun correctif n'a jamais été proposé.
 
 La palme revient au vendeur, qui a tenté de relativiser avec un « Ça va, elle n'est pas chère »… Merci, ça console beaucoup. Comme si un prix accessible justifiait une voiture qui ne marche qu'à moitié.
 
@@ -99,17 +99,19 @@ Pas tout, cependant. Plus de deux ans après le lancement, les ingénieurs n'ont
 
 Malgré tout ça, cette première expérience restera marquante : la voiture électrique m'a convaincu et, comme beaucoup, je ne ferai pas marche arrière !
 
-La douceur de conduite, d'abord : pas de vibrations, pas de bruit de moteur, juste le silence. Le couple disponible immédiatement au moindre appui sur l'accélérateur, ensuite : quel plaisir ! Et que dire de la conduite (presque) à une pédale ? Un vrai bonheur ! Et surtout, les économies et le confort de recharger à la maison. Brancher le soir et repartir le matin avec une batterie pleine, sans jamais passer à la pompe, c'est le genre d'habitude qui change la vie. Le mois passé au volant du modèle de prêt essence l'a bien confirmé !
+La douceur de conduite, d'abord : pas de vibrations, pas de bruit de moteur, juste le silence. Ensuite, le couple disponible immédiatement au moindre appui sur l'accélérateur : quel plaisir ! Et que dire de la conduite (presque) à une pédale, un vrai bonheur !
 
-Au passage, un grand merci à La Chaîne EV, une vraie mine d'or pour les débutants. Ses vidéos ont permis de comprendre la recharge, l'autonomie et les petites astuces du quotidien bien plus vite que la notice !
+Et surtout, les économies et le confort de recharger à la maison. Brancher le soir et repartir le matin avec une batterie pleine, sans jamais passer à la pompe, c'est le genre d'habitude qui change la vie.
+
+Au passage, un grand merci à [La Chaîne EV](https://www.lachaineev.fr/), une vraie mine d'or pour les débutants. Ses vidéos m'ont permis de comprendre la recharge, l'autonomie et les petites astuces du quotidien bien plus vite que la notice du véhicule !
 
 ![](/img/ec3-arriere.jpg)
 
 ## La suite : la prochaine sera…
 
-Encore une dizaine de mois avant de rendre l'ë-C3, en espérant qu'au moins cette étape-là se passe bien ! Le choix de la suivante n'est pas encore arrêté mais ce sera une voiture d'occasion, avec plus de place et un coffre plus grand pour toute la famille. Elle devra offrir une conduite semi-autonome vraiment efficace, un système d'exploitation sans bug et bien pensé, et environ 250 km d'autonomie sur autoroute.
+Encore une dizaine de mois avant de rendre l'ë-C3, en espérant qu'au moins cette étape-là se passe bien ! Le choix de la suivante n'est pas encore arrêté mais ce sera une voiture d'occasion (25 000 euros max) , avec plus de place et un coffre plus grand pour toute la famille. Elle devra offrir une conduite semi-autonome vraiment efficace, un système d'exploitation sans bug et bien pensé, et environ 250 km d'autonomie sur autoroute.
 
-La durée de recharge, en revanche, ne sera pas un critère : avec deux filles à l'arrière, les pauses sont de toute façon fréquentes !
+La durée de recharge, en revanche, ne sera pas un critère : avec deux enfants à l'arrière, les pauses sont de toute façon fréquentes !
 
 Une idée de modèle qui coche toutes les cases ? Les suggestions sont les bienvenues, en message privé ou en commentaire sur Instagram (@technwatt) !
 
