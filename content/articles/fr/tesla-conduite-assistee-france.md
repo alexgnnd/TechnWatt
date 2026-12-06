@@ -29,7 +29,7 @@ prix: ''
 prix_note: ''
 encadre_note: ''
 une: true
-une_ordre: 1
+une_ordre: 2
 une_titre: ''
 une_texte: ''
 une_image: ''
