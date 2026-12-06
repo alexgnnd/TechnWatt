@@ -291,7 +291,7 @@ function buildLang(lang) {
     const R = RUBS[a.rubrique] || {};
     const img = a.une_image || a.image;
     return `<article aria-label="${i + 1} sur ${une.length}" aria-roledescription="diapositive" class="slide ${R.cls || 'c-auto'}">
-<figure class="photo has-img"><img alt="${esc(a.titre)}" src="${esc(rel(img))}"/>${a.credit ? `<figcaption>© ${esc(a.credit)}</figcaption>` : ''}</figure>
+<figure class="photo has-img">${a.une_image_ordi ? `<picture><source media="(min-width: 760px)" srcset="${esc(rel(a.une_image_ordi))}"/><img alt="${esc(a.titre)}" src="${esc(rel(img))}"/></picture>` : `<img alt="${esc(a.titre)}" src="${esc(rel(img))}"/>`}${a.credit ? `<figcaption>© ${esc(a.credit)}</figcaption>` : ''}</figure>
 <div class="slide-txt"><span class="slide-cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><h2>${esc(a.une_titre || a.titre)}</h2><p>${esc(a.une_texte || a.chapo || '')}</p><a class="cta" href="${BASE}${esc(a.slug)}">${L.read}</a></div>
 </article>`;
   }).join('\n');
