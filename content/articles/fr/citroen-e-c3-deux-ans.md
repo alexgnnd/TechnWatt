@@ -106,7 +106,7 @@ La douceur de conduite, d'abord : pas de vibrations, pas de bruit de moteur, jus
 
 Et surtout, les économies et le confort de recharger à la maison. Brancher le soir et repartir le matin avec une batterie pleine, sans jamais passer à la pompe, c'est le genre d'habitude qui change la vie.
 
-Au passage, un grand merci à [La Chaîne EV](https://www.lachaineev.fr/), une vraie mine d'or pour les débutants. Ses vidéos m'ont permis de comprendre la recharge, l'autonomie et les petites astuces du quotidien bien plus vite que la notice du véhicule !
+Au passage, un grand merci à [La Chaîne EV](https://www.lachaineev.fr/), une vraie mine d'or pour les débutants. Leurs vidéos m'ont permis de comprendre la recharge, l'autonomie et les petites astuces du quotidien bien plus vite que la notice du véhicule !
 
 ![](img/ec3-arriere.jpg)
 
