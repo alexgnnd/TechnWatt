@@ -152,7 +152,7 @@ function readMore(a, all) {
   const cards = pick.map((t) => {
     const R = RUBS[t.rubrique] || {};
     const img = pic(t) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(t)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
-    return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(t.slug)}">${img}<span class="m-txt"><span class="cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(t.titre)}</b></span></a>`;
+    return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(t.slug)}">${img}<span class="m-txt"><span class="cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(t.titre)}</b><span class="m-date">${fdate(t)}</span></span></a>`;
   }).join('');
   return `<section class="read-more"><h3>À lire aussi</h3><div class="latest">${cards}</div></section>`;
 }
@@ -163,6 +163,9 @@ function toAbord(a, all) {
   const firstInl = (String(t.body).match(/!\[[^\]]*\]\(([^)\s]+)/) || [])[1] || t.image;
   const nom = t.titre.split(':')[0].trim();
   return `<a class="to-abord" href="${BASE}${esc(t.slug)}"><span class="ta-img"><img alt="" loading="lazy" src="${esc(rel(firstInl))}"/></span><span class="ta-txt"><span class="ta-cat">${L.abord}</span><b>${esc(nom)}${L.abordD}</b><span class="ta-go">${L.readA}</span></span></a>`;
+}
+function fdate(a) {
+  return a.date ? new Date(a.date + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' }) : '';
 }
 function headLine(a) {
   if (a.infos) {
@@ -199,7 +202,7 @@ function amazon(a) {
 function renderArticle(a, all) {
   const R = RUBS[a.rubrique] || RUBS['watt-actualites'];
   const fiche = a.chiffres && a.chiffres.length ? `<aside class="fiche"><h4>Fiche technique</h4><dl>${a.chiffres.map((c) => `<div><dt>${esc(c.label)}</dt><dd>${esc(c.valeur)}</dd></div>`).join('')}</dl>${a.prix ? `<div class="price">${esc(a.prix)}<small>${esc(a.prix_note || '')}</small></div>` : ''}${a.encadre_note ? `<p class="mag-note">${esc(a.encadre_note)}</p>` : ''}</aside>` : '';
-  const inner = `${headLine(a)}
+  const inner = `${headLine(a)}${a.date ? `<time class="a-date" datetime="${esc(a.date)}">${fdate(a)}</time>` : ''}
 <h3>${esc(a.titre)}</h3>
 ${a.chapo ? `<p class="${a.chiffres && a.chiffres.length ? 'chapo' : 'lede'}">${esc(a.chapo)}</p>` : ''}
 ${bodyHtml(a.body, a.credit, a.note_affiliation !== false)}
@@ -302,7 +305,7 @@ function buildLang(lang) {
     const R = RUBS[a.rubrique] || {};
     const meta = (a.reperes || []).slice(0, 2).join(' · ') || (a.prix ? a.prix : '');
     const img = pic(a) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(a)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
-    return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(a.slug)}">${img}<span class="m-txt"><span class="cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(a.titre)}</b></span></a>`;
+    return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(a.slug)}">${img}<span class="m-txt"><span class="cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(a.titre)}</b><span class="m-date">${fdate(a)}</span></span></a>`;
   }).join('\n');
   page = page.replace('<!--LATEST-->', latest);
   const allNews = arts.map((a) => {
