@@ -76,7 +76,7 @@ Première Hyundai 100 % électrique de la catégorie des citadines, la Ioniq 3 a
 
 ## Au volant
 
-Moteur de 108 kW (147 ch) avec la petite batterie, 100 kW (136 ch) avec la grande : la Ioniq 3 abat le 0 à 100 km/h en 9,0 à 9,6 secondes. Selon les premiers essais de la presse auto, la direction est précise et les suspensions plutôt souples, avec un peu de roulis et une certaine fermeté sur route dégradée. La conduite est agréable mais sage, moins amusante que certaines rivales. Plusieurs essayeurs relèvent aussi une insonorisation perfectible sur certaines versions. Les palettes au volant règlent la régénération sur quatre niveaux, et un mode une pédale arrête complètement la voiture. Surprise, c'est la petite batterie la plus vive : plus légère et plus puissante, elle abat le 0 à 100 km/h en moins de 9 secondes. Pour la presse britannique, c'est la Hyundai électrique la mieux réglée à ce jour, hors versions N, et la régénération est jugée mieux pensée que sur la Volkswagen ID. Polo et la Skoda Epiq.
+Moteur de 108 kW (147 ch) avec la petite batterie, 100 kW (136 ch) avec la grande : la Ioniq 3 abat le 0 à 100 km/h en 9,0 à 9,6 secondes. Selon les premiers essais de la presse auto, la direction est précise et les suspensions plutôt souples, avec un peu de roulis et une certaine fermeté sur route dégradée. La conduite est agréable mais sage, moins amusante que certaines rivales. Plusieurs essayeurs relèvent aussi une insonorisation perfectible sur certaines versions. Les palettes au volant règlent la régénération sur quatre niveaux, et un mode une pédale arrête complètement la voiture. Surprise, c'est la petite batterie la plus vive : plus légère et plus puissante, elle abat le 0 à 100 km/h en moins de 9 secondes. Pour les essayeurs, c'est la Hyundai électrique la mieux réglée à ce jour, hors versions N, et la régénération est jugée mieux pensée que sur la Volkswagen ID. Polo et la Skoda Epiq.
 
 ![](img/ioniq3-virage.jpg)
 
@@ -86,7 +86,7 @@ C'est l'un de ses gros points forts ! Les journalistes ont relevé moins de 14 k
 
 ## Autonomie réelle
 
-Sur le terrain, la grande batterie tient ses promesses ! Lors des essais européens, environ 450 km ont été relevés sur des routes rapides et vallonnées, et 383 km sur un parcours sinueux et accidenté avec la version N Line Evo, homologuée à 442 km. En usage mixte, l'autonomie réelle est estimée à 375 km, pour une consommation moyenne de 15,5 kWh/100 km. Attention : le kit carrosserie N Line fait perdre une cinquantaine de kilomètres d'autonomie WLTP.
+Sur le terrain, la grande batterie tient ses promesses ! Lors des essais, environ 450 km ont été relevés sur des routes rapides et vallonnées, et 383 km sur un parcours sinueux et accidenté avec la version N Line Evo, homologuée à 442 km. En usage mixte, l'autonomie réelle est estimée à 375 km, pour une consommation moyenne de 15,5 kWh/100 km. Attention : le kit carrosserie N Line fait perdre une cinquantaine de kilomètres d'autonomie WLTP.
 
 ## Écrans et système
 
