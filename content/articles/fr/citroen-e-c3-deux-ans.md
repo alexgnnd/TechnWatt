@@ -88,8 +88,6 @@ Cerise sur le gâteau, deux rappels constructeur sont venus s'ajouter au tableau
 
 Et visiblement, ce n'est pas un cas isolé : d'autres propriétaires d'ë-C3 décrivent les mêmes déboires.
 
-![](img/ec3-boutons.jpg)
-
 ## Six passages en concession, zéro solution
 
 Au total, six passages en concession, rappels compris, dont un mois complet d'immobilisation. Pendant ce temps, le garage m'a prêté une voiture… essence. À chaque retour, les bugs étaient toujours là, et aucun correctif n'a jamais été proposé.
