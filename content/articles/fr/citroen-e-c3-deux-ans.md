@@ -4,7 +4,7 @@ rubrique: watt-actualites
 date: 2026-12-06
 heure: '09:50'
 categorie: Citroën
-chapo: "Leasing social, deux petites filles, une seule voiture pour toute la famille… et une ë-C3 bourrée de bugs. Récit de deux ans au volant d'une citadine attachante mais exaspérante, avec une belle surprise à la clé !"
+chapo: "Leasing social, deux petites filles, une seule voiture pour toute la famille… et une ë-C3 bourrée de bugs. Récit de deux ans au volant d'une citadine attachante mais exaspérante."
 image: img/ec3-route.jpg
 credit: Citroën
 galerie:
