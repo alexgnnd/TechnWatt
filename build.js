@@ -130,7 +130,7 @@ function mainFig(a, lazy = true) {
 }
 function gallery(list, cr, label, end = true) {
   if (!list || !list.length) return '';
-  const btns = list.map((src) => `<button data-cap="" data-full="${esc(rel(src))}" type="button"><img alt="" loading="lazy" src="${esc(rel(src))}"/></button>`).join('');
+  const btns = list.map((src) => `<button data-cap="" data-full="${esc(rel(src))}" type="button"><img alt="" loading="lazy" src="${esc(rel(src))}"/>${cr ? `<span class="gcr">© ${esc(cr)}</span>` : ''}</button>`).join('');
   return (end ? '<p class="gal-title">' + L.more + '</p>' : '') + `<div aria-label="${L.gal}${esc(label)}" class="gal${end ? ' gal-end' : ''}" data-cr="${esc(cr || '')}">${btns}</div>`;
 }
 function verdict(a) {
