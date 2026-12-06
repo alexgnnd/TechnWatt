@@ -529,6 +529,14 @@ ${llmsList}
 ## Contact
 ${SITE}/#contact
 `);
+  // Flux RSS (Feedly, Flipboard, Google Actualités, outils de partage)
+  const x = (t) => String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
+  const rssItems = out.fr.arts.slice(0, 30).map((a) => {
+    const im = a.image ? `${SITE}/${String(a.image).replace(/^\//, '')}` : '';
+    const d = new Date(`${a.date}T${a.heure || '12:00'}:00+01:00`).toUTCString();
+    return `<item><title>${x(a.titre)}</title><link>${urlOf('fr', a.slug)}</link><guid>${urlOf('fr', a.slug)}</guid><pubDate>${d}</pubDate><description>${x(a.chapo)}</description>${im ? `<enclosure url="${x(im)}" type="image/jpeg" length="0"/>` : ''}</item>`;
+  }).join('\n');
+  fs.writeFileSync(path.join(OUT, 'rss.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Tech ⓝ Watt</title><link>${SITE}/</link><description>La tech et l'électrique, en toute simplicité.</description><language>fr-FR</language>\n${rssItems}\n</channel></rss>\n`);
   const sm = urls.map((u) => `<url><loc>${urlOf('fr', u.slug)}</loc>${u.date ? `<lastmod>${u.date}</lastmod>` : ''}</url>`).join('\n');
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sm}\n</urlset>\n`);
   if (ADS) fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${ADS.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
