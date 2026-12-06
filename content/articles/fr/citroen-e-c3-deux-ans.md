@@ -39,7 +39,7 @@ brouillon: false
 
 Tout commence avec la première édition du leasing social. L'occasion était trop belle : une Citroën ë-C3 You, citadine électrique toute neuve, pour un loyer mensuel imbattable. Sur le papier, l'affaire parfaite pour une deuxième voiture, celle des petits trajets du quotidien, de l'école, des courses et des rendez-vous en ville.
 
-Sauf que la vie a d'autres plans. La deuxième voiture est finalement devenue la seule. C'était parti pour trois ans de leasing. Trois ans pour apprendre à vivre avec l'électrique… et avec une voiture qui n'a jamais vraiment fini d'être mise au point !
+Sauf que la vie a d'autres plans, la deuxième voiture est finalement devenue la seule. C'était parti pour trois ans de leasing. Trois ans pour apprendre à vivre avec l'électrique… et avec une voiture qui n'a jamais vraiment fini d'être mise au point !
 
 Plus de deux ans et un peu plus de 22 000 km plus tard, l'heure est venue de faire le bilan.
 
