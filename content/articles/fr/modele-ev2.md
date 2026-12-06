@@ -58,7 +58,7 @@ Homologué autour de 15,1 à 15,2 kWh/100 km selon la batterie, l'EV2 fait souve
 
 ## Autonomie réelle
 
-C'est la grande surprise des essais européens : l'EV2 fait mieux que ce qu'il annonce ! Lors d'un test d'été indépendant en Norvège, la petite batterie de 42,2 kWh a parcouru 325 km, au-delà de ses 308 km homologués, avec une moyenne de 12,4 kWh/100 km. La grande batterie a atteint 428 km, soit 102 % de la valeur attendue. Au Royaume-Uni, la petite batterie consomme environ 15,5 kWh/100 km en usage mixte, autoroute comprise.
+C'est la grande surprise des essais : l'EV2 fait mieux que ce qu'il annonce ! Lors d'un test d'été indépendant, la petite batterie de 42,2 kWh a parcouru 325 km, au-delà de ses 308 km homologués, avec une moyenne de 12,4 kWh/100 km. La grande batterie a atteint 428 km, soit 102 % de la valeur attendue. En usage mixte, autoroute comprise, la petite batterie consomme environ 15,5 kWh/100 km.
 
 ![](img/ev2-places-arriere.jpg)
 
@@ -80,7 +80,7 @@ Ambiance pragmatique : beaucoup de plastiques durs, rehaussés de matières plus
 
 ## Places à bord et coffre
 
-En cinq places, le coffre de 362 litres reste dans la moyenne. La version quatre places, avec banquette coulissante et fractionnable, le pousse à 403 litres ou offre davantage de place aux jambes, selon le besoin du jour. Un petit coffre avant de 15 litres accueille les câbles. La presse britannique juge néanmoins le coffre un peu juste, et regrette une conduite plus confortable qu'amusante.
+En cinq places, le coffre de 362 litres reste dans la moyenne. La version quatre places, avec banquette coulissante et fractionnable, le pousse à 403 litres ou offre davantage de place aux jambes, selon le besoin du jour. Un petit coffre avant de 15 litres accueille les câbles. Les essayeurs jugent néanmoins le coffre un peu juste, et regrette une conduite plus confortable qu'amusante.
 
 ![](img/ev2-coffre.jpg)
 

@@ -55,7 +55,7 @@ Le message est limpide : 24 995 € en finition Trend, au centime près le tarif
 
 ## Au volant
 
-Première ID. à traction avant, l'ID. Polo se veut rassurante. La version de 211 ch abat le 0 à 100 km/h en 7,4 secondes, un chrono de petite sportive, et la vitesse est limitée à 160 km/h. Les versions d'entrée, de 116 à 135 ch, demandent 9,5 secondes ou un peu plus, largement assez au quotidien. On attend un toucher de route plus posé que la moyenne des citadines, avec un empattement long qui stabilise l'ensemble. Les premiers essais européens le confirment : direction précise, caisse bien tenue, suspensions confortables et une conduite étonnamment plaisante, même hors version sportive.
+Première ID. à traction avant, l'ID. Polo se veut rassurante. La version de 211 ch abat le 0 à 100 km/h en 7,4 secondes, un chrono de petite sportive, et la vitesse est limitée à 160 km/h. Les versions d'entrée, de 116 à 135 ch, demandent 9,5 secondes ou un peu plus, largement assez au quotidien. On attend un toucher de route plus posé que la moyenne des citadines, avec un empattement long qui stabilise l'ensemble. Les premiers essais le confirment : direction précise, caisse bien tenue, suspensions confortables et une conduite étonnamment plaisante, même hors version sportive.
 
 ![](img/polo-route-face.jpg)
 
@@ -65,13 +65,13 @@ Volkswagen annonce entre 13,3 et 13,8 kWh/100 km avec la batterie de 52 kWh. Sur
 
 ## Autonomie réelle
 
-Les essais européens confirment ces estimations. En Autriche, la version de 211 ch avec la batterie de 52 kWh a parcouru environ 330 km sur autoroute par 8 °C. En Allemagne, l'ordinateur de bord affichait 13,8 kWh/100 km lors d'un premier essai, une valeur très sobre. Mais en conduite plus dynamique, la même version 211 ch a frôlé les 20 kWh/100 km. Plusieurs essayeurs britanniques préviennent d'ailleurs que l'autonomie réelle peut rester en deçà des promesses.
+Les essais confirment ces estimations. La version de 211 ch avec la batterie de 52 kWh a parcouru environ 330 km sur autoroute par 8 °C. Lors d'un autre essai, l'ordinateur de bord affichait 13,8 kWh/100 km lors d'un premier essai, une valeur très sobre. Mais en conduite plus dynamique, la même version 211 ch a frôlé les 20 kWh/100 km. Plusieurs essayeurs préviennent d'ailleurs que l'autonomie réelle peut rester en deçà des promesses.
 
 ![](img/polo-places-arriere.jpg)
 
 ## Écrans et système
 
-Volkswagen a retenu la leçon de ses premières électriques, critiquées pour leurs commandes tactiles capricieuses. Le volant retrouve de vrais boutons, la clim et les warnings aussi. Face au conducteur, un combiné numérique qui peut prendre l'allure d'un compteur de vieille Golf. Au centre, un écran d'infodivertissement de 12,9 pouces (32,7 cm), la taille d'une tablette. La presse allemande relève tout de même encore quelques faiblesses dans l'ergonomie du système. Le smartphone se connecte sans fil, et la clé peut être remplacée par le téléphone grâce à la clé numérique, en option.
+Volkswagen a retenu la leçon de ses premières électriques, critiquées pour leurs commandes tactiles capricieuses. Le volant retrouve de vrais boutons, la clim et les warnings aussi. Face au conducteur, un combiné numérique qui peut prendre l'allure d'un compteur de vieille Golf. Au centre, un écran d'infodivertissement de 12,9 pouces (32,7 cm), la taille d'une tablette. Les essayeurs relèvent tout de même encore quelques faiblesses dans l'ergonomie du système. Le smartphone se connecte sans fil, et la clé peut être remplacée par le téléphone grâce à la clé numérique, en option.
 
 ![](img/polo-planche.jpg)
 

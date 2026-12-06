@@ -57,7 +57,7 @@ Jusqu'à 805 km annoncés : sur le papier, un Nantes-Lyon d'une traite. Premier 
 
 ## Au volant
 
-469 chevaux, quatre roues motrices et 4,9 secondes de 0 à 100 km/h : l'iX3 a de quoi coller au siège. Mais le plus intéressant est ailleurs : le calculateur Heart of Joy, associé au logiciel BMW Dynamic Performance Control, pilote motorisation, freinage, récupération d'énergie et direction bien plus finement qu'avant, avec une fonction qui adoucit chaque arrêt jusqu'à l'immobilisation complète. Les essayeurs européens saluent un vrai plaisir de conduite, mais regrettent l'absence de suspension pilotée et relèvent des bruits de roulement sur autoroute.
+469 chevaux, quatre roues motrices et 4,9 secondes de 0 à 100 km/h : l'iX3 a de quoi coller au siège. Mais le plus intéressant est ailleurs : le calculateur Heart of Joy, associé au logiciel BMW Dynamic Performance Control, pilote motorisation, freinage, récupération d'énergie et direction bien plus finement qu'avant, avec une fonction qui adoucit chaque arrêt jusqu'à l'immobilisation complète. Les essayeurs saluent un vrai plaisir de conduite, mais regrettent l'absence de suspension pilotée et relèvent des bruits de roulement sur autoroute.
 
 ## Consommation
 
@@ -65,7 +65,7 @@ Sur le papier, 15,1 à 17,9 kWh/100 km, une performance remarquable pour un SUV 
 
 ## Autonomie réelle
 
-Les essais comparatifs placent l'iX3 en tête. Au Royaume-Uni, face au Mercedes GLC électrique, au Volvo EX60 et au Tesla Model Y Grande Autonomie, il a obtenu la meilleure autonomie réelle du groupe, environ 681 km. Il reste toutefois 15 % sous sa valeur WLTP, l'écart le plus important des quatre. Aux États-Unis, un test indépendant l'a vu parcourir 702 km, soit 11 % de mieux que son homologation américaine, plus sévère que le WLTP.
+Les essais comparatifs placent l'iX3 en tête. Face au Mercedes GLC électrique, au Volvo EX60 et au Tesla Model Y Grande Autonomie, il a obtenu la meilleure autonomie réelle du groupe, environ 681 km. Il reste toutefois 15 % sous sa valeur WLTP, l'écart le plus important des quatre. Un autre test indépendant l'a vu parcourir 702 km, soit 11 % de mieux que la norme d'homologation EPA, plus sévère que le WLTP.
 
 ## Écrans et système
 
@@ -79,7 +79,7 @@ L'ordinateur dédié à la conduite assistée est vingt fois plus puissant que l
 
 ## Matériaux et finition
 
-L'habitacle tourne la page des boiseries et des boutons à foison : planche de bord épurée, matériaux haut de gamme, mais encore quelques plastiques durs dans les zones basses, un point également pointé par la presse britannique. Les rangements dans l'habitacle sont jugés trop peu nombreux, et le toit panoramique ne s'ouvre pas. Environ un tiers de la voiture est fait de matériaux recyclés, dont la totalité des tapis et du ciel de toit.
+L'habitacle tourne la page des boiseries et des boutons à foison : planche de bord épurée, matériaux haut de gamme, mais encore quelques plastiques durs dans les zones basses, un point également relevé par les essayeurs. Les rangements dans l'habitacle sont jugés trop peu nombreux, et le toit panoramique ne s'ouvre pas. Environ un tiers de la voiture est fait de matériaux recyclés, dont la totalité des tapis et du ciel de toit.
 
 ![](img/ix3-sieges.jpg)
 
