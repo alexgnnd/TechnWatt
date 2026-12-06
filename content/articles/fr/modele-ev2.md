@@ -7,8 +7,8 @@ infos: Petit SUV · Made in Slovaquie
 image: img/ev2-avant.jpg
 credit: Kia
 chapo: Plus petit SUV électrique de Kia, l'EV2 est fabriqué en Europe, ce qui change tout pour le portefeuille. Et il embarque la technologie des modèles plus chers !
-plus: Des aides de grande voiture, une clé dans le téléphone, des mises à jour gratuites, une belle autonomie.
-moins: Coffre juste en cinq places, meilleur système réservé aux finitions hautes.
+plus: Autonomie réelle supérieure à l'homologation, des aides de grande voiture, une clé dans le téléphone, des mises à jour gratuites, une belle autonomie.
+moins: Coffre juste en cinq places, pompe à chaleur en option, meilleur système réservé aux finitions hautes.
 encadre_titre: Les chiffres
 chiffres:
 - label: 0 à 100 km/h
@@ -30,6 +30,18 @@ galerie:
 sources:
   - { nom: "Kia Press", url: "https://press.kia.com/eu" }
   - { nom: "Bevolt", url: "https://www.bevolt.com/" }
+  - nom: NAF / Motor (via Electrek)
+    url: https://electrek.co/2026/06/10/kia-ev2-delivers-105-of-official-range-estimate-in-real-world/
+  - nom: What Car?
+    url: https://www.whatcar.com/kia/ev2/hatchback/review/n28833
+  - nom: Top Gear
+    url: https://www.topgear.com/car-reviews/kia/ev2
+  - nom: Electrive
+    url: https://www.electrive.com/2026/11/05/kia-ev2-earth-two-weeks-with-kias-compact-range-marvel/
+  - nom: Motorpoint
+    url: https://www.motorpoint.co.uk/car-reviews/kia/ev2
+  - nom: Autocar
+    url: https://www.autocar.co.uk/car-review/kia/ev2
 ---
 
 Assemblé à Žilina, en Slovaquie, sur la plateforme E-GMP de Kia, l'EV2 démarre à 26 670 € en finition Light. Il reprend une bonne partie de la technologie des modèles plus chers de la marque, dans un gabarit de 4,06 m taillé pour la ville.
@@ -43,6 +55,10 @@ Deux tempéraments. Avec la petite batterie, l'EV2 profite de 147 ch pour un 0 �
 ## Consommation
 
 Homologué autour de 15,1 à 15,2 kWh/100 km selon la batterie, l'EV2 fait souvent mieux en ville, parfois sous les 12 kWh. En usage mixte, tablez sur 14 à 15,5 kWh/100 km, soit environ 300 km réels avec la petite batterie et plus de 400 km avec la grande. Sur autoroute en été, il faut compter environ 20 kWh/100 km, davantage en hiver.
+
+## Autonomie réelle
+
+C'est la grande surprise des essais européens : l'EV2 fait mieux que ce qu'il annonce ! Lors d'un test d'été indépendant en Norvège, la petite batterie de 42,2 kWh a parcouru 325 km, au-delà de ses 308 km homologués, avec une moyenne de 12,4 kWh/100 km. La grande batterie a atteint 428 km, soit 102 % de la valeur attendue. Au Royaume-Uni, la petite batterie consomme environ 15,5 kWh/100 km en usage mixte, autoroute comprise.
 
 ![](img/ev2-places-arriere.jpg)
 
@@ -58,19 +74,19 @@ Kia a vidé son étagère : Highway Driving Assist, qui gère vitesse et traject
 
 ## Matériaux et finition
 
-Ambiance pragmatique : beaucoup de plastiques durs, rehaussés de matières plus douces aux endroits où l'on pose les mains. Kia met en avant dix matériaux plus responsables, dont des plastiques biosourcés et des peintures sans solvants aromatiques. La console flottante libère de l'espace entre les deux sièges avant.
+Ambiance pragmatique : beaucoup de plastiques durs, rehaussés de matières plus douces aux endroits où l'on pose les mains. Les essayeurs pardonnent volontiers ces plastiques à ce prix, tant la qualité d'assemblage est irréprochable. Kia met en avant dix matériaux plus responsables, dont des plastiques biosourcés et des peintures sans solvants aromatiques. La console flottante libère de l'espace entre les deux sièges avant.
 
 ![](img/ev2-habitacle.jpg)
 
 ## Places à bord et coffre
 
-En cinq places, le coffre de 362 litres reste dans la moyenne. La version quatre places, avec banquette coulissante et fractionnable, le pousse à 403 litres ou offre davantage de place aux jambes, selon le besoin du jour. Un petit coffre avant de 15 litres accueille les câbles.
+En cinq places, le coffre de 362 litres reste dans la moyenne. La version quatre places, avec banquette coulissante et fractionnable, le pousse à 403 litres ou offre davantage de place aux jambes, selon le besoin du jour. Un petit coffre avant de 15 litres accueille les câbles. La presse britannique juge néanmoins le coffre un peu juste, et regrette une conduite plus confortable qu'amusante.
 
 ![](img/ev2-coffre.jpg)
 
 ## Recharge
 
-Grâce à son architecture 400 V, l'EV2 passe de 10 à 80 % en environ 30 minutes sur borne rapide, quelle que soit la batterie. En courant alternatif, il accepte 11 kW de série et 22 kW en option, et gère le Plug & Charge : on branche, la recharge démarre, sans carte ni application.
+Grâce à son architecture 400 V, l'EV2 passe de 10 à 80 % en environ 30 minutes sur borne rapide, quelle que soit la batterie. En courant alternatif, il accepte 11 kW de série et 22 kW en option, et gère le Plug & Charge. La petite batterie est en chimie LFP, la grande en NMC. Attention, la pompe à chaleur, précieuse en hiver, reste en option. Avec le Plug & Charge, on branche, la recharge démarre, sans carte ni application.
 
 Son vrai plus : il sait rendre l'énergie. Avec la fonction V2L, jusqu'à 3,7 kW, on branche une cafetière au camping ou on recharge un vélo électrique. Il est aussi compatible V2G, pour soulager le réseau aux heures de pointe.
 

@@ -33,13 +33,29 @@ galerie:
 sources:
   - { nom: "Volkswagen France", url: "https://media.volkswagen.fr" }
   - { nom: "Bevolt", url: "https://www.bevolt.com/" }
+  - nom: Top Gear
+    url: https://www.topgear.com/car-reviews/volkswagen/id-polo
+  - nom: Autocar
+    url: https://www.autocar.co.uk/car-review/volkswagen/id-polo
+  - nom: ADAC
+    url: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/vw/vw-id-polo-fahrbericht/
+  - nom: Weekend.at
+    url: https://www.weekend.at/motor/vw-id-polo-im-test-das-kann-der-kleine
+  - nom: PC-Welt
+    url: https://www.pcwelt.de/3301163
+  - nom: Motor1 Allemagne
+    url: https://de.motor1.com/reviews/807747/volkswagen-id-polo-155kw-test/
+  - nom: Auto Bild
+    url: https://www.autobild.de/marken-modelle/vw/id-polo/1/
+  - nom: Cinch
+    url: https://www.cinch.co.uk/used-cars/volkswagen/id-polo/review
 ---
 
 Le message est limpide : 24 995 € en finition Trend, au centime près le tarif de la Renault 5. Volkswagen ne voulait pas laisser les petites électriques abordables aux Françaises. Pour l'occasion, la marque inaugure la plateforme MEB+, conçue pour les petits modèles à traction avant.
 
 ## Au volant
 
-Première ID. à traction avant, l'ID. Polo se veut rassurante. La version de 211 ch abat le 0 à 100 km/h en 7,4 secondes, un chrono de petite sportive, et la vitesse est limitée à 160 km/h. Les versions d'entrée, de 116 à 135 ch, demandent 9,5 secondes ou un peu plus, largement assez au quotidien. On attend un toucher de route plus posé que la moyenne des citadines, avec un empattement long qui stabilise l'ensemble.
+Première ID. à traction avant, l'ID. Polo se veut rassurante. La version de 211 ch abat le 0 à 100 km/h en 7,4 secondes, un chrono de petite sportive, et la vitesse est limitée à 160 km/h. Les versions d'entrée, de 116 à 135 ch, demandent 9,5 secondes ou un peu plus, largement assez au quotidien. On attend un toucher de route plus posé que la moyenne des citadines, avec un empattement long qui stabilise l'ensemble. Les premiers essais européens le confirment : direction précise, caisse bien tenue, suspensions confortables et une conduite étonnamment plaisante, même hors version sportive.
 
 ![](img/polo-route-face.jpg)
 
@@ -47,11 +63,15 @@ Première ID. à traction avant, l'ID. Polo se veut rassurante. La version de 21
 
 Volkswagen annonce entre 13,3 et 13,8 kWh/100 km avec la batterie de 52 kWh. Sur route variée, les premières mesures tournent autour de 13,5 kWh, soit près de 400 km réels. À 120 km/h, comptez plutôt 16 kWh/100 km : le rayon d'action descend alors vers 300 km, ce qui reste honorable pour une citadine.
 
+## Autonomie réelle
+
+Les essais européens confirment ces estimations. En Autriche, la version de 211 ch avec la batterie de 52 kWh a parcouru environ 330 km sur autoroute par 8 °C. En Allemagne, l'ordinateur de bord affichait 13,8 kWh/100 km lors d'un premier essai, une valeur très sobre. Mais en conduite plus dynamique, la même version 211 ch a frôlé les 20 kWh/100 km. Plusieurs essayeurs britanniques préviennent d'ailleurs que l'autonomie réelle peut rester en deçà des promesses.
+
 ![](img/polo-places-arriere.jpg)
 
 ## Écrans et système
 
-Volkswagen a retenu la leçon de ses premières électriques, critiquées pour leurs commandes tactiles capricieuses. Le volant retrouve de vrais boutons, la clim et les warnings aussi. Face au conducteur, un combiné numérique qui peut prendre l'allure d'un compteur de vieille Golf. Au centre, un écran d'infodivertissement de 12,9 pouces (32,7 cm), la taille d'une tablette. Le smartphone se connecte sans fil, et la clé peut être remplacée par le téléphone grâce à la clé numérique, en option.
+Volkswagen a retenu la leçon de ses premières électriques, critiquées pour leurs commandes tactiles capricieuses. Le volant retrouve de vrais boutons, la clim et les warnings aussi. Face au conducteur, un combiné numérique qui peut prendre l'allure d'un compteur de vieille Golf. Au centre, un écran d'infodivertissement de 12,9 pouces (32,7 cm), la taille d'une tablette. La presse allemande relève tout de même encore quelques faiblesses dans l'ergonomie du système. Le smartphone se connecte sans fil, et la clé peut être remplacée par le téléphone grâce à la clé numérique, en option.
 
 ![](img/polo-planche.jpg)
 
@@ -69,7 +89,7 @@ C'est le gros changement par rapport aux premières ID. : fini les plastiques du
 
 ## Places à bord et coffre
 
-Le tour de force de l'ID. Polo. Avec à peine plus de 4 mètres de long, elle accueille à l'arrière des adultes jusqu'à 1,90 m, et son coffre de 441 litres dépasse celui de la Golf thermique.
+Le tour de force de l'ID. Polo. Avec à peine plus de 4 mètres de long, elle accueille à l'arrière des adultes jusqu'à 1,90 m, et son coffre de 441 litres dépasse de 60 litres celui de la Golf et de 90 litres celui de la Polo thermique. Banquette rabattue, il grimpe à 1 249 litres.
 
 ![](img/polo-coffre.jpg)
 

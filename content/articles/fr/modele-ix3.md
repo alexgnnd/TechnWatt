@@ -9,13 +9,21 @@ credit: BMW Group
 picto: ''
 chapo: "800 km d'autonomie, une pause café pour refaire le plein et un cerveau électronique entièrement nouveau : avec l'iX3, BMW ouvre une nouvelle ère !"
 plus: Autonomie et recharge au sommet, affichage au pare-brise, conduite assistée très avancée.
-moins: Plus de 70 000 €, bornes ultra-rapides rares, assistant vocal pas encore en France.
+moins: Plus de 70 000 €, bruits de roulement, peu de rangements, bornes ultra-rapides rares, assistant vocal pas encore en France.
 reperes: []
 sources:
   - nom: BMW Group PressClub
     url: https://www.press.bmwgroup.com/global
   - nom: Bevolt
     url: https://www.bevolt.com/
+  - nom: What Car? (via BMWBlog)
+    url: https://www.bmwblog.com/2026/09/02/bmw-ix3-real-world-range-test-vs-glc-model-y-ex60/
+  - nom: Edmunds (via Electrek)
+    url: https://electrek.co/?p=491195
+  - nom: PC-Welt
+    url: https://www.pcwelt.de/article/3167469/bmw-ix3-50-xdrive-test.html
+  - nom: AutoScout24
+    url: https://www.autoscout24.de/informieren/testberichte/bmw/ix3/bmw-ix3-50-xdrive-test-neue-klasse/
 asin: ''
 lien_abord: ''
 galerie: []
@@ -49,11 +57,15 @@ Jusqu'à 805 km annoncés : sur le papier, un Nantes-Lyon d'une traite. Premier 
 
 ## Au volant
 
-469 chevaux, quatre roues motrices et 4,9 secondes de 0 à 100 km/h : l'iX3 a de quoi coller au siège. Mais le plus intéressant est ailleurs : le calculateur Heart of Joy, associé au logiciel BMW Dynamic Performance Control, pilote motorisation, freinage, récupération d'énergie et direction bien plus finement qu'avant, avec une fonction qui adoucit chaque arrêt jusqu'à l'immobilisation complète.
+469 chevaux, quatre roues motrices et 4,9 secondes de 0 à 100 km/h : l'iX3 a de quoi coller au siège. Mais le plus intéressant est ailleurs : le calculateur Heart of Joy, associé au logiciel BMW Dynamic Performance Control, pilote motorisation, freinage, récupération d'énergie et direction bien plus finement qu'avant, avec une fonction qui adoucit chaque arrêt jusqu'à l'immobilisation complète. Les essayeurs européens saluent un vrai plaisir de conduite, mais regrettent l'absence de suspension pilotée et relèvent des bruits de roulement sur autoroute.
 
 ## Consommation
 
 Sur le papier, 15,1 à 17,9 kWh/100 km, une performance remarquable pour un SUV de 4,78 m. Dans la vraie vie, les relevés en usage mixte tournent entre 17 et 20 kWh/100 km, ce qui laisse 550 à 650 km d'autonomie. Sur autoroute, on reste autour de 22 à 23 kWh/100 km, soit près de 480 km entre deux pauses.
+
+## Autonomie réelle
+
+Les essais comparatifs placent l'iX3 en tête. Au Royaume-Uni, face au Mercedes GLC électrique, au Volvo EX60 et au Tesla Model Y Grande Autonomie, il a obtenu la meilleure autonomie réelle du groupe, environ 681 km. Il reste toutefois 15 % sous sa valeur WLTP, l'écart le plus important des quatre. Aux États-Unis, un test indépendant l'a vu parcourir 702 km, soit 11 % de mieux que son homologation américaine, plus sévère que le WLTP.
 
 ## Écrans et système
 
@@ -67,7 +79,7 @@ L'ordinateur dédié à la conduite assistée est vingt fois plus puissant que l
 
 ## Matériaux et finition
 
-L'habitacle tourne la page des boiseries et des boutons à foison : planche de bord épurée, matériaux haut de gamme, mais encore quelques plastiques durs dans les zones basses. Environ un tiers de la voiture est fait de matériaux recyclés, dont la totalité des tapis et du ciel de toit.
+L'habitacle tourne la page des boiseries et des boutons à foison : planche de bord épurée, matériaux haut de gamme, mais encore quelques plastiques durs dans les zones basses, un point également pointé par la presse britannique. Les rangements dans l'habitacle sont jugés trop peu nombreux, et le toit panoramique ne s'ouvre pas. Environ un tiers de la voiture est fait de matériaux recyclés, dont la totalité des tapis et du ciel de toit.
 
 ![](img/ix3-sieges.jpg)
 

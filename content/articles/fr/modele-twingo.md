@@ -17,6 +17,18 @@ sources:
     url: https://media.renault.com
   - nom: Bevolt
     url: https://www.bevolt.com/
+  - nom: ADAC
+    url: https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/renault/renault-twingo-electric-fahrbericht/
+  - nom: Parkers
+    url: https://www.parkers.co.uk/renault/twingo-e-tech/review/
+  - nom: Motor1 Allemagne
+    url: https://de.motor1.com/reviews/814099/renault-twingo-elektro-2026-alltagstest/
+  - nom: AutoScout24
+    url: https://www.autoscout24.de/informieren/testberichte/renault/twingo/renault-twingo-e-tech-electric-2026-im-test/
+  - nom: Blue News
+    url: https://www.bluewin.ch/en/lifestyle/renault-twingo-e-tech-small-in-concept-clever-in-design-li.3694616
+  - nom: Autotrader
+    url: https://www.autotrader.co.uk/content/car-reviews/renault-twingo-e-tech-review-2026
 asin: ''
 lien_abord: ''
 galerie:
@@ -57,13 +69,17 @@ C'est d'abord son prix qui fait tourner les têtes. Affichée 19 490 €, la Twi
 
 ## Au volant
 
-Avec son moteur E-Tech de 60 kW (80 ch) et sa batterie LFP de 27,5 kWh, la Twingo ne cherche pas la performance : 12,1 secondes pour atteindre 100 km/h, mais un 0 à 50 km/h bouclé en 3,8 secondes, ce qui compte vraiment aux feux rouges. Sa direction très démultipliée (2,6 tours de volant d'une butée à l'autre) et son diamètre de braquage de 9,87 m en font un vrai couteau suisse urbain. Vitesse maxi bridée à 130 km/h : l'autoroute est possible, pas son terrain de jeu. Les premiers retours parlent d'un amortissement plutôt ferme et de sièges un peu justes sur les longs trajets.
+Avec son moteur E-Tech de 60 kW (80 ch) et sa batterie LFP de 27,5 kWh, la Twingo ne cherche pas la performance : 12,1 secondes pour atteindre 100 km/h, mais un 0 à 50 km/h bouclé en 3,8 secondes, ce qui compte vraiment aux feux rouges. Sa direction très démultipliée (2,6 tours de volant d'une butée à l'autre) et son diamètre de braquage de 9,87 m en font un vrai couteau suisse urbain. Vitesse maxi bridée à 130 km/h : l'autoroute est possible, pas son terrain de jeu. Les premiers retours parlent d'un amortissement plutôt ferme et de sièges un peu justes sur les longs trajets. La presse britannique, elle, la trouve au contraire confortable et franchement amusante à conduire.
 
 ![](img/twingo-virage.jpg)
 
 ## Consommation
 
 Homologuée à 12,2 kWh/100 km, c'est l'une des voitures les plus sobres du marché. En ville et sur route tranquille, on peut descendre sous les 11 kWh/100 km, soit moins de 2 € d'électricité aux 100 km en heures creuses. Le revers : à 130 km/h, l'appétit grimpe vers 20 à 23 kWh/100 km, et la petite batterie fond alors très vite.
+
+## Autonomie réelle
+
+Homologuée à 263 km, la Twingo ne vise pas les longs trajets. En ville, avec une conduite souple, la consommation peut descendre autour de 10 kWh/100 km selon les essais allemands, de quoi approcher, voire dépasser, la valeur officielle. Sur voie rapide, mieux vaut compter sur une grosse moitié de cette autonomie. La batterie est garantie huit ans ou 160 000 km.
 
 ![](img/twingo-places-arriere.jpg)
 
@@ -81,13 +97,13 @@ On n'attendait pas autant dans une si petite voiture : jusqu'à 24 aides selon l
 
 ## Matériaux et finition
 
-Plastiques durs un peu partout, comme souvent à ce prix, mais l'ambiance est sauvée par des touches de couleur vive et des graphismes d'écran pleins d'humour. Les assemblages paraissent sérieux et les commandes essentielles restent physiques.
+Plastiques durs un peu partout, comme souvent à ce prix, mais l'ambiance est sauvée par des touches de couleur vive et des graphismes d'écran pleins d'humour. Les assemblages paraissent sérieux et les commandes essentielles restent physiques. Seul bémol relevé en Allemagne : avec la climatisation manuelle, trouver la bonne température demande un peu de patience.
 
 ![](img/twingo-sieges-avant.jpg)
 
 ## Places à bord et coffre
 
-Elle ne mesure que 3,79 m mais offre une vraie modularité : les deux sièges arrière coulissent indépendamment sur 17 cm et libèrent de la place aux genoux en position reculée. Avancés, ils portent le coffre à 360 litres. Quatre adultes de gabarit moyen y voyagent sans se plaindre sur un trajet court.
+Elle ne mesure que 3,79 m mais offre une vraie modularité : les deux sièges arrière coulissent indépendamment sur 17 cm et libèrent de la place aux genoux en position reculée. Avancés, ils portent le coffre à 360 litres. Quatre adultes de gabarit moyen y voyagent sans se plaindre sur un trajet court, même si la garde au toit à l'arrière reste limitée.
 
 ![](img/twingo-coffre.jpg)
 
