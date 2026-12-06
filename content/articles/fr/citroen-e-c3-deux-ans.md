@@ -18,10 +18,8 @@ lien_abord: ''
 galerie:
   - img/ec3-lac.jpg
   - img/ec3-montagne.jpg
-  - img/ec3-profil.jpg
   - img/ec3-planche.jpg
   - img/ec3-sieges-avant.jpg
-  - img/ec3-porte.jpg
   - /img/ec3-banquette.jpg
 chiffres: []
 encadre_titre: Les chiffres
@@ -45,15 +43,15 @@ Plus de deux ans et un peu plus de 22 000 km plus tard, l'heure est venue de fai
 
 ## Au volant : une vraie bonne citadine
 
-Commençons par les bonnes nouvelles, car il y en a ! L'ë-C3 est confortable et agréable à conduire. Les suspensions gomment les dos-d'âne et les rues abîmées, fidèles à la tradition Citroën. En ville, tout se fait en douceur, dans le silence, et la voiture se faufile partout sans effort.
+Commençons par les bonnes nouvelles, car il y en a ! L'ë-C3 est confortable et agréable à conduire. Les suspensions sont agréables et gomment les dos-d'âne et les rues abîmées, fidèles à la tradition Citroën. En ville, tout se fait en douceur, dans le silence, et la voiture se faufile partout sans effort.
 
-Le petit volant est un vrai plaisir à manier : il rend la conduite plus vive et facilite les manœuvres. L'affichage placé haut, presque dans l'axe de la route, tombe parfaitement sous les yeux, sans avoir à baisser le regard. Le coffre est bien dimensionné pour une citadine et accueille sans peine les courses de la semaine. Quant à la prise USB-C, elle est placée exactement là où il faut, juste à côté du support de téléphone. Des détails, mais bien pensés !
+Le petit volant est un vrai plaisir à manier : il rend la conduite plus vive et facilite les manœuvres. L'affichage placé haut, dans l'axe de la route, tombe parfaitement sous les yeux, sans avoir à baisser le regard. Le coffre est bien dimensionné pour une citadine et accueille sans peine les courses de la semaine. Quant à la prise USB-C, elle est placée exactement là où il faut, juste à côté du support de téléphone. Des détails, mais bien pensés !
 
 ![](img/ec3-volant.jpg)
 
 Le tableau se gâte un peu en dehors de la ville. À haute vitesse, la direction devient floue et demande quelques corrections. Rien de dangereux, mais l'ë-C3 rappelle clairement qu'elle a été pensée pour la ville et ses alentours, pas pour enchaîner les kilomètres.
 
-![](img/ec3-usb-c.jpg)
+![](/img/ec3-profil.jpg)
 
 ## Autonomie : le grand suspense
 
@@ -73,15 +71,17 @@ C'est là que les choses se corsent sérieusement. La liste est si longue qu'il 
 
 L'application MyCitroën, d'abord, ne s'est jamais connectée à la voiture. Pas une seule fois ! Impossible d'obtenir la moindre information de consommation, ou de programmer et contrôler la charge à distance. Le support téléphone est pourtant censé lancer automatiquement l'application dès que le téléphone y est posé. Raté, là aussi.
 
-Autre mystère : l'heure. Elle n'apparaît nulle part sur le compteur derrière le volant. Les mises à jour successives n'y ont rien changé. Et pas question de les recevoir à distance : chacune impose un passage en atelier ! Afficher l'heure, ça ne doit pourtant pas être bien compliqué !
-
 Les aides à la conduite, elles, se coupent au bout d'une vingtaine de minutes à 110 km/h. Elles restent aussi aux abonnés absents après une recharge à 100 %. Pratique pour partir en vacances… Les limitations de vitesse annoncées au tableau de bord sont régulièrement fausses, et des messages d'alerte signalent des problèmes de traction, de quoi faire monter la tension à chaque apparition.
 
 Le Bluetooth se connecte… puis se déconnecte, de manière totalement aléatoire, en pleine conversation ou au milieu d'une chanson. Le radar de recul bipe un peu n'importe comment, avec ou sans obstacle. Les essuie-glaces continuent parfois de balayer le pare-brise, même après les avoir arrêtés au commodo ! Et la nuit, les lumières des boutons se reflètent dans le rétroviseur gauche, au point de le rendre presque inutilisable au moment de changer de file.
 
+Autre mystère : l'heure. Elle n'apparaît nulle part sur le compteur derrière le volant. Les mises à jour successives n'y ont rien changé. Afficher l'heure, ça ne doit pourtant pas être bien compliqué...
+
 Un seul bug a fini par être corrigé : le voyant d'airbag passager, allumé en permanence, grâce à une mise à jour en atelier. Un sur la liste, c'est déjà ça !
 
-Cerise sur le gâteau, deux rappels constructeur sont venus s'ajouter au tableau : l'un pour la barre anti-roulis, l'autre pour l'ABS. Et visiblement, ce n'est pas un cas isolé : d'autres propriétaires d'ë-C3 décrivent les mêmes déboires.
+Cerise sur le gâteau, deux rappels constructeur sont venus s'ajouter au tableau : l'un pour la barre anti-roulis, l'autre pour l'ABS. Toujours très rassurant...
+
+Et visiblement, ce n'est pas un cas isolé : d'autres propriétaires d'ë-C3 décrivent les mêmes déboires.
 
 ![](img/ec3-boutons.jpg)
 
