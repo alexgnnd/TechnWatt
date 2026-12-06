@@ -9,8 +9,8 @@ image: img/ioniq3-route.jpg
 credit: Hyundai
 picto: ''
 chapo: "L'espace d'une compacte dans 4,16 m, près de 500 km d'autonomie et un tout nouveau système multimédia : la première citadine électrique de Hyundai a de sérieux arguments !"
-plus: Sobre, belle autonomie, coffre de compacte, système Pleos fluide, recharge 10 à 80 % en 30 min.
-moins: Plastiques durs, visibilité arrière médiocre, conduite sans grand caractère, chargeur 22 kW en option.
+plus: Sobre, autonomie réelle parmi les meilleures de la catégorie, coffre de compacte, système Pleos fluide, recharge 10 à 80 % en 30 min.
+moins: Plastiques durs, visibilité arrière médiocre, conduite sans grand caractère, chargeur 22 kW en option, pas de compteur numérique en entrée de gamme.
 reperes: []
 sources:
   - nom: Hyundai (lancement)
@@ -21,6 +21,20 @@ sources:
     url: https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/340756-essai-hyundai-ioniq-3-une-citadine-electrique-taillee-pour-la-famille-vraiment/
   - nom: Que Choisir
     url: https://www.quechoisir.org/actualite-hyundai-ioniq-3-premieres-impressions-n178706/
+  - nom: Top Gear
+    url: https://www.topgear.com/car-reviews/hyundai/ioniq-3
+  - nom: Carwow
+    url: https://www.carwow.co.uk/hyundai/ioniq-3
+  - nom: Motorpoint
+    url: https://www.motorpoint.co.uk/car-reviews/hyundai/ioniq-3
+  - nom: What Car?
+    url: https://www.whatcar.com/news/new-hyundai-ioniq-3-offers-sleek-shape-and-441-litres-of-storage-for-pound25k/n28916
+  - nom: InsideEVs Allemagne
+    url: https://insideevs.de/news/810691/hyundai-ioniq3-61kwh-99kw-test/
+  - nom: EV Database
+    url: https://ev-database.org/de/pkw/3555/Hyundai-IONIQ-3-61-kWh
+  - nom: Auto Express
+    url: https://www.autoexpress.co.uk/hyundai/ioniq-3/370830/hyundai-ioniq-3-review
 asin: ''
 lien_abord: ''
 galerie:
@@ -62,7 +76,7 @@ Première Hyundai 100 % électrique de la catégorie des citadines, la Ioniq 3 a
 
 ## Au volant
 
-Moteur de 108 kW (147 ch) avec la petite batterie, 100 kW (136 ch) avec la grande : la Ioniq 3 abat le 0 à 100 km/h en 9,0 à 9,6 secondes. Selon les premiers essais de la presse auto, la direction est précise et les suspensions plutôt souples, avec un peu de roulis et une certaine fermeté sur route dégradée. La conduite est agréable mais sage, moins amusante que certaines rivales. Les youtubeurs relèvent aussi une insonorisation perfectible sur certaines versions. Les palettes au volant règlent la régénération sur quatre niveaux, et un mode une pédale arrête complètement la voiture.
+Moteur de 108 kW (147 ch) avec la petite batterie, 100 kW (136 ch) avec la grande : la Ioniq 3 abat le 0 à 100 km/h en 9,0 à 9,6 secondes. Selon les premiers essais de la presse auto, la direction est précise et les suspensions plutôt souples, avec un peu de roulis et une certaine fermeté sur route dégradée. La conduite est agréable mais sage, moins amusante que certaines rivales. Les youtubeurs relèvent aussi une insonorisation perfectible sur certaines versions. Les palettes au volant règlent la régénération sur quatre niveaux, et un mode une pédale arrête complètement la voiture. Surprise, c'est la petite batterie la plus vive : plus légère et plus puissante, elle abat le 0 à 100 km/h en moins de 9 secondes. Pour la presse britannique, c'est la Hyundai électrique la mieux réglée à ce jour, hors versions N, et la régénération est jugée mieux pensée que sur la Volkswagen ID. Polo et la Skoda Epiq.
 
 ![](img/ioniq3-virage.jpg)
 
@@ -70,9 +84,13 @@ Moteur de 108 kW (147 ch) avec la petite batterie, 100 kW (136 ch) avec la grand
 
 C'est l'un de ses gros points forts ! Les journalistes ont relevé moins de 14 kWh/100 km sur route, et entre 15,5 et 20 kWh/100 km sur autoroute. Au rythme le plus gourmand, l'autonomie descend vers 270 km.
 
+## Autonomie réelle
+
+Sur le terrain, la grande batterie tient ses promesses ! Lors des essais européens, environ 450 km ont été relevés sur des routes rapides et vallonnées, et 383 km sur un parcours sinueux et accidenté avec la version N Line Evo, homologuée à 442 km. En usage mixte, l'autonomie réelle est estimée à 375 km, pour une consommation moyenne de 15,5 kWh/100 km. Attention : le kit carrosserie N Line fait perdre une cinquantaine de kilomètres d'autonomie WLTP.
+
 ## Écrans et système
 
-La Ioniq 3 étrenne Pleos Connect, le nouveau système de Hyundai sous Android Automotive. L'écran central mesure 12,9 ou 14,6 pouces selon la finition, et des applications peuvent s'y installer. Bonne nouvelle : des touches physiques restent là pour la climatisation et les sièges chauffants ! D'après les spécialistes de la voiture électrique, Pleos est plus fluide et plus complet que l'ancien système. Petit bémol : la connexion Internet n'est pas incluse, il faut un abonnement (5,99 € ou 11,99 € par mois) ou partager celle du téléphone.
+La Ioniq 3 étrenne Pleos Connect, le nouveau système de Hyundai sous Android Automotive. L'écran central mesure 12,9 ou 14,6 pouces selon la finition, et des applications peuvent s'y installer. Bonne nouvelle : des touches physiques restent là pour la climatisation et les sièges chauffants ! D'après les spécialistes de la voiture électrique, Pleos est plus fluide et plus complet que l'ancien système. Petit bémol : la connexion Internet n'est pas incluse, il faut un abonnement (5,99 € ou 11,99 € par mois) ou partager celle du téléphone. À noter : l'entrée de gamme se passe de compteur numérique derrière le volant, il n'arrive qu'à partir de la deuxième finition.
 
 ![](img/ioniq3-planche.jpg)
 
@@ -88,10 +106,10 @@ La planche de bord en deux parties donne une ambiance rétro assumée, avec un g
 
 ## Places à bord et coffre
 
-Cinq places, et trois adultes à l'arrière selon Hyundai. Les essayeurs saluent l'espace aux genoux, mais trouvent l'assise arrière basse et très inclinée pour les grands gabarits. Le coffre met tout le monde d'accord : **441 litres** au total grâce à un grand double fond baptisé « Megabox », le volume d'une compacte ! Seuls regrets : un seuil de chargement haut et aucun coffre à l'avant.
+Cinq places, et trois adultes à l'arrière selon Hyundai. Les essayeurs saluent l'espace aux genoux, mais trouvent l'assise arrière basse et très inclinée pour les grands gabarits. Le coffre met tout le monde d'accord : **441 litres** au total grâce à un grand double fond baptisé « Megabox », le volume d'une compacte ! Le double fond ajoute à lui seul 119 litres, de quoi loger une grande valise. À l'arrière, l'espace aux genoux est nettement plus généreux que dans l'ID. Polo, plus courte de 10 cm. Seuls regrets : un seuil de chargement haut et aucun coffre à l'avant.
 
 ![](img/ioniq3-megabox.jpg)
 
 ## Recharge
 
-Deux batteries au choix : 42,2 kWh (jusqu'à 344 km WLTP) ou 61 kWh (jusqu'à 496 km). Sur borne rapide, le 10 à 80 % prend environ 29 à 30 minutes selon Hyundai. À la maison, le chargeur embarqué de 11 kW est de série, celui de 22 kW en option, et seulement avec la grande batterie. La Ioniq 3 sait aussi alimenter des appareils électriques (V2L) et gère le Plug & Charge : brancher suffit pour lancer la recharge sur les bornes compatibles.
+Deux batteries au choix : 42,2 kWh en chimie LFP, plus durable et moins chère (jusqu'à 344 km WLTP) ou 61 kWh en chimie NMC (jusqu'à 496 km). La puissance de charge rapide plafonne entre 110 et 119 kW. Sur borne rapide, le 10 à 80 % prend environ 29 à 30 minutes selon Hyundai. À la maison, le chargeur embarqué de 11 kW est de série, celui de 22 kW en option, et seulement avec la grande batterie. La Ioniq 3 sait aussi alimenter des appareils électriques (V2L) et gère le Plug & Charge : brancher suffit pour lancer la recharge sur les bornes compatibles.
