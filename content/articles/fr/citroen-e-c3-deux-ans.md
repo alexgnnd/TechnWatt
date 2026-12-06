@@ -26,8 +26,8 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: false
-une_ordre: null
+une: true
+une_ordre: 1
 une_titre: ''
 une_texte: ''
 une_image: ''
