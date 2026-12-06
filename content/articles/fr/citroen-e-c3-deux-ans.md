@@ -1,20 +1,40 @@
 ---
-titre: "Citroën ë-C3 : deux ans de galères… et une révélation"
+titre: 'Citroën ë-C3 : deux ans de galères… et une révélation'
 rubrique: watt-actualites
 date: 2026-12-06
 heure: '09:50'
 categorie: Citroën
-chapo: "Leasing social, deux petites filles, une seule voiture pour toute la famille… et une ë-C3 bourrée de bugs. Récit de deux ans au volant d'une citadine attachante mais exaspérante."
+infos: ''
 image: img/ec3-route.jpg
 credit: Citroën
+picto: ''
+chapo: Leasing social, deux petites filles, une seule voiture pour toute la famille… et une ë-C3 bourrée de bugs. Récit de deux ans au volant d'une citadine attachante mais exaspérante.
+plus: ''
+moins: ''
+reperes: []
+sources: []
+asin: ''
+lien_abord: ''
 galerie:
   - img/ec3-lac.jpg
   - img/ec3-montagne.jpg
   - img/ec3-profil.jpg
-  - img/ec3-arriere.jpg
   - img/ec3-planche.jpg
   - img/ec3-sieges-avant.jpg
   - img/ec3-porte.jpg
+  - /img/ec3-banquette.jpg
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une: false
+une_ordre: null
+une_titre: ''
+une_texte: ''
+une_image: ''
+note_affiliation: true
+brouillon: false
 ---
 
 Tout commence avec la première édition du leasing social. L'occasion était trop belle : une Citroën ë-C3 You, citadine électrique toute neuve, pour un loyer mensuel imbattable. Sur le papier, l'affaire parfaite pour une deuxième voiture, celle des petits trajets du quotidien, de l'école, des courses et des rendez-vous en ville.
@@ -83,7 +103,7 @@ La douceur de conduite, d'abord : pas de vibrations, pas de bruit de moteur, jus
 
 Au passage, un grand merci à La Chaîne EV, une vraie mine d'or pour les débutants. Ses vidéos ont permis de comprendre la recharge, l'autonomie et les petites astuces du quotidien bien plus vite que la notice !
 
-![](img/ec3-banquette.jpg)
+![](/img/ec3-arriere.jpg)
 
 ## La suite : la prochaine sera…
 
