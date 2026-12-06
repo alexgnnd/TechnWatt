@@ -73,13 +73,13 @@ function load(dir, lang) {
 const RUBS_FR = {
   'watt-actualites': { id: 'actualites', label: 'Actualités', cls: 'c-auto', univers: 'Watt' },
   'watt-a-bord': { id: 'a-bord', label: 'À bord', cls: 'c-auto', univers: 'Watt' },
-  'watt-temoignages': { id: 'temoignages', label: 'Témoignages', cls: 'c-auto', univers: 'Watt' },
+  'watt-temoignages': { id: 'temoignages', label: 'Témoignage', cls: 'c-auto', univers: 'Watt' },
   'tech-smartphones': { id: 'smartphones', label: 'Smartphones', cls: 'c-phone', univers: 'Tech' },
   'tech-objets': { id: 'objets', label: 'Objets connectés', cls: 'c-gadget', univers: 'Tech' },
   'tech-videoprojecteurs': { id: 'videoprojecteurs', label: 'Vidéoprojecteurs', cls: 'c-proj', univers: 'Tech' },
 };
 const RUBS_EN = JSON.parse(JSON.stringify(RUBS_FR));
-RUBS_EN['watt-actualites'].label = 'News'; RUBS_EN['watt-a-bord'].label = 'On board'; RUBS_EN['watt-temoignages'].label = 'Testimonials'; RUBS_EN['tech-objets'].label = 'Connected devices'; RUBS_EN['tech-videoprojecteurs'].label = 'Projectors';
+RUBS_EN['watt-actualites'].label = 'News'; RUBS_EN['watt-a-bord'].label = 'On board'; RUBS_EN['watt-temoignages'].label = 'Testimonial'; RUBS_EN['tech-objets'].label = 'Connected devices'; RUBS_EN['tech-videoprojecteurs'].label = 'Projectors';
 let RUBS = RUBS_FR;
 
 function figInl(src, cr, alt = '') {
