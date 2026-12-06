@@ -1,6 +1,6 @@
 ---
 titre: 'Citroën ë-C3 : deux ans de galères… et une révélation'
-rubrique: watt-actualites
+rubrique: watt-temoignages
 date: 2026-12-06
 heure: '09:50'
 categorie: Citroën
