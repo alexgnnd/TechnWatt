@@ -8,7 +8,7 @@ infos: ''
 image: img/ec3-route-zoom.jpg
 credit: Citroën
 picto: ''
-chapo: Leasing social, deux petites filles, une seule voiture pour toute la famille… et une ë-C3 bourrée de bugs. Récit de deux ans au volant d'une citadine attachante mais exaspérante.
+chapo: Leasing social, une seule voiture pour toute la famille… et une ë-C3 bourrée de bugs. Récit de deux ans au volant d'une citadine attachante mais exaspérante.
 plus: ''
 moins: ''
 reperes: []
