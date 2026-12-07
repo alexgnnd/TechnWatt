@@ -1,6 +1,7 @@
 ---
 titre: "Twingo ou Spring : quelle citadine électrique pas chère choisir ?"
 date: '2026-12-07'
+actualites: true
 chapo: 'Même plateforme, même usine, même batterie… et pourtant, deux philosophies ! La Twingo joue la carte du style et de l''équipement, la Spring celle du prix plancher. Face à elles, deux alternatives méritent aussi le coup d''œil.'
 note: 'Comparatif établi à partir des données officielles des constructeurs et des essais publiés (prix catalogue hors prime CEE). Prix relevés le 7 décembre 2026, susceptibles d''évoluer avec les promotions.'
 intro: |
