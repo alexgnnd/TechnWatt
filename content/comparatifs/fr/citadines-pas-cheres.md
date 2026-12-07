@@ -11,8 +11,6 @@ intro: |
 
   Les deux sont de vraies jumelles. Même plateforme RGEV Small, même usine de Novo Mesto, en Slovénie, même batterie LFP de 27,5 kWh fournie par CATL et même moteur de 82 ch. La différence se joue sur le style, l'équipement et le prix. Point commun à surveiller : aucune des deux n'accepte la recharge rapide de série ! L'option 50 kW, à environ 500 €, est obligatoire à prendre pour ne pas passer des heures à la borne dès qu'il faut quitter la ville.
 
-  Au volant, les deux jumelles surprennent ! Avec 82 ch, la Twingo abat le 0 à 100 km/h en 12,1 s et ne manque pas de souffle en ville ni pour s'insérer sur une voie rapide. La Spring, enfin dotée d'une tenue de route moderne, se montre même un peu plus confortable sur les routes abîmées grâce à ses pneus à flancs hauts, là où la Twingo est jugée plus ferme.
-
   Avec environ 250 km d'autonomie homologuée, ces citadines sont pensées pour le quotidien : trajets domicile-travail, courses, école. Avec une prise à la maison, elles se rechargent la nuit pour quelques euros. Pour les longs trajets, en revanche, il faudra s'arrêter souvent. Face à elles, deux alternatives jouent d'autres cartes : la Citroën ë-C3, seule à offrir cinq places, et la Leapmotor T03, la mieux équipée… mais privée d'aide à l'achat.
 tableau_titre: Le récapitulatif
 alternatives_intro: 'Pas convaincu par les deux jumelles ? Deux autres citadines jouent dans la même gamme de prix, avec d''autres arguments.'
@@ -107,7 +105,7 @@ modeles:
   etiquette: Le meilleur compromis
   image: img/twingo-route-avant.jpg
   credit: Renault
-  texte: 'La Twingo démarre à 19 490 € en finition Évolution, qui embarque déjà le système OpenR Link avec Google intégré, la climatisation et une belle liste d''aides à la conduite. Sa batterie LFP de 27,5 kWh promet 263 km WLTP, le meilleur score des deux jumelles. Seul piège : la recharge est limitée à 6,6 kW de série. Le pack Advanced Charge, à environ 500 €, débloque le 11 kW à domicile et le 50 kW sur borne rapide. Une option obligatoire à prendre !'
+  texte: 'La Twingo démarre à 19 490 € en finition Évolution, qui embarque déjà le système OpenR Link avec Google intégré, la climatisation et une belle liste d''aides à la conduite. Sa batterie LFP de 27,5 kWh promet 263 km WLTP, le meilleur score des deux jumelles. Seul piège : la recharge est limitée à 6,6 kW de série. Le pack Advanced Charge, à environ 500 €, débloque le 11 kW à domicile et le 50 kW sur borne rapide. Une option obligatoire à prendre ! Sur la route, la Twingo se montre vive en ville et à l''aise sur voie rapide. Son train avant, repris de la Renault 5, la rend agile, mais sa suspension reste un peu ferme sur les routes dégradées.'
   plus: Style, Google intégré dès l'entrée de gamme, plus grand coffre du comparatif, sièges arrière coulissants.
   moins: Recharge rapide en option, autonomie juste hors de la ville, 4 places seulement.
   prix: 19 490 €
@@ -120,7 +118,7 @@ modeles:
   image: img/spring-route-avant.jpg
   credit: Dacia
   etiquette: La moins chère
-  texte: 'La nouvelle Spring reprend la plateforme et la technique de la Twingo, avec la même batterie de 27,5 kWh et le même moteur de 82 ch. Elle débute à 17 900 € en finition Expression, et 19 400 € en Journey. Attention : la recharge rapide à 50 kW n''est proposée qu''en option sur la Journey, à environ 500 €. Une option obligatoire à prendre ! Sa carrosserie moins aérodynamique lui coûte un peu d''autonomie, avec 250 km WLTP et environ 215 km en conditions réelles lors des essais.'
+  texte: 'La nouvelle Spring reprend la plateforme et la technique de la Twingo, avec la même batterie de 27,5 kWh et le même moteur de 82 ch. Elle débute à 17 900 € en finition Expression, et 19 400 € en Journey. Attention : la recharge rapide à 50 kW n''est proposée qu''en option sur la Journey, à environ 500 €. Une option obligatoire à prendre ! Sa carrosserie moins aérodynamique lui coûte un peu d''autonomie, avec 250 km WLTP et environ 215 km en conditions réelles lors des essais. Sur la route, la nouvelle Spring n''a plus rien à voir avec l''ancienne ! La tenue de route est rassurante et le confort bien meilleur, grâce à des pneus à flancs hauts. Sur route, la consommation reste contenue, autour de 13 kWh/100 km.'
   plus: Prix plancher, mêmes bases techniques que la Twingo, coffre de 337 L.
   moins: Recharge rapide réservée à la finition haute, autonomie un peu inférieure.
   prix: 17 900 €
@@ -129,7 +127,7 @@ modeles:
   etiquette: La familiale
   image: img/ec3-lac.jpg
   credit: Citroën
-  texte: 'Seule des quatre à proposer cinq places, l''ë-C3 offre aussi la plus grande autonomie (jusqu''à 320 km avec la batterie de 44 kWh) et la recharge la plus rapide, jusqu''à 100 kW. La version à 200 km, avec sa batterie de 30 kWh bruts, démarre à 20 390 €. Confortable et logeable, elle souffre en revanche d''une fiabilité électronique perfectible, racontée en détail dans [notre témoignage après deux ans au volant](/citroen-e-c3-deux-ans) !'
+  texte: 'Seule des quatre à proposer cinq places, l''ë-C3 offre aussi la plus grande autonomie (jusqu''à 320 km avec la batterie de 44 kWh) et la recharge la plus rapide, jusqu''à 100 kW. La version à 200 km, avec sa batterie de 30 kWh bruts, démarre à 20 390 €. Confortable et logeable, elle souffre en revanche d''une fiabilité électronique perfectible, racontée en détail dans [notre témoignage après deux ans au volant](/citroen-e-c3-deux-ans) ! Sur la route, ses 113 ch et ses suspensions à butées hydrauliques en font la plus confortable des quatre, et la plus à l''aise sur voie rapide.'
   plus: Cinq places, recharge jusqu'à 100 kW, jusqu'à 320 km, confort.
   moins: Bugs électroniques, version d'entrée de gamme à 200 km seulement.
   prix: 20 390 €
@@ -143,7 +141,7 @@ modeles:
   credit: Leapmotor
   alternative: true
   etiquette: La mieux équipée
-  texte: 'Pour moins de 20 000 €, la petite chinoise de Stellantis offre un toit panoramique, des sièges chauffants, un écran de 10,1 pouces et une caméra de recul. Sa batterie de 37,3 kWh est la plus grosse des trois citadines à quatre places. Mais son coffre de 210 litres est minuscule et, fabriquée en Chine, elle n''a pas droit à la prime CEE. Une fois les aides déduites, Twingo et Spring passent donc devant !'
+  texte: 'Pour moins de 20 000 €, la petite chinoise de Stellantis offre un toit panoramique, des sièges chauffants, un écran de 10,1 pouces et une caméra de recul. Sa batterie de 37,3 kWh est la plus grosse des trois citadines à quatre places. Mais son coffre de 210 litres est minuscule et, fabriquée en Chine, elle n''a pas droit à la prime CEE. Une fois les aides déduites, Twingo et Spring passent donc devant ! Sur la route, ses 95 ch lui donnent les mêmes reprises que la Twingo, mesurées entre 80 et 120 km/h. Sa petite taille la destine tout de même surtout à la ville.'
   plus: Équipement très complet, batterie généreuse.
   moins: Pas de prime CEE, coffre minuscule, recharge à 48 kW.
   prix: 19 500 €
