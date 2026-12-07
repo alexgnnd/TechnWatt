@@ -234,25 +234,31 @@ ${inner}
 function renderComparatif(c) {
   const head = (c.colonnes || []).map((h) => `<th>${esc(h)}</th>`).join('');
   const rows = (c.tableau || []).map((r) => `<tr><th>${esc(r.critere)}</th>${(r.valeurs || []).map((v) => `<td${v.meilleur ? ' class="best"' : ''}>${esc(v.v)}</td>`).join('')}</tr>`).join('');
-  const cards = (c.modeles || []).map((m, i) => `<article class="cmp-card" id="${esc(c.slug)}-${i + 1}">
-<div class="cmp-rank">${i + 1}</div>
+  const mods = (c.modeles || []);
+  const card = (m, i, alt) => `<article class="cmp-card${alt ? ' cmp-alt' : ''}" id="${esc(c.slug)}-${alt ? 'alt-' : ''}${i + 1}">
+${alt ? '' : `<div class="cmp-rank">${i + 1}</div>`}
 ${m.image ? `<figure class="photo has-img"><img alt="${esc(m.nom)}" loading="lazy" src="${esc(rel(m.image))}"/>${m.credit ? `<figcaption>© ${esc(m.credit)}</figcaption>` : ''}</figure>` : `<figure class="photo"><span>${L.photo}${esc(m.nom)}</span></figure>`}
 <div class="cmp-body">
 ${m.etiquette ? `<span class="cat">${esc(m.etiquette)}</span>` : ''}
 <h3>${esc(m.nom)}</h3>
 ${bodyHtml(m.texte, m.credit)}
-${gallery(m.galerie, m.credit, m.nom, false)}
+${alt ? '' : gallery(m.galerie, m.credit, m.nom, false)}
 ${verdict(m)}
 ${m.prix ? keys([m.prix], L.from) : ''}
 </div>
-</article>`).join('');
+</article>`;
+  const cards = mods.filter((m) => !m.alternative).map((m, i) => card(m, i, false)).join('');
+  const altm = mods.filter((m) => m.alternative);
+  const alts = altm.length ? `<h3 class="cmp-alt-title">${esc(c.alternatives_titre || 'Les alternatives')}</h3>${c.alternatives_intro ? `<p class="cmp-alt-intro">${esc(c.alternatives_intro)}</p>` : ''}<div class="cmp-alts">${altm.map((m, i) => card(m, i, true)).join('')}</div>` : '';
   const picks = (c.conseils || []).length ? `<div class="cmp-pick"><h3>${esc(c.conseils_titre || L.which)}</h3><div class="picks">${c.conseils.map((p) => `<div><b>${esc(p.profil)}</b><span>${esc(p.conseil)}</span></div>`).join('')}</div></div>` : '';
   return `<section class="alt" id="${esc(c.slug)}">
 <div class="wrap">
 <div class="sec-head"><span class="tag">${L.cmp}</span><h2>${esc(c.titre)}</h2>${c.chapo ? `<p>${esc(c.chapo)}</p>` : ''}${c.note ? `<p class="disclaim">${esc(c.note)}</p>` : ''}</div>
-${rows ? `<div class="tbl-wrap"><table class="cmp-tbl"><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table></div>` : ''}
+${c.intro ? `<div class="cmp-intro">${bodyHtml(c.intro)}</div>` : ''}
 <div class="cmp-list">${cards}</div>
+${alts}
 ${picks}
+${rows ? `<h3 class="cmp-tbl-title">${esc(c.tableau_titre || 'Le récapitulatif')}</h3><div class="tbl-wrap"><table class="cmp-tbl"><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table></div>` : ''}
 ${ad(CFG.pub_article)}
 </div>
 </section>`;
