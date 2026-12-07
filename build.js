@@ -307,14 +307,15 @@ function buildLang(lang) {
   page = page.replace('<!--SLIDES-->', slides);
 
   // Derniers articles
-  const latest = arts.slice(0, 9).map((a) => {
+  const feed = [...arts, ...cmps.filter((c) => c.actualites).map((c) => ({ ...c, rubrique: 'watt-actualites', image: c.image || ((c.modeles || [])[0] || {}).image }))].sort((x, y) => String(y.date).localeCompare(String(x.date)));
+  const latest = feed.slice(0, 9).map((a) => {
     const R = RUBS[a.rubrique] || {};
     const meta = (a.reperes || []).slice(0, 2).join(' · ') || (a.prix ? a.prix : '');
     const img = pic(a) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(a)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
     return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(a.slug)}">${img}<span class="m-txt"><span class="cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(a.titre)}</b><span class="m-date">${fdate(a)}</span></span></a>`;
   }).join('\n');
   page = page.replace('<!--LATEST-->', latest);
-  const allNews = arts.map((a) => {
+  const allNews = feed.map((a) => {
     const R = RUBS[a.rubrique] || {};
     const img = pic(a) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(a)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
     const d = new Date(a.date + 'T12:00:00').toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' });
