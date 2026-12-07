@@ -205,6 +205,7 @@ function renderArticle(a, all) {
   const inner = `${headLine(a)}${a.date ? `<time class="a-date" datetime="${esc(a.date)}">${fdate(a)}</time>` : ''}
 <h3>${esc(a.titre)}</h3>
 ${a.chapo ? `<p class="${a.chiffres && a.chiffres.length ? 'chapo' : 'lede'}">${esc(a.chapo)}</p>` : ''}
+<!--FULL:${esc(a.slug)}-->
 ${bodyHtml(a.body, a.credit, a.note_affiliation !== false)}
 ${gallery(a.galerie, a.credit, a.titre)}
 ${verdict(a)}
@@ -213,7 +214,8 @@ ${sources(a)}
 ${amazon(a)}
 ${ad(CFG.pub_article)}
 ${toAbord(a, all)}
-${readMore(a, all)}`;
+${readMore(a, all)}
+<!--/FULL:${esc(a.slug)}-->`;
   if (a.chiffres && a.chiffres.length) {
     const dl = a.chiffres.map((c) => `<div><dt>${esc(c.label)}</dt><dd>${esc(c.valeur)}</dd></div>`).join('');
     const price = a.prix ? `<div class="price">${esc(a.prix)}<small>${esc(a.prix_note || '')}</small></div>` : '';
@@ -255,12 +257,14 @@ ${m.prix ? keys([m.prix], L.from) : ''}
 <div class="wrap">
 ${c.image ? `<figure class="photo has-img cmp-hero" style="margin:0 0 32px;border-radius:18px;overflow:hidden;aspect-ratio:1800/820"><img alt="${esc(c.titre)}" src="${esc(rel(c.image))}" style="width:100%;height:100%;object-fit:cover"/>${c.credit ? `<figcaption>© ${esc(c.credit)}</figcaption>` : ''}</figure>` : ''}
 <div class="sec-head"><span class="tag">${L.cmp}</span><h2>${esc(c.titre)}</h2>${c.chapo ? `<p>${esc(c.chapo)}</p>` : ''}${c.note ? `<p class="disclaim">${esc(c.note)}</p>` : ''}</div>
+<!--FULL:${esc(c.slug)}-->
 ${c.intro ? `<div class="cmp-intro">${bodyHtml(c.intro)}</div>` : ''}
 <div class="cmp-list">${cards}</div>
 ${alts}
 ${picks}
 ${rows ? `<h3 class="cmp-tbl-title">${esc(c.tableau_titre || 'Le récapitulatif')}</h3><div class="tbl-wrap"><table class="cmp-tbl"><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table></div>` : ''}
 ${ad(CFG.pub_article)}
+<!--/FULL:${esc(c.slug)}-->
 </div>
 </section>`;
 }
@@ -327,7 +331,7 @@ function buildLang(lang) {
   page = page.replace('<div class="view" data-view="identite"', legalView(lang) + '\n<div class="view" data-view="identite"');
   const fl = lang === 'en'
     ? '<a href="/#apropos">About</a><a href="/#mentions">Legal notice</a><a href="/#cgu">Terms of use</a><a href="/#confidentialite">Privacy</a><a href="/#contact">Contact</a>'
-    : '<a href="/#apropos">À propos</a><a href="/#mentions">Mentions légales</a><a href="/#cgu">CGU</a><a href="/#confidentialite">Confidentialité</a><a href="/#contact">Contact</a>';
+    : '<a href="/apropos">À propos</a><a href="/mentions">Mentions légales</a><a href="/cgu">CGU</a><a href="/confidentialite">Confidentialité</a><a href="/contact">Contact</a>';
   page = page.replace('<nav class="foot-nav"><a class="ig"', `<nav class="foot-nav">${fl}<a href="#" class="tw-consent" hidden>${lang === 'en' ? 'Cookie settings' : 'Gérer les cookies'}</a><a class="ig"`);
 
   return { page, arts, cmps, une };
@@ -479,6 +483,8 @@ function focusImgs(html) {
   });
 }
 function finalize(page, lang, o) {
+  page = page.replace(/href="\/#(apropos|mentions|cgu|confidentialite|contact)"/g, 'href="/$1"');
+  page = page.replace(/<!--FULL:([^>]+)-->[\s\S]*?<!--\/FULL:\1-->/g, (m, id) => (id === o.slug ? m : `<i class="stub-flag" data-for="${id}" hidden></i>`));
   page = focusImgs(page);
   page = page.replace(/<title>[^<]*<\/title>/, headTags(lang, o));
   page = page.replace(/<html lang="(fr|en)"[^>]*>/, `<html lang="${lang}"${o.slug ? ` data-open="${esc(o.slug)}"` : ''} data-base="${lang === 'en' ? '/en/' : '/'}">`);
@@ -511,6 +517,10 @@ function build() {
       fs.writeFileSync(path.join(dir, a.slug + '.html'), finalize(b.page, lang, o));
       if (lang === 'fr') urls.push({ slug: a.slug, date: a.date, titre: a.titre });
     }
+    for (const [slug, t, d] of [['apropos', 'À propos', "Qui est derrière Tech ⓝ Watt, le média indépendant de la voiture électrique et des nouvelles technologies."], ['contact', 'Contact', 'Écrire à la rédaction de Tech ⓝ Watt : questions, informations, partenariats.'], ['mentions', 'Mentions légales', 'Mentions légales du site Tech ⓝ Watt : éditeur, hébergement, propriété intellectuelle.'], ['cgu', "Conditions générales d'utilisation", "Conditions générales d'utilisation du site Tech ⓝ Watt."], ['confidentialite', 'Politique de confidentialité', 'Données personnelles, cookies et mesure d’audience sur Tech ⓝ Watt.']]) {
+      fs.writeFileSync(path.join(dir, slug + '.html'), finalize(b.page, lang, { slug, title: `${t} | Tech ⓝ Watt`, ogTitle: t, desc: d, ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: t, url: urlOf(lang, slug), inLanguage: lang } }));
+      urls.push({ slug, titre: t });
+    }
     for (const c of b.cmps) {
       const img = ((c.modeles || [])[0] || {}).image;
       const o = { slug: c.slug, title: `${c.titre} | Tech ⓝ Watt`, ogTitle: c.titre, desc: clip(c.chapo || c.titre), image: img, date: c.date, ld: articleLd(lang, c, urlOf(lang, c.slug), img) };
@@ -519,7 +529,6 @@ function build() {
     }
   }
   // Ancienne adresse de la version anglaise
-  fs.writeFileSync(path.join(OUT, 'confidentialite.html'), '<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Politique de confidentialité | Tech ⓝ Watt</title><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0;url=/#confidentialite"><link rel="canonical" href="https://technwatt.com/#confidentialite"></head><body><p><a href="/#confidentialite">Politique de confidentialité de TechnWatt</a></p></body></html>');
   fs.writeFileSync(path.join(OUT, '_redirects'), '/en.html / 301\n/en/* /:splat 301\n/index.html / 301\n');
   const ia = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'anthropic-ai', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'CCBot', 'meta-externalagent'].map((b) => `User-agent: ${b}\nAllow: /\n`).join('\n');
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\n\n${ia}\nSitemap: ${SITE}/sitemap.xml\n`);
