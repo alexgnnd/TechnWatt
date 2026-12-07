@@ -9,7 +9,9 @@ note: 'Comparatif établi à partir des données officielles des constructeurs e
 intro: |
   Moins de 20 000 € pour une voiture électrique neuve, et même autour de 15 000 € une fois la prime CEE déduite : c'est la promesse tenue par la nouvelle génération de citadines ! Renault ouvre le bal avec la Twingo E-Tech, vendue 15 870 € après une prime « Coup de pouce » de 3 620 €. Dacia suit avec la nouvelle Spring, encore moins chère.
 
-  Les deux sont de vraies jumelles. Même plateforme RGEV Small, même usine de Novo Mesto, en Slovénie, même batterie LFP de 27,5 kWh fournie par CATL et même moteur de 82 ch. La différence se joue sur le style, l'équipement et, surtout, la recharge : sur l'une comme sur l'autre, la recharge rapide à 50 kW est une option à prendre obligatoirement, sous peine de longues pauses dès qu'on quitte la ville !
+  Les deux sont de vraies jumelles. Même plateforme RGEV Small, même usine de Novo Mesto, en Slovénie, même batterie LFP de 27,5 kWh fournie par CATL et même moteur de 82 ch. La différence se joue sur le style, l'équipement et le prix. Point commun à surveiller : aucune des deux n'accepte la recharge rapide de série ! L'option 50 kW, à environ 500 €, est obligatoire à prendre pour ne pas passer des heures à la borne dès qu'il faut quitter la ville.
+
+  Au volant, les deux jumelles surprennent ! Avec 82 ch, la Twingo abat le 0 à 100 km/h en 12,1 s et ne manque pas de souffle en ville ni pour s'insérer sur une voie rapide. La Spring, enfin dotée d'une tenue de route moderne, se montre même un peu plus confortable sur les routes abîmées grâce à ses pneus à flancs hauts, là où la Twingo est jugée plus ferme.
 
   Avec environ 250 km d'autonomie homologuée, ces citadines sont pensées pour le quotidien : trajets domicile-travail, courses, école. Avec une prise à la maison, elles se rechargent la nuit pour quelques euros. Pour les longs trajets, en revanche, il faudra s'arrêter souvent. Face à elles, deux alternatives jouent d'autres cartes : la Citroën ë-C3, seule à offrir cinq places, et la Leapmotor T03, la mieux équipée… mais privée d'aide à l'achat.
 tableau_titre: Le récapitulatif
