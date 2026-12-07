@@ -1,6 +1,6 @@
 ---
 titre: 'GTA VI : des électriques partout à Vice City, et des bornes de recharge'
-rubrique: watt-actualites
+rubrique: tech-objets
 date: 2026-11-21
 categorie: Jeu vidéo · L'événement
 infos: ''
