@@ -116,6 +116,6 @@ Encore une dizaine de mois avant de rendre l'ë-C3, en espérant qu'au moins cet
 
 La durée de recharge, en revanche, ne sera pas un critère : avec deux enfants à l'arrière, les pauses sont de toute façon fréquentes !
 
-Une idée de modèle qui coche toutes les cases ? Les suggestions sont les bienvenues, en message privé ou en commentaire sur Instagram ([@technwatt](https://www.instagram.com/technwatt/)) !
+Une idée de modèle qui coche toutes les cases ? Les suggestions sont les bienvenues, en commentaire sur Instagram ([@technwatt](https://www.instagram.com/technwatt/)) ou sur [Facebook ](https://www.facebook.com/profile.php?id=61597009184740)!
 
 Rendez-vous dans dix mois pour la suite de l'aventure, et le choix de la prochaine électrique de la famille !
