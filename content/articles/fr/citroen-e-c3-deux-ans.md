@@ -44,7 +44,7 @@ Plus de deux ans et un peu plus de 22 000 km plus tard, l'heure est venue de fai
 
 ## Au volant : une vraie bonne citadine
 
-Commençons par les bonnes nouvelles, car il y en a ! L'ë-C3 est confortable et agréable à conduire. Les suspensions sont agréables et gomment les dos-d'âne et les rues abîmées, fidèles à la tradition Citroën. En ville, tout se fait en douceur, dans le silence, et la voiture se faufile partout sans effort.
+Commençons par les bonnes nouvelles, car il y en a ! L'ë-C3 est confortable et agréable à conduire. Les suspensions sont moelleuses et gomment les dos-d'âne et les rues abîmées, fidèles à la tradition Citroën. En ville, tout se fait en douceur, dans le silence, et la voiture se faufile partout sans effort.
 
 Le petit volant est un vrai plaisir à manier : il rend la conduite plus vive et facilite les manœuvres. L'affichage placé haut, dans l'axe de la route, tombe parfaitement sous les yeux, sans avoir à baisser le regard. Le coffre est bien dimensionné pour une citadine et accueille sans peine les courses de la semaine. Quant à la prise USB-C, elle est placée exactement là où il faut, juste à côté du support de téléphone. Des détails, mais bien pensés !
 
@@ -116,6 +116,6 @@ Encore une dizaine de mois avant de rendre l'ë-C3, en espérant qu'au moins cet
 
 La durée de recharge, en revanche, ne sera pas un critère : avec deux enfants à l'arrière, les pauses sont de toute façon fréquentes !
 
-Une idée de modèle qui coche toutes les cases ? Les suggestions sont les bienvenues, en commentaire sur Instagram ([@technwatt](https://www.instagram.com/technwatt/)) ou sur [Facebook ](https://www.facebook.com/profile.php?id=61597009184740)!
+Une idée de modèle qui coche toutes les cases ? Les suggestions sont les bienvenues, en message privé ou en commentaire sur Instagram ([@technwatt](https://www.instagram.com/technwatt/)) !
 
 Rendez-vous dans dix mois pour la suite de l'aventure, et le choix de la prochaine électrique de la famille !
