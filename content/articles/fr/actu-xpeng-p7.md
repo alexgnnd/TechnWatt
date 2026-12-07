@@ -16,6 +16,10 @@ reperes:
   - Europe en premier
   - Version européenne
 sources:
+  - nom: Electrive
+    url: https://www.electrive.com/2025/08/07/486-kw-charging-power-xpeng-unveils-new-p7-in-china
+  - nom: Motor1
+    url: https://fr.motor1.com/news/817111/xpeng-p7-arrive-europe-2027/
   - nom: XPeng (communiqué du 27 novembre 2026)
     url: https://www.globenewswire.com/news-release/2026/11/27/3411092/0/en/xpeng-accelerates-global-physical-ai-expansion-at-the-2026-guangzhou-international-automobile-exhibition.html
   - nom: Bevolt
@@ -50,6 +54,10 @@ Dévoilée en Chine en 2025, la nouvelle P7 ne débarquera pas telle quelle. XPe
 La P7 mise d'abord sur son style. Sa silhouette de grand coupé quatre portes a été dessinée sous la direction du designer français Rafik Ferrag, déjà à l'origine de la première P7. Ce design a remporté un Red Dot Design Award en 2026 !
 
 ![](img/xpeng-p7-arriere.jpg)
+
+## Ce que propose déjà la version chinoise
+
+En attendant la fiche européenne, la version chinoise donne une bonne idée de ce qui arrive ! La propulsion associe un moteur arrière de 270 kW à une batterie LFP de 74,9 kWh, pour 702 km d'autonomie. La Long Range passe à une batterie NMC de 92,2 kWh et 820 km, en cycle chinois CLTC, bien plus optimiste que le WLTP européen. La plus sportive abat le 0 à 100 km/h en 3,7 secondes, avec une vitesse maximale bridée à 230 km/h. Côté recharge, son architecture 800 volts accepte jusqu'à 486 kW. Avec ses 5,02 mètres de long et un Cx de 0,201, c'est une vraie flèche ! En Chine, elle démarre à 219 800 yuans, soit environ 26 400 €. Prudence toutefois : les données et les prix européens ne seront annoncés que début 2027.
 
 ## Elle rejoindra la P7+
 
