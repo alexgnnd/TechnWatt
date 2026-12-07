@@ -484,7 +484,7 @@ function focusImgs(html) {
 }
 function finalize(page, lang, o) {
   page = page.replace(/href="\/#(apropos|mentions|cgu|confidentialite|contact)"/g, 'href="/$1"');
-  page = page.replace(/<!--FULL:([^>]+)-->[\s\S]*?<!--\/FULL:\1-->/g, (m, id) => (id === o.slug ? m : `<i class="stub-flag" data-for="${id}" hidden></i>`));
+  page = page.replace(/<!--FULL:([^>]+)-->[\s\S]*?<!--\/FULL:\1-->/g, (m, id) => (id === o.slug ? m : `<i class="stub-flag" data-for="${id}" data-ids="${[...m.matchAll(/ id="([^"]+)"/g)].map((x) => x[1]).join(' ')}" hidden></i>`));
   page = focusImgs(page);
   page = page.replace(/<title>[^<]*<\/title>/, headTags(lang, o));
   page = page.replace(/<html lang="(fr|en)"[^>]*>/, `<html lang="${lang}"${o.slug ? ` data-open="${esc(o.slug)}"` : ''} data-base="${lang === 'en' ? '/en/' : '/'}">`);
@@ -517,7 +517,7 @@ function build() {
       fs.writeFileSync(path.join(dir, a.slug + '.html'), finalize(b.page, lang, o));
       if (lang === 'fr') urls.push({ slug: a.slug, date: a.date, titre: a.titre });
     }
-    for (const [slug, t, d] of [['apropos', 'À propos', "Qui est derrière Tech ⓝ Watt, le média indépendant de la voiture électrique et des nouvelles technologies."], ['contact', 'Contact', 'Écrire à la rédaction de Tech ⓝ Watt : questions, informations, partenariats.'], ['mentions', 'Mentions légales', 'Mentions légales du site Tech ⓝ Watt : éditeur, hébergement, propriété intellectuelle.'], ['cgu', "Conditions générales d'utilisation", "Conditions générales d'utilisation du site Tech ⓝ Watt."], ['confidentialite', 'Politique de confidentialité', 'Données personnelles, cookies et mesure d’audience sur Tech ⓝ Watt.']]) {
+    for (const [slug, t, d] of [['guide', "Le guide de l'électrique", "Recharge, autonomie, aides, entretien : le guide pratique de Tech ⓝ Watt pour bien vivre avec une voiture électrique."], ['apropos', 'À propos', "Qui est derrière Tech ⓝ Watt, le média indépendant de la voiture électrique et des nouvelles technologies."], ['contact', 'Contact', 'Écrire à la rédaction de Tech ⓝ Watt : questions, informations, partenariats.'], ['mentions', 'Mentions légales', 'Mentions légales du site Tech ⓝ Watt : éditeur, hébergement, propriété intellectuelle.'], ['cgu', "Conditions générales d'utilisation", "Conditions générales d'utilisation du site Tech ⓝ Watt."], ['confidentialite', 'Politique de confidentialité', 'Données personnelles, cookies et mesure d’audience sur Tech ⓝ Watt.']]) {
       fs.writeFileSync(path.join(dir, slug + '.html'), finalize(b.page, lang, { slug, title: `${t} | Tech ⓝ Watt`, ogTitle: t, desc: d, ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: t, url: urlOf(lang, slug), inLanguage: lang } }));
       urls.push({ slug, titre: t });
     }
