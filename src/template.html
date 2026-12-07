@@ -745,6 +745,7 @@ a.aff{font-weight:600}
 </section>
 </div>
 <div class="view" data-view="guide" hidden="" id="guide-vue">
+<!--FULL:guide-->
 <div class="rub" hidden="" id="guide">
 <section class="alt guide-top">
 <div class="wrap">
@@ -915,6 +916,7 @@ a.aff{font-weight:600}
 </div>
 </section>
 </div>
+<!--/FULL:guide-->
 </div>
 <div class="view" data-view="watt" hidden="" id="watt">
 <nav aria-label="Rubriques Watt" class="subnav"><div class="wrap"><a href="#actualites">Actualités</a><a href="#a-bord">À bord</a><a href="#comparatif">Comparatif</a><a href="#temoignages">Témoignage</a></div></nav>
@@ -1046,8 +1048,8 @@ a.aff{font-weight:600}
     $('barEv').style.width = (ev100 / max * 100) + '%';
     $('barFuel').style.width = (fuel100 / max * 100) + '%';
   }
-  ['bat','conso','from','mode'].forEach(id => $(id).addEventListener('input', update));
-  update();
+  if($('bat')){ ['bat','conso','from','mode'].forEach(id => $(id).addEventListener('input', update));
+  update(); }
 
 
   /* Navigation */
@@ -1106,7 +1108,8 @@ a.aff{font-weight:600}
   let route=function(){
     const h=decodeURIComponent(location.hash?location.hash.slice(1):(pathSlug()||'accueil'));
     document.title=HOME_T;
-    if(h&&document.querySelector('.stub-flag[data-for="'+CSS.escape(h)+'"]')){ location.replace(BASE+h); return; }
+    const sfx=h&&[...document.querySelectorAll('.stub-flag')].find(x=>x.dataset.for===h||(' '+(x.dataset.ids||'')+' ').includes(' '+h+' '));
+    if(sfx){ location.replace(BASE+sfx.dataset.for+(sfx.dataset.for===h?'':'#'+h)); return; }
     let target=document.getElementById(h), view=target?target.closest('.view'):null;
     if(!view){ view=views[0]; target=null; }
     views.forEach(v=>v.hidden=(v!==view));
@@ -1145,7 +1148,7 @@ a.aff{font-weight:600}
     const a=e.target.closest('a[href^="/"]'); if(!a||e.metaKey||e.ctrlKey||e.shiftKey||a.target) return;
     const u=new URL(a.href,location.href); if(u.origin!==location.origin||!u.pathname.startsWith(BASE)) return;
     const id=decodeURIComponent(u.pathname.slice(BASE.length)).replace(/\.html$/,'');
-    if(!id||!document.getElementById(id)||document.querySelector('.stub-flag[data-for="'+CSS.escape(id)+'"]')) return;
+    if(!id||!document.getElementById(id)||[...document.querySelectorAll('.stub-flag')].some(x=>x.dataset.for===id||(' '+(x.dataset.ids||'')+' ').includes(' '+id+' '))) return;
     e.preventDefault(); history.pushState(null,'',BASE+id); route(); if(
 window.twAds) setTimeout(twAds,60); if(window.twCalc) setTimeout(twCalc,60);
   });
