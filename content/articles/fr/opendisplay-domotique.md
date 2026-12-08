@@ -1,5 +1,5 @@
 ---
-titre: "OpenDisplay : un écran connecté pour piloter toute la maison"
+titre: "OpenDisplay : un écran e-paper connecté pour piloter toute la maison"
 rubrique: tech-objets
 date: 2026-12-08
 heure: "12:05"
