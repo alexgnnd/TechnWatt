@@ -5,8 +5,8 @@ date: 2026-12-08
 heure: "12:05"
 categorie: Domotique · Écran connecté
 infos: ""
-image: "https://files.seeedstudio.com/wiki/Epaper/EN04/OPEL/pair_ha.jpg"
-credit: "Seeed Studio"
+image: "https://community-assets.home-assistant.io/optimized/4X/8/9/8/89832831117d688af14656edc5126cd36f797482_2_994x750.jpeg"
+credit: "Home Assistant Community"
 picto: ""
 chapo: "Agenda, météo, température, consommation électrique ou rappels : un écran à encre électronique peut afficher les informations utiles de la maison sans allumer une tablette. Avec OpenDisplay, ce type de panneau gagne un standard ouvert et une intégration à Home Assistant."
 plus: ""
@@ -63,7 +63,7 @@ L’intégration OpenDisplay est disponible dans Home Assistant. Elle permet d�
 
 La liaison s’effectue en Bluetooth Low Energy. Il faut donc un écran compatible et une installation Home Assistant disposant d’un Bluetooth adapté, directement ou via un relais compatible. Tous les écrans e-paper du marché ne sont pas automatiquement compatibles.
 
-![Écran e-paper OpenDisplay connecté à Home Assistant en Bluetooth](https://files.seeedstudio.com/wiki/Epaper/EN04/OPEL/pair_ha.jpg "© Seeed Studio")
+![Écran e-paper encadré affichant un tableau de bord Home Assistant avec météo, agenda et informations du foyer](https://community-assets.home-assistant.io/original/4X/5/6/8/56870f0386194960ce68bdc5db4003bea441ef25.jpeg "© Home Assistant Community")
 
 ## Ce que l’on peut en faire au quotidien
 
