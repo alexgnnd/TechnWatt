@@ -337,3 +337,9 @@ Tout tient dans un seul boîtier : les régulateurs solaires, l'onduleur et une 
 Pour rouler au soleil, l'ordre des priorités est clair. D'abord des panneaux bien dimensionnés, ensuite une borne capable de suivre le surplus, et la voiture branchée le plus souvent possible en journée. Le reste du temps, une recharge programmée en heures creuses fait très bien le travail. La batterie domestique vient en dernier : c'est un confort, rarement un placement. Exception faite des modèles « plug and play » bien utilisés, qui commencent à tenir la route !
 
 *En tant que Partenaire Amazon, Tech ⓝ Watt réalise un bénéfice sur les achats remplissant les conditions requises. Les prix et la disponibilité sont susceptibles de changer.*
+
+## À lire aussi
+
+- [La recharge bidirectionnelle (V2G) peut-elle réduire la facture ?](/v2g-renault-edf)
+- [Recharger sa voiture sur une prise 220 V : limites et précautions](/cable-220v)
+- [Le réseau français dépasse les 200 000 points de recharge](/bornes-200000)
