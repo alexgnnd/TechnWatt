@@ -1,27 +1,35 @@
 ---
-titre: 'Xiaomi YU7 : le SUV électrique qui vise l’Europe en 2027'
+titre: 'Xiaomi YU7 : le SUV électrique le plus attendu de 2027 !'
 rubrique: watt-actualites
 date: 2026-12-08
-heure: ''
+heure: '22:05'
 categorie: Nouveau modèle
 infos: ''
-image: ''
-credit: ''
+image: img/xiaomi-yu7-route.jpg
+credit: Xiaomi
 picto: voiture
-chapo: Avec le YU7, Xiaomi s’attaque au marché des grands SUV électriques. Autonomie annoncée, architecture 800 volts et technologies embarquées : voici ce que propose ce modèle chinois, et ce qu’il faut savoir avant son arrivée annoncée en Europe.
+chapo: 240 000 commandes en 18 heures, jusqu’à 690 ch, un look de Ferrari et un habitacle bourré de technologie. Après avoir affolé la Chine, le SUV électrique de Xiaomi se prépare pour l’Europe. Voici tout ce qu’il faut savoir !
 plus: ''
 moins: ''
 reperes:
   - Jusqu’à 740 km WLTP annoncés selon version
-  - Architecture électrique 800 V
+  - Jusqu’à 690 ch et 0 à 100 km/h en 3,23 s
   - Arrivée en Europe annoncée pour le second semestre 2027
 sources:
   - nom: Xiaomi – présentation officielle du YU7
     url: https://www.mi.com/global/event/human-car-home-launch-event/
+  - nom: Xiaomi EV – page officielle du YU7
+    url: https://www.xiaomiev.com/yu7
   - nom: Frandroid – essai du Xiaomi YU7
     url: https://www.frandroid.com/marques/xiaomi/2657439_on-a-roule-250-km-avec-la-nouvelle-voiture-electrique-de-xiaomi-une-claque-comme-rarement-on-en-prend
   - nom: Frandroid – arrivée de Xiaomi en Europe
     url: https://www.frandroid.com/marques/3093461_xiaomi-su7-et-yu7-larrivee-en-europe-se-precise-mais-il-faudra-patienter
+  - nom: Motor1 – un SUV aux airs de Ferrari Purosangue
+    url: https://fr.motor1.com/news/744155/suv-xiaomi-yu7-ferrari-purosangue/
+  - nom: Automobile Propre – prix du YU7 en Chine
+    url: https://www.automobile-propre.com/articles/le-tesla-model-y-a-vraiment-du-souci-a-se-faire-le-suv-electrique-de-xiaomi-est-deja-un-enorme-carton/
+  - nom: CarNewsChina – le design du YU7 en débat
+    url: https://carnewschina.com/2025/05/24/xiaomi-yu7-debut-boosts-ferraris-popularity-in-china-amid-design-comparisons/
 asin: ''
 lien_abord: ''
 galerie: []
@@ -32,59 +40,79 @@ prix_note: ''
 encadre_note: ''
 une: false
 une_ordre: 1
-une_titre: 'Xiaomi YU7 : le SUV électrique qui vise l’Europe'
-une_texte: 'Grand SUV, architecture 800 volts et autonomie annoncée jusqu’à 740 km WLTP : Xiaomi prépare son arrivée sur le marché européen.'
-une_image: ''
+une_titre: 'Xiaomi YU7 : le SUV électrique le plus attendu de 2027 !'
+une_texte: '690 ch, un look de Ferrari et un habitacle très high-tech : le SUV de Xiaomi prépare son arrivée en Europe.'
+une_image: img/xiaomi-yu7-route.jpg
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
-Après les smartphones et les objets connectés, Xiaomi veut aussi s’imposer dans l’automobile. Avec le YU7, son deuxième modèle électrique et son premier SUV, le constructeur chinois vise un segment très disputé : celui des grands SUV familiaux à batterie. Présenté en Chine en mai 2025, le YU7 associe une silhouette sportive, un habitacle très technologique et une fiche technique ambitieuse. Son arrivée en Europe est annoncée pour le second semestre 2027, mais plusieurs questions restent ouvertes pour le marché français.
+Après les smartphones et la maison connectée, Xiaomi s’attaque aux grands SUV électriques ! Présenté en Chine en mai 2025 et lancé le 26 juin suivant, le YU7 est le deuxième modèle de la marque après la berline SU7. Le démarrage a été fracassant : 240 000 commandes fermes en 18 heures ! Son arrivée en Europe est annoncée pour le second semestre 2027, de quoi faire de lui l’un des SUV électriques les plus attendus.
 
-## Un grand SUV au style sportif
+![](img/xiaomi-yu7-studio.jpg)
 
-Le Xiaomi YU7 mesure près de cinq mètres de long, pour environ deux mètres de large et un empattement de trois mètres. Il adopte une ligne basse et élancée, assez éloignée de l’image traditionnelle du SUV familial haut perché. Son dessin reprend certains codes de la berline SU7, tout en proposant une carrosserie plus pratique et un espace intérieur généreux.
+## Un air de Ferrari… et d’Aston Martin !
 
-À bord, Xiaomi mise sur une présentation très numérique. Selon les versions et les équipements, le YU7 peut recevoir un grand affichage panoramique projeté à la base du pare-brise, un écran central de 16,1 pouces et des écrans destinés aux passagers arrière. Le constructeur met également en avant des sièges avant à fonction zéro gravité et des réglages électriques pour les places arrière.
+Dès sa présentation, le YU7 a fait parler de lui pour son style. De profil, il rappelle fortement la Ferrari Purosangue, avec ses ailes très marquées et ses hanches arrière sculptées. À l’avant, les phares évoquent ceux de la McLaren 750S. À l’arrière, le feu sur toute la largeur et le becquet en queue de canard font penser à l’Aston Martin DBX.
 
-L’intégration avec l’écosystème Xiaomi constitue l’un des arguments du modèle : l’objectif est de rapprocher les usages du smartphone, de la maison connectée et de la voiture. Reste à vérifier quelles fonctions seront conservées et adaptées dans la version européenne.
+Clin d’œil savoureux : Ferrari Chine a publié sur Weibo une Purosangue dans un vert très proche de celui du YU7 ! Le chef du design de Xiaomi a, de son côté, défendu le style de ses modèles face à ces comparaisons. Différence de taille : la Ferrari cache un V12 de 6,5 litres, le YU7 est 100 % électrique… et coûte une fraction de son prix !
 
-## Trois versions et jusqu’à 740 km d’autonomie WLTP annoncée
+![](img/xiaomi-yu7-arriere.jpg)
 
-En Chine, le YU7 est décliné en trois versions : Standard, Pro et Max. Elles se distinguent par leur motorisation, leur batterie et leurs performances.
+## Un vrai grand SUV
 
-La version Standard dispose d’un moteur arrière de 215 kW, soit environ 292 ch. Les versions Pro et Max adoptent deux moteurs et une transmission intégrale. La puissance atteint 365 kW sur la Pro et 508 kW sur la Max, soit près de 690 ch pour cette dernière. Xiaomi annonce un 0 à 100 km/h en 3,23 secondes pour la version la plus puissante.
+Le YU7 mesure 5 mètres de long, pour environ 2 mètres de large et 3 mètres d’empattement. Sa ligne reste pourtant basse et élancée, loin du SUV familial haut perché. Il reprend certains codes de la berline SU7, avec une carrosserie plus pratique et un espace intérieur très généreux.
 
-Les batteries affichent une capacité de 96,3 kWh ou 101,7 kWh selon la version. Les autonomies communiquées en Chine atteignent 835 km en cycle CLTC. Ce chiffre ne doit pas être comparé directement aux valeurs européennes : le protocole CLTC est généralement plus favorable que le cycle WLTP. Lors de son essai, Frandroid rapporte des autonomies WLTP annoncées de 670 km pour la Standard, 740 km pour la Pro et 710 km pour la Max.
+## Des performances de sportive
 
-Ces chiffres restent des données d’homologation et d’annonce constructeur. L’autonomie réellement constatée dépendra notamment de la vitesse, de la température, du relief, des pneus et de l’utilisation du chauffage ou de la climatisation.
+En Chine, le YU7 existe en trois versions :
 
-## Une architecture 800 volts pour accélérer la recharge
+- **Standard** : un moteur arrière de 235 kW (320 ch), 0 à 100 km/h en 5,88 s.
+- **Pro** : deux moteurs, transmission intégrale, 365 kW (près de 500 ch), 0 à 100 km/h en 4,27 s.
+- **Max** : deux moteurs, 508 kW (690 ch), 0 à 100 km/h en 3,23 s et 253 km/h en pointe. Pour un SUV de 5 mètres, c’est impressionnant !
 
-Les trois versions reposent sur une architecture électrique haute tension de 800 volts avec des composants en carbure de silicium. Sur le papier, cette technologie permet d’accepter des puissances de recharge élevées, à condition de disposer d’une borne compatible.
+![](img/xiaomi-yu7-route.jpg)
 
-Xiaomi annonce jusqu’à 5,2 C de taux de charge et une recharge de 10 à 80 % en 12 minutes sur certaines versions. Attention : cette durée correspond aux conditions annoncées par le constructeur et ne constitue pas une garantie sur une borne quelconque. La puissance réellement obtenue dépend de la température de la batterie, de son niveau de charge, de la borne et de la courbe de recharge.
+## Jusqu’à 740 km d’autonomie WLTP annoncée
 
-La version Standard, avec sa batterie de 96,3 kWh, demande davantage de temps pour le même exercice : les données reprises lors des premiers essais indiquent environ 21 minutes de 10 à 80 %. Il faudra attendre les spécifications définitives européennes pour confirmer les valeurs applicables aux modèles vendus chez nous.
+Les batteries affichent 96,3 kWh ou 101,7 kWh selon la version. En Chine, Xiaomi annonce jusqu’à 835 km en cycle CLTC, un protocole nettement plus favorable que le cycle européen WLTP. Lors de son essai, Frandroid rapporte des autonomies WLTP annoncées de 670 km pour la Standard, 740 km pour la Pro et 710 km pour la Max.
 
-## Une dotation technologique importante, à confirmer en Europe
+Ces chiffres restent des données constructeur. L’autonomie réelle dépendra de la vitesse, de la température, du relief, des pneus et de l’usage du chauffage ou de la climatisation.
 
-Le YU7 met aussi l’accent sur les aides à la conduite, les capteurs et les fonctions connectées. Xiaomi présente une structure de caisse mêlant acier et aluminium, ainsi que différents dispositifs destinés à protéger la batterie et les occupants.
+## Une architecture 800 volts pour recharger vite
 
-Mais une fiche technique chinoise ne suffit pas à préjuger de l’équipement qui sera proposé en France. Les systèmes d’assistance devront notamment être adaptés à la réglementation européenne et aux conditions de circulation locales. Les fonctions connectées, les services en ligne et l’intégration avec les smartphones pourront également varier selon les marchés.
+Toutes les versions reposent sur une architecture 800 volts avec composants en carbure de silicium. Xiaomi annonce une recharge de 10 à 80 % en 12 minutes sur certaines versions, et environ 21 minutes pour la Standard. Attention : ces durées correspondent aux conditions annoncées par le constructeur. La puissance réellement obtenue dépend de la borne, de la température et du niveau de charge de la batterie.
 
-C’est un point important pour un véhicule dont une partie de la promesse repose précisément sur le logiciel et l’écosystème numérique de Xiaomi.
+![](img/xiaomi-yu7-automne.jpg)
+
+## Une finition haut de gamme
+
+À bord, l’ambiance est digne d’un SUV premium ! Les passagers arrière profitent de sièges électriques inclinables jusqu’à 135°, une prestation de limousine. Les sièges avant offrent une position zéro gravité. Et la version Max ajoute des éléments en fibre de carbone, à l’intérieur comme à l’extérieur, ainsi que des jantes de 21 pouces.
+
+![](img/xiaomi-yu7-planche.jpg)
+
+![](img/xiaomi-yu7-places-arriere.jpg)
+
+## La technologie, l’ADN de Xiaomi
+
+Pièce maîtresse du YU7 : l’écran HyperVision. Trois dalles mini-LED projettent l’équivalent d’un affichage de 1,1 mètre à la base du pare-brise. Navigation, multimédia ou données de conduite, tout se personnalise ! Au centre, un écran 3K de 16,1 pouces tourne sous HyperOS, le système maison, avec une puce Snapdragon 8295. Smartphone, maison connectée et voiture communiquent : c’est toute la promesse de l’écosystème Xiaomi.
+
+![](img/xiaomi-yu7-hypervision.jpg)
+
+Côté aides à la conduite, toutes les versions reçoivent un LiDAR sur le toit, un radar 4D, 11 caméras et une puce NVIDIA Thor de 700 TOPS. Ces fonctions sont décrites pour la Chine : elles devront être adaptées à la réglementation européenne, et l’équipement proposé en France reste à confirmer.
+
+![](img/xiaomi-yu7-lidar.jpg)
+
+## Une concurrence de haut vol
+
+En Chine, le YU7 démarre à 253 500 yuans, soit environ 30 200 €, juste sous l’entrée de gamme du Tesla Model Y. En Europe, il trouvera face à lui le Tesla Model Y, le Porsche Macan électrique, l’Audi Q6 e-tron, le BMW iX3 ou encore le Mercedes GLC électrique. Avec ses 5 mètres, il est nettement plus long qu’un Model Y ou un Macan, qui mesurent environ 4,8 mètres. De quoi offrir plus d’espace à bord !
 
 ## Quand arrivera le Xiaomi YU7 en France ?
 
-Xiaomi a annoncé préparer son arrivée sur le marché européen au second semestre 2027 pour les véhicules à conduite à gauche. La France pourrait donc faire partie des marchés concernés, mais le calendrier commercial précis, le réseau de distribution et les modalités de commande dans l’Hexagone restent à confirmer.
+Xiaomi prépare son arrivée en Europe au second semestre 2027, en commençant par l’Allemagne, où son centre de recherche européen est installé à Munich. La France pourrait faire partie des marchés concernés, mais le calendrier, le réseau de distribution et les modalités de commande restent à confirmer.
 
-Aucun tarif français officiel n’est disponible à ce stade. Les prix chinois ne permettent pas de déduire un prix européen : taxes, transport, équipements, homologation, garantie et stratégie commerciale peuvent modifier sensiblement le positionnement final.
+Aucun tarif français officiel n’est disponible à ce stade. Les prix chinois ne permettent pas de deviner le prix européen : taxes, transport, homologation, équipements et garantie peuvent changer sensiblement la donne.
 
-Le YU7 devrait notamment être attendu face aux grands SUV électriques déjà installés ou annoncés sur le marché européen. Son autonomie, sa recharge rapide et son équipement technologique pourraient jouer en sa faveur. Mais son intérêt réel dépendra du prix, du service après-vente, de la disponibilité des pièces et de la capacité de Xiaomi à assurer un suivi logiciel durable en Europe.
+## Un sérieux prétendant, à suivre de près !
 
-## Un sérieux prétendant, mais encore des inconnues
-
-Sur le papier, le Xiaomi YU7 coche de nombreuses cases : grand format familial, autonomie élevée, recharge rapide et habitacle très numérique. Il illustre aussi l’ambition de Xiaomi de devenir un constructeur automobile à part entière, au-delà de son univers de smartphones et d’objets connectés.
-
-Pour les automobilistes français, le plus important reste toutefois à venir : connaître les versions réellement commercialisées, leurs prix, leur autonomie homologuée et les conditions de garantie. D’ici là, le YU7 est un modèle à suivre, mais pas encore une alternative que l’on peut commander officiellement en France.
+Grand format, autonomie élevée, recharge rapide, performances de sportive et habitacle très high-tech : sur le papier, le Xiaomi YU7 coche toutes les cases ! Reste à connaître les versions réellement vendues en France, leurs prix, leur autonomie homologuée et les conditions de garantie. D’ici là, le Tesla Model Y a de quoi surveiller ses rétroviseurs. Rendez-vous en 2027 !
