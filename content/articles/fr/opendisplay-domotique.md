@@ -30,7 +30,7 @@ encadre_titre: ""
 prix: ""
 prix_note: ""
 encadre_note: ""
-une: true
+une: false
 une_ordre: 6
 une_titre: "OpenDisplay : la maison connectée sur un écran à encre électronique"
 une_texte: "Un tableau de bord discret et peu gourmand pour réunir météo, agenda et informations de la maison."
