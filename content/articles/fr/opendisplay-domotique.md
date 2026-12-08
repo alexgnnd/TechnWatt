@@ -78,9 +78,3 @@ Il faut toutefois garder à l’esprit les limites de l’e-paper. Ce n’est pa
 OpenDisplay ne remplace donc pas toutes les applications de la maison. Il ne permet pas, à lui seul, de piloter chaque appareil : il affiche les informations que le système domotique lui transmet. Pour modifier un réglage ou lancer une action, il faut que l’écran et l’automatisation prévoient cette interaction.
 
 La portée du Bluetooth et la compatibilité du matériel sont également à vérifier avant l’achat. Certains relais Bluetooth ne prennent pas en charge les connexions actives nécessaires à l’envoi des images.
-
-## Le verdict Tech ⓝ Watt
-
-OpenDisplay ne promet pas de remplacer le smartphone ou la tablette. Son intérêt est ailleurs : afficher en permanence, à un endroit précis de la maison, les quelques informations qui comptent vraiment. Avec un standard ouvert et Home Assistant dans la boucle, l’écran e-paper pourrait devenir un accessoire discret et pratique de la maison connectée. À condition, bien sûr, de choisir un matériel compatible.
-
-![Écran e-paper couleur affichant les données et commandes d’une maison connectée](https://smarthomecircle.com/static/images/2025/seeed-reterminal-e1002/esphome.webp "© Smart Home Circle")
