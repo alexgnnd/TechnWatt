@@ -5,8 +5,8 @@ date: 2026-12-08
 heure: '12:00'
 categorie: Recharge · V2G
 infos: ''
-image: https://cdn.automobile-propre.com/cdn-cgi/image/width%3D1200/https%3A/cdn.automobile-propre.com/uploads/2025/03/Mobilize-Renault-V2G-conditions-01.jpg
-credit: The Mobility House
+image: img/87fba16c58.webp
+credit: Renault Group
 picto: ''
 chapo: Et si la batterie de votre voiture ne servait pas seulement à rouler ? Avec la recharge bidirectionnelle, elle peut aussi renvoyer de l’électricité au réseau et générer des économies. Renault et EDF veulent accélérer cette pratique en France, avec une offre élargie annoncée pour l’été 2027.
 plus: ''
@@ -34,7 +34,7 @@ une: false
 une_ordre: 5
 une_titre: La voiture électrique, nouvelle alliée de la facture d’électricité
 une_texte: Le V2G permet de restituer de l’énergie au réseau et de valoriser la batterie quand la voiture reste branchée.
-une_image: https://cdn.automobile-propre.com/cdn-cgi/image/width%3D1200/https%3A/cdn.automobile-propre.com/uploads/2025/03/Mobilize-Renault-V2G-conditions-01.jpg
+une_image: img/87fba16c58.webp
 une_image_ordi: ''
 note_affiliation: false
 brouillon: false
