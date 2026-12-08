@@ -81,7 +81,3 @@ L’impact dépendra de la technologie utilisée, de la puissance des échanges 
 Le V2G ne fonctionne pas avec n’importe quelle voiture ni avec une borne classique. Il faut un chargeur embarqué bidirectionnel, une borne compatible, un contrat d’électricité adapté et, selon l’installation, les autorisations nécessaires pour injecter de l’énergie sur le réseau.
 
 C’est précisément ce que Renault et EDF veulent réunir dans une offre globale. Les tarifs, les modèles éligibles et les conditions détaillées de cette nouvelle formule devront être examinés au moment de son lancement.
-
-## Le verdict Tech ⓝ Watt
-
-La voiture électrique pourrait bientôt devenir un peu plus qu’un moyen de transport : une batterie mobile capable de rendre service au réseau et de valoriser l’énergie qu’elle stocke. La promesse est intéressante, à condition de disposer du bon véhicule, de la bonne borne et d’un temps de branchement suffisant. Les économies annoncées sont séduisantes, mais le vrai verdict viendra avec les contrats et les conditions commerciales de l’été 2027.
