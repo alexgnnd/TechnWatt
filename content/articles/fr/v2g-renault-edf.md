@@ -85,5 +85,3 @@ C’est précisément ce que Renault et EDF veulent réunir dans une offre globa
 ## Le verdict Tech ⓝ Watt
 
 La voiture électrique pourrait bientôt devenir un peu plus qu’un moyen de transport : une batterie mobile capable de rendre service au réseau et de valoriser l’énergie qu’elle stocke. La promesse est intéressante, à condition de disposer du bon véhicule, de la bonne borne et d’un temps de branchement suffisant. Les économies annoncées sont séduisantes, mais le vrai verdict viendra avec les contrats et les conditions commerciales de l’été 2027.
-
-![Une Renault électrique branchée à une borne de recharge bidirectionnelle à domicile](https://www.wedrivesolar.nl/uploads/1/3/4/9/13495396/wedrivesolar-r5-hd.jpeg "© We Drive Solar")
