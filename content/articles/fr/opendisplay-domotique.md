@@ -5,8 +5,8 @@ date: 2026-12-08
 heure: "12:05"
 categorie: Domotique · Écran connecté
 infos: ""
-image: "https://community-assets.home-assistant.io/optimized/4X/8/9/8/89832831117d688af14656edc5126cd36f797482_2_994x750.jpeg"
-credit: "Home Assistant Community"
+image: "https://www.yankodesign.com/images/design_news/2025/08/paperless-paper-7-e-ink-frame-brings-digital-art-to-ash-wood/paperless-paper-7-eink-picture-frame-07.jpg"
+credit: "Yanko Design"
 picto: ""
 chapo: "Agenda, météo, température, consommation électrique ou rappels : un écran à encre électronique peut afficher les informations utiles de la maison sans allumer une tablette. Avec OpenDisplay, ce type de panneau gagne un standard ouvert et une intégration à Home Assistant."
 plus: ""
@@ -63,7 +63,7 @@ L’intégration OpenDisplay est disponible dans Home Assistant. Elle permet d�
 
 La liaison s’effectue en Bluetooth Low Energy. Il faut donc un écran compatible et une installation Home Assistant disposant d’un Bluetooth adapté, directement ou via un relais compatible. Tous les écrans e-paper du marché ne sont pas automatiquement compatibles.
 
-![Écran e-paper encadré affichant un tableau de bord Home Assistant avec météo, agenda et informations du foyer](https://community-assets.home-assistant.io/original/4X/5/6/8/56870f0386194960ce68bdc5db4003bea441ef25.jpeg "© Home Assistant Community")
+![Cadre e-paper en bois affichant la météo dans un intérieur lumineux](https://www.yankodesign.com/images/design_news/2025/08/paperless-paper-7-e-ink-frame-brings-digital-art-to-ash-wood/paperless-paper-7-eink-picture-frame-07.jpg "© Yanko Design")
 
 ## Ce que l’on peut en faire au quotidien
 
@@ -83,4 +83,4 @@ La portée du Bluetooth et la compatibilité du matériel sont également à vé
 
 OpenDisplay ne promet pas de remplacer le smartphone ou la tablette. Son intérêt est ailleurs : afficher en permanence, à un endroit précis de la maison, les quelques informations qui comptent vraiment. Avec un standard ouvert et Home Assistant dans la boucle, l’écran e-paper pourrait devenir un accessoire discret et pratique de la maison connectée. À condition, bien sûr, de choisir un matériel compatible.
 
-![Exemple de tableau de bord domotique sur écran e-paper couleur](https://community-assets.home-assistant.io/optimized/4X/7/7/3/77398db2aad3e1fd52140960630b58b6e20459c2_2_666x500.jpeg "© Home Assistant Community")
+![Écran e-paper couleur affichant les données et commandes d’une maison connectée](https://smarthomecircle.com/static/images/2025/seeed-reterminal-e1002/esphome.webp "© Smart Home Circle")
