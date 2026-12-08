@@ -1,40 +1,41 @@
 ---
-titre: "Votre voiture électrique peut-elle vraiment réduire votre facture d’électricité ?"
+titre: Votre voiture électrique peut-elle vraiment réduire votre facture d’électricité ?
 rubrique: watt-actualites
 date: 2026-12-08
-heure: "12:00"
+heure: '12:00'
 categorie: Recharge · V2G
-infos: ""
-image: "https://cdn.automobile-propre.com/cdn-cgi/image/width%3D1200/https%3A/cdn.automobile-propre.com/uploads/2025/03/Mobilize-Renault-V2G-conditions-01.jpg"
-credit: "The Mobility House"
-picto: ""
-chapo: "Et si la batterie de votre voiture ne servait pas seulement à rouler ? Avec la recharge bidirectionnelle, elle peut aussi renvoyer de l’électricité au réseau et générer des économies. Renault et EDF veulent accélérer cette pratique en France, avec une offre élargie annoncée pour l’été 2027."
-plus: ""
-moins: ""
+infos: ''
+image: https://cdn.automobile-propre.com/cdn-cgi/image/width%3D1200/https%3A/cdn.automobile-propre.com/uploads/2025/03/Mobilize-Renault-V2G-conditions-01.jpg
+credit: The Mobility House
+picto: ''
+chapo: Et si la batterie de votre voiture ne servait pas seulement à rouler ? Avec la recharge bidirectionnelle, elle peut aussi renvoyer de l’électricité au réseau et générer des économies. Renault et EDF veulent accélérer cette pratique en France, avec une offre élargie annoncée pour l’été 2027.
+plus: ''
+moins: ''
 reperes:
-  - "V2G : la voiture restitue de l’électricité au réseau"
-  - "Jusqu’à l’équivalent de 10 000 km de recharge par an annoncé par Renault et EDF"
-  - "Déploiement de leur offre globale prévu d’ici l’été 2027"
+  - 'V2G : la voiture restitue de l’électricité au réseau'
+  - Jusqu’à l’équivalent de 10 000 km de recharge par an annoncé par Renault et EDF
+  - Déploiement de leur offre globale prévu d’ici l’été 2027
 sources:
-  - nom: "Renault Group"
-    url: "https://media.renaultgroup.com/renault-group-et-le-groupe-edf-partenaires-pour-rendre-la-voiture-electrique-plus-accessible-et-plus-economique-pour-les-francais/?lang=fra"
-  - nom: "EDF"
-    url: "https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/renault-group-et-le-groupe-edf-partenaires-pour-rendre-la-voiture-electrique-plus-accessible-et-plus-economique-pour-les-francais"
-  - nom: "Renault – Power V2G"
-    url: "https://www.renault.fr/solutions-de-recharge/vehicle-to-grid.html"
-asin: ""
-lien_abord: ""
+  - nom: Renault Group
+    url: https://media.renaultgroup.com/renault-group-et-le-groupe-edf-partenaires-pour-rendre-la-voiture-electrique-plus-accessible-et-plus-economique-pour-les-francais/?lang=fra
+  - nom: EDF
+    url: https://www.edf.fr/groupe-edf/espaces-dedies/journalistes/tous-les-communiques-de-presse/renault-group-et-le-groupe-edf-partenaires-pour-rendre-la-voiture-electrique-plus-accessible-et-plus-economique-pour-les-francais
+  - nom: Renault – Power V2G
+    url: https://www.renault.fr/solutions-de-recharge/vehicle-to-grid.html
+asin: ''
+lien_abord: ''
 galerie: []
 chiffres: []
-encadre_titre: ""
-prix: ""
-prix_note: ""
-encadre_note: ""
+encadre_titre: ''
+prix: ''
+prix_note: ''
+encadre_note: ''
 une: false
 une_ordre: 5
-une_titre: "La voiture électrique, nouvelle alliée de la facture d’électricité"
-une_texte: "Le V2G permet de restituer de l’énergie au réseau et de valoriser la batterie quand la voiture reste branchée."
-une_image: "https://cdn.automobile-propre.com/cdn-cgi/image/width%3D1200/https%3A/cdn.automobile-propre.com/uploads/2025/03/Mobilize-Renault-V2G-conditions-01.jpg"
+une_titre: La voiture électrique, nouvelle alliée de la facture d’électricité
+une_texte: Le V2G permet de restituer de l’énergie au réseau et de valoriser la batterie quand la voiture reste branchée.
+une_image: https://cdn.automobile-propre.com/cdn-cgi/image/width%3D1200/https%3A/cdn.automobile-propre.com/uploads/2025/03/Mobilize-Renault-V2G-conditions-01.jpg
+une_image_ordi: ''
 note_affiliation: false
 brouillon: false
 ---
@@ -48,6 +49,7 @@ V2G signifie « Vehicle-to-Grid », autrement dit « du véhicule vers le résea
 Le principe est assez simple : la voiture est branchée pendant plusieurs heures, mais elle n’a pas besoin de conserver toute son énergie en permanence. Le système tient compte de l’heure de départ programmée et du niveau de batterie souhaité. Il peut donc utiliser une partie de la capacité disponible sans compromettre le prochain trajet.
 
 Il existe plusieurs technologies à ne pas confondre :
+
 - **V2G** : la voiture renvoie de l’électricité vers le réseau.
 - **V2H** (« Vehicle-to-Home ») : elle alimente directement la maison.
 - **V2L** (« Vehicle-to-Load ») : elle fournit du courant à un appareil, comme un ordinateur ou une cafetière.
@@ -56,7 +58,7 @@ Il existe plusieurs technologies à ne pas confondre :
 
 Le 8 octobre 2026, Renault Group et EDF ont annoncé un partenariat autour d’une offre complète : voiture électrique, borne installée à domicile et pilotage intelligent de la recharge. Le dispositif doit s’appuyer notamment sur le V2G et concerner les marques Renault, Alpine et Dacia.
 
-![Une Renault 5 électrique branchée à une borne bidirectionnelle dans une rue résidentielle](https://media.renaultgroup.com/wp-content/uploads/2025/05/b37c7e05deb2e88d58c4f76c2e3881cd-l.jpg "© Renault Group")
+![Une Renault 5 électrique branchée à une borne bidirectionnelle dans une rue résidentielle](/img/87fba16c58.webp "© Renault Group")
 
 Les deux groupes annoncent un déploiement de cette offre globale d’ici l’été 2027. Leur objectif est de rendre la recharge bidirectionnelle plus simple à utiliser, sans demander au conducteur de surveiller lui-même les horaires du réseau.
 
