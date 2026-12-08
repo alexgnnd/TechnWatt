@@ -5,7 +5,7 @@ date: 2026-12-08
 heure: "12:00"
 categorie: Recharge · V2G
 infos: ""
-image: "https://cdn-website.mobilityhouse.com/renault-r5-fahrzeug-mobilize-power_9cc10809b31116b4a0de2137d429fe97.png"
+image: "https://cdn.automobile-propre.com/cdn-cgi/image/width%3D1200/https%3A/cdn.automobile-propre.com/uploads/2025/03/Mobilize-Renault-V2G-conditions-01.jpg"
 credit: "The Mobility House"
 picto: ""
 chapo: "Et si la batterie de votre voiture ne servait pas seulement à rouler ? Avec la recharge bidirectionnelle, elle peut aussi renvoyer de l’électricité au réseau et générer des économies. Renault et EDF veulent accélérer cette pratique en France, avec une offre élargie annoncée pour l’été 2027."
@@ -34,7 +34,7 @@ une: false
 une_ordre: 5
 une_titre: "La voiture électrique, nouvelle alliée de la facture d’électricité"
 une_texte: "Le V2G permet de restituer de l’énergie au réseau et de valoriser la batterie quand la voiture reste branchée."
-une_image: "https://cdn-website.mobilityhouse.com/renault-r5-fahrzeug-mobilize-power_9cc10809b31116b4a0de2137d429fe97.png"
+une_image: "https://cdn.automobile-propre.com/cdn-cgi/image/width%3D1200/https%3A/cdn.automobile-propre.com/uploads/2025/03/Mobilize-Renault-V2G-conditions-01.jpg"
 note_affiliation: false
 brouillon: false
 ---
@@ -55,6 +55,8 @@ Il existe plusieurs technologies à ne pas confondre :
 ## Renault et EDF veulent passer à l’échelle
 
 Le 8 octobre 2026, Renault Group et EDF ont annoncé un partenariat autour d’une offre complète : voiture électrique, borne installée à domicile et pilotage intelligent de la recharge. Le dispositif doit s’appuyer notamment sur le V2G et concerner les marques Renault, Alpine et Dacia.
+
+![Une Renault électrique reliée à une borne bidirectionnelle à domicile](https://framerusercontent.com/images/IppyzMNl8nrPNfCCQ12Jm3oJk.jpg?height=5504&scale-down-to=4096&width=8256 "© Hegg")
 
 Les deux groupes annoncent un déploiement de cette offre globale d’ici l’été 2027. Leur objectif est de rendre la recharge bidirectionnelle plus simple à utiliser, sans demander au conducteur de surveiller lui-même les horaires du réseau.
 
@@ -84,4 +86,4 @@ C’est précisément ce que Renault et EDF veulent réunir dans une offre globa
 
 La voiture électrique pourrait bientôt devenir un peu plus qu’un moyen de transport : une batterie mobile capable de rendre service au réseau et de valoriser l’énergie qu’elle stocke. La promesse est intéressante, à condition de disposer du bon véhicule, de la bonne borne et d’un temps de branchement suffisant. Les économies annoncées sont séduisantes, mais le vrai verdict viendra avec les contrats et les conditions commerciales de l’été 2027.
 
-![Illustration du principe V2G : une voiture électrique reliée à une borne bidirectionnelle et au réseau domestique](https://media.mobilize.com/wp-content/uploads/2023/06/c5b2c99455f1466fe6ab7279d145d6a9-2000x1125.jpg "© Mobilize")
+![Schéma du fonctionnement de la recharge bidirectionnelle Mobilize : échanges d’électricité entre le réseau, la maison et la voiture](https://www.mobilize.com/app/uploads/2024/04/thumbnail-double-impact-of-mobilize-power-1.jpg "© Mobilize")
