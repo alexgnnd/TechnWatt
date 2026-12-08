@@ -83,3 +83,9 @@ L’impact dépendra de la technologie utilisée, de la puissance des échanges 
 Le V2G ne fonctionne pas avec n’importe quelle voiture ni avec une borne classique. Il faut un chargeur embarqué bidirectionnel, une borne compatible, un contrat d’électricité adapté et, selon l’installation, les autorisations nécessaires pour injecter de l’énergie sur le réseau.
 
 C’est précisément ce que Renault et EDF veulent réunir dans une offre globale. Les tarifs, les modèles éligibles et les conditions détaillées de cette nouvelle formule devront être examinés au moment de son lancement.
+
+## Pour aller plus loin
+
+- [Recharge bidirectionnelle : comment fonctionne le V2G ?](/v2g-renault-edf)
+- [Recharger une voiture électrique sur une prise 220 V](/cable-220v)
+- [Panneaux solaires et recharge : le calcul à faire](/solaire-batterie-recharge)
