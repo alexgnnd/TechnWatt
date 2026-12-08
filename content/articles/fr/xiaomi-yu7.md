@@ -43,6 +43,7 @@ une_ordre: 1
 une_titre: 'Xiaomi YU7 : le SUV électrique le plus attendu de 2027 !'
 une_texte: '690 ch, un look de Ferrari et un habitacle très high-tech : le SUV de Xiaomi prépare son arrivée en Europe.'
 une_image: img/xiaomi-yu7-route.jpg
+une_image_ordi: ''
 note_affiliation: false
 brouillon: false
 ---
@@ -68,8 +69,6 @@ En Chine, le YU7 existe en trois versions :
 - **Standard** : un moteur arrière de 235 kW (320 ch), 0 à 100 km/h en 5,88 s.
 - **Pro** : deux moteurs, transmission intégrale, 365 kW (près de 500 ch), 0 à 100 km/h en 4,27 s.
 - **Max** : deux moteurs, 508 kW (690 ch), 0 à 100 km/h en 3,23 s et 253 km/h en pointe. Pour un SUV de 5 mètres, c’est impressionnant !
-
-![](img/xiaomi-yu7-route.jpg)
 
 ## Jusqu’à 740 km d’autonomie WLTP annoncée
 
