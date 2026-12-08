@@ -56,7 +56,7 @@ Il existe plusieurs technologies à ne pas confondre :
 
 Le 8 octobre 2026, Renault Group et EDF ont annoncé un partenariat autour d’une offre complète : voiture électrique, borne installée à domicile et pilotage intelligent de la recharge. Le dispositif doit s’appuyer notamment sur le V2G et concerner les marques Renault, Alpine et Dacia.
 
-![Une Renault électrique reliée à une borne bidirectionnelle à domicile](https://framerusercontent.com/images/IppyzMNl8nrPNfCCQ12Jm3oJk.jpg?height=5504&scale-down-to=4096&width=8256 "© Hegg")
+![Une Renault 5 électrique branchée à une borne bidirectionnelle dans une rue résidentielle](https://media.renaultgroup.com/wp-content/uploads/2025/05/b37c7e05deb2e88d58c4f76c2e3881cd-l.jpg "© Renault Group")
 
 Les deux groupes annoncent un déploiement de cette offre globale d’ici l’été 2027. Leur objectif est de rendre la recharge bidirectionnelle plus simple à utiliser, sans demander au conducteur de surveiller lui-même les horaires du réseau.
 
@@ -86,4 +86,4 @@ C’est précisément ce que Renault et EDF veulent réunir dans une offre globa
 
 La voiture électrique pourrait bientôt devenir un peu plus qu’un moyen de transport : une batterie mobile capable de rendre service au réseau et de valoriser l’énergie qu’elle stocke. La promesse est intéressante, à condition de disposer du bon véhicule, de la bonne borne et d’un temps de branchement suffisant. Les économies annoncées sont séduisantes, mais le vrai verdict viendra avec les contrats et les conditions commerciales de l’été 2027.
 
-![Schéma du fonctionnement de la recharge bidirectionnelle Mobilize : échanges d’électricité entre le réseau, la maison et la voiture](https://www.mobilize.com/app/uploads/2024/04/thumbnail-double-impact-of-mobilize-power-1.jpg "© Mobilize")
+![Une Renault électrique branchée à une borne de recharge bidirectionnelle à domicile](https://www.wedrivesolar.nl/uploads/1/3/4/9/13495396/wedrivesolar-r5-hd.jpeg "© We Drive Solar")
