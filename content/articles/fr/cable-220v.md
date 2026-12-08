@@ -78,3 +78,9 @@ Avant d'acheter, vérifiez dans la notice de la voiture qu'elle accepte bien un 
 ## Et la borne murale ?
 
 Pour rouler beaucoup, la borne murale (wallbox) reste la solution la plus confortable à la maison : bien plus rapide, et pensée pour une recharge chaque nuit. Le câble 220 V, lui, reste un formidable plan B à garder dans le coffre !
+
+## À lire aussi
+
+- [Recharge solaire : comment utiliser sa production pour la voiture](/solaire-batterie-recharge)
+- [V2G : quand la voiture renvoie de l’électricité au réseau](/v2g-renault-edf)
+- [Le cap des 200 000 points de recharge en France](/bornes-200000)
