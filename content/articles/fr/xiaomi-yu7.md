@@ -50,7 +50,7 @@ brouillon: false
 
 Après les smartphones et la maison connectée, Xiaomi s’attaque aux grands SUV électriques ! Présenté en Chine en mai 2025 et lancé le 26 juin suivant, le YU7 est le deuxième modèle de la marque après la berline SU7. Le démarrage a été fracassant : 240 000 commandes fermes en 18 heures ! Son arrivée en Europe est annoncée pour le second semestre 2027, de quoi faire de lui l’un des SUV électriques les plus attendus.
 
-![](img/xiaomi-yu7-studio.jpg)
+![](/img/xiaomi-yu7.png)
 
 ## Un air de Ferrari… et d’Aston Martin !
 
@@ -74,11 +74,11 @@ En Chine, le YU7 existe en trois versions :
 
 Les batteries affichent 96,3 kWh ou 101,7 kWh selon la version. En Chine, Xiaomi annonce jusqu’à 835 km en cycle CLTC, un protocole nettement plus favorable que le cycle européen WLTP. Lors de son essai, Frandroid rapporte des autonomies WLTP annoncées de 670 km pour la Standard, 740 km pour la Pro et 710 km pour la Max.
 
+![](/img/xiaomi-yu7.jpg)
+
 ## Une architecture 800 volts pour recharger vite
 
 Toutes les versions reposent sur une architecture 800 volts avec composants en carbure de silicium. Xiaomi annonce une recharge de 10 à 80 % en 12 minutes sur certaines versions, et environ 21 minutes pour la Standard. La puissance réellement obtenue dépend de la borne, de la température et du niveau de charge de la batterie.
-
-![](img/xiaomi-yu7-automne.jpg)
 
 ## Une finition haut de gamme
 
@@ -111,3 +111,7 @@ Aucun tarif français officiel n’est disponible à ce stade. Les prix chinois 
 ## Un sérieux prétendant, à suivre de près !
 
 Grand format, autonomie élevée, recharge rapide, performances de sportive et habitacle très high-tech : sur le papier, le Xiaomi YU7 coche toutes les cases ! Reste à connaître les versions réellement vendues en France, leurs prix, leur autonomie homologuée et les conditions de garantie. D’ici là, le Tesla Model Y a de quoi surveiller ses rétroviseurs. Rendez-vous en 2027 !
+
+![](/img/xiaomi-yu7-interieur.jpg)
+
+![](/img/xiaomi-yu7-route.jpg)
