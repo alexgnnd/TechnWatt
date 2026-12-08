@@ -55,8 +55,6 @@ Après les smartphones et la maison connectée, Xiaomi s’attaque aux grands SU
 
 Dès sa présentation, le YU7 a fait parler de lui pour son style. De profil, il rappelle fortement la Ferrari Purosangue, avec ses ailes très marquées et ses hanches arrière sculptées. À l’avant, les phares évoquent ceux de la McLaren 750S. À l’arrière, le feu sur toute la largeur et le becquet en queue de canard font penser à l’Aston Martin DBX.
 
-Clin d’œil savoureux : Ferrari Chine a publié sur Weibo une Purosangue dans un vert très proche de celui du YU7 ! Le chef du design de Xiaomi a, de son côté, défendu le style de ses modèles face à ces comparaisons. Différence de taille : la Ferrari cache un V12 de 6,5 litres, le YU7 est 100 % électrique… et coûte une fraction de son prix !
-
 ![](img/xiaomi-yu7-arriere.jpg)
 
 ## Un vrai grand SUV
@@ -77,11 +75,9 @@ En Chine, le YU7 existe en trois versions :
 
 Les batteries affichent 96,3 kWh ou 101,7 kWh selon la version. En Chine, Xiaomi annonce jusqu’à 835 km en cycle CLTC, un protocole nettement plus favorable que le cycle européen WLTP. Lors de son essai, Frandroid rapporte des autonomies WLTP annoncées de 670 km pour la Standard, 740 km pour la Pro et 710 km pour la Max.
 
-Ces chiffres restent des données constructeur. L’autonomie réelle dépendra de la vitesse, de la température, du relief, des pneus et de l’usage du chauffage ou de la climatisation.
-
 ## Une architecture 800 volts pour recharger vite
 
-Toutes les versions reposent sur une architecture 800 volts avec composants en carbure de silicium. Xiaomi annonce une recharge de 10 à 80 % en 12 minutes sur certaines versions, et environ 21 minutes pour la Standard. Attention : ces durées correspondent aux conditions annoncées par le constructeur. La puissance réellement obtenue dépend de la borne, de la température et du niveau de charge de la batterie.
+Toutes les versions reposent sur une architecture 800 volts avec composants en carbure de silicium. Xiaomi annonce une recharge de 10 à 80 % en 12 minutes sur certaines versions, et environ 21 minutes pour la Standard. La puissance réellement obtenue dépend de la borne, de la température et du niveau de charge de la batterie.
 
 ![](img/xiaomi-yu7-automne.jpg)
 
