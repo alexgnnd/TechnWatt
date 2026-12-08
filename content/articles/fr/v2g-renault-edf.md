@@ -86,6 +86,6 @@ C’est précisément ce que Renault et EDF veulent réunir dans une offre globa
 
 ## Pour aller plus loin
 
-- [Recharge bidirectionnelle : comment fonctionne le V2G ?](/v2g-renault-edf)
+- [Le réseau français dépasse les 200 000 points de recharge](/bornes-200000)
 - [Recharger une voiture électrique sur une prise 220 V](/cable-220v)
 - [Panneaux solaires et recharge : le calcul à faire](/solaire-batterie-recharge)
