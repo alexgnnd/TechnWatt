@@ -57,8 +57,7 @@ Les nouveaux agents ne se contentent plus de répondre aux questions : ils rése
 
 ## Dots, l’offensive d’OpenAI
 
-![](img/agents-ia-dots.jpg)
-*© OpenAI*
+![](img/agents-ia-dots.jpg "OpenAI")
 
 Dots, les agents autonomes de ChatGPT, sont arrivés en France le mercredi 2 décembre, en même temps que dans le reste de l’Europe. Il faut un abonnement Plus (23 € par mois) ou Pro (à partir de 103 € par mois). Six partenaires accompagnent le lancement français : BlaBlaCar, Carrefour, Darty, Fnac, leboncoin et Sephora.
 
@@ -72,8 +71,7 @@ Selon Meta, chaque Muse fonctionne dans son propre ordinateur virtuel dans le cl
 
 ## Tâches, la carte que Google n’a pas encore jouée chez nous
 
-![](img/agents-ia-gemini-taches.jpg)
-*© Google*
+![](img/agents-ia-gemini-taches.jpg "Google")
 
 Le 2 décembre, Google a rendu le mode Tâches de Gemini gratuit dans 190 pays et territoires. Mais l’Espace économique européen, le Royaume-Uni et la Suisse en sont exclus pour l’instant : pas de Tâches en France. Google assure y travailler, sans donner de date.
 
