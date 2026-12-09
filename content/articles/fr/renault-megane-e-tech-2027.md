@@ -5,7 +5,7 @@ date: 2026-12-09
 heure: '10:00'
 categorie: Renault
 infos: Compacte électrique · Made in France
-image: /img/Nouvelle-Megane-E-Tech-electric-Techno-1.jpg
+image: /img/Nouvelle-Megane-E-Tech-electric-Techno-4.jpg
 credit: Renault
 picto: ''
 chapo: "Batterie revue, Gemini à bord et recharge accélérée : la Megane E-Tech fait peau neuve. De quoi relancer l'intérêt pour cette compacte électrique ?"
