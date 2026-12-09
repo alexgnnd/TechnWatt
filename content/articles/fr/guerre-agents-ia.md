@@ -40,7 +40,7 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: true
+une: false
 une_ordre: 1
 une_titre: 'Muse, Dots, Tâches : la guerre des agents IA est lancée !'
 une_texte: 'OpenAI et Meta lancent leurs agents IA en France, Google attend, Apple est à la traîne. Une révolution à utiliser avec prudence.'
