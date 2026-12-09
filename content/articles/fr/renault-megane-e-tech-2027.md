@@ -19,6 +19,8 @@ galerie:
 sources:
   - { nom: "Renault – présentation officielle", url: "https://media.renault.com/nouvelle-renault-megane-e-tech-electric-plus-dautonomie-plus-de-technologie-et-toujours-le-meme-plaisir-de-conduite/?lang=fra" }
   - { nom: "Renault – gamme française", url: "https://www.renault.fr/vehicules-electriques/nouvelle-megane.html" }
+  - { nom: "Bevolt – premier essai", url: "https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/356009-essai-renault-megane-e-tech-restylee-plus-dautonomie-mais-plus-de-poids-toujours-aussi-efficace/" }
+  - { nom: "ANSA – essai sur route", url: "https://www.ansa.it/canale_motori/notizie/novita_anticipazione/2026/12/09/nuova-renault-megane-e-tech-electric-my27-la-prova-su-strada-della-compatta_6208678c-7160-4819-ae2f-9c168c2ec8a4.html" }
 ---
 La Megane E-Tech évolue pour sa deuxième partie de carrière. Le changement le plus important ne se voit pas forcément au premier regard : Renault installe une nouvelle batterie LFP de 67 kWh, qui permet à la compacte électrique d'annoncer jusqu'à 500 km d'autonomie WLTP. Mais c'est aussi à bord que cette mise à jour mérite qu'on s'y attarde. Écrans, commandes, aides à la conduite et vie quotidienne : tour du propriétaire pendant que les premiers essais presse ont lieu.
 
@@ -52,11 +54,19 @@ La nouvelle batterie LFP affiche une capacité de 67 kWh. Renault annonce jusqu'
 
 La motorisation est simplifiée : un moteur de 220 ch et deux niveaux de finition. La batterie LFP est notamment choisie pour sa robustesse et son coût, mais son intégration augmente la masse. Renault indique avoir retravaillé les suspensions, la direction et le freinage pour préserver l'équilibre entre confort et dynamisme.
 
-## Les premiers kilomètres restent à départager
+## Au volant : une direction plus précise, un confort un peu moins préservé
 
-Les essais presse se déroulent actuellement. C'est sur la route qu'il faudra vérifier les promesses : confort sur chaussée dégradée, précision de la direction, consommation réelle et efficacité de la recharge sur long trajet. Les chiffres WLTP donnent un point de comparaison, mais ne préjugent pas de l'autonomie sur autoroute, particulièrement à vitesse soutenue ou par temps froid.
+Les premiers journalistes qui ont pris le volant au Portugal saluent le travail réalisé sur le comportement routier. La direction recalibrée est l'un des points forts relevés par Bevolt : elle se montre directe, consistante et précise autour du point milieu. Le train avant répond avec netteté et donne davantage de ressenti au conducteur. Sur les routes sinueuses, le châssis est jugé efficace, la voiture reste bien en appui et encaisse les changements de rythme sans se désunir.
 
-Nous compléterons ce tour à bord avec les impressions de conduite et les mesures relevées pendant les essais. L'objectif sera notamment de voir si les évolutions techniques se traduisent par un vrai progrès au quotidien.
+C'est aussi ce que relève l'agence italienne ANSA, qui décrit une Megane stable et précise dans les enchaînements de virages, mais également rassurante sur les irrégularités rencontrées pendant son parcours. Les deux premiers retours convergent donc sur une voiture bien tenue, qui conserve un tempérament dynamique malgré la prise de poids liée à la nouvelle batterie.
+
+Le revers apparaît surtout sur les chaussées abîmées. Lors de son essai en finition Esprit Alpine équipée de jantes de 20 pouces, Bevolt a trouvé les suspensions plus fermes : dos-d'âne, raccords et nids-de-poule remontent davantage dans l'habitacle. Le journaliste estime que Renault a privilégié la précision et la maîtrise des mouvements de caisse plutôt que le moelleux. Le ressenti peut varier avec les roues de 19 pouces de la finition Techno, mais c'est un point à vérifier lors d'un essai.
+
+Sur autoroute, Bevolt signale également des bruits aérodynamiques assez présents et un léger sifflement. À 120 km/h, le sonomètre du média a relevé 69,5 dB. Le journaliste note enfin une petite hésitation dans la réponse du moteur lors de certaines fortes accélérations, avant que les 220 ch ne délivrent franchement leur puissance.
+
+En ville, la conduite One Pedal est jugée douce : les palettes permettent de moduler la régénération jusqu'à l'arrêt complet, sans à-coup notable au redémarrage. Le Smart Mode adapte pour sa part la réponse de l'accélérateur entre les modes Eco, Confort et Sport. Les premiers essayeurs décrivent donc une compacte plus précise et toujours plaisante à conduire, mais dont le confort sur mauvais revêtement mérite d'être évalué selon la finition et les roues choisies.
+
+Ces impressions proviennent des premiers parcours de presse et ne constituent pas encore un essai longue durée. Elles donnent néanmoins une tendance : Renault semble avoir choisi de préserver le dynamisme de la Megane, quitte à accepter une suspension plus ferme avec les grandes jantes.
 
 ## Prix : à partir de 33 070 € avec l'aide déduite
 
