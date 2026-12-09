@@ -8,7 +8,7 @@ infos: Compacte électrique · Made in France
 image: /img/Nouvelle-Megane-E-Tech-electric-Techno-1.jpg
 credit: Renault
 picto: ''
-chapo: 'Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !'
+chapo: "Batterie revue, Gemini à bord et recharge accélérée : la Megane E-Tech fait peau neuve. De quoi relancer l'intérêt pour cette compacte électrique ?"
 plus: Recharge rapide et régulière, direction plus précise, conduite à une pédale jusqu'à l'arrêt, commandes physiques bien pensées, places arrière accueillantes.
 moins: Autonomie limitée sur autoroute, confort ferme avec les jantes de 20 pouces, bruits d'air à 130 km/h, seuil de coffre haut, absence de rangement sous le capot.
 reperes: []
