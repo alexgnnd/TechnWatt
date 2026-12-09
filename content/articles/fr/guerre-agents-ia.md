@@ -5,8 +5,8 @@ date: 2026-12-09
 heure: '10:00'
 categorie: Intelligence artificielle
 infos: ''
-image: img/agents-ia-dots.jpg
-credit: OpenAI
+image: img/agents-ia-muse.jpg
+credit: Meta
 picto: ''
 chapo: 'Un Jarvis personnel qui fait les courses, trie les mails et réserve les vacances : en une semaine, OpenAI puis Meta ont lancé leurs agents IA en France. Une vraie révolution, qui mérite aussi un peu de recul.'
 plus: ''
@@ -44,7 +44,7 @@ une: true
 une_ordre: 1
 une_titre: 'Muse, Dots, Tâches : la guerre des agents IA est lancée !'
 une_texte: 'OpenAI et Meta lancent leurs agents IA en France, Google attend, Apple est à la traîne. Une révolution à utiliser avec prudence.'
-une_image: img/agents-ia-dots.jpg
+une_image: img/agents-ia-muse.jpg
 note_affiliation: false
 brouillon: false
 ---
@@ -57,14 +57,14 @@ Les nouveaux agents ne se contentent plus de répondre aux questions : ils rése
 
 ## Dots, l’offensive d’OpenAI
 
+![](img/agents-ia-dots.jpg)
+*© OpenAI*
+
 Dots, les agents autonomes de ChatGPT, sont arrivés en France le mercredi 2 décembre, en même temps que dans le reste de l’Europe. Il faut un abonnement Plus (23 € par mois) ou Pro (à partir de 103 € par mois). Six partenaires accompagnent le lancement français : BlaBlaCar, Carrefour, Darty, Fnac, leboncoin et Sephora.
 
 Un exemple : demander un réveillon à 15 € par personne, et le Dot remplit le panier Carrefour en s’arrêtant juste avant le paiement. Le paiement automatique n’est pas encore proposé en France.
 
 ## Muse, la riposte gratuite de Meta
-
-![](img/agents-ia-muse.jpg)
-*© Meta*
 
 Cinq jours plus tard, Meta a répondu avec Muse, son agent personnel. Il est gratuit pour la plupart des usages courants, avec des abonnements en option. Muse continue ses tâches longues après la fermeture de l’application, et peut aussi créer de petits outils, comme un suivi de budget. Il se connecte à Gmail, Outlook et Instagram, ainsi qu’à Carrefour, Cdiscount, Chronopost, Fnac et leboncoin.
 
