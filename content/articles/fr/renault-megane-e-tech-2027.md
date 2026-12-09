@@ -1,33 +1,57 @@
 ---
-titre: "À bord de la Megane E-Tech : plus affûtée, mais toujours perfectible"
+titre: 'À bord de la Megane E-Tech : plus affûtée, mais toujours perfectible'
 rubrique: watt-actualites
 date: 2026-12-09
+heure: ''
 categorie: À bord
-une: false
-brouillon: false
-image: "https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg"
+infos: ''
+image: /img/Nouvelle-Megane-E-Tech-electric-Techno-1.jpg
 credit: Renault
-chapo: "Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !"
+picto: ''
+chapo: 'Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !'
+plus: ''
+moins: ''
 reperes:
   - Batterie LFP de 67 kWh et jusqu'à 500 km WLTP
   - Écran openR link de 12 pouces et Google Gemini
   - Coffre de 440 litres, deux finitions au lancement
-galerie:
-  - "https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg"
-  - "https://asset.epresspack.eu/0701bdba/images/e314f050fa9cc476f5755c35a7292d00-l.jpg"
-  - "https://asset.epresspack.eu/0701bdba/images/691e7f9149fb32d9482f34c4f9660691-l.jpg"
 sources:
-  - { nom: "Renault – médiathèque officielle", url: "https://media.renault.com/nouvelle-renault-megane-e-tech-electric-plus-dautonomie-plus-de-technologie-et-toujours-le-meme-plaisir-de-conduite/?lang=fra" }
-  - { nom: "Bevolt – premier essai", url: "https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/356009-essai-renault-megane-e-tech-restylee-plus-dautonomie-mais-plus-de-poids-toujours-aussi-efficace/" }
-  - { nom: "ANSA – essai sur route", url: "https://www.ansa.it/canale_motori/notizie/novita_anticipazione/2026/12/09/nuova-renault-megane-e-tech-electric-my27-la-prova-su-strada-della-compatta_6208678c-7160-4819-ae2f-9c168c2ec8a4.html" }
-  - { nom: "L'Argus – essai, autonomie et recharge", url: "https://www.largus.fr/actualite-automobile/essai-renault-megane-e-tech-restylee-2027-une-nouvelle-batterie-qui-change-tout-40020959.html" }
-  - { nom: "Caradisiac – essai de la Megane restylée", url: "https://www.caradisiac.com/renault-megane-restylee-pas-qu-une-gueule-225435.htm" }
+  - nom: Renault – médiathèque officielle
+    url: https://media.renault.com/nouvelle-renault-megane-e-tech-electric-plus-dautonomie-plus-de-technologie-et-toujours-le-meme-plaisir-de-conduite/?lang=fra
+  - nom: Bevolt – premier essai
+    url: https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/356009-essai-renault-megane-e-tech-restylee-plus-dautonomie-mais-plus-de-poids-toujours-aussi-efficace/
+  - nom: ANSA – essai sur route
+    url: https://www.ansa.it/canale_motori/notizie/novita_anticipazione/2026/12/09/nuova-renault-megane-e-tech-electric-my27-la-prova-su-strada-della-compatta_6208678c-7160-4819-ae2f-9c168c2ec8a4.html
+  - nom: L'Argus – essai, autonomie et recharge
+    url: https://www.largus.fr/actualite-automobile/essai-renault-megane-e-tech-restylee-2027-une-nouvelle-batterie-qui-change-tout-40020959.html
+  - nom: Caradisiac – essai de la Megane restylée
+    url: https://www.caradisiac.com/renault-megane-restylee-pas-qu-une-gueule-225435.htm
+asin: ''
+lien_abord: ''
+galerie:
+  - https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg
+  - https://asset.epresspack.eu/0701bdba/images/e314f050fa9cc476f5755c35a7292d00-l.jpg
+  - https://asset.epresspack.eu/0701bdba/images/691e7f9149fb32d9482f34c4f9660691-l.jpg
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une: false
+une_ordre: null
+une_titre: ''
+une_texte: ''
+une_image: ''
+une_image_ordi: ''
+note_affiliation: true
+brouillon: false
 ---
+
 ![Renault Megane E-Tech Techno en mouvement sur une route côtière](https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg)
 
-*Infos :* Compacte électrique · Made in France
+_Infos :_ Compacte électrique · Made in France
 
-*Chapô :* Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !
+_Chapô :_ Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !
 
 **Points forts :** recharge rapide et régulière, direction plus précise, conduite à une pédale jusqu'à l'arrêt, commandes physiques bien pensées, places arrière accueillantes.
 
@@ -43,7 +67,7 @@ La silhouette reste connue et l'habitacle conserve l'architecture de la Megane E
 
 La grande nouveauté logicielle, c'est Google Gemini ! L'assistant promet des échanges plus naturels que les commandes vocales classiques. Reste à vérifier à l'usage ce qu'il sait vraiment faire en roulant.
 
-![Écran central openR link et interface Smart Mode de la Megane E-Tech](https://asset.epresspack.eu/0701bdba/images/e314f050fa9cc476f5755c35a7292d00-l.jpg)
+![Écran central openR link et interface Smart Mode de la Megane E-Tech](/img/Nouvelle-Megane-E-Tech-electric-Techno-7.jpg)
 
 ## Une conduite électrique facile à doser
 
@@ -59,7 +83,7 @@ Le coffre affiche 440 litres selon Renault (389 dm³ en norme VDA, une autre mé
 
 Deux finitions sont au programme : Techno et Esprit Alpine. La seconde ajoute une présentation plus sportive, des sièges électriques et massants, un système audio Harman Kardon et des aides au stationnement enrichies. La planche de bord gagne un habillage en TEP sur la Techno et de nouvelles ambiances de sièges.
 
-![Renault Megane E-Tech Techno vue arrière](https://asset.epresspack.eu/0701bdba/images/691e7f9149fb32d9482f34c4f9660691-l.jpg)
+![Renault Megane E-Tech Techno vue arrière](/img/Nouvelle-Megane-E-Tech-electric-Techno-5.jpg)
 
 ## Sous le plancher, une batterie LFP
 
@@ -75,6 +99,8 @@ Le confort partage davantage les essayeurs. Certains jugent la suspension raffer
 
 À vitesse élevée, les bruits d'air sont également perceptibles. L'insonorisation pourrait donc encore progresser sur les longs trajets autoroutiers.
 
+![](/img/Nouvelle-Megane-E-Tech-electric-Techno-2.jpg)
+
 ## Autonomie : une révolution en ville, pas sur l'autoroute
 
 Sur autoroute, un essai a mesuré 24,2 kWh/100 km à 130 km/h réels, par 15 °C, sur un parcours de 190 km. Cela correspond à environ 277 km théoriques avec une batterie pleine. Le poids supplémentaire et la carrosserie plus haute pèsent sur la consommation.
@@ -88,6 +114,8 @@ Les 501 km annoncés selon le cycle WLTP restent donc éloignés de ce que l'on 
 C'est là que la nouvelle batterie change la donne. Lors d'un essai, le passage de 10 à 80 % a été chronométré en 26 minutes, avec un pic à 162 kW et une puissance moyenne de 108 kW.
 
 La courbe de recharge se montre bien plus régulière qu'avec l'ancienne batterie de 60 kWh. Le résultat rejoint le temps annoncé par Renault et constitue une amélioration concrète pour les longs trajets. Il dépend toutefois de plusieurs paramètres : température de la batterie, préconditionnement et puissance disponible sur la borne.
+
+![](/img/Nouvelle-Megane-E-Tech-electric-Techno-6.jpg)
 
 ## Combien ça coûte ?
 
