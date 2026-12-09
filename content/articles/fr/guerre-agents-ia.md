@@ -49,7 +49,7 @@ note_affiliation: false
 brouillon: false
 ---
 
-Depuis Iron Man, beaucoup rêvent d’un Jarvis. Le rêve prend forme ! En une semaine, OpenAI puis Meta ont lancé en France leurs agents IA, capables d’agir à la place de l’utilisateur. Google suit de près, Apple reste à quai. Une vraie révolution, qui mérite aussi un peu de recul.
+Depuis Iron Man, beaucoup rêvent d’un assistant capable de tout gérer à leur place. Le rêve prend forme ! Mais tous les géants ne sont pas sur la même ligne de départ : Google attend son feu vert pour l’Europe, et Apple reste à quai.
 
 ## De l’assistant qui répond à l’assistant qui agit
 
