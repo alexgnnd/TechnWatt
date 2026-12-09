@@ -49,9 +49,9 @@ brouillon: false
 
 ![Renault Megane E-Tech Techno en mouvement sur une route côtière](https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg)
 
-_Infos :_ Compacte électrique · Made in France
+Compacte électrique · Made in France
 
-_Chapô :_ Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !
+Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !
 
 **Points forts :** recharge rapide et régulière, direction plus précise, conduite à une pédale jusqu'à l'arrêt, commandes physiques bien pensées, places arrière accueillantes.
 
