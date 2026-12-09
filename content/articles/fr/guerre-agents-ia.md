@@ -73,7 +73,7 @@ Selon Meta, chaque Muse fonctionne dans son propre ordinateur virtuel dans le cl
 
 ![](img/agents-ia-gemini-taches.jpg "Google")
 
-Le 2 décembre, Google a rendu le mode Tâches de Gemini gratuit dans 190 pays et territoires. Mais l’Espace économique européen, le Royaume-Uni et la Suisse en sont exclus pour l’instant : pas de Tâches en France. Google assure y travailler, sans donner de date.
+Le 2 décembre, Google a rendu le mode Tâches de Gemini gratuit dans 190 pays et territoires. Mais l’Europe en est exclue pour l’instant : pas de Tâches en France. Google assure y travailler, sans donner de date.
 
 ## Apple, à la traîne
 
