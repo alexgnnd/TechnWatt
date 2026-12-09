@@ -1,13 +1,14 @@
 ---
-titre: "À bord de la Megane E-Tech : plus affûtée, mais toujours perfectible"
+titre: 'À bord de la Megane E-Tech : plus affûtée, mais toujours perfectible'
 rubrique: watt-a-bord
 date: 2026-12-09
-heure: ''
+heure: '10:00'
 categorie: Renault
 infos: Compacte électrique · Made in France
-image: "https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg"
+image: https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg
 credit: Renault
-chapo: "Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !"
+picto: ''
+chapo: 'Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !'
 plus: Recharge rapide et régulière, direction plus précise, conduite à une pédale jusqu'à l'arrêt, commandes physiques bien pensées, places arrière accueillantes.
 moins: Autonomie limitée sur autoroute, confort ferme avec les jantes de 20 pouces, bruits d'air à 130 km/h, seuil de coffre haut, absence de rangement sous le capot.
 reperes: []
@@ -25,9 +26,9 @@ sources:
 asin: ''
 lien_abord: ''
 galerie:
-  - "https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg"
-  - "https://asset.epresspack.eu/0701bdba/images/e314f050fa9cc476f5755c35a7292d00-l.jpg"
-  - "https://asset.epresspack.eu/0701bdba/images/691e7f9149fb32d9482f34c4f9660691-l.jpg"
+  - https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg
+  - https://asset.epresspack.eu/0701bdba/images/e314f050fa9cc476f5755c35a7292d00-l.jpg
+  - https://asset.epresspack.eu/0701bdba/images/691e7f9149fb32d9482f34c4f9660691-l.jpg
 chiffres:
   - label: Batterie
     valeur: 67 kWh LFP
@@ -45,11 +46,12 @@ encadre_titre: Les chiffres
 prix: 37 900 €
 prix_note: prix de départ, finition Techno, avant aides
 encadre_note: ''
-une: false
-une_ordre: 0
+une: true
+une_ordre: 1
 une_titre: ''
 une_texte: ''
 une_image: ''
+une_image_ordi: ''
 note_affiliation: true
 brouillon: false
 ---
