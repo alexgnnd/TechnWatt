@@ -7,7 +7,7 @@ une: false
 brouillon: false
 image: "https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg"
 credit: Renault
-chapo: Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !
+chapo: "Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !"
 reperes:
   - Batterie LFP de 67 kWh et jusqu'à 500 km WLTP
   - Écran openR link de 12 pouces et Google Gemini
