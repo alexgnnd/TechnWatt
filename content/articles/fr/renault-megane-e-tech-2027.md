@@ -1,85 +1,100 @@
 ---
-titre: "À bord de la Renault Megane E-Tech : ce qui change dans la compacte électrique"
+titre: "À bord de la Megane E-Tech : plus affûtée, mais toujours perfectible"
 rubrique: watt-actualites
 date: 2026-12-09
 categorie: À bord
 une: false
 brouillon: true
-image: img/megane-avant.jpg
+image: "https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg"
 credit: Renault
-chapo: Nouvelle batterie, interface Google enrichie, conduite à une pédale et habitacle toujours aussi pratique : nous faisons le tour de la Megane E-Tech restylée alors que les premiers essais presse se déroulent actuellement.
+chapo: Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !
 reperes:
   - Batterie LFP de 67 kWh et jusqu'à 500 km WLTP
   - Écran openR link de 12 pouces et Google Gemini
   - Coffre de 440 litres, deux finitions au lancement
 galerie:
-  - img/megane-planche.jpg
-  - img/megane-sieges.jpg
-  - img/megane-phare.jpg
-  - img/megane-profil.jpg
-  - img/megane-arriere.jpg
+  - "https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg"
+  - "https://asset.epresspack.eu/0701bdba/images/e314f050fa9cc476f5755c35a7292d00-l.jpg"
+  - "https://asset.epresspack.eu/0701bdba/images/691e7f9149fb32d9482f34c4f9660691-l.jpg"
 sources:
-  - { nom: "Renault – présentation officielle", url: "https://media.renault.com/nouvelle-renault-megane-e-tech-electric-plus-dautonomie-plus-de-technologie-et-toujours-le-meme-plaisir-de-conduite/?lang=fra" }
-  - { nom: "Renault – gamme française", url: "https://www.renault.fr/vehicules-electriques/nouvelle-megane.html" }
+  - { nom: "Renault – médiathèque officielle", url: "https://media.renault.com/nouvelle-renault-megane-e-tech-electric-plus-dautonomie-plus-de-technologie-et-toujours-le-meme-plaisir-de-conduite/?lang=fra" }
   - { nom: "Bevolt – premier essai", url: "https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/356009-essai-renault-megane-e-tech-restylee-plus-dautonomie-mais-plus-de-poids-toujours-aussi-efficace/" }
   - { nom: "ANSA – essai sur route", url: "https://www.ansa.it/canale_motori/notizie/novita_anticipazione/2026/12/09/nuova-renault-megane-e-tech-electric-my27-la-prova-su-strada-della-compatta_6208678c-7160-4819-ae2f-9c168c2ec8a4.html" }
   - { nom: "L'Argus – essai, autonomie et recharge", url: "https://www.largus.fr/actualite-automobile/essai-renault-megane-e-tech-restylee-2027-une-nouvelle-batterie-qui-change-tout-40020959.html" }
   - { nom: "Caradisiac – essai de la Megane restylée", url: "https://www.caradisiac.com/renault-megane-restylee-pas-qu-une-gueule-225435.htm" }
 ---
-La Megane E-Tech évolue pour sa deuxième partie de carrière. Le changement le plus important ne se voit pas forcément au premier regard : Renault installe une nouvelle batterie LFP de 67 kWh, qui permet à la compacte électrique d'annoncer jusqu'à 500 km d'autonomie WLTP. Mais c'est aussi à bord que cette mise à jour mérite qu'on s'y attarde. Écrans, commandes, aides à la conduite et vie quotidienne : tour du propriétaire pendant que les premiers essais presse ont lieu.
+![Renault Megane E-Tech Techno en mouvement sur une route côtière](https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg)
 
-![](img/megane-avant.jpg)
+*Infos :* Compacte électrique · Made in France
 
-## On retrouve ses marques
+*Chapô :* Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !
 
-La silhouette reste familière et l'habitacle conserve l'architecture connue de la Megane E-Tech. Le poste de conduite s'organise autour du double écran openR, avec l'instrumentation face au conducteur et l'écran central vertical de 12 pouces. L'ensemble s'appuie sur Google intégré : navigation, services connectés et planificateur de trajets électriques sont réunis dans la même interface.
+**Points forts :** recharge rapide et régulière, direction plus précise, conduite à une pédale jusqu'à l'arrêt, commandes physiques bien pensées, places arrière accueillantes.
 
-La nouveauté logicielle mise en avant par Renault est l'arrivée de Google Gemini. L'assistant doit permettre des échanges plus naturels que les commandes vocales classiques. Il faudra toutefois vérifier à l'usage sa disponibilité effective, les fonctions proposées et la qualité de la reconnaissance en conduite.
+**Points faibles :** autonomie limitée sur autoroute, confort ferme avec les jantes de 20 pouces, bruits d'air à 130 km/h, seuil de coffre haut, absence de rangement sous le capot.
 
-![](img/megane-planche.jpg)
+**Les chiffres :** batterie LFP de 67 kWh · 501 km WLTP · 24,2 kWh/100 km à 130 km/h · recharge de 10 à 80 % en 26 min · longueur 4,20 m · coffre de 440 L.
 
-## Une conduite électrique plus facile à doser
+**Prix :** 37 900 €, ou 33 070 € avec la prime Coup de Pouce, sous conditions.
 
-La Megane conserve les palettes derrière le volant pour régler la récupération d'énergie. Plusieurs niveaux sont proposés, jusqu'au mode One Pedal, qui permet de ralentir puis d'arrêter la voiture en relâchant l'accélérateur. En ville et dans les ralentissements, cette fonction limite les passages d'une pédale à l'autre.
+## Des repères familiers
 
-Renault ajoute également le Smart Mode. Le système adapte automatiquement le comportement de la voiture entre les modes Eco, Confort et Sport, en fonction notamment de la sollicitation de l'accélérateur. L'idée est de profiter de la réactivité nécessaire lors d'une accélération, sans conserver en permanence un réglage énergivore.
+La silhouette reste connue et l'habitacle conserve l'architecture de la Megane E-Tech. Le poste de conduite s'organise autour du double écran openR, avec l'instrumentation face au conducteur et un écran central vertical de 12 pouces. Google intégré réunit navigation, services connectés et planificateur de trajets électriques.
 
-## De la place pour les passagers et les bagages
+La grande nouveauté logicielle, c'est Google Gemini ! L'assistant promet des échanges plus naturels que les commandes vocales classiques. Reste à vérifier à l'usage ce qu'il sait vraiment faire en roulant.
 
-La Megane conserve ses dimensions compactes : environ 4,20 m de long pour un empattement de 2,70 m. Le coffre reste annoncé à 440 litres. La présentation intérieure évolue dans le détail, avec notamment une planche de bord habillée de TEP sur la finition Techno et de nouvelles ambiances de sièges.
+![Écran central openR link et interface Smart Mode de la Megane E-Tech](https://asset.epresspack.eu/0701bdba/images/e314f050fa9cc476f5755c35a7292d00-l.jpg)
 
-La gamme française se concentre désormais sur deux finitions, Techno et Esprit Alpine. La seconde ajoute une présentation plus sportive et des équipements supplémentaires, dont des sièges électriques et massants, un système audio Harman Kardon et des aides au stationnement enrichies. Selon la finition et les options, certains équipements peuvent différer.
+## Une conduite électrique facile à doser
 
-![](img/megane-sieges.jpg)
+Les palettes derrière le volant règlent la récupération d'énergie, jusqu'au mode One Pedal, qui ralentit puis arrête la voiture au simple relâchement de l'accélérateur. Idéal en ville et dans les bouchons !
 
-## Ce qui change sous le plancher
+Nouveau venu, le Smart Mode passe automatiquement des modes Eco, Confort et Sport selon la sollicitation de l'accélérateur : de la vivacité quand il faut, de la sobriété le reste du temps.
 
-La nouvelle batterie LFP affiche une capacité de 67 kWh. Renault annonce jusqu'à 500 km d'autonomie WLTP. La puissance de recharge rapide atteint 165 kW et le constructeur annonce un passage de 10 à 80 % en environ 26 minutes. La voiture conserve une architecture 400 volts.
+## De la place pour la famille
 
-La motorisation est simplifiée : un moteur de 220 ch et deux niveaux de finition. La batterie LFP est notamment choisie pour sa robustesse et son coût, mais son intégration augmente la masse. Renault indique avoir retravaillé les suspensions, la direction et le freinage pour préserver l'équilibre entre confort et dynamisme.
+Avec environ 4,20 m de long et 2,70 m d'empattement, la Megane reste compacte. Les places arrière peuvent accueillir des adultes dans de bonnes conditions, avec une assise et un dossier confortables.
 
-## Au volant : plus précise, mais un confort à surveiller
+Le coffre affiche 440 litres selon Renault (389 dm³ en norme VDA, une autre méthode de mesure), mais le seuil de chargement est haut et il n'y a toujours pas de rangement sous le capot avant.
 
-Les premiers essais de presse publiés le 9 décembre permettent de dépasser les seules promesses de Renault. Sur les routes sinueuses, les journalistes de Bevolt et de L'Argus relèvent une direction plus consistante et précise autour du point milieu. Le train avant répond avec netteté et la compacte conserve une bonne agilité, sans sacrifier sa stabilité sur voie rapide. L'Argus apprécie également le meilleur ressenti de la pédale de frein, même si son dosage reste perfectible lorsque la récupération d'énergie est réglée au maximum.
+Deux finitions sont au programme : Techno et Esprit Alpine. La seconde ajoute une présentation plus sportive, des sièges électriques et massants, un système audio Harman Kardon et des aides au stationnement enrichies. La planche de bord gagne un habillage en TEP sur la Techno et de nouvelles ambiances de sièges.
 
-Le confort divise un peu plus. L'Argus estime que les suspensions raffermies restent maîtrisées : la voiture demeure ferme en ville et sur les raccords autoroutiers, mais ne devient pas cassante. Bevolt se montre plus réservé sur les chaussées dégradées, surtout avec les jantes de 20 pouces de la finition Esprit Alpine : dos-d'âne, raccords et nids-de-poule sont alors davantage ressentis. Le choix des roues de 19 pouces sur la finition Techno pourrait rendre le bilan plus conciliant.
+![Renault Megane E-Tech Techno vue arrière](https://asset.epresspack.eu/0701bdba/images/691e7f9149fb32d9482f34c4f9660691-l.jpg)
 
-Sur autoroute, L'Argus a mesuré 24,2 kWh/100 km à 130 km/h réels, par 15 °C, sur un parcours de 190 km. Cela correspond à environ 277 km théoriques avec une batterie pleine. Le gain d'autonomie WLTP ne se traduit donc pas par une révolution sur longs trajets à vitesse élevée : les 100 kg supplémentaires et la hauteur accrue de la carrosserie pèsent sur la consommation. Bevolt a, de son côté, relevé 16,5 kWh/100 km sur son parcours d'essai, soit près de 400 km extrapolés dans ces conditions. Ces deux chiffres ne sont pas directement comparables : vitesse, parcours et conditions de mesure diffèrent.
+## Sous le plancher, une batterie LFP
 
-La recharge constitue le progrès le plus tangible. Lors de son test, L'Argus a chronométré le passage de 10 à 80 % en 26 minutes, avec une puissance moyenne de 108 kW et un pic mesuré à 162 kW. Le média souligne une courbe plus régulière que sur l'ancienne batterie de 60 kWh. La valeur est proche des 26 minutes annoncées par Renault, mais elle reste dépendante de la température de la batterie, du préconditionnement et de la borne utilisée.
+La nouvelle batterie LFP de 67 kWh annonce jusqu'à 501 km WLTP. La recharge rapide grimpe à 165 kW, toujours sur une architecture 400 volts. Un seul moteur de 220 ch est au programme.
 
-Au quotidien, les essayeurs apprécient toujours le dosage facile du moteur de 220 ch et les palettes de récupération d'énergie. Le mode One Pedal permet d'aller jusqu'à l'arrêt complet. L'Argus relève aussi une ergonomie bien pensée, avec des commandes physiques faciles à utiliser, tandis que Bevolt note une insonorisation perfectible à vitesse élevée : L'Argus signale également des bruits d'air à 130 km/h.
+La chimie LFP est choisie pour sa robustesse et son coût, mais elle alourdit la voiture d'environ 100 kg. Renault a donc retravaillé les suspensions, la direction et le freinage.
 
-## À bord : une formule connue, toujours pratique
+## Au volant : plus précise, mais ferme
 
-L'essai de Caradisiac confirme que l'habitacle évolue peu. On retrouve la présentation en double écran et l'environnement Google, désormais enrichi de Gemini. Les changements concernent surtout les matériaux de la planche de bord et certains détails d'équipement. Le média juge les places arrière suffisamment accueillantes pour des adultes, avec une assise et un dossier confortables. Il relève toutefois un seuil de coffre assez haut et l'absence persistante de rangement sous le capot avant.
+Les premiers essais publiés le 9 décembre confirment le travail réalisé sur le châssis. Les journalistes saluent une direction plus consistante et plus précise. La Megane reste agile sur les routes sinueuses et stable sur voie rapide. Le freinage gagne en ressenti, même si son dosage reste perfectible lorsque la récupération d'énergie est réglée au maximum.
 
-Le volume annoncé par Renault reste de 440 litres. Caradisiac mentionne également 389 dm³ selon la norme VDA : les deux chiffres reposent sur des méthodes de mesure différentes et ne doivent pas être confondus. La modularité demeure classique, mais le coffre reste adapté à une compacte familiale.
+Le confort partage davantage les essayeurs. Certains jugent la suspension raffermie bien maîtrisée : ferme en ville, mais jamais cassante. D'autres se montrent plus réservés sur route dégradée, surtout avec les jantes de 20 pouces de la finition Esprit Alpine. Les roues de 19 pouces de la Techno pourraient offrir davantage de souplesse, même si ce point reste à confirmer par un essai comparatif.
 
-Ces premiers essais dessinent une évolution plutôt ciblée. La Megane conserve son comportement dynamique et son habitacle pratique, tandis que la nouvelle batterie améliore surtout la recharge. En revanche, l'autonomie sur autoroute reste sensiblement inférieure aux 501 km WLTP et le confort dépendra du revêtement comme du diamètre des roues. Il faudra encore un essai longue durée pour confirmer ces premières mesures et évaluer la consommation dans des conditions variées.
+À vitesse élevée, les bruits d'air sont également perceptibles. L'insonorisation pourrait donc encore progresser sur les longs trajets autoroutiers.
 
-## Prix : à partir de 33 070 € avec l'aide déduite
+## Autonomie : une révolution en ville, pas sur l'autoroute
 
-Renault annonce un prix d'appel à partir de 33 070 € pour la finition Techno après déduction de la prime Coup de Pouce de 4 830 €. Le tarif catalogue communiqué est de 37 900 €. Les conditions d'éligibilité à l'aide peuvent faire varier le montant réellement payé.
+Sur autoroute, un essai a mesuré 24,2 kWh/100 km à 130 km/h réels, par 15 °C, sur un parcours de 190 km. Cela correspond à environ 277 km théoriques avec une batterie pleine. Le poids supplémentaire et la carrosserie plus haute pèsent sur la consommation.
 
-La Megane E-Tech ne change donc pas de philosophie : une compacte électrique polyvalente, pensée pour la ville comme pour les trajets plus longs. Cette mise à jour améliore surtout les points d'usage — autonomie annoncée, temps de recharge et expérience numérique. Reste maintenant à confirmer au volant le travail annoncé sur le confort et le comportement routier.
+Sur un parcours d'essai plus varié, un autre essai a relevé 16,5 kWh/100 km, soit près de 400 km. Les deux mesures ne sont pas directement comparables : vitesse, parcours et conditions de mesure diffèrent.
+
+Les 501 km annoncés selon le cycle WLTP restent donc éloignés de ce que l'on peut espérer sur autoroute à vitesse soutenue. La Megane devrait toutefois se montrer plus économe sur des trajets mixtes et en ville, où la récupération d'énergie peut davantage jouer son rôle.
+
+## La recharge, le vrai progrès !
+
+C'est là que la nouvelle batterie change la donne. Lors d'un essai, le passage de 10 à 80 % a été chronométré en 26 minutes, avec un pic à 162 kW et une puissance moyenne de 108 kW.
+
+La courbe de recharge se montre bien plus régulière qu'avec l'ancienne batterie de 60 kWh. Le résultat rejoint le temps annoncé par Renault et constitue une amélioration concrète pour les longs trajets. Il dépend toutefois de plusieurs paramètres : température de la batterie, préconditionnement et puissance disponible sur la borne.
+
+## Combien ça coûte ?
+
+La Megane E-Tech démarre à 37 900 € en finition Techno. Son prix peut descendre à 33 070 € après déduction de la prime Coup de Pouce de 4 830 €, sous réserve de remplir les conditions d'éligibilité.
+
+## Le verdict
+
+La Megane E-Tech ne change pas de philosophie : elle reste une compacte électrique polyvalente, à l'aise en ville comme en famille. La recharge progresse nettement et la conduite gagne en précision.
+
+En revanche, l'autonomie sur autoroute reste loin des 501 km WLTP et le confort pourra sembler ferme, particulièrement avec les grandes jantes de 20 pouces. Cette évolution corrige certains points sans transformer la voiture. Un essai longue durée dira si les progrès annoncés se confirment au quotidien !
