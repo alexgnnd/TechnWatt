@@ -4,7 +4,7 @@ rubrique: watt-actualites
 date: 2026-12-09
 categorie: À bord
 une: false
-brouillon: true
+brouillon: false
 image: "https://asset.epresspack.eu/0701bdba/images/f0011b950eefe75ad7ac64a4328af726-l.jpg"
 credit: Renault
 chapo: Nouvelle batterie, Google Gemini à bord et conduite à une pédale : la Megane E-Tech restylée passe entre les mains des essayeurs. Verdict : une compacte toujours aussi pratique, qui recharge enfin plus vite !
