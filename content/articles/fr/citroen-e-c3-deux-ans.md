@@ -86,7 +86,7 @@ Un seul bug a fini par être corrigé : le voyant d'airbag passager, allumé en 
 
 Cerise sur le gâteau, deux rappels constructeur sont venus s'ajouter au tableau : l'un pour la barre anti-roulis, l'autre pour l'ABS. Toujours très rassurant...
 
-Et visiblement, ce n'est pas un cas isolé : d'autres propriétaires d'ë-C3 décrivent les mêmes déboires.
+Et visiblement, ce n'est pas un cas isolé : d'autres propriétaires d'ë-C3 décrivent les mêmes déboires dans de nombreuses pages Facebook.
 
 ## Six passages en concession, zéro solution
 
