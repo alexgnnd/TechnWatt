@@ -66,7 +66,7 @@ Résultat, l’électrique ne séduit plus seulement les convaincus de la premi�
 
 Cette offre, justement, n’a jamais été aussi fournie : selon Transport & Environment, une soixantaine de nouveaux modèles électriques auront été lancés en 2026, soit presque quatre fois la moyenne annuelle de 2021 à 2025, et les ventes de modèles à moins de 25 000 euros devraient être sept fois supérieures à celles de 2024 !
 
-![](img/twingo-ville.jpg "Renault")
+![](/img/polo-feux.jpg "Renault")
 
 Le symbole de cette démocratisation reste la Renault Twingo E-Tech, qui revient plus de trente ans après la première génération, cette fois 100 % électrique, avec 82 ch, une batterie de 27,5 kWh et un prix de départ sous les 20 000 euros, comme le détaille [notre article sur la Twingo](/actu-twingo).
 
