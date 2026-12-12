@@ -8,13 +8,13 @@ infos: ''
 image: img/twingo-route-avant.jpg
 credit: Renault
 picto: ''
-chapo: 'Essence à plus de 2 euros, ventes records, Twingo électrique, bornes partout… et une Europe qui assouplit ses règles. En 2026, la voiture électrique est devenue le choix de presque un acheteur sur deux en France ! Le bilan complet.'
+chapo: Essence à plus de 2 euros, ventes records, Twingo électrique, bornes partout… et une Europe qui assouplit ses règles. En 2026, la voiture électrique est devenue le choix de presque un acheteur sur deux en France ! Le bilan complet.
 plus: ''
 moins: ''
 reperes:
   - '47 % de parts de marché en novembre : l’électrique passe devant les hybrides'
-  - 'Plus de 200 000 points de charge publics et 2 millions de voitures électriques en circulation'
-  - 'Environ 60 nouveaux modèles électriques lancés en Europe en 2026'
+  - Plus de 200 000 points de charge publics et 2 millions de voitures électriques en circulation
+  - Environ 60 nouveaux modèles électriques lancés en Europe en 2026
 sources:
   - nom: Motor1 – l’électrique dépasse l’hybride en novembre
     url: https://fr.motor1.com/news/817455/marche-automobile-francais-electrique-depasse-hybride-novembre-2026/
@@ -71,8 +71,6 @@ Cette offre, justement, n’a jamais été aussi fournie : selon Transport & Env
 Le symbole de cette démocratisation reste la Renault Twingo E-Tech, qui revient plus de trente ans après la première génération, cette fois 100 % électrique, avec 82 ch, une batterie de 27,5 kWh et un prix de départ sous les 20 000 euros, comme le détaille [notre article sur la Twingo](/actu-twingo).
 
 Face à elle, Volkswagen a fait passer sa Polo à l’électrique pour défier la Renault 5 E-Tech et la Peugeot E-208, un duel à retrouver dans [notre article sur l’ID.Polo](/actu-id-polo).
-
-![](img/xiaomi-yu7-route.jpg "Xiaomi")
 
 Le Mondial de l’Auto, qui s’est tenu à Paris du 12 au 18 octobre, a confirmé cette effervescence, tandis que les constructeurs chinois préparent déjà la suite, à l’image du [Xiaomi YU7](/xiaomi-yu7), l’un des SUV électriques les plus attendus en Europe.
 
