@@ -5,10 +5,10 @@ date: 2026-12-12
 heure: '22:50'
 categorie: Actualités
 infos: ''
-image: img/iphone-duo-couleurs.jpg
+image: /img/iphone-duo-tailles.jpg
 credit: Apple
 picto: ''
-chapo: 'Un iPhone qui se plie, des lunettes qui deviennent intelligentes, des agents IA qui agissent à notre place, des PC qui coûtent plus cher… 2026 a secoué nos habitudes ! Le bilan complet, thème par thème.'
+chapo: Un iPhone qui se plie, des lunettes qui deviennent intelligentes, des agents IA qui agissent à notre place, des PC qui coûtent plus cher… 2026 a secoué nos habitudes ! Le bilan complet, thème par thème.
 plus: ''
 moins: ''
 reperes:
@@ -37,7 +37,7 @@ encadre_note: ''
 une: false
 une_ordre: 1
 une_titre: 'L’année tech 2026 : tout ce qu’il faut retenir !'
-une_texte: 'Pliables, lunettes IA, agents, flambée de la mémoire… le bilan complet de l’année tech.'
+une_texte: Pliables, lunettes IA, agents, flambée de la mémoire… le bilan complet de l’année tech.
 une_image: img/iphone-duo-couleurs.jpg
 une_image_ordi: ''
 note_affiliation: false
@@ -46,11 +46,9 @@ brouillon: false
 
 ## 📱 Smartphones : l’année du pliable
 
-![](img/iphone-duo-tailles.jpg "Apple")
+![](/img/iphone-duo-messagerie.jpg "Apple")
 
 Après des années de prudence, Apple a fini par franchir le pas : annoncé le 9 septembre et en vente depuis le 23 octobre, l’[iPhone Duo](/iphone-duo) est le premier smartphone pliable de la marque, qui rejoint ainsi Samsung et Google sur un terrain qu’elle observait jusque-là de loin !
-
-![](img/pixel11-couleurs.jpg "Google")
 
 Ce n’est d’ailleurs pas un hasard si Apple s’y met maintenant, car 2026 a aussi été l’année où les pliables plus larges ont percé, à l’image du Samsung Galaxy Z Fold 8, régulièrement cité parmi les meilleurs appareils de l’année. Pour ceux qui ne veulent pas dépenser une fortune, le milieu de gamme reste une valeur sûre : selon Android Authority, le Pixel 10a demeure le meilleur rapport qualité-prix sous Android, autour de 500 dollars.
 
@@ -67,8 +65,6 @@ Dans le même temps, l’IA s’est installée au cœur de la recherche en ligne
 ![](img/meta-ray-ban-display.jpg "Meta")
 
 Si un objet a symbolisé l’année, ce sont sans doute les lunettes intelligentes, qui réunissent caméra, audio, commande vocale et traduction dans une forme que tout le monde sait déjà porter. Meta, Google avec Android XR, mais aussi Rokid ou RayNeo se disputent désormais ce marché naissant, et les [lunettes Meta Ray-Ban Display](/lunettes-meta) en sont l’exemple le plus abouti avec leur petit écran intégré.
-
-![](img/pixel-watch-5-duo.jpg "Google")
 
 Au poignet, la tendance est plutôt à la discrétion, et le bracelet Fitbit Air figure parmi les produits les plus remarqués de l’année, preuve que tout ne passe pas forcément par un écran toujours plus grand.
 
