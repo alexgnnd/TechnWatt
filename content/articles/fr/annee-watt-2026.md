@@ -5,7 +5,7 @@ date: 2026-12-12
 heure: '22:50'
 categorie: Actualités
 infos: ''
-image: img/twingo-route-avant.jpg
+image: /img/twingo-virage.jpg
 credit: Renault
 picto: ''
 chapo: Essence à plus de 2 euros, ventes records, Twingo électrique, bornes partout… et une Europe qui assouplit ses règles. En 2026, la voiture électrique est devenue le choix de presque un acheteur sur deux en France ! Le bilan complet.
