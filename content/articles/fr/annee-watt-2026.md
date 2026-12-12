@@ -55,6 +55,8 @@ brouillon: false
 Mois après mois, les records sont tombés !
 
 - **Premier semestre :** 241 563 voitures électriques immatriculées, soit 62 % de plus qu’un an plus tôt, avec une part record de 30 % en juin.
+
+
 - **Juillet :** 35,1 % des immatriculations neuves selon le service statistique du ministère de la Transition écologique.
 - **Novembre :** 47 % de parts de marché selon AAA Data, contre 40 % pour l’ensemble des hybrides. Une première !
 
@@ -68,19 +70,29 @@ Le bilan définitif tombera début janvier avec les chiffres de décembre. En Eu
 
 **Un public plus large.** L’électrique ne séduit plus seulement les convaincus : la technologie est mieux connue et touche désormais tous les profils d’acheteurs.
 
+![](img/megane-route-avant.jpg "Renault")
+
 ## 🚗 Une avalanche de nouveautés
 
 Selon Transport & Environment, une soixantaine de nouveaux modèles électriques auront été lancés en 2026, presque quatre fois la moyenne annuelle de 2021 à 2025. Les ventes de modèles à moins de 25 000 euros devraient être sept fois supérieures à celles de 2024 !
 
 **Renault Twingo E-Tech.** Le retour d’une icône, cette fois 100 % électrique, avec 82 ch, une batterie de 27,5 kWh et un prix de départ sous les 20 000 euros. À lire : [notre article sur la Twingo](/actu-twingo).
 
+![](img/twingo-ville.jpg "Renault")
+
 **Volkswagen ID.Polo.** La Polo passe à l’électrique pour défier la Renault 5 E-Tech et la Peugeot E-208. À lire : [notre article sur l’ID.Polo](/actu-id-polo).
 
+![](img/polo-route-avant.jpg "Volkswagen")
+
 **Le Mondial de l’Auto** s’est tenu du 12 au 18 octobre à Paris. Côté nouveautés chinoises, le [Xiaomi YU7](/xiaomi-yu7) fait partie des modèles les plus attendus en Europe.
+
+![](img/xiaomi-yu7-route.jpg "Xiaomi")
 
 ## 🔌 La recharge suit
 
 Fin août, la France comptait plus de 200 000 points de charge ouverts au public, avec une fréquentation en hausse de 27 % sur un an. Le parc a franchi le cap des 2 millions de voitures 100 % électriques en circulation. À lire : [200 000 bornes en France](/bornes-200000).
+
+![](img/twingo-recharge.jpg "Renault")
 
 ## 🇪🇺 L’Europe assouplit la fin du thermique
 

@@ -48,13 +48,19 @@ brouillon: false
 
 **Apple franchit le pas !** Annoncé le 9 septembre et en vente depuis le 23 octobre, l’[iPhone Duo](/iphone-duo) est le premier smartphone pliable de la marque. Après des années de prudence, Apple rejoint enfin Samsung et Google sur ce terrain.
 
+![](img/iphone-duo-tailles.jpg "Apple")
+
 **Le pliable devient grand public.** 2026 a été l’année de percée des pliables plus larges, et d’autres arrivent. Le Samsung Galaxy Z Fold 8 figure parmi les appareils salués par la presse spécialisée.
 
 **Le milieu de gamme reste malin.** Selon Android Authority, le Pixel 10a reste le meilleur Android autour de 500 dollars.
 
+![](img/pixel11-couleurs.jpg "Google")
+
 ## 🤖 IA : des assistants aux agents
 
 **Les agents IA débarquent !** L’application Codex d’OpenAI est arrivée sur Mac le 2 février, puis sur Windows le 4 mars. En fin d’année, la bataille s’est étendue au grand public avec Muse, Dots et Tâches : à lire dans notre article sur [la guerre des agents IA](/guerre-agents-ia).
+
+![](img/agents-ia-muse.jpg "Meta")
 
 **L’IA s’installe dans la recherche.** À Google I/O, le 19 mai, Gemini 3.5 Flash est devenu le modèle par défaut du mode IA de Google.
 
@@ -64,7 +70,13 @@ brouillon: false
 
 Les lunettes intelligentes ont été la grande tendance de 2026 : caméra, audio, commande vocale et traduction dans une forme familière. Meta, Google avec Android XR, Rokid ou RayNeo se disputent le terrain. À lire : notre article sur les [lunettes Meta Ray-Ban Display](/lunettes-meta).
 
+![](img/meta-ray-ban-display.jpg "Meta")
+
+![](img/lunettes-android-xr.jpg "Google")
+
 Côté poignet, le bracelet Fitbit Air figure aussi parmi les produits marquants de l’année.
+
+![](img/pixel-watch-5-duo.jpg "Google")
 
 ## 💻 Le choc des prix : la mémoire flambe
 
