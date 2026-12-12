@@ -3,7 +3,7 @@ titre: 'L’année Watt 2026 : l’électrique change de dimension !'
 rubrique: watt-actualites
 date: 2026-12-12
 heure: '22:50'
-categorie: Bilan de l’année
+categorie: Actualités
 infos: ''
 image: img/twingo-route-avant.jpg
 credit: Renault
@@ -61,8 +61,6 @@ Le premier déclencheur est à chercher à la pompe : en septembre, le litre d�
 
 Résultat, l’électrique ne séduit plus seulement les convaincus de la première heure, mais touche désormais des acheteurs de tous profils, mieux informés et rassurés par une offre bien plus large.
 
-![](img/megane-route-avant.jpg "Renault")
-
 ## 🚗 Une avalanche de nouveautés
 
 Cette offre, justement, n’a jamais été aussi fournie : selon Transport & Environment, une soixantaine de nouveaux modèles électriques auront été lancés en 2026, soit presque quatre fois la moyenne annuelle de 2021 à 2025, et les ventes de modèles à moins de 25 000 euros devraient être sept fois supérieures à celles de 2024 !
@@ -73,8 +71,6 @@ Le symbole de cette démocratisation reste la Renault Twingo E-Tech, qui revient
 
 Face à elle, Volkswagen a fait passer sa Polo à l’électrique pour défier la Renault 5 E-Tech et la Peugeot E-208, un duel à retrouver dans [notre article sur l’ID.Polo](/actu-id-polo).
 
-![](img/polo-route-avant.jpg "Volkswagen")
-
 Le Mondial de l’Auto, qui s’est tenu à Paris du 12 au 18 octobre, a confirmé cette effervescence, tandis que les constructeurs chinois préparent déjà la suite, à l’image du [Xiaomi YU7](/xiaomi-yu7), l’un des SUV électriques les plus attendus en Europe.
 
 ![](img/xiaomi-yu7-route.jpg "Xiaomi")
@@ -82,8 +78,6 @@ Le Mondial de l’Auto, qui s’est tenu à Paris du 12 au 18 octobre, a confirm
 ## 🔌 La recharge suit
 
 Toutes ces voitures ont besoin de se brancher, et le réseau a suivi le mouvement, puisque la France comptait fin août plus de 200 000 points de charge ouverts au public, avec une fréquentation en hausse de 27 % sur un an. Dans le même temps, le parc a franchi le cap des 2 millions de voitures 100 % électriques en circulation, comme le raconte notre article sur [les 200 000 bornes en France](/bornes-200000).
-
-![](img/twingo-recharge.jpg "Renault")
 
 ## 🇪🇺 L’Europe assouplit la fin du thermique
 

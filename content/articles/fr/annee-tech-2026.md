@@ -3,7 +3,7 @@ titre: 'L’année tech 2026 : tout ce qu’il faut retenir !'
 rubrique: tech-objets
 date: 2026-12-12
 heure: '22:50'
-categorie: Bilan de l’année
+categorie: Actualités
 infos: ''
 image: img/iphone-duo-couleurs.jpg
 credit: Apple
@@ -43,35 +43,34 @@ une_image_ordi: ''
 note_affiliation: false
 brouillon: false
 ---
-## 📱 Smartphones : l’année du pliable
 
-Après des années de prudence, Apple a fini par franchir le pas : annoncé le 9 septembre et en vente depuis le 23 octobre, l’[iPhone Duo](/iphone-duo) est le premier smartphone pliable de la marque, qui rejoint ainsi Samsung et Google sur un terrain qu’elle observait jusque-là de loin !
+## 📱 Smartphones : l’année du pliable
 
 ![](img/iphone-duo-tailles.jpg "Apple")
 
-Ce n’est d’ailleurs pas un hasard si Apple s’y met maintenant, car 2026 a aussi été l’année où les pliables plus larges ont percé, à l’image du Samsung Galaxy Z Fold 8, régulièrement cité parmi les meilleurs appareils de l’année. Pour ceux qui ne veulent pas dépenser une fortune, le milieu de gamme reste une valeur sûre : selon Android Authority, le Pixel 10a demeure le meilleur rapport qualité-prix sous Android, autour de 500 dollars.
+Après des années de prudence, Apple a fini par franchir le pas : annoncé le 9 septembre et en vente depuis le 23 octobre, l’[iPhone Duo](/iphone-duo) est le premier smartphone pliable de la marque, qui rejoint ainsi Samsung et Google sur un terrain qu’elle observait jusque-là de loin !
 
 ![](img/pixel11-couleurs.jpg "Google")
 
+Ce n’est d’ailleurs pas un hasard si Apple s’y met maintenant, car 2026 a aussi été l’année où les pliables plus larges ont percé, à l’image du Samsung Galaxy Z Fold 8, régulièrement cité parmi les meilleurs appareils de l’année. Pour ceux qui ne veulent pas dépenser une fortune, le milieu de gamme reste une valeur sûre : selon Android Authority, le Pixel 10a demeure le meilleur rapport qualité-prix sous Android, autour de 500 dollars.
+
 ## 🤖 IA : des assistants aux agents
 
-L’intelligence artificielle a changé de nature en 2026, puisqu’elle ne se contente plus de répondre aux questions mais agit désormais à la place de l’utilisateur. Le mouvement a commencé chez les développeurs, avec l’application Codex d’OpenAI arrivée sur Mac le 2 février puis sur Windows le 4 mars, avant de gagner le grand public en fin d’année avec Muse, Dots et Tâches, trois agents qui se disputent désormais nos agendas, nos courses et nos réservations, comme le détaille notre article sur [la guerre des agents IA](/guerre-agents-ia).
-
 ![](img/agents-ia-muse.jpg "Meta")
+
+L’intelligence artificielle a changé de nature en 2026, puisqu’elle ne se contente plus de répondre aux questions mais agit désormais à la place de l’utilisateur. Le mouvement a commencé chez les développeurs, avec l’application Codex d’OpenAI arrivée sur Mac le 2 février puis sur Windows le 4 mars, avant de gagner le grand public en fin d’année avec Muse, Dots et Tâches, trois agents qui se disputent désormais nos agendas, nos courses et nos réservations, comme le détaille notre article sur [la guerre des agents IA](/guerre-agents-ia).
 
 Dans le même temps, l’IA s’est installée au cœur de la recherche en ligne, puisque Google a fait de Gemini 3.5 Flash le modèle par défaut de son mode IA lors de sa conférence I/O, le 19 mai. Face à cette accélération, l’Europe a commencé à poser des règles : depuis le 2 août, des obligations de transparence s’appliquent à certains systèmes d’IA, et les fournisseurs déjà présents sur le marché avaient jusqu’au 2 décembre pour signaler clairement les contenus générés par IA.
 
 ## 👓 Objets connectés : les lunettes en vedette
 
-Si un objet a symbolisé l’année, ce sont sans doute les lunettes intelligentes, qui réunissent caméra, audio, commande vocale et traduction dans une forme que tout le monde sait déjà porter. Meta, Google avec Android XR, mais aussi Rokid ou RayNeo se disputent désormais ce marché naissant, et les [lunettes Meta Ray-Ban Display](/lunettes-meta) en sont l’exemple le plus abouti avec leur petit écran intégré.
-
 ![](img/meta-ray-ban-display.jpg "Meta")
 
-![](img/lunettes-android-xr.jpg "Google")
-
-Au poignet, la tendance est plutôt à la discrétion, et le bracelet Fitbit Air figure parmi les produits les plus remarqués de l’année, preuve que tout ne passe pas forcément par un écran toujours plus grand.
+Si un objet a symbolisé l’année, ce sont sans doute les lunettes intelligentes, qui réunissent caméra, audio, commande vocale et traduction dans une forme que tout le monde sait déjà porter. Meta, Google avec Android XR, mais aussi Rokid ou RayNeo se disputent désormais ce marché naissant, et les [lunettes Meta Ray-Ban Display](/lunettes-meta) en sont l’exemple le plus abouti avec leur petit écran intégré.
 
 ![](img/pixel-watch-5-duo.jpg "Google")
+
+Au poignet, la tendance est plutôt à la discrétion, et le bracelet Fitbit Air figure parmi les produits les plus remarqués de l’année, preuve que tout ne passe pas forcément par un écran toujours plus grand.
 
 ## 💻 Le choc des prix : la mémoire flambe
 
