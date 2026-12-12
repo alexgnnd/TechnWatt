@@ -41,6 +41,8 @@ jobs:
           cp public/en/index.html public/en.html
           # Page 404
           [ -f public/404.html ] || printf '<!DOCTYPE html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Page introuvable | TechnWatt</title><meta name="robots" content="noindex"><style>body{font-family:system-ui,sans-serif;text-align:center;padding:15vh 20px;color:#1d1d1f}a{color:#0058b8}</style></head><body><h1>Page introuvable</h1><p>Cette page n’existe pas ou a été déplacée.</p><p><a href="/">Retour à l’accueil de TechnWatt</a></p></body></html>' > public/404.html
+          # IndexNow : fichier clé à la racine
+          echo "87f088ad458169fff5883f2ce7add1f1" > public/87f088ad458169fff5883f2ce7add1f1.txt
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
@@ -54,3 +56,13 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  indexnow:
+    needs: deploy
+    runs-on: ubuntu-latest
+    steps:
+      - name: Prévenir Bing, Yandex et les autres moteurs (IndexNow)
+        run: |
+          sleep 30
+          URLS=$(curl -s https://technwatt.com/sitemap.xml | grep -o '<loc>[^<]*</loc>' | sed 's#<loc>##;s#</loc>##' | head -10000 | python3 -c 'import sys,json;print(json.dumps([l.strip() for l in sys.stdin if l.strip()]))')
+          curl -s -o /dev/null -w "IndexNow : %{http_code}\n" -X POST https://api.indexnow.org/indexnow -H 'Content-Type: application/json; charset=utf-8' -d "{\"host\":\"technwatt.com\",\"key\":\"87f088ad458169fff5883f2ce7add1f1\",\"keyLocation\":\"https://technwatt.com/87f088ad458169fff5883f2ce7add1f1.txt\",\"urlList\":$URLS}" || true
