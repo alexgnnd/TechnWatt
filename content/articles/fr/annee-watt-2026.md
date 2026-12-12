@@ -49,6 +49,7 @@ une_image_ordi: ''
 note_affiliation: false
 brouillon: false
 ---
+
 ## 📈 Le marché bascule
 
 En 2026, les records sont tombés les uns après les autres, au point que la voiture électrique n’a plus rien d’un marché de niche. Dès le premier semestre, 241 563 voitures électriques ont été immatriculées en France, soit 62 % de plus qu’un an plus tôt, avec une part record de 30 % en juin. L’été a confirmé la tendance, puisque l’électrique a représenté 35,1 % des immatriculations neuves en juillet selon le service statistique du ministère de la Transition écologique, avant d’atteindre 47 % en novembre selon AAA Data, devançant pour la première fois l’ensemble des motorisations hybrides, restées à 40 % !
@@ -65,15 +66,15 @@ Résultat, l’électrique ne séduit plus seulement les convaincus de la premi�
 
 Cette offre, justement, n’a jamais été aussi fournie : selon Transport & Environment, une soixantaine de nouveaux modèles électriques auront été lancés en 2026, soit presque quatre fois la moyenne annuelle de 2021 à 2025, et les ventes de modèles à moins de 25 000 euros devraient être sept fois supérieures à celles de 2024 !
 
-Le symbole de cette démocratisation reste la Renault Twingo E-Tech, qui revient plus de trente ans après la première génération, cette fois 100 % électrique, avec 82 ch, une batterie de 27,5 kWh et un prix de départ sous les 20 000 euros, comme le détaille [notre article sur la Twingo](/actu-twingo).
-
 ![](img/twingo-ville.jpg "Renault")
+
+Le symbole de cette démocratisation reste la Renault Twingo E-Tech, qui revient plus de trente ans après la première génération, cette fois 100 % électrique, avec 82 ch, une batterie de 27,5 kWh et un prix de départ sous les 20 000 euros, comme le détaille [notre article sur la Twingo](/actu-twingo).
 
 Face à elle, Volkswagen a fait passer sa Polo à l’électrique pour défier la Renault 5 E-Tech et la Peugeot E-208, un duel à retrouver dans [notre article sur l’ID.Polo](/actu-id-polo).
 
-Le Mondial de l’Auto, qui s’est tenu à Paris du 12 au 18 octobre, a confirmé cette effervescence, tandis que les constructeurs chinois préparent déjà la suite, à l’image du [Xiaomi YU7](/xiaomi-yu7), l’un des SUV électriques les plus attendus en Europe.
-
 ![](img/xiaomi-yu7-route.jpg "Xiaomi")
+
+Le Mondial de l’Auto, qui s’est tenu à Paris du 12 au 18 octobre, a confirmé cette effervescence, tandis que les constructeurs chinois préparent déjà la suite, à l’image du [Xiaomi YU7](/xiaomi-yu7), l’un des SUV électriques les plus attendus en Europe.
 
 ## 🔌 La recharge suit
 
