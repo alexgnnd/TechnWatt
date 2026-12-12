@@ -43,59 +43,50 @@ une_image_ordi: ''
 note_affiliation: false
 brouillon: false
 ---
-
 ## 📱 Smartphones : l’année du pliable
 
-**Apple franchit le pas !** Annoncé le 9 septembre et en vente depuis le 23 octobre, l’[iPhone Duo](/iphone-duo) est le premier smartphone pliable de la marque. Après des années de prudence, Apple rejoint enfin Samsung et Google sur ce terrain.
+Après des années de prudence, Apple a fini par franchir le pas : annoncé le 9 septembre et en vente depuis le 23 octobre, l’[iPhone Duo](/iphone-duo) est le premier smartphone pliable de la marque, qui rejoint ainsi Samsung et Google sur un terrain qu’elle observait jusque-là de loin !
 
 ![](img/iphone-duo-tailles.jpg "Apple")
 
-**Le pliable devient grand public.** 2026 a été l’année de percée des pliables plus larges, et d’autres arrivent. Le Samsung Galaxy Z Fold 8 figure parmi les appareils salués par la presse spécialisée.
-
-**Le milieu de gamme reste malin.** Selon Android Authority, le Pixel 10a reste le meilleur Android autour de 500 dollars.
+Ce n’est d’ailleurs pas un hasard si Apple s’y met maintenant, car 2026 a aussi été l’année où les pliables plus larges ont percé, à l’image du Samsung Galaxy Z Fold 8, régulièrement cité parmi les meilleurs appareils de l’année. Pour ceux qui ne veulent pas dépenser une fortune, le milieu de gamme reste une valeur sûre : selon Android Authority, le Pixel 10a demeure le meilleur rapport qualité-prix sous Android, autour de 500 dollars.
 
 ![](img/pixel11-couleurs.jpg "Google")
 
 ## 🤖 IA : des assistants aux agents
 
-**Les agents IA débarquent !** L’application Codex d’OpenAI est arrivée sur Mac le 2 février, puis sur Windows le 4 mars. En fin d’année, la bataille s’est étendue au grand public avec Muse, Dots et Tâches : à lire dans notre article sur [la guerre des agents IA](/guerre-agents-ia).
+L’intelligence artificielle a changé de nature en 2026, puisqu’elle ne se contente plus de répondre aux questions mais agit désormais à la place de l’utilisateur. Le mouvement a commencé chez les développeurs, avec l’application Codex d’OpenAI arrivée sur Mac le 2 février puis sur Windows le 4 mars, avant de gagner le grand public en fin d’année avec Muse, Dots et Tâches, trois agents qui se disputent désormais nos agendas, nos courses et nos réservations, comme le détaille notre article sur [la guerre des agents IA](/guerre-agents-ia).
 
 ![](img/agents-ia-muse.jpg "Meta")
 
-**L’IA s’installe dans la recherche.** À Google I/O, le 19 mai, Gemini 3.5 Flash est devenu le modèle par défaut du mode IA de Google.
-
-**L’Europe pose des règles.** Depuis le 2 août, des obligations de transparence s’appliquent à certains systèmes d’IA. Les fournisseurs déjà présents sur le marché avaient jusqu’au 2 décembre pour signaler les contenus générés par IA.
+Dans le même temps, l’IA s’est installée au cœur de la recherche en ligne, puisque Google a fait de Gemini 3.5 Flash le modèle par défaut de son mode IA lors de sa conférence I/O, le 19 mai. Face à cette accélération, l’Europe a commencé à poser des règles : depuis le 2 août, des obligations de transparence s’appliquent à certains systèmes d’IA, et les fournisseurs déjà présents sur le marché avaient jusqu’au 2 décembre pour signaler clairement les contenus générés par IA.
 
 ## 👓 Objets connectés : les lunettes en vedette
 
-Les lunettes intelligentes ont été la grande tendance de 2026 : caméra, audio, commande vocale et traduction dans une forme familière. Meta, Google avec Android XR, Rokid ou RayNeo se disputent le terrain. À lire : notre article sur les [lunettes Meta Ray-Ban Display](/lunettes-meta).
+Si un objet a symbolisé l’année, ce sont sans doute les lunettes intelligentes, qui réunissent caméra, audio, commande vocale et traduction dans une forme que tout le monde sait déjà porter. Meta, Google avec Android XR, mais aussi Rokid ou RayNeo se disputent désormais ce marché naissant, et les [lunettes Meta Ray-Ban Display](/lunettes-meta) en sont l’exemple le plus abouti avec leur petit écran intégré.
 
 ![](img/meta-ray-ban-display.jpg "Meta")
 
 ![](img/lunettes-android-xr.jpg "Google")
 
-Côté poignet, le bracelet Fitbit Air figure aussi parmi les produits marquants de l’année.
+Au poignet, la tendance est plutôt à la discrétion, et le bracelet Fitbit Air figure parmi les produits les plus remarqués de l’année, preuve que tout ne passe pas forcément par un écran toujours plus grand.
 
 ![](img/pixel-watch-5-duo.jpg "Google")
 
 ## 💻 Le choc des prix : la mémoire flambe
 
-L’essor de l’IA a fait exploser la demande en mémoire, et donc son prix. Au troisième trimestre, les livraisons de PC dans le monde ont chuté de 22,4 % sur un an selon Gartner, avec des composants plus chers en cause. Micron indique que la demande en mémoire et en stockage liée à l’IA dépasse l’offre.
-
-Le bon réflexe : comparer les prix avant d’acheter un PC ou un smartphone début 2027 !
+Cet engouement pour l’IA a eu un effet inattendu sur le portefeuille, car les centres de données ont absorbé une part énorme de la production de mémoire, ce qui a fait grimper les prix des composants. Résultat, selon Gartner, les livraisons de PC dans le monde ont chuté de 22,4 % sur un an au troisième trimestre, tandis que Micron reconnaît que la demande en mémoire et en stockage liée à l’IA dépasse l’offre. Avant d’acheter un ordinateur ou un smartphone début 2027, mieux vaut donc prendre le temps de comparer les prix !
 
 ## ⚠️ Pannes et polémiques
 
-**Panne géante d’Outlook.** Le 12 novembre, une panne de Microsoft 365 a coupé l’accès aux boîtes Outlook et perturbé Teams, avec plus de 130 000 signalements sur Downdetector au plus fort.
+L’année a aussi rappelé à quel point nous dépendons de quelques grands services. Le 12 novembre, une panne de Microsoft 365 a privé de nombreux utilisateurs de leur messagerie Outlook et perturbé Teams, avec plus de 130 000 signalements enregistrés par Downdetector au plus fort de l’incident.
 
-**Les réseaux sociaux devant la justice.** Le 25 mars, un jury californien a jugé Meta et YouTube responsables dans une affaire portée par une jeune femme, avec 6 millions de dollars de dommages. Meta a fait appel.
-
-**Feuilleton chez Nvidia.** Jensen Huang a démissionné le 12 novembre, avant d’être rétabli à l’unanimité dans toutes ses fonctions le 23 novembre !
+Les géants du numérique ont également dû rendre des comptes devant la justice, puisqu’un jury californien a jugé le 25 mars Meta et YouTube responsables dans une affaire portée par une jeune femme, avec 6 millions de dollars de dommages, une décision dont Meta a fait appel. Quant à Nvidia, elle a connu un véritable feuilleton, son patron Jensen Huang ayant démissionné le 12 novembre avant d’être rétabli à l’unanimité dans toutes ses fonctions onze jours plus tard !
 
 ## 🚀 Les géants de la tech
 
-SpaceX est entrée en Bourse au Nasdaq le 12 juin et a levé environ 85,7 milliards de dollars. Le 7 décembre, SpaceX et Tesla ont mis fin à leurs discussions de fusion.
+Côté finance, l’événement de l’année reste l’entrée en Bourse de SpaceX, cotée au Nasdaq depuis le 12 juin après une levée d’environ 85,7 milliards de dollars, tandis que les discussions de fusion avec Tesla se sont finalement arrêtées le 7 décembre, sans accord.
 
 ## En résumé
 
-2026 aura été l’année où l’IA est sortie des écrans pour entrer dans nos lunettes, nos téléphones… et nos factures ! Pour 2027, trois points à suivre : le prix des appareils, la place des agents IA dans le quotidien et la protection des données personnelles.
+2026 aura été l’année où l’IA est sortie des écrans pour entrer dans nos lunettes, nos téléphones et jusque dans nos factures ! L’an prochain, trois questions mériteront d’être suivies de près : l’évolution du prix des appareils, la place que prendront les agents IA dans notre quotidien et la manière dont nos données personnelles seront protégées.
