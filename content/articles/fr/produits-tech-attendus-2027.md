@@ -1,12 +1,17 @@
 ---
-titre: "Les 10 produits tech les plus attendus en 2027"
-brouillon: true
+une: false
+a_cote: true
+une_ordre: null
+titre: Les 10 produits tech les plus attendus en 2027
 rubrique: tech-objets
 date: 2026-12-07
+heure: ''
 categorie: Dossier
+infos: ''
 image: img/lunettes-android-xr.jpg
 credit: Google
-chapo: "Apple, Google, Samsung et Nothing misent tous sur les lunettes connectées ! Avec les iPhone des 20 ans, de nouveaux pliants et une future Xbox, 2027 s'annonce comme une année record pour la tech. Tour d'horizon des dix produits tech les plus attendus, de janvier à décembre."
+picto: ''
+chapo: Apple, Google, Samsung et Nothing misent tous sur les lunettes connectées ! Avec les iPhone des 20 ans, de nouveaux pliants et une future Xbox, 2027 s'annonce comme une année record pour la tech. Tour d'horizon des dix produits tech les plus attendus, de janvier à décembre.
 plus: ''
 moins: ''
 reperes:
@@ -44,7 +49,18 @@ asin: ''
 lien_abord: ''
 galerie: []
 chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une_titre: ''
+une_texte: ''
+une_image: ''
+une_image_ordi: ''
+note_affiliation: true
+brouillon: true
 ---
+
 Après les montres et les écouteurs, place aux lunettes ! En 2027, Apple, Google, Samsung et Nothing lancent tous leurs lunettes connectées, avec ou sans écran. Autour d'elles, une avalanche de nouveautés se prépare : les iPhone des 20 ans, une nouvelle salve de pliants, les Pixel 12… et peut-être une nouvelle Xbox. Attention, aucune de ces dates n'est officielle : elles viennent de fuites et d'informations de presse, et peuvent encore bouger.
 
 ## 1. Samsung Galaxy S27 (janvier ou février)
