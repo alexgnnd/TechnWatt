@@ -1,4 +1,7 @@
 ---
+une: false
+a_cote: true
+une_ordre: 1
 titre: 'Muse, Dots, Tâches : la guerre des agents IA est lancée !'
 rubrique: tech-objets
 date: 2026-12-09
@@ -40,8 +43,6 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: false
-une_ordre: 1
 une_titre: 'Muse, Dots, Tâches : la guerre des agents IA est lancée !'
 une_texte: OpenAI et Meta lancent leurs agents IA en France, Google attend, Apple est à la traîne. Une révolution à utiliser avec prudence.
 une_image: img/agents-ia-muse.jpg
