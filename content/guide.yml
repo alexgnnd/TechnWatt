@@ -44,7 +44,7 @@ sections:
   - id: glossaire
     tag: Glossaire
     titre: Le petit dico du conducteur électrique
-    chapo: ''
+    chapo: 'kWh, WLTP, SoC, recharge AC ou DC : tous les mots de la voiture électrique, expliqués simplement pour ne plus jamais être perdu !'
     image: img/guide-glossaire.jpg
     credit: Max Laurell
 idees:
