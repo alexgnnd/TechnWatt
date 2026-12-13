@@ -1,4 +1,7 @@
 ---
+une: false
+a_cote: true
+une_ordre: 1
 titre: 'L’année Tech 2026 : tout ce qu’il faut retenir !'
 rubrique: tech-objets
 date: 2026-12-12
@@ -34,8 +37,6 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: false
-une_ordre: 1
 une_titre: 'L’année tech 2026 : tout ce qu’il faut retenir !'
 une_texte: Pliables, lunettes IA, agents, flambée de la mémoire… le bilan complet de l’année tech.
 une_image: img/iphone-duo-couleurs.jpg
