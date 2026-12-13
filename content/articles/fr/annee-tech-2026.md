@@ -1,5 +1,5 @@
 ---
-titre: 'L’année tech 2026 : tout ce qu’il faut retenir !'
+titre: 'L’année Tech 2026 : tout ce qu’il faut retenir !'
 rubrique: tech-objets
 date: 2026-12-12
 heure: '22:50'
