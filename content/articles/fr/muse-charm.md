@@ -1,4 +1,7 @@
 ---
+une: false
+a_cote: false
+une_ordre: 4
 titre: "Muse Charm : l'IA de Meta dans la poche"
 rubrique: tech-objets
 date: 2026-12-05
@@ -27,11 +30,10 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: true
-une_ordre: 4
 une_titre: ''
 une_texte: ''
 une_image: ''
+une_image_ordi: ''
 note_affiliation: true
 brouillon: false
 ---
