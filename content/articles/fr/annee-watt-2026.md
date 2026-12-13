@@ -1,4 +1,7 @@
 ---
+une: false
+a_cote: true
+une_ordre: 1
 titre: 'L’année Watt 2026 : l’électrique change de dimension !'
 rubrique: watt-actualites
 date: 2026-12-12
@@ -40,8 +43,6 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: false
-une_ordre: 1
 une_titre: 'L’année Watt 2026 : l’électrique change de dimension !'
 une_texte: 'Ventes records, Twingo électrique, 200 000 bornes et une Europe qui assouplit 2035 : le bilan complet.'
 une_image: img/twingo-route-avant.jpg
