@@ -35,9 +35,9 @@ collections:
       - { label: "À la une", field: une, pattern: true }
       - { label: "Brouillons", field: brouillon, pattern: true }
     fields:
-      - { label: "Mettre à la une (carrousel)", name: une, widget: boolean, required: false, default: false }
-      - { label: "Afficher à côté du slider", name: a_cote, widget: boolean, required: false, default: false, hint: "Deux articles maximum. Sans case cochée, le site affiche le dernier Watt et le dernier Tech." }
-      - { label: "Position dans le carrousel", name: une_ordre, widget: number, required: false, value_type: int, min: 1 }
+      - { label: "Mettre à la une (tuiles en haut de l'accueil)", name: une, widget: boolean, required: false, default: false }
+      - { label: "Ajouter aux tuiles à la une", name: a_cote, widget: boolean, required: false, default: false, hint: "Complète les tuiles si moins de 6 articles sont à la une." }
+      - { label: "Position à la une (1 = grande tuile)", name: une_ordre, widget: number, required: false, value_type: int, min: 1 }
       - { label: Titre, name: titre, widget: string, required: false, hint: "Titre de l'article" }
       - label: Rubrique
         name: rubrique
