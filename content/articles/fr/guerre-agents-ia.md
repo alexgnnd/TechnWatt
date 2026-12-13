@@ -94,18 +94,7 @@ Quelques réflexes de bon sens :
 
 ## Et au travail ?
 
-Les agents IA n’ont d’ailleurs pas attendu Muse ou Dots pour entrer dans les bureaux, puisque Copilot dans Microsoft 365, Agentforce chez Salesforce ou l’application Codex d’OpenAI, sortie en février 2026, y sont déjà à l’œuvre. Ils trient les demandes entrantes, préparent des réponses types, rédigent les comptes rendus de réunion, assurent une veille sur un sujet ou écrivent du code, et les gains de temps sont bien réels pour les tâches répétitives !
-
-Dans un cadre professionnel, le risque change pourtant de nature, car les données manipulées n’appartiennent plus seulement à l’utilisateur mais aussi aux clients, aux usagers ou aux collègues. Brancher un agent personnel sur sa messagerie professionnelle, ou y copier un dossier, revient à faire sortir ces informations du cadre fixé par l’organisation et par le RGPD, avec un risque de fuite difficile à rattraper. Un agent peut également être trompé par des instructions malveillantes cachées dans un mail ou une page web, qu’il risque d’exécuter sans que personne ne s’en aperçoive.
-
-Quelques règles simples limitent ces risques :
-
-- **n’utiliser que les outils validés par son employeur**, configurés pour ne pas réutiliser les données ;
-- **ne donner à l’agent que les accès nécessaires** à la tâche, et pas l’ensemble de la messagerie ou des dossiers partagés ;
-- **relire avant tout envoi**, toute réponse à un client ou toute décision ;
-- **ne jamais y confier de données sensibles**, comme des informations de santé ou des dossiers individuels, sans cadre clair.
-
-Pour les organisations, l’enjeu devient celui de la gouvernance : une charte d’usage, une liste d’outils approuvés, l’implication du délégué à la protection des données et, lorsque des données personnelles sont traitées à grande échelle, une analyse d’impact avant tout déploiement.
+Les agents IA n’ont d’ailleurs pas attendu Muse ou Dots pour entrer dans les bureaux, où Copilot, Agentforce ou Codex trient déjà les demandes, rédigent des comptes rendus et écrivent du code. Mais les données en jeu y appartiennent aussi aux clients, aux usagers et aux collègues : brancher un agent personnel sur sa messagerie professionnelle les fait sortir du cadre prévu par l’organisation et par le RGPD. La règle est donc simple : n’utiliser au travail que les outils validés par son employeur, limiter leurs accès et relire avant tout envoi ou toute décision.
 
 ## Demain, tous dépendants ?
 
