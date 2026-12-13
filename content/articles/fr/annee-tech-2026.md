@@ -34,7 +34,7 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: true
+une: false
 une_ordre: 1
 une_titre: 'L’année tech 2026 : tout ce qu’il faut retenir !'
 une_texte: Pliables, lunettes IA, agents, flambée de la mémoire… le bilan complet de l’année tech.
