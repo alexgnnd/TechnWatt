@@ -1,7 +1,7 @@
 ---
 une: false
 a_cote: true
-une_ordre: 1
+une_ordre: 3
 titre: 'L’année Tech 2026 : tout ce qu’il faut retenir !'
 rubrique: tech-objets
 date: 2026-12-12
