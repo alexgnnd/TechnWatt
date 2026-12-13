@@ -44,7 +44,7 @@ note_affiliation: false
 brouillon: false
 ---
 
-## 📱 Smartphones : l’année du pliable
+## Smartphones : l’année du pliable
 
 ![](/img/iphone-duo-messagerie.jpg "Apple")
 
@@ -52,7 +52,7 @@ Après des années de prudence, Apple a fini par franchir le pas : annoncé le 9
 
 Ce n’est d’ailleurs pas un hasard si Apple s’y met maintenant, car 2026 a aussi été l’année où les pliables plus larges ont percé, à l’image du Samsung Galaxy Z Fold 8, régulièrement cité parmi les meilleurs appareils de l’année. Pour ceux qui ne veulent pas dépenser une fortune, le milieu de gamme reste une valeur sûre : selon Android Authority, le Pixel 10a demeure le meilleur rapport qualité-prix sous Android, autour de 500 dollars.
 
-## 🤖 IA : des assistants aux agents
+## IA : des assistants aux agents
 
 ![](img/agents-ia-muse.jpg "Meta")
 
@@ -60,7 +60,7 @@ L’intelligence artificielle a changé de nature en 2026, puisqu’elle ne se c
 
 Dans le même temps, l’IA s’est installée au cœur de la recherche en ligne, puisque Google a fait de Gemini 3.5 Flash le modèle par défaut de son mode IA lors de sa conférence I/O, le 19 mai. Face à cette accélération, l’Europe a commencé à poser des règles : depuis le 2 août, des obligations de transparence s’appliquent à certains systèmes d’IA, et les fournisseurs déjà présents sur le marché avaient jusqu’au 2 décembre pour signaler clairement les contenus générés par IA.
 
-## 👓 Objets connectés : les lunettes en vedette
+## Objets connectés : les lunettes en vedette
 
 ![](img/meta-ray-ban-display.jpg "Meta")
 
@@ -68,17 +68,17 @@ Si un objet a symbolisé l’année, ce sont sans doute les lunettes intelligent
 
 Au poignet, la tendance est plutôt à la discrétion, et le bracelet Fitbit Air figure parmi les produits les plus remarqués de l’année, preuve que tout ne passe pas forcément par un écran toujours plus grand.
 
-## 💻 Le choc des prix : la mémoire flambe
+## Le choc des prix : la mémoire flambe
 
 Cet engouement pour l’IA a eu un effet inattendu sur le portefeuille, car les centres de données ont absorbé une part énorme de la production de mémoire, ce qui a fait grimper les prix des composants. Résultat, selon Gartner, les livraisons de PC dans le monde ont chuté de 22,4 % sur un an au troisième trimestre, tandis que Micron reconnaît que la demande en mémoire et en stockage liée à l’IA dépasse l’offre. Avant d’acheter un ordinateur ou un smartphone début 2027, mieux vaut donc prendre le temps de comparer les prix !
 
-## ⚠️ Pannes et polémiques
+## Pannes et polémiques
 
 L’année a aussi rappelé à quel point nous dépendons de quelques grands services. Le 12 novembre, une panne de Microsoft 365 a privé de nombreux utilisateurs de leur messagerie Outlook et perturbé Teams, avec plus de 130 000 signalements enregistrés par Downdetector au plus fort de l’incident.
 
 Les géants du numérique ont également dû rendre des comptes devant la justice, puisqu’un jury californien a jugé le 25 mars Meta et YouTube responsables dans une affaire portée par une jeune femme, avec 6 millions de dollars de dommages, une décision dont Meta a fait appel. Quant à Nvidia, elle a connu un véritable feuilleton, son patron Jensen Huang ayant démissionné le 12 novembre avant d’être rétabli à l’unanimité dans toutes ses fonctions onze jours plus tard !
 
-## 🚀 Les géants de la tech
+## Les géants de la tech
 
 Côté finance, l’événement de l’année reste l’entrée en Bourse de SpaceX, cotée au Nasdaq depuis le 12 juin après une levée d’environ 85,7 milliards de dollars, tandis que les discussions de fusion avec Tesla se sont finalement arrêtées le 7 décembre, sans accord.
 
