@@ -35,6 +35,9 @@ collections:
       - { label: "À la une", field: une, pattern: true }
       - { label: "Brouillons", field: brouillon, pattern: true }
     fields:
+      - { label: "Mettre à la une (carrousel)", name: une, widget: boolean, required: false, default: false }
+      - { label: "Afficher à côté du slider", name: a_cote, widget: boolean, required: false, default: false, hint: "Deux articles maximum. Sans case cochée, le site affiche le dernier Watt et le dernier Tech." }
+      - { label: "Position dans le carrousel", name: une_ordre, widget: number, required: false, value_type: int, min: 1 }
       - { label: Titre, name: titre, widget: string, required: false, hint: "Titre de l'article" }
       - label: Rubrique
         name: rubrique
@@ -81,9 +84,6 @@ collections:
       - { label: "Prix (encadré)", name: prix, widget: string, required: false }
       - { label: "Précision sous le prix", name: prix_note, widget: string, required: false }
       - { label: "Note en bas de l'encadré", name: encadre_note, widget: string, required: false }
-      - { label: "Mettre à la une (carrousel)", name: une, widget: boolean, required: false, default: false }
-      - { label: "Afficher à côté du slider", name: a_cote, widget: boolean, required: false, default: false, hint: "Deux articles maximum. Sans case cochée, le site affiche le dernier Watt et le dernier Tech." }
-      - { label: "Position dans le carrousel", name: une_ordre, widget: number, required: false, value_type: int, min: 1 }
       - { label: "Titre dans le carrousel", name: une_titre, widget: string, required: false }
       - { label: "Texte dans le carrousel", name: une_texte, widget: text, required: false }
       - { label: "Photo du carrousel (paysage, sans fond blanc)", name: une_image, widget: image, required: false }
