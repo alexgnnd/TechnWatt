@@ -50,19 +50,19 @@ note_affiliation: false
 brouillon: false
 ---
 
-## 📈 Le marché bascule
+## Le marché bascule
 
 En 2026, les records sont tombés les uns après les autres, au point que la voiture électrique n’a plus rien d’un marché de niche. Dès le premier semestre, 241 563 voitures électriques ont été immatriculées en France, soit 62 % de plus qu’un an plus tôt, avec une part record de 30 % en juin. L’été a confirmé la tendance, puisque l’électrique a représenté 35,1 % des immatriculations neuves en juillet selon le service statistique du ministère de la Transition écologique, avant d’atteindre 47 % en novembre selon AAA Data, devançant pour la première fois l’ensemble des motorisations hybrides, restées à 40 % !
 
 Le bilan définitif tombera début janvier avec les chiffres de décembre, mais la France n’est pas un cas isolé, car l’ONG Transport & Environment a relevé des ventes inédites dans toute l’Europe sur les huit premiers mois de l’année.
 
-## ⛽ Pourquoi ce boom ?
+## Pourquoi ce boom ?
 
 Le premier déclencheur est à chercher à la pompe : en septembre, le litre d’essence a dépassé 2 euros en moyenne dans l’Union européenne, un niveau jamais atteint, qui a poussé de nombreux automobilistes à refaire leurs calculs. Les aides ont fait le reste, puisque la prime « Coup de Pouce Véhicules Électriques » a été maintenue en 2026 et que, depuis le 1er juin, les nouvelles règles des certificats d’économies d’énergie bonifient les montants selon le poids du véhicule et son lieu de fabrication.
 
 Résultat, l’électrique ne séduit plus seulement les convaincus de la première heure, mais touche désormais des acheteurs de tous profils, mieux informés et rassurés par une offre bien plus large.
 
-## 🚗 Une avalanche de nouveautés
+## Une avalanche de nouveautés
 
 Cette offre, justement, n’a jamais été aussi fournie : selon Transport & Environment, une soixantaine de nouveaux modèles électriques auront été lancés en 2026, soit presque quatre fois la moyenne annuelle de 2021 à 2025, et les ventes de modèles à moins de 25 000 euros devraient être sept fois supérieures à celles de 2024 !
 
@@ -74,15 +74,15 @@ Face à elle, Volkswagen a fait passer sa Polo à l’électrique pour défier l
 
 Le Mondial de l’Auto, qui s’est tenu à Paris du 12 au 18 octobre, a confirmé cette effervescence, tandis que les constructeurs chinois préparent déjà la suite, à l’image du [Xiaomi YU7](/xiaomi-yu7), l’un des SUV électriques les plus attendus en Europe.
 
-## 🔌 La recharge suit
+## La recharge suit
 
 Toutes ces voitures ont besoin de se brancher, et le réseau a suivi le mouvement, puisque la France comptait fin août plus de 200 000 points de charge ouverts au public, avec une fréquentation en hausse de 27 % sur un an. Dans le même temps, le parc a franchi le cap des 2 millions de voitures 100 % électriques en circulation, comme le raconte notre article sur [les 200 000 bornes en France](/bornes-200000).
 
-## 🇪🇺 L’Europe assouplit la fin du thermique
+## L’Europe assouplit la fin du thermique
 
 Paradoxalement, alors que le marché accélérait, Bruxelles a levé le pied. Le 16 décembre 2025, la Commission européenne a proposé de remplacer l’interdiction stricte des ventes de voitures thermiques neuves en 2035 par un objectif de 90 % de réduction des émissions de CO2, et la commission Environnement du Parlement européen est allée encore plus loin le 4 novembre 2026, en ramenant cet objectif à 87,5 %. Le vote en séance plénière, attendu mi-décembre, dira si ce signal brouillé freinera une transition que les acheteurs, eux, semblent avoir déjà adoptée !
 
-## 😬 Les ombres au tableau
+## Les ombres au tableau
 
 Tout n’a pas été rose pour autant, car le prix moyen d’une voiture neuve a encore grimpé de 3 % pour atteindre 36 543 euros, ce qui reste un frein pour beaucoup de ménages. Le rétrofit électrique a lui aussi traversé une période difficile, avec l’arrêt des activités de TOLV annoncé le 9 décembre, tandis que les constructeurs européens souffrent face à la concurrence, à l’image de Volkswagen, qui a enregistré une perte opérationnelle de 5,9 milliards d’euros au troisième trimestre.
 
