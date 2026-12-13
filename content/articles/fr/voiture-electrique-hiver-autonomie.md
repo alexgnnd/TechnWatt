@@ -60,6 +60,6 @@ Le geste qui change tout consiste à **préchauffer la voiture pendant qu’elle
 
 Les **sièges et le volant chauffants** consomment bien moins que l’air chaud, car ils chauffent directement le corps plutôt que tout le volume de l’habitacle. Il vaut aussi mieux **brancher la voiture en rentrant, quand la batterie est encore tiède**, ce qui accélère la recharge, et garder une marge de 20 à 40 % avant un trajet par grand froid plutôt que de partir presque à vide. Enfin, retirer la neige et la glace de la carrosserie avant de partir évite un poids et une résistance à l’air inutiles !
 
-## Une batterie froide n’est pas une batterie usée
+## Une batterie froide n'est pas une batterie usée
 
-Voir son autonomie baisser en décembre puis remonter en mars n’a rien d’inquiétant, car la batterie n’est pas abîmée, elle est simplement froide. Pour comprendre comment elle vieillit vraiment, notre guide sur [la durée de vie d’une batterie](/batterie-voiture-electrique-duree-de-vie) fait le point, et l’[essai longue durée de la Citroën ë-C3](/citroen-e-c3-deux-ans) montre ce que donne une électrique au quotidien, saison après saison.
+Voir son autonomie baisser en décembre puis remonter au printemps n'a rien d'inquiétant : la batterie n'est pas abîmée, elle est simplement froide. Dès que les températures remontent, elle retrouve tous ses kilomètres ! L'hiver demande seulement un peu d'anticipation : préchauffer la voiture branchée et recharger dès le retour à la maison. Tous les bons réflexes sont aussi résumés dans [le guide de l'électrique](/guide#hiver).
