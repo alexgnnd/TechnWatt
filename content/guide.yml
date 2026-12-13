@@ -17,6 +17,12 @@ sections:
     chapo: La grande majorité des recharges se fait à domicile ou au travail. Les bornes rapides servent surtout sur les longs trajets.
     image: img/guide-prise.jpg
     credit: smart-me AG
+  - id: hiver
+    tag: Hiver
+    titre: Rouler électrique quand il fait froid
+    chapo: En hiver, l'autonomie baisse, surtout à cause du chauffage. Quelques réflexes simples suffisent à garder un maximum de kilomètres.
+    image: img/us-hiver-route-neige.jpg
+    credit: Yannik Zimmermann
   - id: technos
     tag: Technologies
     titre: Les petites révolutions techniques
@@ -54,6 +60,8 @@ idees:
     reponse: C'est l'inverse. En Suède, les secours ont recensé des départs de feu sur 0,01 % du parc électrique et hybride, contre 0,08 % du parc thermique. Un incendie d'électrique fait du bruit parce qu'il est rare et plus long à éteindre, pas parce qu'il est fréquent.
   - question: « Une électrique pollue autant qu'une thermique »
     reponse: Sa fabrication émet plus de CO₂, surtout à cause de la batterie. Mais en France, avec une électricité très décarbonée, cette dette est remboursée en quelques années d'usage, puis l'avantage se creuse.
+  - question: « En hiver, la batterie s'use »
+    reponse: Faux. Le froid réduit temporairement l'autonomie, surtout à cause du chauffage, mais la batterie retrouve tous ses kilomètres aux beaux jours. Elle n'est pas abîmée, simplement froide.
 glossaire:
   - terme: kWh
     definition: "Kilowattheure : quantité d'énergie stockée. C'est le « volume du réservoir »."
