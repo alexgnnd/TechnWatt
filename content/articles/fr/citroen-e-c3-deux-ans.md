@@ -1,4 +1,7 @@
 ---
+une: false
+a_cote: false
+une_ordre: 1
 titre: 'Citroën ë-C3 : deux ans de galères… et une révélation !'
 rubrique: watt-temoignages
 date: 2026-12-06
@@ -26,8 +29,6 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: true
-une_ordre: 1
 une_titre: ''
 une_texte: ''
 une_image: img/ec3-route.jpg
