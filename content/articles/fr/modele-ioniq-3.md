@@ -1,4 +1,7 @@
 ---
+une: false
+a_cote: false
+une_ordre: 3
 titre: 'À bord de la Ioniq 3 : une citadine qui voit grand'
 rubrique: watt-a-bord
 date: 2026-12-05
@@ -63,11 +66,10 @@ encadre_titre: 'À bord de la Ioniq 3 : une citadine qui voit grand ?'
 prix: 29 995 €
 prix_note: prix de départ, avant aides
 encadre_note: ''
-une: true
-une_ordre: 3
 une_titre: ''
 une_texte: ''
 une_image: ''
+une_image_ordi: ''
 note_affiliation: true
 brouillon: false
 ---
