@@ -313,12 +313,18 @@ function buildLang(lang) {
 
   // Derniers articles
   const feed = [...arts, ...cmps.filter((c) => c.actualites).map((c) => ({ ...c, rubrique: 'watt-actualites', image: c.image || ((c.modeles || [])[0] || {}).image }))].sort((x, y) => String(y.date).localeCompare(String(x.date)));
-  const latest = feed.slice(0, 9).map((a) => {
+  const miniOf = (a) => {
     const R = RUBS[a.rubrique] || {};
     const meta = (a.reperes || []).slice(0, 2).join(' · ') || (a.prix ? a.prix : '');
     const img = pic(a) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(a)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
     return `<a class="mini ${R.cls || 'c-auto'}" href="${BASE}${esc(a.slug)}">${img}<span class="m-txt"><span class="cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(a.titre)}</b><span class="m-date">${fdate(a)}</span></span></a>`;
-  }).join('\n');
+  };
+  // À côté du slider : articles marqués « a_cote: true », sinon le dernier Watt et le dernier Tech
+  const uni = (a) => ((RUBS[a.rubrique] || {}).univers || '');
+  let side = arts.filter((a) => a.a_cote).sort((x, y) => String(y.date).localeCompare(String(x.date))).slice(0, 2);
+  for (const u of ['Watt', 'Tech']) { if (side.length < 2 && !side.some((a) => uni(a) === u)) { const f = feed.find((a) => uni(a) === u && !side.includes(a)); if (f) side.push(f); } }
+  page = page.replace('<!--SIDE-->', side.length ? `<div class="une-side">${side.map(miniOf).join('\n')}</div>` : '');
+  const latest = feed.filter((a) => !side.some((s) => s.slug === a.slug)).slice(0, 9).map(miniOf).join('\n');
   page = page.replace('<!--LATEST-->', latest);
   const allNews = feed.map((a) => {
     const R = RUBS[a.rubrique] || {};
