@@ -40,7 +40,7 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: false
+une: true
 une_ordre: 1
 une_titre: 'L’année Watt 2026 : l’électrique change de dimension !'
 une_texte: 'Ventes records, Twingo électrique, 200 000 bornes et une Europe qui assouplit 2035 : le bilan complet.'
