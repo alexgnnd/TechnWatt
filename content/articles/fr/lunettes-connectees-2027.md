@@ -1,11 +1,17 @@
 ---
-titre: "2027, l'année des lunettes connectées !"
+une: false
+a_cote: true
+une_ordre: null
+titre: 2027, l'année des lunettes connectées !
 rubrique: tech-objets
 date: 2026-12-07
+heure: ''
 categorie: Dossier
+infos: ''
 image: img/lunettes-android-xr.jpg
 credit: Google
-chapo: "Meta, Apple, Google, Samsung et Nothing préparent tous leurs lunettes connectées pour 2027 ! Avec ou sans écran, elles veulent remplacer une partie de ce que fait le smartphone. Tour d'horizon des modèles attendus."
+picto: ''
+chapo: Meta, Apple, Google, Samsung et Nothing préparent tous leurs lunettes connectées pour 2027 ! Avec ou sans écran, elles veulent remplacer une partie de ce que fait le smartphone. Tour d'horizon des modèles attendus.
 plus: ''
 moins: ''
 reperes:
@@ -37,7 +43,18 @@ asin: ''
 lien_abord: ''
 galerie: []
 chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une_titre: ''
+une_texte: ''
+une_image: ''
+une_image_ordi: ''
+note_affiliation: true
+brouillon: false
 ---
+
 Après les montres et les écouteurs, place aux lunettes ! Face à Meta, le leader actuel, Apple, Google, Samsung et Nothing lancent tous en 2027 leurs lunettes connectées. Le principe : un assistant à intelligence artificielle toujours disponible, des caméras pour comprendre ce qui vous entoure et, pour certains modèles, un petit écran directement dans le verre. Attention, aucune de ces dates n'est officielle : elles viennent de fuites et d'informations de presse, et peuvent encore bouger.
 
 ## Des visions très différentes
