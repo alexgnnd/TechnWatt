@@ -1,6 +1,6 @@
 ---
 une: false
-a_cote: true
+a_cote: false
 une_ordre: null
 titre: Les 10 produits tech les plus attendus en 2027
 rubrique: tech-objets
