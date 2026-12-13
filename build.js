@@ -324,7 +324,20 @@ function buildLang(lang) {
   let side = arts.filter((a) => a.a_cote).sort((x, y) => String(y.date).localeCompare(String(x.date))).slice(0, 2);
   for (const u of ['Watt', 'Tech']) { if (side.length < 2 && !side.some((a) => uni(a) === u)) { const f = feed.find((a) => uni(a) === u && !side.includes(a)); if (f) side.push(f); } }
   page = page.replace('<!--SIDE-->', side.length ? `<div class="une-side">${side.map(miniOf).join('\n')}</div>` : '');
-  const latest = feed.filter((a) => !side.some((s) => s.slug === a.slug)).slice(0, 9).map(miniOf).join('\n');
+  // Tuiles à la une : articles « à la une » (par position), puis « à côté du slider », puis les plus récents
+  const bentoList = [];
+  const pushB = (a) => { if (a && !bentoList.some((x) => x.slug === a.slug)) bentoList.push(a); };
+  une.forEach(pushB); arts.filter((a) => a.a_cote).forEach(pushB); feed.forEach((a) => { if (bentoList.length < 6) pushB(a); });
+  const bento = bentoList.slice(0, 6);
+  const bCls = ['b-xl', 'b-wide', 'b-sm', 'b-sm', 'b-wide', 'b-wide'];
+  const bentoHtml = bento.map((a, i) => {
+    const R = RUBS[a.rubrique] || {};
+    const img = a.une_image || pic(a) || a.image;
+    const t = (R.univers || '') === 'Tech' ? ' t' : '';
+    return `<a class="bt ${bCls[i]}${t}" href="${BASE}${esc(a.slug)}">${img ? `<img alt="" ${i ? 'loading="lazy" ' : ''}src="${esc(rel(img))}"/>` : ''}<span class="bt-txt"><span class="bt-cat">${esc((R.univers || '') + ' · ' + (R.label || ''))}</span><b>${esc(i === 0 && a.une_titre ? a.une_titre : a.titre)}</b></span></a>`;
+  }).join('\n');
+  page = page.replace('<!--BENTO-->', bentoHtml);
+  const latest = feed.filter((a) => !bento.some((s) => s.slug === a.slug)).slice(0, 8).map(miniOf).join('\n');
   page = page.replace('<!--LATEST-->', latest);
   page = page.replace('<!--GSDATA-->', GUIDE && lang === 'fr' ? '<script>window.GSDATA=' + JSON.stringify((GUIDE.sections || []).map((s) => ({ id: s.id, tag: s.tag || '', titre: s.titre || '' }))).replace(/</g, '\\u003c') + ';</script>' : '');
   const allNews = feed.map((a) => {
