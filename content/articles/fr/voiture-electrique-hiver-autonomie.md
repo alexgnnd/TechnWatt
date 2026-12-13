@@ -1,7 +1,10 @@
 ---
+une: false
+a_cote: true
+une_ordre: 1
 titre: 'Voiture électrique en hiver : combien d’autonomie perd-on vraiment ?'
 rubrique: watt-actualites
-date: '2026-12-13'
+date: 2026-12-13
 heure: '19:10'
 categorie: Guide pratique
 infos: ''
@@ -12,18 +15,18 @@ chapo: Dès que le thermomètre descend, l’autonomie d’une voiture électriq
 plus: ''
 moins: ''
 reperes:
-- À 0 °C, une électrique garde en moyenne 78 % de son autonomie par temps doux
-- Le chauffage pèse bien plus lourd que le froid lui-même
-- Préchauffer la voiture branchée reste le geste le plus efficace
+  - À 0 °C, une électrique garde en moyenne 78 % de son autonomie par temps doux
+  - Le chauffage pèse bien plus lourd que le froid lui-même
+  - Préchauffer la voiture branchée reste le geste le plus efficace
 sources:
-- nom: Sud Radio – la vraie perte d’autonomie en hiver
-  url: https://www.sudradio.fr/on-parle-auto/voiture-electrique-hiver-autonomie-recharge
-- nom: JeChange – le froid seul coûte 12 %, le chauffage fait le reste
-  url: https://www.jechange.fr/energie/electricite/news/chauffage-habitacle-voiture-electrique-10-a-30-pourcent-autonomie
-- nom: Touring – autonomie réelle par temps hivernal (test NAF)
-  url: https://www.touring.be/fr/node/5915
-- nom: Mondial de l’Auto – préserver son autonomie en hiver
-  url: https://mondial.paris/actualites/auto-pratique/voiture-electrique-en-hiver-comment-bien-preserver-son-autonomie-99409.html
+  - nom: Sud Radio – la vraie perte d’autonomie en hiver
+    url: https://www.sudradio.fr/on-parle-auto/voiture-electrique-hiver-autonomie-recharge
+  - nom: JeChange – le froid seul coûte 12 %, le chauffage fait le reste
+    url: https://www.jechange.fr/energie/electricite/news/chauffage-habitacle-voiture-electrique-10-a-30-pourcent-autonomie
+  - nom: Touring – autonomie réelle par temps hivernal (test NAF)
+    url: https://www.touring.be/fr/node/5915
+  - nom: Mondial de l’Auto – préserver son autonomie en hiver
+    url: https://mondial.paris/actualites/auto-pratique/voiture-electrique-en-hiver-comment-bien-preserver-son-autonomie-99409.html
 asin: ''
 lien_abord: ''
 galerie: []
@@ -32,8 +35,6 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: false
-une_ordre: 1
 une_titre: 'Voiture électrique en hiver : combien d’autonomie perd-on vraiment ?'
 une_texte: 'À 0 °C, une électrique garde 78 % de son autonomie en moyenne : les chiffres et les bons réflexes.'
 une_image: img/us-hiver-route-neige.jpg
