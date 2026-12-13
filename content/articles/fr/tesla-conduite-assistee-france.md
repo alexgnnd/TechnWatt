@@ -1,7 +1,11 @@
 ---
+une: false
+a_cote: true
+une_ordre: 2
 titre: 'FSD de Tesla : la France dit oui'
 rubrique: watt-actualites
-date: '2026-12-05'
+date: 2026-12-05
+heure: '18:42'
 categorie: Tesla
 infos: ''
 image: img/tesla-conduite-assistee.jpg
@@ -28,14 +32,12 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: true
-une_ordre: 2
 une_titre: ''
 une_texte: ''
 une_image: ''
+une_image_ordi: ''
 note_affiliation: true
 brouillon: false
-heure: '18:42'
 ---
 
 C'est un vrai changement de cap ! Ce vendredi 4 décembre, le ministre des Transports Philippe Tabarot a annoncé que la France votera **pour** le déploiement du système de conduite assistée de Tesla dans l'Union européenne. Le vote aura lieu le 15 décembre à Bruxelles.
