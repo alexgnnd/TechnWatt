@@ -326,6 +326,7 @@ function buildLang(lang) {
   page = page.replace('<!--SIDE-->', side.length ? `<div class="une-side">${side.map(miniOf).join('\n')}</div>` : '');
   const latest = feed.filter((a) => !side.some((s) => s.slug === a.slug)).slice(0, 9).map(miniOf).join('\n');
   page = page.replace('<!--LATEST-->', latest);
+  page = page.replace('<!--GSDATA-->', GUIDE && lang === 'fr' ? '<script>window.GSDATA=' + JSON.stringify((GUIDE.sections || []).map((s) => ({ id: s.id, tag: s.tag || '', titre: s.titre || '' }))).replace(/</g, '\\u003c') + ';</script>' : '');
   const allNews = feed.map((a) => {
     const R = RUBS[a.rubrique] || {};
     const img = pic(a) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(a)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
