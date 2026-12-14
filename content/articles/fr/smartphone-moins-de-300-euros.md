@@ -48,11 +48,15 @@ Viennent ensuite **l’écran**, avec des dalles AMOLED à 120 Hz désormais cou
 
 ## Le plus complet : Poco M8 Pro
 
+![Poco M8 Pro](img/sm300-poco-m8-pro.jpg "droite:Xiaomi")
+
 Le Poco M8 Pro de Xiaomi arrive en tête de plusieurs classements, et pour cause : écran AMOLED de 6,83 pouces très lumineux, puce Snapdragon 7s Gen 4, batterie de 6 500 mAh avec charge de 100 W, appareil photo stabilisé et certification IP68. Son prix flirte avec la barre des 300 € selon les promotions, et le chargeur n’est pas fourni, un détail à prévoir pour que le cadeau soit complet !
 
 [Voir le Poco M8 Pro sur Amazon](https://www.amazon.fr/s?k=Poco+M8+Pro&tag=technwatt-21)
 
 ## Le plus durable : Samsung Galaxy A27
+
+![Samsung Galaxy A27 5G](img/sm300-galaxy-a27.jpg "droite:Samsung")
 
 Le Galaxy A27 5G est le modèle pensé par Samsung pour cette tranche de prix, avec un argument de poids : six versions d’Android et six ans de correctifs de sécurité. Écran Super AMOLED de 6,7 pouces à 120 Hz, batterie de 5 000 mAh et port microSD complètent un ensemble très équilibré, idéal pour un cadeau qui doit durer longtemps.
 
@@ -60,11 +64,15 @@ Le Galaxy A27 5G est le modèle pensé par Samsung pour cette tranche de prix, a
 
 ## Le roi de l’autonomie : Redmi Note 17
 
-Le Redmi Note 17 5G embarque une batterie géante de 7 700 mAh, un grand écran OLED de 6,99 pouces et quatre ans de mises à jour d’Android. Sa puce est plus modeste, mais pour un ado qui passe sa journée sur les réseaux sociaux, c’est un vrai marathonien ! Une version 4G, encore moins chère, existe aussi.
+![Redmi Note 17 5G](img/sm300-redmi-note-17.jpg "droite:Xiaomi")
+
+Le Redmi Note 17 5G embarque une batterie géante de 7 700 mAh, un grand écran AMOLED de 6,99 pouces, quatre versions d’Android et six ans de correctifs de sécurité, et pour une fois le chargeur est dans la boîte. Sa puce est plus modeste, mais pour un ado qui passe sa journée sur les réseaux sociaux, c’est un vrai marathonien ! Une version 4G, encore moins chère, existe aussi.
 
 [Voir le Redmi Note 17 sur Amazon](https://www.amazon.fr/s?k=Redmi+Note+17+5G&tag=technwatt-21)
 
 ## Le petit budget : Moto G67
+
+![Motorola Moto G67](img/sm300-moto-g67.jpg "droite:Motorola")
 
 Autour de 200 €, le Moto G67 de Motorola propose un écran pOLED à 120 Hz, 256 Go de stockage extensible, le NFC pour payer sans contact et l’eSIM. Ses 4 Go de mémoire vive le réservent à un usage tranquille, mais c’est un très bon premier smartphone !
 
