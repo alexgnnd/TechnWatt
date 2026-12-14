@@ -82,9 +82,9 @@ const RUBS_EN = JSON.parse(JSON.stringify(RUBS_FR));
 RUBS_EN['watt-actualites'].label = 'News'; RUBS_EN['watt-a-bord'].label = 'On board'; RUBS_EN['watt-temoignages'].label = 'Testimonial'; RUBS_EN['tech-objets'].label = 'Connected devices'; RUBS_EN['tech-videoprojecteurs'].label = 'Projectors';
 let RUBS = RUBS_FR;
 
-function figInl(src, cr, alt = '') {
+function figInl(src, cr, alt = '', half = false) {
   const full = /schema|infographie/i.test(src);
-  return `<figure class="inl${full ? ' full' : ''}"><button aria-label="${L.zoom}" class="zoom" data-cap="" data-cr="${esc(cr)}" data-full="${esc(rel(src))}" type="button"><img alt="${esc(alt)}" loading="lazy" src="${esc(rel(src))}"/></button>${cr ? `<figcaption>© ${esc(cr)}</figcaption>` : ''}</figure>`;
+  return `<figure class="inl${full ? ' full' : ''}${half ? ' half' : ''}"><button aria-label="${L.zoom}" class="zoom" data-cap="" data-cr="${esc(cr)}" data-full="${esc(rel(src))}" type="button"><img alt="${esc(alt)}" loading="lazy" src="${esc(rel(src))}"/></button>${cr ? `<figcaption>© ${esc(cr)}</figcaption>` : ''}</figure>`;
 }
 const AFF_TAG = String(CFG.amazon_tag || '').trim();
 const AMZ_IMG_FILE = path.join(ROOT, 'content', 'amazon-images.json');
@@ -116,8 +116,9 @@ function affNote(lang) {
     : 'Certains liens de cet article sont des liens affiliés. Si vous achetez via ces liens, Tech ⓝ Watt touche une commission, sans surcoût pour vous. Cela n’influence jamais nos choix éditoriaux.'}</p>`;
 }
 function bodyHtml(md, cr, note = true) {
-  const pre = String(md || '').replace(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?[^)]*\)\s*$/gm, (_, alt, src, t) => '\n' + figInl(src, t === undefined ? cr : (t === '-' ? '' : t), alt) + '\n');
+  const pre = String(md || '').replace(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?[^)]*\)\s*$/gm, (_, alt, src, t) => { let half = false; if (t !== undefined && /^droite\s*:?/i.test(t)) { half = true; t = t.replace(/^droite\s*:?\s*/i, ''); if (!t) t = undefined; } else if (/^droite\s*:/i.test(alt)) { half = true; alt = alt.replace(/^droite\s*:\s*/i, ''); } return '\n' + figInl(src, t === undefined ? cr : (t === '-' ? '' : t), alt, half) + '\n'; });
   let out = marked.parse(pre).replace(/<h[123]>/g, '<h4>').replace(/<\/h[123]>/g, '</h4>');
+  out = out.replace(/(<figure class="inl half">[\s\S]*?<\/figure>)\s*((?:<p>[\s\S]*?<\/p>\s*)+)/g, (_, fig, txt) => `<div class="duo duo-half"><div class="duo-txt">${txt}</div>${fig}</div>`);
   out = out.replace(/(<figure class="inl full">[\s\S]*?<\/figure>)\s*((?:<p>[\s\S]*?<\/p>\s*)+)/g, (_, fig, txt) => `<div class="duo"><div class="duo-txt">${txt}</div>${fig}</div>`);
   const a = affLinks(out);
   const h = affCards(a.html);
