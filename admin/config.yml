@@ -175,6 +175,20 @@ collections:
               - { label: "Terme", name: terme, widget: string }
               - { label: "Définition", name: definition, widget: text }
 
+  - name: accueil
+    label: "Accueil"
+    files:
+      - name: une
+        label: "Tuiles à la une (ordre de la page d'accueil)"
+        file: content/une.yml
+        fields:
+          - label: "Tuiles à la une"
+            name: tuiles
+            widget: list
+            max: 6
+            hint: "Glissez les articles pour les ranger. 1 = grande tuile à gauche · 2 = large en haut à droite · 3 et 4 = petites · 5 et 6 = larges en bas. S'il en manque, le site complète avec les articles « à la une » puis les plus récents."
+            field: { label: "Article", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre] }
+
   - name: reglages
     label: Réglages
     files:
