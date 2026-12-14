@@ -327,6 +327,14 @@ function buildLang(lang) {
   // Tuiles à la une : articles « à la une » (par position), puis « à côté du slider », puis les plus récents
   const bentoList = [];
   const pushB = (a) => { if (a && !bentoList.some((x) => x.slug === a.slug)) bentoList.push(a); };
+  // Ordre choisi dans l'admin (Accueil › Tuiles à la une) : la première est la grande tuile
+  try {
+    const up = path.join(ROOT, 'content', 'une.yml');
+    if (fs.existsSync(up)) {
+      const U = matter('---\n' + fs.readFileSync(up, 'utf8') + '\n---\n').data || {};
+      (U.tuiles || []).forEach((t) => { const s = typeof t === 'string' ? t : (t && t.article); pushB(arts.find((a) => a.slug === s)); });
+    }
+  } catch (e) { console.warn('une.yml illisible :', e.message); }
   une.forEach(pushB); arts.filter((a) => a.a_cote).forEach(pushB); feed.forEach((a) => { if (bentoList.length < 6) pushB(a); });
   const bento = bentoList.slice(0, 6);
   const bCls = ['b-xl', 'b-wide', 'b-sm', 'b-sm', 'b-wide', 'b-wide'];
