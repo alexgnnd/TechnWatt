@@ -57,7 +57,7 @@ collections:
       - { label: "Crédit photo", name: credit, widget: string, required: false, hint: "Ex. : Renault (le © est ajouté automatiquement)" }
       - { label: "Picto (si pas de photo)", name: picto, widget: select, required: false, options: [{ label: "Montre", value: montre }, { label: "Vidéoprojecteur", value: videoprojecteur }, { label: "Smartphone", value: smartphone }, { label: "Smartphone-clé", value: cle }, { label: "Borne de recharge", value: borne }, { label: "Carte", value: carte }], hint: "Affiché à la place de la photo tant qu'il n'y en a pas." }
       - { label: "Chapô (introduction)", name: chapo, widget: text, required: false }
-      - { label: "Texte de l'article", name: body, widget: markdown, buttons: [bold, italic, link, heading-two, bulleted-list], editor_components: [image], hint: "Utilisez « Titre 2 » pour les intertitres. Insérez les photos à l'endroit voulu." }
+      - { label: "Texte de l'article", name: body, widget: markdown, buttons: [bold, italic, link, heading-two, bulleted-list], editor_components: [image], hint: "Utilisez « Titre 2 » pour les intertitres. Insérez les photos à l’endroit voulu. Pour une photo en demi-largeur à droite du texte, commencez sa description (texte alternatif) par « droite: »." }
       - { label: "Les plus", name: plus, widget: text, required: false }
       - { label: "Les moins", name: moins, widget: text, required: false }
       - { label: "Repères (petites étiquettes)", name: reperes, widget: list, required: false, hint: "Ex. : 24 995 €, 450 km, Made in Espagne" }
