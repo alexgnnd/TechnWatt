@@ -199,6 +199,39 @@ function amazon(a) {
 <a class="affil-float${w}" data-affil-float href="${h}" rel="sponsored nofollow noopener" target="_blank" hidden><span class="affil-float-txt">Voir sur Amazon</span><span class="affil-float-note">Lien affili\u00e9</span></a>`;
 }
 
+// Quand le texte cite un site présent dans les sources, la première mention devient un lien vers la source
+function linkSources(html, a) {
+  const list = Array.isArray(a.sources) ? a.sources.filter((x) => x && x.nom && x.url) : [];
+  if (!list.length) return html;
+  const done = new Set();
+  const names = [];
+  list.forEach((s) => {
+    const n = String(s.nom).split(/\s+[–—-]\s+/)[0].trim();
+    if (n.length >= 3 && !names.some((x) => x.n.toLowerCase() === n.toLowerCase())) names.push({ n, url: s.url });
+  });
+  names.sort((x, y) => y.n.length - x.n.length);
+  const parts = html.split(/(<[^>]+>)/);
+  let inA = 0, inH = 0;
+  for (let i = 0; i < parts.length; i++) {
+    const p = parts[i];
+    if (p.startsWith('<')) {
+      if (/^<a[\s>]/i.test(p)) inA++; else if (/^<\/a>/i.test(p)) inA = Math.max(0, inA - 1);
+      if (/^<(h\d|figcaption)[\s>]/i.test(p)) inH++; else if (/^<\/(h\d|figcaption)>/i.test(p)) inH = Math.max(0, inH - 1);
+      continue;
+    }
+    if (inA || inH || !p.trim()) continue;
+    let t = p;
+    names.forEach(({ n, url }) => {
+      if (done.has(n)) return;
+      const re = new RegExp('(^|[^\\p{L}\\p{N}])(' + n.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/[’']/g, "(?:'|’|&#39;|&rsquo;)") + ')(?![\\p{L}\\p{N}])', 'u');
+      const m = t.match(re);
+      if (m) { done.add(n); t = t.replace(re, `$1<a href="${esc(url)}" rel="nofollow noopener" target="_blank">$2</a>`); }
+    });
+    parts[i] = t;
+  }
+  return parts.join('');
+}
+
 function renderArticle(a, all) {
   const R = RUBS[a.rubrique] || RUBS['watt-actualites'];
   const fiche = a.chiffres && a.chiffres.length ? `<aside class="fiche"><h4>Fiche technique</h4><dl>${a.chiffres.map((c) => `<div><dt>${esc(c.label)}</dt><dd>${esc(c.valeur)}</dd></div>`).join('')}</dl>${a.prix ? `<div class="price">${esc(a.prix)}<small>${esc(a.prix_note || '')}</small></div>` : ''}${a.encadre_note ? `<p class="mag-note">${esc(a.encadre_note)}</p>` : ''}</aside>` : '';
@@ -206,7 +239,7 @@ function renderArticle(a, all) {
 <h3>${esc(a.titre)}</h3>
 ${a.chapo ? `<p class="${a.chiffres && a.chiffres.length ? 'chapo' : 'lede'}">${esc(a.chapo)}</p>` : ''}
 <!--FULL:${esc(a.slug)}-->
-${bodyHtml(a.body, a.credit, a.note_affiliation !== false)}
+${linkSources(bodyHtml(a.body, a.credit, a.note_affiliation !== false), a)}
 ${gallery(a.galerie, a.credit, a.titre)}
 ${verdict(a)}
 ${fiche}
