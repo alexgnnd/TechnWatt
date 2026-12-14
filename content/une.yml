@@ -1,7 +1,6 @@
-tuiles:
-  - renault-megane-e-tech-2027
-  - modeles-attendus-2027
-  - voiture-electrique-hiver-autonomie
-  - annee-tech-2026
-  - annee-watt-2026
-  - guerre-agents-ia
+grande: renault-megane-e-tech-2027
+haut: modeles-attendus-2027
+petite1: voiture-electrique-hiver-autonomie
+petite2: annee-tech-2026
+bas1: annee-watt-2026
+bas2: guerre-agents-ia
