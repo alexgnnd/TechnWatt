@@ -177,17 +177,18 @@ collections:
 
   - name: accueil
     label: "Accueil"
+    description: "Choisissez l'article de chaque tuile en haut de la page d'accueil. Disposition : 1 grande tuile à gauche · à droite, 1 tuile large en haut puis 2 petites dessous · en bas, 2 tuiles larges côte à côte."
     files:
       - name: une
-        label: "Tuiles à la une (ordre de la page d'accueil)"
+        label: "Tuiles à la une"
         file: content/une.yml
         fields:
-          - label: "Tuiles à la une"
-            name: tuiles
-            widget: list
-            max: 6
-            hint: "Glissez les articles pour les ranger. 1 = grande tuile à gauche · 2 = large en haut à droite · 3 et 4 = petites · 5 et 6 = larges en bas. S'il en manque, le site complète avec les articles « à la une » puis les plus récents."
-            field: { label: "Article", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre] }
+          - { label: "① Grande tuile (à gauche)", name: grande, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "La plus visible : grande photo à gauche, sur deux rangées." }
+          - { label: "② Tuile large en haut à droite", name: haut, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "À droite de la grande tuile, en haut." }
+          - { label: "③ Petite tuile (gauche)", name: petite1, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Sous la tuile ②, à gauche." }
+          - { label: "④ Petite tuile (droite)", name: petite2, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Sous la tuile ②, à droite." }
+          - { label: "⑤ Tuile large en bas à gauche", name: bas1, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Dernière rangée, à gauche." }
+          - { label: "⑥ Tuile large en bas à droite", name: bas2, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Dernière rangée, à droite. Une case vide est complétée automatiquement par les articles les plus récents." }
 
   - name: reglages
     label: Réglages
