@@ -1,8 +1,11 @@
 ---
-titre: Les voitures électriques à moins de 25 000 € en 2027 !
+une: false
+a_cote: false
+une_ordre: 1
+titre: Les voitures électriques à moins de 25 000 € !
 rubrique: watt-actualites
-date: '2026-12-15'
-heure: 08:00
+date: 2026-12-15
+heure: '08:00'
 categorie: Guide d’achat
 infos: ''
 image: img/spring2-ville.jpg
@@ -12,32 +15,32 @@ chapo: Il y a deux ans, une voiture électrique neuve à moins de 25 000 € 
 plus: ''
 moins: ''
 reperes:
-- 'Dacia Spring : dès 17 900 € avant aides'
-- 'Renault Twingo E-Tech : dès 19 490 €'
-- 'Renault 5 et Volkswagen ID.Polo : au coude-à-coude sous les 25 000 €'
+  - 'Dacia Spring : dès 17 900 € avant aides'
+  - 'Renault Twingo E-Tech : dès 19 490 €'
+  - 'Renault 5 et Volkswagen ID.Polo : au coude-à-coude sous les 25 000 €'
 sources:
-- nom: Journal de l’Automobile – essai Dacia Spring deuxième génération
-  url: https://journalauto.com/journal-des-flottes/essai-dacia-spring-nouvelle-recette-memes-ambitions/
-- nom: Caroom – la Citroën ë-C3 passe sous les 13 000 €
-  url: https://www.caroom.fr/blog/la-citroen-e-c3-devient-plus-abordable-son-prix-passe-sous-la-barre-des-13-000-euros-43680.html
-- nom: L’argus – essai Renault Twingo E-Tech Évolution
-  url: https://www.largus.fr/actualite-automobile/essai-renault-twingo-e-tech-evolution-2026-que-vaut-la-twingo-premier-prix-2197726.html
-- nom: Caroom – Renault 5 E-Tech, les nouveautés de la rentrée 2026
-  url: https://www.caroom.fr/blog/renault-5-e-tech-la-citadine-electrique-fait-le-plein-de-nouveautes-pour-la-rentree-2026-42326.html
-- nom: Volkswagen France – nouvelle ID. Polo
-  url: https://www.volkswagen.fr/fr/modeles-et-configurateur/nouvelle-id-polo.html
-- nom: Automobile Propre – fiche technique Dacia Spring 2
-  url: https://www.automobile-propre.com/voitures/dacia-spring-2/fiche-technique/
-- nom: Mondial de l’Auto – essai Citroën ë-C3 2026
-  url: https://mondial.paris/actualites/auto-pratique/essai-citroen-e-c3-2026-tarif-competitif-et-confort-sans-compromis-68895.html
-- nom: Journal de l’Automobile – Renault 5 E-Tech, la même en mieux
-  url: https://journalauto.com/constructeurs/renault-5-e-tech-la-meme-en-mieux/
-- nom: Volkswagen Newsroom – ID. Polo, motorisations et performances
-  url: https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-international-media-drive-20668/drive-system-versions-and-performance-data-20669
-- nom: Selectra – la prime pour les gros rouleurs
-  url: https://selectra.info/energie/actualites/marche/prime-voiture-electrique-12000-km-1er-janvier
-- nom: Service-public – prime Coup de pouce véhicules électriques
-  url: https://www.service-public.gouv.fr/particuliers/vosdroits/F34014
+  - nom: Journal de l’Automobile – essai Dacia Spring deuxième génération
+    url: https://journalauto.com/journal-des-flottes/essai-dacia-spring-nouvelle-recette-memes-ambitions/
+  - nom: Caroom – la Citroën ë-C3 passe sous les 13 000 €
+    url: https://www.caroom.fr/blog/la-citroen-e-c3-devient-plus-abordable-son-prix-passe-sous-la-barre-des-13-000-euros-43680.html
+  - nom: L’argus – essai Renault Twingo E-Tech Évolution
+    url: https://www.largus.fr/actualite-automobile/essai-renault-twingo-e-tech-evolution-2026-que-vaut-la-twingo-premier-prix-2197726.html
+  - nom: Caroom – Renault 5 E-Tech, les nouveautés de la rentrée 2026
+    url: https://www.caroom.fr/blog/renault-5-e-tech-la-citadine-electrique-fait-le-plein-de-nouveautes-pour-la-rentree-2026-42326.html
+  - nom: Volkswagen France – nouvelle ID. Polo
+    url: https://www.volkswagen.fr/fr/modeles-et-configurateur/nouvelle-id-polo.html
+  - nom: Automobile Propre – fiche technique Dacia Spring 2
+    url: https://www.automobile-propre.com/voitures/dacia-spring-2/fiche-technique/
+  - nom: Mondial de l’Auto – essai Citroën ë-C3 2026
+    url: https://mondial.paris/actualites/auto-pratique/essai-citroen-e-c3-2026-tarif-competitif-et-confort-sans-compromis-68895.html
+  - nom: Journal de l’Automobile – Renault 5 E-Tech, la même en mieux
+    url: https://journalauto.com/constructeurs/renault-5-e-tech-la-meme-en-mieux/
+  - nom: Volkswagen Newsroom – ID. Polo, motorisations et performances
+    url: https://www.volkswagen-newsroom.com/en/the-all-new-electric-id-polo-international-media-drive-20668/drive-system-versions-and-performance-data-20669
+  - nom: Selectra – la prime pour les gros rouleurs
+    url: https://selectra.info/energie/actualites/marche/prime-voiture-electrique-12000-km-1er-janvier
+  - nom: Service-public – prime Coup de pouce véhicules électriques
+    url: https://www.service-public.gouv.fr/particuliers/vosdroits/F34014
 asin: ''
 lien_abord: ''
 galerie: []
@@ -46,8 +49,6 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: false
-une_ordre: 1
 une_titre: Les voitures électriques à moins de 25 000 € en 2027 !
 une_texte: 'Spring, ë-C3, Twingo, R5, ID.Polo : le choix est enfin là, prix et aides compris !'
 une_image: img/spring2-ville.jpg
