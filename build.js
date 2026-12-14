@@ -332,7 +332,7 @@ function buildLang(lang) {
     const up = path.join(ROOT, 'content', 'une.yml');
     if (fs.existsSync(up)) {
       const U = matter('---\n' + fs.readFileSync(up, 'utf8') + '\n---\n').data || {};
-      (U.tuiles || []).forEach((t) => { const s = typeof t === 'string' ? t : (t && t.article); pushB(arts.find((a) => a.slug === s)); });
+      (U.tuiles || ['grande', 'haut', 'petite1', 'petite2', 'bas1', 'bas2'].map((k) => U[k])).forEach((t) => { const s = typeof t === 'string' ? t : (t && t.article); pushB(arts.find((a) => a.slug === s)); });
     }
   } catch (e) { console.warn('une.yml illisible :', e.message); }
   une.forEach(pushB); arts.filter((a) => a.a_cote).forEach(pushB); feed.forEach((a) => { if (bentoList.length < 6) pushB(a); });
