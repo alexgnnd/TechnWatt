@@ -1,9 +1,9 @@
 ---
 titre: Quelle voiture électrique familiale à moins de 500 € par mois ?
 date: '2026-12-16'
-image: img/fam-scenic-route.jpg
-credit: Renault
-chapo: 'LOA ou LLD, quelle familiale électrique peut-on vraiment s’offrir pour moins de 500 € par mois, premier loyer compris ? Sept modèles passent sous la barre en décembre, de la Citroën ë-C5 Aircross au Tesla Model Y, et trois autres la frôlent ! Loyers, dimensions, coffre, autonomie et recharge : tout est dans le grand tableau comparatif.'
+image: img/fam-modely.jpg
+credit: Tesla
+chapo: 'LOA ou LLD, quelle familiale électrique peut-on vraiment s’offrir pour moins de 500 € par mois, premier loyer compris ? Huit modèles passés au crible en décembre, de la Citroën ë-C5 Aircross au Tesla Model Y en passant par le Kia EV5 ! Loyers, dimensions, coffre, autonomie et recharge : tout est dans le grand tableau comparatif.'
 note: 'Offres relevées le 15 décembre 2026 sur les sites officiels des constructeurs, réservées aux particuliers et valables pour une commande en décembre (jusqu’au 3 ou 4 janvier 2027 chez Citroën, Peugeot et Renault). Dimensions, autonomies et puissances de recharge données pour la gamme, selon les constructeurs et la presse spécialisée. Les primes CEE dépendent des revenus du foyer et de son profil de rouleur, certaines offres exigent une reprise : à vérifier en concession avant de signer.'
 intro: 'Le loyer affiché en gros dans les publicités ne dit pas tout, loin de là ! Pour comparer honnêtement, le premier loyer est ajouté aux loyers suivants puis divisé par la durée du contrat : c’est le « coût réel par mois » qui sert de juge de paix dans ce classement, avec la barre des 500 € comme limite. Deux montants sont donnés quand une prime entre en jeu, car tout le monde n’y a pas droit !
 
@@ -14,7 +14,7 @@ intro: 'Le loyer affiché en gros dans les publicités ne dit pas tout, loin de 
   Attention aussi au kilométrage : une famille qui roule 15 000 km par an doit viser 45 000 km sur trois ans ou 60 000 km sur quatre ans, alors que la plupart des offres tournent autour de 10 000 km par an. Chaque kilomètre en trop se paie à la restitution, de 0,20 à 0,30 € chez [Tesla](https://www.tesla.com/fr_fr) par exemple, donc mieux vaut négocier le bon forfait dès le départ !
 
 
-  Sources : offres officielles de [Citroën](https://www.citroen.fr/acheter/offres-particuliers/nouveau-ec5-aircross.html), [Renault](https://www.renault.fr/vehicules-electriques/scenic-e-tech-electrique/offre-scenic-e-tech.html), [MG](https://www.mgmotor.fr/nosoffresdumoment/particuliers), [Peugeot](https://www.peugeot.fr/offres.html), [Škoda](https://www.skoda.fr/promotions/promotion-detail/offre-elroq), [Tesla](https://www.tesla.com/fr_fr), [Kia](https://www.kia.com/fr/achat-location/offres-commerciales/ev5/), [BMW](https://www.bmw.fr/fr/Shop-Online/offres-exclusives.html) et [Volkswagen](https://www.volkswagen.fr/fr/acheter/offres/modele.html?offerId=id.7-tourer).
+  Sources : offres officielles de [Citroën](https://www.citroen.fr/acheter/offres-particuliers/nouveau-ec5-aircross.html), [Renault](https://www.renault.fr/vehicules-electriques/scenic-e-tech-electrique/offre-scenic-e-tech.html), [MG](https://www.mgmotor.fr/nosoffresdumoment/particuliers), [Peugeot](https://www.peugeot.fr/offres.html), [Škoda](https://www.skoda.fr/promotions/promotion-detail/offre-elroq), [Tesla](https://www.tesla.com/fr_fr) et [Kia](https://www.kia.com/fr/achat-location/offres-commerciales/ev5/).
 
   '
 colonnes:
@@ -26,8 +26,6 @@ colonnes:
 - Tesla Model 3
 - Tesla Model Y
 - Kia EV5
-- BMW iX1
-- VW ID.7 Tourer
 tableau_titre: Le grand tableau comparatif
 tableau:
 - critere: Formule
@@ -48,10 +46,6 @@ tableau:
     meilleur: true
   - v: LLD
     meilleur: false
-  - v: LLD
-    meilleur: false
-  - v: LLD
-    meilleur: false
 - critere: Loyer mensuel
   valeurs:
   - v: 229 €/mois
@@ -69,10 +63,6 @@ tableau:
   - v: 229 €/mois
     meilleur: false
   - v: 447 €/mois
-    meilleur: false
-  - v: 520 €/mois
-    meilleur: false
-  - v: 429 €/mois
     meilleur: false
 - critere: Premier loyer
   valeurs:
@@ -92,10 +82,6 @@ tableau:
     meilleur: false
   - v: 3 700 € (4 430 € sans prime)
     meilleur: false
-  - v: 520 € (4 020 € sans prime)
-    meilleur: false
-  - v: 4 000 € (10 940 € sans prime)
-    meilleur: false
 - critere: Durée et kilométrage
   valeurs:
   - v: 37 mois · 30 000 km
@@ -113,10 +99,6 @@ tableau:
   - v: 36 mois · 30 000 km
     meilleur: false
   - v: 49 mois · 40 000 km
-    meilleur: false
-  - v: 48 mois · 40 000 km
-    meilleur: false
-  - v: 37 mois · 30 000 km
     meilleur: false
 - critere: Coût réel par mois (avec prime)
   valeurs:
@@ -136,10 +118,6 @@ tableau:
     meilleur: false
   - v: 513 €
     meilleur: false
-  - v: 520 €
-    meilleur: false
-  - v: 526 €
-    meilleur: false
 - critere: Coût réel par mois (sans prime)
   valeurs:
   - v: 534 €
@@ -158,10 +136,6 @@ tableau:
     meilleur: false
   - v: 528 €
     meilleur: false
-  - v: 593 €
-    meilleur: false
-  - v: 713 €
-    meilleur: false
 - critere: Option d’achat en fin de LOA
   valeurs:
   - v: –
@@ -177,10 +151,6 @@ tableau:
   - v: 20 714 €
     meilleur: false
   - v: 23 774 €
-    meilleur: false
-  - v: –
-    meilleur: false
-  - v: –
     meilleur: false
   - v: –
     meilleur: false
@@ -202,10 +172,6 @@ tableau:
     meilleur: false
   - v: 44 990 €
     meilleur: false
-  - v: 50 990 €
-    meilleur: false
-  - v: 53 700 €
-    meilleur: false
 - critere: Longueur
   valeurs:
   - v: 4,65 m
@@ -224,16 +190,8 @@ tableau:
     meilleur: false
   - v: 4,61 m
     meilleur: false
-  - v: 4,50 m
-    meilleur: false
-  - v: 4,96 m
-    meilleur: false
 - critere: Places
   valeurs:
-  - v: '5'
-    meilleur: false
-  - v: '5'
-    meilleur: false
   - v: '5'
     meilleur: false
   - v: '5'
@@ -267,10 +225,6 @@ tableau:
   - v: 2 118 L sièges rabattus
     meilleur: false
   - v: 566 L + 44 L avant
-    meilleur: false
-  - v: 490 L
-    meilleur: false
-  - v: 605 L
     meilleur: true
 - critere: Autonomie WLTP
   valeurs:
@@ -290,10 +244,6 @@ tableau:
     meilleur: false
   - v: 530 km
     meilleur: false
-  - v: jusqu’à 516 km
-    meilleur: false
-  - v: 463 à 681 km
-    meilleur: false
 - critere: Recharge rapide max.
   valeurs:
   - v: 160 kW
@@ -307,15 +257,11 @@ tableau:
   - v: 165 kW
     meilleur: false
   - v: 175 kW
-    meilleur: false
+    meilleur: true
   - v: 175 kW
-    meilleur: false
+    meilleur: true
   - v: 150 kW
     meilleur: false
-  - v: 130 kW
-    meilleur: false
-  - v: 160 à 200 kW
-    meilleur: true
 modeles:
 - nom: Citroën ë-C5 Aircross
   etiquette: Le coût réel le plus bas
@@ -421,47 +367,4 @@ modeles:
   plus: Espace, grosse batterie, garantie de 7 ans.
   moins: Coût réel au-dessus de 500 €, consommation, recharge moyenne.
   prix: 447 €/mois en LLD
-  alternative: true
-- nom: BMW iX1
-  etiquette: Le plus agréable à conduire
-  image: img/fam-ix1.jpg
-  credit: BMW
-  texte: 'L’iX1 séduit par son agrément de conduite, sa qualité de fabrication et son coffre de 490 litres, avec une consommation contenue de 14,6 à 15,1 kWh/100 km. Le prix des options grimpe vite.
-
-
-    L’iX1 eDrive20 M Sport est proposé en LLD sur 48 mois et 40 000 km à 520 € par mois, après un premier loyer de 520 € une fois déduite la prime Coup de pouce de 3 500 €. Coût réel : 520 € par mois avec la prime, 593 € sans. Commande avant le 31 décembre 2026.
-
-    '
-  plus: Agrément de conduite, finition, consommation contenue.
-  moins: Coût réel au-dessus de 500 €, options chères.
-  prix: 520 €/mois en LLD
-  alternative: true
-- nom: Volkswagen ID.7 Tourer
-  etiquette: Le break voyageur
-  image: img/fam-id7.jpg
-  credit: Volkswagen
-  texte: 'Le break électrique de Volkswagen est la bonne surprise des familles qui partent loin ! Son coffre de 605 litres est le plus grand de ce comparatif, l’habitacle est vaste et l’autonomie va de 463 km pour la version Pure de l’offre à 681 km pour la plus grosse batterie, pour une consommation de 14,2 à 18,3 kWh/100 km. Son prix catalogue élevé se fait oublier grâce à une grosse remise en décembre.
-
-
-    L’ID.7 Tourer Pure 204 ch passe en LLD sur 37 mois et 30 000 km à 429 € par mois, après un premier loyer de 10 940 € ramené à 4 000 € grâce à la prime Coup de pouce EDF de 6 940 €, et après un avantage client conseillé jusqu’à 8 000 €. Entretien, garantie et assistance sont inclus pendant trois ans. Coût réel : 526 € par mois avec la prime, 713 € sans. Commande en décembre et immatriculation avant le 31 décembre 2026.
-
-    '
-  plus: Plus grand coffre du comparatif, autonomie, services inclus.
-  moins: Gros premier loyer, coût réel au-dessus de 500 €, 30 000 km seulement.
-  prix: 429 €/mois en LLD
-  alternative: true
-conseils_titre: Laquelle pour vous ?
-conseils:
-- profil: Envie de garder la voiture
-  conseil: 'Tesla Model 3 ou Model Y : les deux seules LOA, à 0 %, avec rachat à 20 714 € ou 23 774 €.'
-- profil: Éligible aux primes
-  conseil: 'ë-C5 Aircross ou Scenic : moins de 350 € réels par mois pour un vrai grand SUV.'
-- profil: Pas droit aux primes
-  conseil: 'MG S5 EV : 359 € réels, sans prime ni apport.'
-- profil: Gros rouleur
-  conseil: Peugeot e-3008 (50 000 km) ou Škoda Elroq (45 000 km sur 3 ans).
-- profil: Grosses valises
-  conseil: 'VW ID.7 Tourer : 605 litres de coffre, pour 526 € réels.'
-alternatives_titre: Juste au-dessus de 500 € par mois
-alternatives_intro: 'Trois belles familiales frôlent la barre sans passer dessous une fois le premier loyer lissé : à négocier en concession !'
 ---
