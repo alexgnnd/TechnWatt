@@ -269,7 +269,7 @@ ${inner}
 
 function renderComparatif(c) {
   const head = (c.colonnes || []).map((h) => `<th>${esc(h)}</th>`).join('');
-  const rows = (c.tableau || []).map((r) => `<tr><th>${esc(r.critere)}</th>${(r.valeurs || []).map((v) => `<td${v.meilleur ? ' class="best"' : ''}>${esc(v.v)}</td>`).join('')}</tr>`).join('');
+  const rows = (c.tableau || []).map((r) => `<tr><th>${esc(r.critere).replace(/\n/g, '<br>')}</th>${(r.valeurs || []).map((v) => `<td${v.meilleur ? ' class="best"' : ''}>${esc(v.v)}</td>`).join('')}</tr>`).join('');
   const mods = (c.modeles || []);
   const card = (m, i, alt) => `<article class="cmp-card${alt ? ' cmp-alt' : ''}" id="${esc(c.slug)}-${alt ? 'alt-' : ''}${i + 1}">
 ${alt ? '' : `<div class="cmp-rank">${i + 1}</div>`}
