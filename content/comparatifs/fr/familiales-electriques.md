@@ -4,7 +4,7 @@ date: '2026-12-16'
 image: img/fam-modely.jpg
 credit: Tesla
 chapo: 'LOA ou LLD, quelle familiale électrique peut-on vraiment s’offrir pour moins de 500 € par mois, premier loyer compris ? Huit modèles passés au crible en décembre, de la Citroën ë-C5 Aircross au Tesla Model Y en passant par le Kia EV5 ! Loyers, dimensions, coffre, autonomie et recharge : tout est dans le grand tableau comparatif.'
-note: 'Offres relevées le 15 décembre 2026 sur les sites officiels des constructeurs, réservées aux particuliers et valables pour une commande en décembre (jusqu’au 3 ou 4 janvier 2027 chez Citroën, Peugeot et Renault). Dimensions, autonomies et puissances de recharge données pour la gamme, selon les constructeurs et la presse spécialisée. Les primes CEE dépendent des revenus du foyer et de son profil de rouleur, certaines offres exigent une reprise : à vérifier en concession avant de signer.'
+note: 'Offres relevées le 15 décembre 2026 sur les sites officiels des constructeurs, réservées aux particuliers et valables pour une commande en décembre (jusqu’au 3 ou 4 janvier 2027 chez Citroën, Peugeot et Renault). Dimensions et autonomies données pour la gamme, selon les constructeurs. Temps de recharge rapide 10 à 80 % indicatifs, sur borne DC adaptée : données constructeur ou mesures d’essais quand disponibles ; les conditions (température, préconditionnement et version) peuvent faire varier les résultats. Les primes CEE dépendent des revenus du foyer et de son profil de rouleur, certaines offres exigent une reprise : à vérifier en concession avant de signer.'
 intro: 'Le loyer affiché en gros dans les publicités ne dit pas tout, loin de là ! Pour comparer honnêtement, le premier loyer est ajouté aux loyers suivants puis divisé par la durée du contrat : c’est le « coût réel par mois » qui sert de juge de paix dans ce classement, avec la barre des 500 € comme limite. Deux montants sont donnés quand une prime entre en jeu, car tout le monde n’y a pas droit !
 
 
@@ -244,23 +244,23 @@ tableau:
     meilleur: false
   - v: 530 km
     meilleur: false
-- critere: Recharge rapide max.
+- critere: Temps de recharge rapide (10 à 80 %)
   valeurs:
-  - v: 160 kW
+  - v: Environ 35 min
     meilleur: false
-  - v: 150 à 165 kW
+  - v: Environ 34 min
     meilleur: false
-  - v: 120 à 139 kW
+  - v: 28 min
     meilleur: false
-  - v: 160 kW
+  - v: Environ 40 min
     meilleur: false
-  - v: 165 kW
-    meilleur: false
-  - v: 175 kW
+  - v: Environ 28 min
     meilleur: true
-  - v: 175 kW
+  - v: Environ 24 min
     meilleur: true
-  - v: 150 kW
+  - v: Environ 25 min
+    meilleur: true
+  - v: 30 min
     meilleur: false
 modeles:
 - nom: Citroën ë-C5 Aircross
