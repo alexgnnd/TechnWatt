@@ -245,8 +245,8 @@ tableau:
   - v: 530 km
     meilleur: false
 - critere: |-
-  Temps de recharge rapide
-  (10 à 80 %)
+    Temps de recharge rapide
+    (10 à 80 %)
   valeurs:
   - v: Environ 35 min
     meilleur: false
