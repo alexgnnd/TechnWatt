@@ -645,7 +645,7 @@ footer a{color:#424245}
 .rub.solo > section{padding-top:30px}
 .back-bar{background:#fff;border-bottom:1px solid var(--line)}
 .back-bar .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:14px;padding-bottom:14px;font-size:.92rem;font-weight:500}
-.back-bar .nx{color:var(--muted)}
+.back-bar .nx{color:var(--muted)}.next-bar{border-top:1px solid var(--line);margin-top:34px}.next-bar .wrap{display:flex;justify-content:flex-end;padding-top:18px;padding-bottom:24px;font-size:.95rem;font-weight:600}.next-bar a{color:var(--muted)}.next-bar a:hover{color:var(--accent)}
 @media (max-width:900px){.cards-grid{grid-template-columns:1fr 1fr}}
 @media (max-width:600px){.cards-grid{grid-template-columns:1fr}}
 
@@ -1120,6 +1120,7 @@ window.GPIC={"comprendre": "<circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"currentCo
     rub._idx=rub.dataset.agg?null:sec; rub._items=items; return rub._idx;
   }
   const backBar=document.createElement('div'); backBar.className='back-bar';
+  const nextBar=document.createElement('div'); nextBar.className='next-bar';
   const BASE=document.documentElement.dataset.base||'/';
   const HOME_T=document.documentElement.lang==='en'?'TechnWatt · Electric cars and new technology':'TechnWatt · Voiture électrique et nouvelles technologies';
   const pathSlug=()=>{const p=decodeURIComponent(location.pathname).replace(/^\/en(\/|\.html$|$)/,'/').replace(/^\//,'').replace(/\.html$/,'').replace(/^index$/,'');return p&&document.getElementById(p)?p:'';};
@@ -1138,7 +1139,7 @@ window.GPIC={"comprendre": "<circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"currentCo
     let rub=target?target.closest('.rub'):null;
     if(!rub && rubs.length) rub=rubs[0];
     rubs.forEach(r=>{ r.hidden=(r!==rub); r.classList.remove('solo'); r.querySelectorAll('.is-open,.has-open').forEach(e=>e.classList.remove('is-open','has-open')); });
-    backBar.remove();
+    backBar.remove(); nextBar.remove();
     if(rub){
       const idx=buildIndex(rub);
       const items=rub._items||[];
@@ -1150,8 +1151,9 @@ window.GPIC={"comprendre": "<circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"currentCo
           const k=items.indexOf(art), nx=items[(k+1)%items.length], tl=(rub.querySelector('.sec-head .tag')||{}).textContent||'la rubrique';
           const nt=(nx.querySelector(':scope > .wrap > .sec-head h2')||nx.querySelector('h3')||nx.querySelector('h2')||{}).textContent||'';
           document.title=(art.querySelector(':scope > .wrap > .sec-head h2')||art.querySelector('h3')||art.querySelector('h2')||{textContent:''}).textContent.trim()+' | TechnWatt';
-          backBar.innerHTML='<div class="wrap"><a href="#'+rub.id+'">‹ Tous les articles · '+tl.trim()+'</a>'+(items.length>1?'<a class="nx" href="'+BASE+nx.id+'">Article suivant : '+nt.trim()+' ›</a>':'')+'</div>';
+          backBar.innerHTML='<div class="wrap"><a href="#'+rub.id+'">‹ Tous les articles · '+tl.trim()+'</a></div>';
           rub.prepend(backBar);
+          if(items.length>1){nextBar.innerHTML='<div class="wrap"><a class="nx" href="'+BASE+nx.id+'">Article suivant : '+nt.trim()+' ›</a></div>'; art.append(nextBar);}
         } else rub.classList.add('index');
         rub.classList.toggle('index',!art);
       }
