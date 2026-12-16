@@ -1,7 +1,8 @@
 ---
 titre: Quelle voiture électrique familiale à moins de 500 € par mois ?
 date: 2026-12-16
-chapo: 'LOA ou LLD, quelle familiale électrique peut-on vraiment s’offrir pour moins de 500 € par mois, premier loyer compris ? Huit modèles passés au crible en décembre, de la Citroën ë-C5 Aircross au Tesla Model Y en passant par le Kia EV5 ! Loyers, dimensions, coffre, autonomie et recharge : tout est dans le grand tableau comparatif.'
+chapo: >-
+  LOA ou LLD, quelle familiale électrique peut-on vraiment s’offrir pour moins de 500 € par mois, premier loyer compris ? Huit modèles passés au crible en décembre, de la Citroën ë-C5 Aircross au Tesla Model Y en passant par le Kia EV5 ! Loyers, dimensions, coffre, autonomie et recharge : tout est dans le grand tableau comparatif. Cette sélection n’est pas exhaustive : d’autres modèles intéressants sont également disponibles sur le marché. Retrouvez-les dans notre [comparatif des familiales électriques](https://technwatt.com/familiales-electriques).
 note: 'Offres relevées le 15 décembre 2026 sur les sites officiels des constructeurs, réservées aux particuliers et valables pour une commande en décembre (jusqu’au 3 ou 4 janvier 2027 chez Citroën, Peugeot et Renault). Dimensions et autonomies données pour la gamme, selon les constructeurs. Temps de recharge rapide 10 à 80 % indicatifs, sur borne DC adaptée : données constructeur ou mesures d’essais quand disponibles ; les conditions (température, préconditionnement et version) peuvent faire varier les résultats. Les primes CEE dépendent des revenus du foyer et de son profil de rouleur, certaines offres exigent une reprise : à vérifier en concession avant de signer.'
 colonnes:
   - Citroën ë-C5 Aircross
@@ -346,8 +347,18 @@ modeles:
     moins: Coût réel au-dessus de 500 €, consommation, recharge moyenne.
     prix: 447 €/mois en LLD
     galerie: []
-conseils_titre: Laquelle pour vous ?
-conseils: []
+conseils_titre: Laquelle choisir ?
+conseils:
+  - profil: Le meilleur choix familial
+    conseil: 'Renault Scenic E-Tech : son coffre de 545 L, son habitabilité et jusqu’à 642 km d’autonomie en font le plus polyvalent pour les familles. Le coût réel annoncé est de 347 €/mois avec la prime, mais de 602 € sans.'
+  - profil: Le budget le plus bas
+    conseil: 'Citroën ë-C5 Aircross : 304 €/mois en coût réel avec les aides et la reprise, le tarif le plus bas du comparatif. Sans ces avantages, il passe à 534 €/mois.'
+  - profil: Sans prime ni apport
+    conseil: 'MG S5 EV : 359 €/mois sans premier loyer majoré ni prime. C’est l’offre la plus simple à lire, mais son coffre de 453 L et son autonomie maximale de 480 km sont plus modestes.'
+  - profil: Gros rouleur
+    conseil: 'Peugeot e-3008 : son contrat inclut 50 000 km sur 49 mois, le forfait le plus généreux du comparatif. Attention, le coût réel dépasse 500 €/mois sans la prime CEE.'
+  - profil: Pour garder la voiture
+    conseil: 'Tesla Model Y : la LOA à taux zéro permet de l’acheter en fin de contrat. Son grand hayon et ses 2 118 L sièges rabattus sont pratiques en famille, pour un coût réel de 478 €/mois.'
 credit: Tesla
 image: img/fam-modely.jpg
 intro: |-
