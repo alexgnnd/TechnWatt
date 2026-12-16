@@ -1,4 +1,12 @@
 images:
+  - src: "img/1e20e7eaa3.webp"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/87fba16c58.webp"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/a2-arriere-vert.jpg"
     x: 50
     y: 100
@@ -6,6 +14,10 @@ images:
   - src: "img/a2-avant-vert.jpg"
     x: 50
     y: 100
+    fit: "cover"
+  - src: "img/a2-coffre.jpg"
+    x: 50
+    y: 50
     fit: "cover"
   - src: "img/a2-habitacle.jpg"
     x: 100
@@ -18,6 +30,30 @@ images:
   - src: "img/a2-planche.jpg"
     x: 50
     y: 100
+    fit: "cover"
+  - src: "img/a2-route-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/a2-route-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/a2-route-face.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/agents-ia-dots.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/agents-ia-gemini-taches.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/agents-ia-muse.jpg"
+    x: 50
+    y: 50
     fit: "cover"
   - src: "img/alpine-a110-sculpture.jpg"
     x: 50
@@ -78,6 +114,10 @@ images:
     y: 50
     fit: "contain"
     bg: "#fafafc"
+  - src: "img/aw12-natation.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/aw12-nuit.jpg"
     x: 50
     y: 50
@@ -98,6 +138,10 @@ images:
     y: 50
     fit: "contain"
     bg: "#b7b7b7"
+  - src: "img/bmw-i3-recharge.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/cle-numerique-montre.jpg"
     x: 50
     y: 3
@@ -105,6 +149,38 @@ images:
   - src: "img/cle-numerique-partage.jpg"
     x: 50
     y: 100
+    fit: "cover"
+  - src: "img/clubsport-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/clubsport-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/clubsport-detail.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/clubsport-interieur.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/clubsport-piste-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/clubsport-piste-haut.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/clubsport-planche.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/clubsport-profil.jpg"
+    x: 50
+    y: 50
     fit: "cover"
   - src: "img/dma-homeview.jpg"
     x: 0
@@ -120,6 +196,183 @@ images:
     fit: "cover"
   - src: "img/dma-siri-une.jpg"
     x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-banquette.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-boutons.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-bugs.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-lac.jpg"
+    x: 50
+    y: 65
+    fit: "cover"
+  - src: "img/ec3-montagne.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-planche.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-porte.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-profil.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-route-zoom.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-route.jpg"
+    x: 51
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-sieges-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-usb-c.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-virage.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ec3-volant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev2-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev2-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev2-coffre.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev2-console.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev2-dessus.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev2-habitacle.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev2-places-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev2-poste.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev3-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev3-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev3-console.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev3-ecran.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev3-habitacle.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev3-planche.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev3-route-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ev3-route-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-e3008.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-ec5.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-elroq.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-ev5.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-id7.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-ix1.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-mgs5.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-model3.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-modely.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-scenic-route.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/fam-scenic.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/galaxy-a18-bleu.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#ffffff"
+  - src: "img/galaxy-a18-coloris.jpg"
+    x: 50
     y: 50
     fit: "cover"
   - src: "img/gta-affiche.jpg"
@@ -155,8 +408,40 @@ images:
     x: 100
     y: 50
     fit: "cover"
+  - src: "img/guide-aides.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/guide-batterie.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/guide-glossaire.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/guide-idees.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/guide-moteur.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/guide-onduleur.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/guide-prise.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/hisense-xr10-salon.jpg"
     x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/hisense-xr10-valise.jpg"
+    x: 50
     y: 50
     fit: "cover"
   - src: "img/hisense-xr10.jpg"
@@ -164,9 +449,33 @@ images:
     y: 50
     fit: "contain"
     bg: "#ffffff"
+  - src: "img/id3-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/id3-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/id3-batiment.jpg"
     x: 50
     y: 0
+    fit: "cover"
+  - src: "img/id3-boutons.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/id3-habitacle.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/id3-planche.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/id3-profil.jpg"
+    x: 50
+    y: 50
     fit: "cover"
   - src: "img/id3-route.jpg"
     x: 50
@@ -176,6 +485,10 @@ images:
     x: 50
     y: 0
     fit: "cover"
+  - src: "img/id3-trois-quarts-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/insta360-toast-bureau.jpg"
     x: 50
     y: 100
@@ -183,6 +496,10 @@ images:
   - src: "img/insta360-toast-frigo.jpg"
     x: 50
     y: 0
+    fit: "cover"
+  - src: "img/insta360-toast.jpg"
+    x: 50
+    y: 50
     fit: "cover"
   - src: "img/ioniq3-arriere-places.jpg"
     x: 75
@@ -231,8 +548,60 @@ images:
     y: 50
     fit: "contain"
     bg: "#fafafc"
+  - src: "img/iphone-duo-messagerie.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/iphone-duo-montage.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/iphone-duo-tailles.jpg"
     x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/iphone-duo-visio.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ix3-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ix3-planche.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/ix3-sieges.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/lunettes-android-xr.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/lunettes-warby-parker.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/m25-ec3.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/m25-polo.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/m25-r5.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/m25-spring.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/m25-twingo.jpg"
+    x: 50
     y: 50
     fit: "cover"
   - src: "img/megane-arriere.jpg"
@@ -283,6 +652,38 @@ images:
     x: 50
     y: 44
     fit: "cover"
+  - src: "img/meta-ray-ban-display.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/mg4-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/mg4-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/mg4-dessus.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/mg4-places-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/mg4-planche.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/mg4-sieges.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/mg4-volant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/muse-charm.jpg"
     x: 0
     y: 50
@@ -291,7 +692,67 @@ images:
     x: 0
     y: 50
     fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-1.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-10.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-11.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-2.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-3.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-4.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-5.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-6.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-7.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-8.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno-9.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/Nouvelle-Megane-E-Tech-electric-Techno.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/peaq-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/peugeot-e-t16.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/peugeot-polygon.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/picoflix-avant.jpg"
     x: 50
     y: 50
     fit: "cover"
@@ -299,9 +760,21 @@ images:
     x: 0
     y: 50
     fit: "cover"
+  - src: "img/picoflix-connectique.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/picoflix-main.jpg"
     x: 50
     y: 100
+    fit: "cover"
+  - src: "img/picoflix-salon.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/picoflix-table.jpg"
+    x: 50
+    y: 50
     fit: "cover"
   - src: "img/picoflix-ventilateur.jpg"
     x: 50
@@ -345,12 +818,72 @@ images:
     y: 50
     fit: "contain"
     bg: "#ffffff"
+  - src: "img/polo-calandre.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-coffre.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-compteur.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-feux.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-file.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-phare.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-places-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-planche.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-route-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-route-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-route-face.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-sieges-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/polo-virage.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/porsche-boxster-prototype.jpg"
     x: 0
     y: 50
     fit: "cover"
+  - src: "img/Renault-5-E-Tech-electric-Five.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/renault-5-turbo-3e.jpg"
     x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/Renault-Twingo-E-Tech-electric-Techno-Jaune-Mango.jpg"
+    x: 50
     y: 50
     fit: "cover"
   - src: "img/schema-solaire-recharge.jpg"
@@ -358,6 +891,22 @@ images:
     y: 50
     fit: "contain"
     bg: "#ffffff"
+  - src: "img/sm300-galaxy-a27.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/sm300-moto-g67.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/sm300-poco-m8-pro.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/sm300-redmi-note-17.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/solaire-batterie-murale.jpg"
     x: 55
     y: 50
@@ -370,12 +919,28 @@ images:
     x: 100
     y: 50
     fit: "cover"
+  - src: "img/solaire-maison-coupe.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/solaire-maison-une.jpg"
     x: 2
     y: 50
     fit: "cover"
+  - src: "img/spring-route-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/spring2-ville.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/switch-2.jpg"
     x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/t03-lac.jpg"
+    x: 50
     y: 50
     fit: "cover"
   - src: "img/tesla-conduite-assistee.jpg"
@@ -390,6 +955,82 @@ images:
     x: 50
     y: 62
     fit: "cover"
+  - src: "img/twingo-coffre.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-compteur.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-dessus.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-ecran-batterie.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-places-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-planche-cote.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-planche-detail.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-poste.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-profil.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-recharge.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-route-avant.jpg"
+    x: 50
+    y: 78
+    fit: "cover"
+  - src: "img/twingo-sieges-avant.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-spring-duo.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-ville.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-virage.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/us-hiver-route-neige.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/us-smartphone-main.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/vw-id-every1.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/vw-id-tiguan.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/xgimi-horizon-30-nuit.jpg"
     x: 100
     y: 50
@@ -403,8 +1044,52 @@ images:
     y: 50
     fit: "contain"
     bg: "#ffffff"
+  - src: "img/xiaomi-yu7-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/xiaomi-yu7-automne.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/xiaomi-yu7-hypervision.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/xiaomi-yu7-interieur.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/xiaomi-yu7-lidar.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/xiaomi-yu7-places-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/xiaomi-yu7-planche.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/xiaomi-yu7-route.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/xiaomi-yu7-sieges.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/xiaomi-yu7-studio.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
   - src: "img/xiaomi-yu7.jpg"
     x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/xiaomi-yu7.png"
+    x: 50
     y: 50
     fit: "cover"
   - src: "img/xpeng-l05.jpg"
@@ -426,21 +1111,4 @@ images:
   - src: "img/xpeng-p7.jpg"
     x: 0
     y: 50
-    fit: "cover"
-  - src: "img/galaxy-a18-bleu.jpg"
-    x: 50
-    y: 50
-    fit: "contain"
-    bg: "#ffffff"
-  - src: "img/ec3-route.jpg"
-    x: 51
-    y: 50
-    fit: "cover"
-  - src: "img/twingo-route-avant.jpg"
-    x: 50
-    y: 78
-    fit: "cover"
-  - src: "img/ec3-lac.jpg"
-    x: 50
-    y: 65
     fit: "cover"
