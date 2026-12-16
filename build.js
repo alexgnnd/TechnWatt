@@ -492,7 +492,7 @@ function legalView(lang) {
 
 
   const apropos = `<h2>À propos</h2>
-<p>Tech ⓝ Watt parle de tech et de voiture électrique, en toute simplicité.</p>
+<p>TechnWatt, également présenté sous le nom Tech ⓝ Watt, est un média indépendant consacré à la voiture électrique et aux nouvelles technologies. Actualités, essais, analyses et comparatifs : l’objectif est de rendre ces sujets accessibles et concrets.</p>
 <h4>Qui écrit</h4><p>Moi, Alex, et personne d'autre. J'écris parce que ces sujets me passionnent et que j'ai envie de les partager.</p>
 <h4>Et l'intelligence artificielle ?</h4><p>Autant le dire franchement : je me fais aider par Claude, l'IA d'Anthropic. Je lui dicte quoi écrire, elle reformule et met en page. Le sujet, les informations et la validation finale viennent de moi : un article n'est jamais mis en ligne sans avoir été relu et corrigé.</p>
 <h4>Je me trompe parfois</h4><p>Ça arrive, et je préfère le corriger vite. Si vous voyez une erreur, écrivez-moi par le <a href="#contact">formulaire de contact</a> : je vérifie et je rectifie.</p>`;
@@ -501,7 +501,7 @@ function legalView(lang) {
 }
 
 const TXT = {
-  fr: { home: 'Tech ⓝ Watt (TechnWatt) · Voiture électrique et nouvelles technologies', desc: "TechnWatt : actualités de la voiture électrique et des nouvelles technologies : nouveaux modèles, analyses à bord, comparatifs, smartphones, objets connectés et vidéoprojecteurs.", loc: 'fr_FR' },
+  fr: { home: 'TechnWatt – média indépendant sur la voiture électrique et les nouvelles technologies', desc: "TechnWatt : actualités, essais et comparatifs sur la voiture électrique et les nouvelles technologies. Analyses indépendantes, nouveaux modèles, smartphones et objets connectés.", loc: 'fr_FR' }, 
   en: { home: 'Tech ⓝ Watt (TechnWatt) · Electric cars and new technology', desc: 'TechnWatt: news on electric cars and new technology: new models, on-board analyses, comparisons, smartphones, connected devices and projectors.', loc: 'en_GB' },
 };
 const clip = (t, n = 158) => { t = String(t || '').replace(/\s+/g, ' ').trim(); return t.length > n ? t.slice(0, n - 1).replace(/\s+\S*$/, '') + '…' : t; };
@@ -514,12 +514,12 @@ function headTags(lang, o) {
   const ld = JSON.stringify(o.ld).replace(/</g, '\\u003c');
   return `<title>${esc(o.title)}</title>
 <meta name="description" content="${esc(o.desc)}"/>
-<meta name="application-name" content="Tech ⓝ Watt"/>
-<meta name="apple-mobile-web-app-title" content="Tech ⓝ Watt"/>
+<meta name="application-name" content="TechnWatt"/>
+<meta name="apple-mobile-web-app-title" content="TechnWatt"/>
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="canonical" href="${alt(lang)}"/>
 <meta name="robots" content="index,follow,max-image-preview:large"/>
-<meta property="og:site_name" content="Tech ⓝ Watt"/>
+<meta property="og:site_name" content="TechnWatt"/>
 <meta property="og:locale" content="${TXT[lang].loc}"/>
 <meta property="og:type" content="${o.slug ? 'article' : 'website'}"/>
 <meta property="og:title" content="${esc(o.ogTitle || o.title)}"/>
@@ -536,7 +536,7 @@ ${ADS ? `<script async src="https://pagead2.googlesyndication.com/pagead/js/adsb
 ${GA ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'denied',wait_for_update:500});gtag('js',new Date());gtag('config','${esc(GA)}');window.TW_GA='${esc(GA)}';window.googlefc=window.googlefc||{};googlefc.callbackQueue=googlefc.callbackQueue||[];(function(){var K='tw_consent',fcSeen=false;function get(){try{return localStorage.getItem(K)}catch(e){return null}}function set(v){try{localStorage.setItem(K,v)}catch(e){}}function apply(v){gtag('consent','update',{analytics_storage:v==='granted'?'granted':'denied'});}var c=get();if(c)apply(c);function hide(){var b=document.getElementById('tw-cb');if(b)b.remove();}function show(){if(fcSeen||document.getElementById('tw-cb'))return;var d=document.createElement('div');d.id='tw-cb';d.setAttribute('role','dialog');d.setAttribute('aria-label','Cookies');d.style.cssText='position:fixed;left:16px;right:16px;bottom:16px;z-index:9999;max-width:560px;margin:0 auto;background:#fff;color:#1d1d1f;border-radius:18px;box-shadow:0 10px 40px rgba(0,0,0,.18);padding:18px 20px;font:15px/1.45 Inter,system-ui,sans-serif';d.innerHTML='<p style=\"margin:0 0 14px\">TechnWatt utilise Google Analytics pour mesurer l’audience, uniquement avec votre accord. <a href=\"/#confidentialite\" style=\"color:#0058b8\">En savoir plus</a></p><div style=\"display:flex;gap:10px\"><button type=\"button\" data-v=\"denied\" style=\"flex:1;padding:11px;border-radius:999px;border:1.5px solid #1d1d1f;background:#fff;color:#1d1d1f;font:600 15px Inter,system-ui,sans-serif;cursor:pointer\">Refuser</button><button type=\"button\" data-v=\"granted\" style=\"flex:1;padding:11px;border-radius:999px;border:1.5px solid #1d1d1f;background:#1d1d1f;color:#fff;font:600 15px Inter,system-ui,sans-serif;cursor:pointer\">Accepter</button></div>';d.addEventListener('click',function(e){var v=e.target&&e.target.getAttribute('data-v');if(v){set(v);apply(v);hide();}});document.body.appendChild(d);}new MutationObserver(function(){if(document.querySelector('.fc-consent-root')){fcSeen=true;hide();}}).observe(document.documentElement,{childList:true,subtree:true});document.addEventListener('DOMContentLoaded',function(){document.querySelectorAll('a.tw-consent').forEach(function(a){a.hidden=false;a.addEventListener('click',function(e){e.preventDefault();if(fcSeen&&window.googlefc&&googlefc.showRevocationMessage){googlefc.showRevocationMessage();}else{show();}});});if(!get())setTimeout(show,2500);});})();</script><script async src="https://www.googletagmanager.com/gtag/js?id=${esc(GA)}"></script>` : ''}`;
 }
 
-const PUB = { '@type': 'Organization', name: 'Tech ⓝ Watt', alternateName: ['TechnWatt', 'Technwatt', 'Tech n Watt', 'technwatt.com'], url: SITE + '/', sameAs: ['https://www.instagram.com/technwatt/'], logo: { '@type': 'ImageObject', url: SITE + '/img/logo-512.png' } };
+const PUB = { '@type': 'Organization', name: 'TechnWatt', alternateName: ['Tech ⓝ Watt', 'technwatt.com'], description: 'Média indépendant consacré à la voiture électrique et aux nouvelles technologies.', url: SITE + '/', sameAs: ['https://www.instagram.com/technwatt/'], logo: { '@type': 'ImageObject', url: SITE + '/img/logo-512.png' } };
 
 const FOCUS = (() => {
   let out = {};
@@ -610,14 +610,14 @@ function build() {
   for (const lang of ['fr']) {
     const b = out[lang], X = TXT[lang];
     const dir = OUT;
-    const home = { slug: '', title: X.home, desc: X.desc, ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Tech ⓝ Watt', alternateName: ['TechnWatt', 'Technwatt', 'Tech n Watt', 'technwatt.com'], url: urlOf(lang, ''), inLanguage: lang, publisher: PUB } };
+    const home = { slug: '', title: X.home, desc: X.desc, ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'TechnWatt', alternateName: ['Tech ⓝ Watt', 'technwatt.com'], url: urlOf(lang, ''), inLanguage: lang, publisher: PUB } };
     fs.writeFileSync(path.join(dir, 'index.html'), finalize(b.page, lang, home));
     fs.writeFileSync(path.join(dir, 'actualites.html'), finalize(b.page, lang, { slug: 'actualites', title: 'Toutes les actualités tech et watt | Tech ⓝ Watt', ogTitle: 'Toutes les actualités', desc: 'Toutes les actualités TechnWatt, voiture électrique et nouvelles technologies, de la plus récente à la plus ancienne.', ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Toutes les actualités', url: urlOf(lang, 'actualites'), inLanguage: lang } }));
     urls.push({ slug: 'actualites', titre: 'Toutes les actualités' });
     if (lang === 'fr') urls.push({ slug: '', titre: 'TechnWatt, accueil' });
     for (const a of b.arts) {
       const img = pic(a);
-      const o = { slug: a.slug, title: `${a.titre} | Tech ⓝ Watt`, ogTitle: a.titre, desc: clip(a.chapo || a.titre), image: img, date: a.date, ld: articleLd(lang, a, urlOf(lang, a.slug), img) };
+      const o = { slug: a.slug, title: `${a.titre} | TechnWatt`, ogTitle: a.titre, desc: clip(a.chapo || a.titre), image: img, date: a.date, ld: articleLd(lang, a, urlOf(lang, a.slug), img) };
       fs.writeFileSync(path.join(dir, a.slug + '.html'), finalize(b.page, lang, o));
       if (lang === 'fr') urls.push({ slug: a.slug, lastmod: a.dateModified || a.modified || a.updated || '', titre: a.titre });
     }
@@ -628,12 +628,12 @@ function build() {
     }
     for (const c of b.cmps) {
       const img = ((c.modeles || [])[0] || {}).image;
-      const o = { slug: c.slug, title: `${c.titre} | Tech ⓝ Watt`, ogTitle: c.titre, desc: clip(c.chapo || c.titre), image: img, date: c.date, ld: articleLd(lang, c, urlOf(lang, c.slug), img) };
+      const o = { slug: c.slug, title: `${c.titre} | TechnWatt`, ogTitle: c.titre, desc: clip(c.chapo || c.titre), image: img, date: c.date, ld: articleLd(lang, c, urlOf(lang, c.slug), img) };
       fs.writeFileSync(path.join(dir, c.slug + '.html'), finalize(b.page, lang, o));
       if (lang === 'fr') urls.push({ slug: c.slug, lastmod: c.dateModified || c.modified || c.updated || '', titre: c.titre });
     }
   }
-  fs.writeFileSync(path.join(OUT, 'site.webmanifest'), JSON.stringify({ name: 'Tech ⓝ Watt', short_name: 'Tech ⓝ Watt', start_url: '/', display: 'standalone', background_color: '#ffffff', theme_color: '#0a7d3b', icons: [{ src: '/img/icon-192.png', sizes: '192x192', type: 'image/png' }] }, null, 2) + '\n');
+  fs.writeFileSync(path.join(OUT, 'site.webmanifest'), JSON.stringify({ name: 'TechnWatt', short_name: 'TechnWatt', start_url: '/', display: 'standalone', background_color: '#ffffff', theme_color: '#0a7d3b', icons: [{ src: '/img/icon-192.png', sizes: '192x192', type: 'image/png' }] }, null, 2) + '\n');
   // Ancienne adresse de la version anglaise
   fs.writeFileSync(path.join(OUT, '_redirects'), '/en.html / 301\n/en/* /:splat 301\n/index.html / 301\n');
   const ia = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'anthropic-ai', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'CCBot', 'meta-externalagent'].map((b) => `User-agent: ${b}\nAllow: /\n`).join('\n');
