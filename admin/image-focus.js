@@ -27,37 +27,22 @@
     return h('div',{style:{...panel,display:'flex',flexDirection:'column',gap:12}},
       h('div',{style:{fontWeight:700,fontSize:13,color:'#273243'}},'Aperçu dans les tuiles du site'),
       h('div',null,
-        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Ordinateur · grille 4 colonnes'),
+        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Ordinateur'),
         h('div',{style:{display:'grid',gridTemplateColumns:'repeat(4,minmax(0,1fr))',gap:7,alignItems:'start'}},
-          h(Sample,{item,url,title:'Grande tuile · 2 × 2',ratio:'1.18 / 1',col:'span 2',row:'span 2'}),
-          h(Sample,{item,url,title:'Tuile standard',ratio:'1.18 / 1'}),
-          h(Sample,{item,url,title:'Tuile standard',ratio:'1.18 / 1'}),
-          h(Sample,{item,url,title:'Tuile large · 2 × 1',ratio:'2.43 / 1',col:'span 2'}),
-          h(Sample,{item,url,title:'Tuile standard',ratio:'1.18 / 1'}),
-          h(Sample,{item,url,title:'Tuile standard',ratio:'1.18 / 1'})
+          h(Sample,{item,url,title:'Tuile standard',ratio:'1.38 / 1'}),
+          h(Sample,{item,url,title:'Tuile large · 2 × 1',ratio:'2.80 / 1',col:'span 2'})
         )
       ),
       h('div',{style:{borderTop:'1px solid #e1e4e9',paddingTop:10}},
-        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Mobile · grille 2 colonnes'),
+        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Mobile'),
         h('div',{style:{display:'grid',gridTemplateColumns:'repeat(2,minmax(0,1fr))',gap:7,alignItems:'start'}},
-          h(Sample,{item,url,title:'Grande tuile · 2 × 2',ratio:'0.99 / 1',col:'span 2',row:'span 2'}),
-          h(Sample,{item,url,title:'Tuile standard',ratio:'0.99 / 1'}),
-          h(Sample,{item,url,title:'Tuile standard',ratio:'0.99 / 1'}),
-          h(Sample,{item,url,title:'Tuile large · 2 × 1',ratio:'2.03 / 1',col:'span 2'}),
-          h(Sample,{item,url,title:'Tuile standard',ratio:'0.99 / 1'}),
-          h(Sample,{item,url,title:'Tuile standard',ratio:'0.99 / 1'})
-        )
-      ),
-      h('div',{style:{borderTop:'1px solid #e1e4e9',paddingTop:10}},
-        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Images dans les articles'),
-        h('div',{style:{display:'grid',gridTemplateColumns:'1fr 1fr',gap:7}},
-          h(Sample,{item,url,title:'Article · 3:2',ratio:'3 / 2'}),
-          h(Sample,{item,url,title:'Comparatif · 2:1',ratio:'2 / 1'})
+          h(Sample,{item,url,title:'Tuile standard',ratio:'1.74 / 1'}),
+          h(Sample,{item,url,title:'Tuile large · 2 × 1',ratio:'3.49 / 1',col:'span 2'})
         )
       )
     );
   }
-  function PhotoCard(props) {
+    function PhotoCard(props) {
     const item=props.item,index=props.index,drag=useRef(null);
     const src=String(item.src||'');
     const asset=props.getAsset?props.getAsset(src):null;
