@@ -13,10 +13,10 @@
     transformOrigin:'center center'
   });
   function Sample(props) {
-    const item=props.item, title=props.title, ratio=props.ratio, width=props.width||'100%';
-    return h('div',{style:{minWidth:0}},
+    const item=props.item, title=props.title, ratio=props.ratio;
+    return h('div',{style:{minWidth:0,gridColumn:props.col||'auto',gridRow:props.row||'auto'}},
       h('div',{style:{fontSize:11,fontWeight:600,color:'#536071',marginBottom:5}},title),
-      h('div',{style:{width,height:props.height||'auto',aspectRatio:ratio,overflow:'hidden',borderRadius:7,background:item.bg||'#e8ebef',position:'relative',border:'1px solid #d5dae1'}},
+      h('div',{style:{width:'100%',aspectRatio:ratio,overflow:'hidden',borderRadius:7,background:item.bg||'#e8ebef',position:'relative',border:'1px solid #d5dae1'}},
         h('img',{src:props.url,alt:'',draggable:false,style:previewImg(item)}),
         h('span',{style:{position:'absolute',right:5,bottom:5,background:'rgba(0,0,0,.62)',color:'#fff',fontSize:9,padding:'2px 5px',borderRadius:4}},item.zoom>100?'×'+(item.zoom/100).toFixed(1):'100 %')
       )
@@ -25,32 +25,34 @@
   function PreviewPanel(props) {
     const item=props.item,url=props.url;
     return h('div',{style:{...panel,display:'flex',flexDirection:'column',gap:12}},
-      h('div',{style:{fontWeight:700,fontSize:13,color:'#273243'}},'Aperçu dans les tuiles'),
+      h('div',{style:{fontWeight:700,fontSize:13,color:'#273243'}},'Aperçu dans les tuiles du site'),
       h('div',null,
-        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Ordinateur'),
-        h('div',{style:{display:'grid',gridTemplateColumns:'1.7fr 1fr',gap:6,alignItems:'stretch'}},
-          h(Sample,{item,url,title:'Grande tuile',ratio:'1.7 / 1'}),
-          h('div',{style:{display:'grid',gridTemplateRows:'1fr 1fr',gap:6}},
-            h(Sample,{item,url,title:'Tuile haute',ratio:'1.65 / 1'}),
-            h(Sample,{item,url,title:'Tuile basse',ratio:'1.65 / 1'})
-          )
+        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Ordinateur · grille 4 colonnes'),
+        h('div',{style:{display:'grid',gridTemplateColumns:'repeat(4,minmax(0,1fr))',gap:7,alignItems:'start'}},
+          h(Sample,{item,url,title:'Grande tuile · 2 × 2',ratio:'1.18 / 1',col:'span 2',row:'span 2'}),
+          h(Sample,{item,url,title:'Tuile standard',ratio:'1.18 / 1'}),
+          h(Sample,{item,url,title:'Tuile standard',ratio:'1.18 / 1'}),
+          h(Sample,{item,url,title:'Tuile large · 2 × 1',ratio:'2.43 / 1',col:'span 2'}),
+          h(Sample,{item,url,title:'Tuile standard',ratio:'1.18 / 1'}),
+          h(Sample,{item,url,title:'Tuile standard',ratio:'1.18 / 1'})
         )
       ),
       h('div',{style:{borderTop:'1px solid #e1e4e9',paddingTop:10}},
-        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Mobile'),
-        h('div',{style:{display:'grid',gridTemplateColumns:'1fr 1fr',gap:7,alignItems:'start'}},
-          h(Sample,{item,url,title:'Tuile principale',ratio:'1.75 / 1',height:104}),
-          h('div',{style:{display:'grid',gridTemplateColumns:'1fr 1fr',gap:5}},
-            h(Sample,{item,url,title:'Petite tuile',ratio:'1 / 1',height:76}),
-            h(Sample,{item,url,title:'Petite tuile',ratio:'1 / 1',height:76})
-          )
+        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Mobile · grille 2 colonnes'),
+        h('div',{style:{display:'grid',gridTemplateColumns:'repeat(2,minmax(0,1fr))',gap:7,alignItems:'start'}},
+          h(Sample,{item,url,title:'Grande tuile · 2 × 2',ratio:'0.99 / 1',col:'span 2',row:'span 2'}),
+          h(Sample,{item,url,title:'Tuile standard',ratio:'0.99 / 1'}),
+          h(Sample,{item,url,title:'Tuile standard',ratio:'0.99 / 1'}),
+          h(Sample,{item,url,title:'Tuile large · 2 × 1',ratio:'2.03 / 1',col:'span 2'}),
+          h(Sample,{item,url,title:'Tuile standard',ratio:'0.99 / 1'}),
+          h(Sample,{item,url,title:'Tuile standard',ratio:'0.99 / 1'})
         )
       ),
       h('div',{style:{borderTop:'1px solid #e1e4e9',paddingTop:10}},
-        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Cartes d’articles'),
+        h('div',{style:{fontSize:12,fontWeight:700,marginBottom:7,color:'#263445'}},'Images dans les articles'),
         h('div',{style:{display:'grid',gridTemplateColumns:'1fr 1fr',gap:7}},
-          h(Sample,{item,url,title:'Carte paysage',ratio:'4 / 3'}),
-          h(Sample,{item,url,title:'Miniature',ratio:'16 / 9'})
+          h(Sample,{item,url,title:'Article · 3:2',ratio:'3 / 2'}),
+          h(Sample,{item,url,title:'Comparatif · 2:1',ratio:'2 / 1'})
         )
       )
     );
@@ -73,7 +75,7 @@
     return h('article',{className:'image-focus-card',style:{border:'1px solid #d8dce2',borderRadius:12,padding:14,background:'#fff',display:'block',minWidth:0,width:'100%',boxSizing:'border-box'}},
       h('div',{style:{display:'flex',flexDirection:'column',gap:9,minWidth:0}},
         h('div',{style:{fontSize:12,fontWeight:700,color:'#273243',overflowWrap:'anywhere'}},src.split('/').pop()),
-        h('div',{style:{height:150,width:'100%',overflow:'hidden',borderRadius:8,background:bg,position:'relative',border:'1px solid #e1e4e9'}},
+        h('div',{style:{width:'100%',aspectRatio:'1.18 / 1',overflow:'hidden',borderRadius:8,background:bg,position:'relative',border:'1px solid #e1e4e9'}},
           h('img',{src:url,alt:'',draggable:false,onPointerDown:onDown,onPointerMove:onMove,onPointerUp:stop,onPointerCancel:stop,style:{...previewImg(item),cursor:'grab',touchAction:'none',userSelect:'none'}}),
           h('span',{style:{position:'absolute',left:7,bottom:7,background:'rgba(0,0,0,.65)',color:'#fff',fontSize:10,padding:'3px 6px',borderRadius:4,pointerEvents:'none'}},'Déplacer la photo')
         ),
