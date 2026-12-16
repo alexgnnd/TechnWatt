@@ -30,13 +30,13 @@ tableau:
       - v: 60 kW (82 ch)
         meilleur: false
       - v: 113 ch
-        meilleur: true
+        meilleur: false
       - v: 60 kW (80 ch)
         meilleur: false
       - v: 110 ch
         meilleur: false
       - v: 116 ch
-        meilleur: false
+        meilleur: true
   - critere: Batterie
     valeurs:
       - v: 27,5 kWh LFP
