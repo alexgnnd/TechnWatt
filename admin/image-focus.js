@@ -100,6 +100,7 @@
   }
   function ImageFocusControl(props) {
     const [query,setQuery]=React.useState('');
+    const [sortMode,setSortMode]=React.useState('date');
     const [busy,setBusy]=React.useState(false);
     const items=asArray(props.value);
     const update=(index,patch)=>props.onChange(items.map((item,i)=>i===index?Object.assign({},item,patch):item));
@@ -118,13 +119,29 @@
     };
     const q=query.trim().toLocaleLowerCase('fr');
     const visible=items.map((item,index)=>({item,index})).filter(row=>!q||String(row.item.src||'').toLocaleLowerCase('fr').includes(q));
+    visible.sort((a,b)=>{
+      const nameA=String(a.item.src||'').split('/').pop()||'';
+      const nameB=String(b.item.src||'').split('/').pop()||'';
+      if(sortMode==='name')return nameA.localeCompare(nameB,'fr',{numeric:true,sensitivity:'base'});
+      const dateA=Date.parse((props.getAsset&&props.getAsset(a.item.src)||{}).commitDate||'')||0;
+      const dateB=Date.parse((props.getAsset&&props.getAsset(b.item.src)||{}).commitDate||'')||0;
+      return dateB-dateA||nameA.localeCompare(nameB,'fr',{numeric:true,sensitivity:'base'});
+    });
     return h('div',{id:props.forID,style:{display:'flex',flexDirection:'column',gap:14}},
       h('div',{style:{display:'flex',alignItems:'center',gap:10,flexWrap:'wrap'}},
         h('button',{type:'button',disabled:busy,onClick:add,style:{border:0,borderRadius:8,background:'#137a43',color:'#fff',padding:'10px 14px',fontWeight:600,cursor:'pointer'}},busy?'Ouverture…':'Ajouter des photos depuis la médiathèque'),
         h('span',{style:{fontSize:12,color:'#596273'}},items.length+' photo'+(items.length>1?'s':'')+' dans la liste')
       ),
       h('p',{style:{fontSize:13,color:'#596273',margin:0}},'Toutes les photos présentes dans la médiathèque sont listées. Déplacez la photo, ajustez son zoom et vérifiez le résultat dans les formats ordinateur et mobile. Le fichier original n’est jamais modifié.'),
-      h('input',{type:'search',placeholder:'Rechercher une photo par son nom…',value:query,onChange:e=>setQuery(e.target.value),style:{padding:10,border:'1px solid #cbd1d9',borderRadius:8,maxWidth:420,width:'100%'}}),
+      h('div',{style:{display:'flex',gap:10,alignItems:'center',flexWrap:'wrap'}},
+        h('input',{type:'search',placeholder:'Rechercher une photo par son nom…',value:query,onChange:e=>setQuery(e.target.value),style:{padding:10,border:'1px solid #cbd1d9',borderRadius:8,maxWidth:420,width:'100%'}}),
+        h('label',{style:{fontSize:12,color:'#46505e',display:'flex',alignItems:'center',gap:6}},'Trier par',
+          h('select',{value:sortMode,onChange:e=>setSortMode(e.target.value),style:{padding:9,border:'1px solid #cbd1d9',borderRadius:8,background:'#fff'}},
+            h('option',{value:'date'},'Date d’ajout · récent d’abord'),
+            h('option',{value:'name'},'Nom · A à Z')
+          )
+        )
+      ),
       h('div',{style:{display:'flex',flexDirection:'column',gap:12}},
         visible.map(row=>h(PhotoCard,{key:row.item.src,item:row.item,index:row.index,getAsset:props.getAsset,update,remove}))
       ),
