@@ -1,5 +1,5 @@
 ---
-titre: 'À bord de la Twingo E-Tech : la reine de la ville a-t-elle des limites ?'
+titre: 'Renault Twingo électrique : essai, aides à la conduite et autonomie'
 rubrique: watt-a-bord
 date: 2026-11-10
 heure: ''
@@ -8,7 +8,7 @@ infos: Citadine · Made in Slovénie
 image: img/twingo-dessus.jpg
 credit: Renault
 picto: ''
-chapo: Moins de 20 000 euros pour une électrique neuve, une bouille qui rappelle des souvenirs à toute une génération, et beaucoup plus de technologie qu'on ne l'imagine !
+chapo: Jusqu'à 24 aides à la conduite, 263 km d'autonomie WLTP et une recharge rapide en option : ce qu'il faut savoir sur la Renault Twingo électrique.
 plus: Un prix canon, Google intégré, une liste d'aides digne d'une voiture plus grande, une vraie modularité.
 moins: Recharge rapide en option, autonomie juste hors de la ville, OpenR Link réservé à la finition Techno.
 reperes: []
@@ -89,9 +89,9 @@ Toutes les versions reçoivent deux écrans : 7 pouces derrière le volant, 10,1
 
 ![](img/twingo-poste.jpg)
 
-## Aides à la conduite
+## Aides à la conduite : jusqu'à 24 équipements
 
-On n'attendait pas autant dans une si petite voiture : jusqu'à 24 aides selon la version. Régulateur adaptatif capable de s'arrêter et de redémarrer dans les bouchons, maintien dans la voie, freinage d'urgence qui surveille aussi les carrefours, alerte avant d'ouvrir sa portière sur un cycliste, caméra à 360° et aide au stationnement. Le bouton My Safety Switch permet de désactiver d'un coup les aides jugées trop bavardes, et une caméra surveille la vigilance du conducteur.
+La Renault Twingo électrique peut recevoir jusqu'à 24 aides à la conduite, selon la finition et les équipements choisis. On n'attendait pas autant dans une si petite voiture. Régulateur adaptatif capable de s'arrêter et de redémarrer dans les bouchons, maintien dans la voie, freinage d'urgence qui surveille aussi les carrefours, alerte avant d'ouvrir sa portière sur un cycliste, caméra à 360° et aide au stationnement. Le bouton My Safety Switch permet de désactiver d'un coup les aides jugées trop bavardes, et une caméra surveille la vigilance du conducteur.
 
 ![](img/twingo-route-avant.jpg)
 
