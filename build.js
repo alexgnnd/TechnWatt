@@ -598,7 +598,8 @@ function finalize(page, lang, o) {
 }
 
 function articleLd(lang, a, url, img) {
-  return { '@context': 'https://schema.org', '@type': a.rubrique === 'watt-actualites' ? 'NewsArticle' : 'Article', headline: clip(a.titre, 110), description: clip(a.chapo), image: [abs(img || 'img/og-default.jpg')], datePublished: a.date, dateModified: a.date, inLanguage: lang, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'Tech ⓝ Watt', url: SITE + '/' }, publisher: PUB };
+  const modified = a.dateModified || a.modified || a.updated;
+  return { '@context': 'https://schema.org', '@type': a.rubrique === 'watt-actualites' ? 'NewsArticle' : 'Article', headline: clip(a.titre, 110), description: clip(a.chapo), image: [abs(img || 'img/og-default.jpg')], datePublished: a.date, ...(modified ? { dateModified: dateStr(modified) } : {}), inLanguage: lang, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'Tech ⓝ Watt', url: SITE + '/' }, publisher: PUB };
 }
 
 function build() {
@@ -612,13 +613,13 @@ function build() {
     const home = { slug: '', title: X.home, desc: X.desc, ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'Tech ⓝ Watt', alternateName: ['TechnWatt', 'Technwatt', 'Tech n Watt', 'technwatt.com'], url: urlOf(lang, ''), inLanguage: lang, publisher: PUB } };
     fs.writeFileSync(path.join(dir, 'index.html'), finalize(b.page, lang, home));
     fs.writeFileSync(path.join(dir, 'actualites.html'), finalize(b.page, lang, { slug: 'actualites', title: 'Toutes les actualités tech et watt | Tech ⓝ Watt', ogTitle: 'Toutes les actualités', desc: 'Toutes les actualités TechnWatt, voiture électrique et nouvelles technologies, de la plus récente à la plus ancienne.', ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Toutes les actualités', url: urlOf(lang, 'actualites'), inLanguage: lang } }));
-    urls.push({ slug: 'actualites', date: (b.arts[0] || {}).date, titre: 'Toutes les actualités' });
-    if (lang === 'fr') urls.push({ slug: '', date: (b.arts[0] || {}).date, titre: 'TechnWatt, accueil' });
+    urls.push({ slug: 'actualites', titre: 'Toutes les actualités' });
+    if (lang === 'fr') urls.push({ slug: '', titre: 'TechnWatt, accueil' });
     for (const a of b.arts) {
       const img = pic(a);
       const o = { slug: a.slug, title: `${a.titre} | Tech ⓝ Watt`, ogTitle: a.titre, desc: clip(a.chapo || a.titre), image: img, date: a.date, ld: articleLd(lang, a, urlOf(lang, a.slug), img) };
       fs.writeFileSync(path.join(dir, a.slug + '.html'), finalize(b.page, lang, o));
-      if (lang === 'fr') urls.push({ slug: a.slug, date: a.date, titre: a.titre });
+      if (lang === 'fr') urls.push({ slug: a.slug, lastmod: a.dateModified || a.modified || a.updated || '', titre: a.titre });
     }
     for (const [slug, t, d] of [['guide', "Le guide de l'électrique", "Recharge, autonomie, aides, entretien : le guide pratique de Tech ⓝ Watt pour bien vivre avec une voiture électrique."],
       ['recharge', 'Simulateur de recharge électrique', "Estimez le temps et le coût de recharge de votre voiture électrique selon la prise ou la borne utilisée."], ['apropos', 'À propos', "Qui est derrière Tech ⓝ Watt, le média indépendant de la voiture électrique et des nouvelles technologies."], ['contact', 'Contact', 'Écrire à la rédaction de Tech ⓝ Watt : questions, informations, partenariats.'], ['mentions', 'Mentions légales', 'Mentions légales du site Tech ⓝ Watt : éditeur, hébergement, propriété intellectuelle.'], ['cgu', "Conditions générales d'utilisation", "Conditions générales d'utilisation du site Tech ⓝ Watt."], ['confidentialite', 'Politique de confidentialité', 'Données personnelles, cookies et mesure d’audience sur Tech ⓝ Watt.']]) {
@@ -629,7 +630,7 @@ function build() {
       const img = ((c.modeles || [])[0] || {}).image;
       const o = { slug: c.slug, title: `${c.titre} | Tech ⓝ Watt`, ogTitle: c.titre, desc: clip(c.chapo || c.titre), image: img, date: c.date, ld: articleLd(lang, c, urlOf(lang, c.slug), img) };
       fs.writeFileSync(path.join(dir, c.slug + '.html'), finalize(b.page, lang, o));
-      if (lang === 'fr') urls.push({ slug: c.slug, date: c.date, titre: c.titre });
+      if (lang === 'fr') urls.push({ slug: c.slug, lastmod: c.dateModified || c.modified || c.updated || '', titre: c.titre });
     }
   }
   fs.writeFileSync(path.join(OUT, 'site.webmanifest'), JSON.stringify({ name: 'Tech ⓝ Watt', short_name: 'Tech ⓝ Watt', start_url: '/', display: 'standalone', background_color: '#ffffff', theme_color: '#0a7d3b', icons: [{ src: '/img/icon-192.png', sizes: '192x192', type: 'image/png' }] }, null, 2) + '\n');
@@ -662,7 +663,7 @@ ${SITE}/#contact
     return `<item><title>${x(a.titre)}</title><link>${urlOf('fr', a.slug)}</link><guid>${urlOf('fr', a.slug)}</guid><pubDate>${d}</pubDate><description>${x(a.chapo)}</description>${im ? `<enclosure url="${x(im)}" type="image/jpeg" length="0"/>` : ''}</item>`;
   }).join('\n');
   fs.writeFileSync(path.join(OUT, 'rss.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Tech ⓝ Watt</title><link>${SITE}/</link><description>La tech et l'électrique, en toute simplicité.</description><language>fr-FR</language>\n${rssItems}\n</channel></rss>\n`);
-  const sm = urls.map((u) => `<url><loc>${urlOf('fr', u.slug)}</loc>${u.date ? `<lastmod>${u.date}</lastmod>` : ''}</url>`).join('\n');
+  const sm = urls.map((u) => `<url><loc>${urlOf('fr', u.slug)}</loc>${u.lastmod ? `<lastmod>${dateStr(u.lastmod)}</lastmod>` : ''}</url>`).join('\\n');
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sm}\n</urlset>\n`);
   if (ADS) fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${ADS.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
   for (const file of ['favicon.ico', 'robots.txt', '_headers', '_redirects']) {
