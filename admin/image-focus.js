@@ -70,7 +70,7 @@
       if(dx||dy)props.update(index,{x:clamp(x-dx*100/Math.max(rect.width,1)),y:clamp(y-dy*100/Math.max(rect.height,1))});
     };
     const stop=()=>{drag.current=null;};
-    return h('article',{className:'image-focus-card',style:{border:'1px solid #d8dce2',borderRadius:12,padding:14,background:'#fff',display:'grid',gridTemplateColumns:'minmax(0, 1fr) minmax(0, 1.25fr)',gap:18,minWidth:0,width:'100%',boxSizing:'border-box',alignItems:'start'}},
+    return h('article',{className:'image-focus-card',style:{border:'1px solid #d8dce2',borderRadius:12,padding:14,background:'#fff',display:'block',minWidth:0,width:'100%',boxSizing:'border-box'}},
       h('div',{style:{display:'flex',flexDirection:'column',gap:9,minWidth:0}},
         h('div',{style:{fontSize:12,fontWeight:700,color:'#273243',overflowWrap:'anywhere'}},src.split('/').pop()),
         h('div',{style:{height:150,width:'100%',overflow:'hidden',borderRadius:8,background:bg,position:'relative',border:'1px solid #e1e4e9'}},
@@ -95,7 +95,22 @@
           h('button',{type:'button',onClick:()=>props.remove(index),title:'Retirer ce réglage',style:{border:'1px solid #e1b5b5',background:'#fff7f7',color:'#9b3030',borderRadius:7,padding:'7px 10px',cursor:'pointer'}},'Retirer')
         )
       ),
-      h('div',{className:'image-focus-preview'},h(PreviewPanel,{item,url}))
+    );
+  }
+  function ImageFocusPreview(props) {
+    const items=asArray(props.value);
+    return h('div',{style:{display:'flex',flexDirection:'column',gap:16,padding:8,minWidth:0}},
+      h('div',{style:{fontSize:13,fontWeight:700,color:'#273243'}},'Aperçu des photos · '+items.length),
+      items.map((item,index)=>{
+        const src=String(item.src||'');
+        const asset=props.getAsset?props.getAsset(src):null;
+        const url=(asset&&asset.url)||(/^(https?:|blob:)/i.test(src)?src:'/'+src.replace(/^\/+/, ''));
+        return h('section',{key:src||index,style:{border:'1px solid #d8dce2',borderRadius:10,padding:12,background:'#fff',minWidth:0}},
+          h('div',{style:{fontSize:12,fontWeight:700,color:'#273243',marginBottom:9,overflowWrap:'anywhere'}},src.split('/').pop()||'Photo '+(index+1)),
+          h(PreviewPanel,{item,url})
+        );
+      }),
+      items.length===0?h('p',{style:{color:'#596273'}},'Aucune photo à prévisualiser.'):null
     );
   }
   function ImageFocusControl(props) {
@@ -146,9 +161,9 @@
         visible.map(row=>h(PhotoCard,{key:row.item.src,item:row.item,index:row.index,getAsset:props.getAsset,update,remove}))
       ),
       visible.length===0?h('p',{style:{color:'#596273'}},'Aucune photo ne correspond à cette recherche.'):null,
-      h('style',null,'.image-focus-card{width:100%;max-width:none!important;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr)!important}.image-focus-preview{min-width:0;width:100%}.image-focus-preview>div{width:100%;box-sizing:border-box}@media(min-width:1200px){.image-focus-preview{position:sticky;top:16px}}@media(max-width:1100px){.image-focus-card{grid-template-columns:1fr!important}.image-focus-preview{position:static}}')
+      h('style',null,'.image-focus-card{width:100%;max-width:none!important}')
     );
   }
-  CMS.registerFieldType('imageFocusList',ImageFocusControl);
+  CMS.registerFieldType('imageFocusList',ImageFocusControl,ImageFocusPreview);
   CMS.init();
 })();
