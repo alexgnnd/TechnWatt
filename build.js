@@ -599,7 +599,7 @@ function finalize(page, lang, o) {
 
 function articleLd(lang, a, url, img) {
   const modified = a.dateModified || a.modified || a.updated;
-  return { '@context': 'https://schema.org', '@type': a.rubrique === 'watt-actualites' ? 'NewsArticle' : 'Article', headline: clip(a.titre, 110), description: clip(a.chapo), image: [abs(img || 'img/og-default.jpg')], datePublished: a.date, ...(modified ? { dateModified: dateStr(modified) } : {}), inLanguage: lang, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'Tech ⓝ Watt', url: SITE + '/' }, publisher: PUB };
+  return { '@context': 'https://schema.org', '@type': a.rubrique === 'watt-actualites' ? 'NewsArticle' : 'Article', headline: clip(a.titre, 110), description: clip(a.chapo), image: [abs(img || 'img/og-default.jpg')], datePublished: a.date, ...(modified ? { dateModified: dateStr(modified) } : {}), inLanguage: lang, mainEntityOfPage: url, author: { '@type': 'Organization', name: 'TechnWatt', url: SITE + '/' }, publisher: PUB };
 }
 
 function build() {
@@ -612,7 +612,7 @@ function build() {
     const dir = OUT;
     const home = { slug: '', title: X.home, desc: X.desc, ld: { '@context': 'https://schema.org', '@type': 'WebSite', name: 'TechnWatt', alternateName: ['Tech ⓝ Watt', 'technwatt.com'], url: urlOf(lang, ''), inLanguage: lang, publisher: PUB } };
     fs.writeFileSync(path.join(dir, 'index.html'), finalize(b.page, lang, home));
-    fs.writeFileSync(path.join(dir, 'actualites.html'), finalize(b.page, lang, { slug: 'actualites', title: 'Toutes les actualités tech et watt | Tech ⓝ Watt', ogTitle: 'Toutes les actualités', desc: 'Toutes les actualités TechnWatt, voiture électrique et nouvelles technologies, de la plus récente à la plus ancienne.', ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Toutes les actualités', url: urlOf(lang, 'actualites'), inLanguage: lang } }));
+    fs.writeFileSync(path.join(dir, 'actualites.html'), finalize(b.page, lang, { slug: 'actualites', title: 'Toutes les actualités tech et watt | TechnWatt', ogTitle: 'Toutes les actualités', desc: 'Toutes les actualités TechnWatt, voiture électrique et nouvelles technologies, de la plus récente à la plus ancienne.', ld: { '@context': 'https://schema.org', '@type': 'CollectionPage', name: 'Toutes les actualités', url: urlOf(lang, 'actualites'), inLanguage: lang } }));
     urls.push({ slug: 'actualites', titre: 'Toutes les actualités' });
     if (lang === 'fr') urls.push({ slug: '', titre: 'TechnWatt, accueil' });
     for (const a of b.arts) {
@@ -623,7 +623,7 @@ function build() {
     }
     for (const [slug, t, d] of [['guide', "Le guide de l'électrique", "Recharge, autonomie, aides, entretien : le guide pratique de Tech ⓝ Watt pour bien vivre avec une voiture électrique."],
       ['recharge', 'Simulateur de recharge électrique', "Estimez le temps et le coût de recharge de votre voiture électrique selon la prise ou la borne utilisée."], ['apropos', 'À propos', "Qui est derrière Tech ⓝ Watt, le média indépendant de la voiture électrique et des nouvelles technologies."], ['contact', 'Contact', 'Écrire à la rédaction de Tech ⓝ Watt : questions, informations, partenariats.'], ['mentions', 'Mentions légales', 'Mentions légales du site Tech ⓝ Watt : éditeur, hébergement, propriété intellectuelle.'], ['cgu', "Conditions générales d'utilisation", "Conditions générales d'utilisation du site Tech ⓝ Watt."], ['confidentialite', 'Politique de confidentialité', 'Données personnelles, cookies et mesure d’audience sur Tech ⓝ Watt.']]) {
-      fs.writeFileSync(path.join(dir, slug + '.html'), finalize(b.page, lang, { slug, title: `${t} | Tech ⓝ Watt`, ogTitle: t, desc: d, ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: t, url: urlOf(lang, slug), inLanguage: lang } }));
+      fs.writeFileSync(path.join(dir, slug + '.html'), finalize(b.page, lang, { slug, title: `${t} | TechnWatt`, ogTitle: t, desc: d, ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: t, url: urlOf(lang, slug), inLanguage: lang } }));
       urls.push({ slug, titre: t });
     }
     for (const c of b.cmps) {
