@@ -267,7 +267,7 @@ modeles:
     image: /img/1e20e7eaa3.webp
     credit: Renault
     texte: |-
-      Le Scenic reste la référence des familles qui n’ont qu’une seule voiture pour tout faire, des trajets de l’école aux départs en vacances ! Le coffre de 545 litres avale les valises, les places arrière sont vraiment accueillantes et la grosse batterie de 89 kWh annonce jusqu’à 467 km, de quoi traverser la France avec un seul arrêt. La consommation, autour de 17 à 18 kWh/100 km, reste plus élevée que celle d’une berline profilée, et le gabarit se ressent en ville.
+      Le Scenic reste la référence des familles qui n’ont qu’une seule voiture pour tout faire, des trajets de l’école aux départs en vacances ! Le coffre de 545 litres avale les valises et les places arrière sont vraiment accueillantes. L’offre de décembre concerne la batterie Autonomie Confort de 67 kWh, qui annonce jusqu’à 467 km WLTP. La version Grande Autonomie de 89 kWh, qui atteint 642 km, n’est pas celle proposée à 240 € par mois. La consommation, autour de 17 à 18 kWh/100 km, reste plus élevée que celle d’une berline profilée, et le gabarit se ressent en ville.
 
       L’offre de décembre est l’une des plus agressives du marché, mais elle repose sur une grosse prime. En LLD sur 37 mois et 30 000 km, la version techno 220 ch autonomie confort s’affiche à 240 € par mois, après un premier loyer de 13 620 € ramené à 4 200 € grâce à la prime Coup de pouce bonifiée de 9 420 €. Coût réel lissé : 347 € par mois avec la prime, mais 602 € sans elle ! Offre valable du 1er décembre 2026 au 4 janvier 2027.
     plus: Coffre de 545 L, habitabilité, jusqu’à 467 km, confort de voyage.
@@ -339,7 +339,7 @@ modeles:
     image: img/fam-ev5.jpg
     credit: Kia
     texte: |-
-      L’EV5 offre une habitabilité généreuse, une grande batterie de 81,4 kWh, une position de conduite haute et la fameuse garantie Kia de 7 ans. La consommation, de 16,0 à 18,1 kWh/100 km, reste dans la moyenne haute et la recharge n’est pas la plus rapide.
+      L’EV5 Air de l’offre dispose d’une batterie de 81,4 kWh et annonce jusqu’à 530 km d’autonomie WLTP avec ses jantes de 18 pouces. Il offre une habitabilité généreuse, une position de conduite haute et la fameuse garantie Kia de 7 ans. La consommation, de 16,0 à 18,1 kWh/100 km, reste dans la moyenne haute et la recharge n’est pas la plus rapide.
 
       L’EV5 Air 218 ch se loue sur 49 mois et 40 000 km à 447 € par mois après un premier loyer de 4 430 €, ramené à 3 700 € avec la prime CEE de 730 €. Coût réel : 513 € par mois avec la prime, 528 € sans, juste au-dessus d’un budget de 500 €. Offre valable du 1er au 31 décembre 2026.
     plus: Espace, grosse batterie, garantie de 7 ans.
