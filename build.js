@@ -632,7 +632,7 @@ function build() {
       if (lang === 'fr') urls.push({ slug: c.slug, date: c.date, titre: c.titre });
     }
   }
-  fs.writeFileSync(path.join(OUT, 'site.webmanifest'), JSON.stringify({ name: 'Tech ⓝ Watt', short_name: 'Tech ⓝ Watt', start_url: '/', display: 'standalone', background_color: '#ffffff', theme_color: '#0a7d3b', icons: [{ src: '/img/icon-192.png', sizes: '192x192', type: 'image/png' }, { src: '/img/icon-512.png', sizes: '512x512', type: 'image/png' }] }, null, 2) + '\\n');
+  fs.writeFileSync(path.join(OUT, 'site.webmanifest'), JSON.stringify({ name: 'Tech ⓝ Watt', short_name: 'Tech ⓝ Watt', start_url: '/', display: 'standalone', background_color: '#ffffff', theme_color: '#0a7d3b', icons: [{ src: '/img/icon-192.png', sizes: '192x192', type: 'image/png' }] }, null, 2) + '\n');
   // Ancienne adresse de la version anglaise
   fs.writeFileSync(path.join(OUT, '_redirects'), '/en.html / 301\n/en/* /:splat 301\n/index.html / 301\n');
   const ia = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'anthropic-ai', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'CCBot', 'meta-externalagent'].map((b) => `User-agent: ${b}\nAllow: /\n`).join('\n');
