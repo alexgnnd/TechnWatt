@@ -346,7 +346,7 @@ function buildLang(lang) {
   page = page.replace('<!--SLIDES-->', slides);
 
   // Derniers articles
-  const feed = [...arts, ...cmps.filter((c) => c.actualites).map((c) => ({ ...c, rubrique: 'watt-actualites', image: c.image || ((c.modeles || [])[0] || {}).image }))].sort((x, y) => String(y.date).localeCompare(String(x.date)));
+  const feed = [...arts, ...cmps.map((c) => ({ ...c, rubrique: 'watt-actualites', image: c.image || ((c.modeles || [])[0] || {}).image }))].sort((x, y) => String(y.date).localeCompare(String(x.date)));
   const miniOf = (a) => {
     const R = RUBS[a.rubrique] || {};
     const meta = (a.reperes || []).slice(0, 2).join(' · ') || (a.prix ? a.prix : '');
@@ -366,7 +366,7 @@ function buildLang(lang) {
     const up = path.join(ROOT, 'content', 'une.yml');
     if (fs.existsSync(up)) {
       const U = matter('---\n' + fs.readFileSync(up, 'utf8') + '\n---\n').data || {};
-      ([1,2,3,4,5,6].some((n) => fs.existsSync(path.join(ROOT, 'content', 'tuile-' + n + '.yml'))) ? [1,2,3,4,5,6].map((n) => { const f = path.join(ROOT, 'content', 'tuile-' + n + '.yml'); return fs.existsSync(f) ? (matter('---\n' + fs.readFileSync(f, 'utf8') + '\n---\n').data || {}).article : null; }) : (U.tuiles || ['grande', 'haut', 'petite1', 'petite2', 'bas1', 'bas2'].map((k) => U[k]))).forEach((t) => { const s = typeof t === 'string' ? t : (t && t.article); pushB(arts.find((a) => a.slug === s)); });
+      ([1,2,3,4,5,6].some((n) => fs.existsSync(path.join(ROOT, 'content', 'tuile-' + n + '.yml'))) ? [1,2,3,4,5,6].map((n) => { const f = path.join(ROOT, 'content', 'tuile-' + n + '.yml'); return fs.existsSync(f) ? (matter('---\n' + fs.readFileSync(f, 'utf8') + '\n---\n').data || {}).article : null; }) : (U.tuiles || ['grande', 'haut', 'petite1', 'petite2', 'bas1', 'bas2'].map((k) => U[k]))).forEach((t) => { const s = typeof t === 'string' ? t : (t && t.article); pushB(arts.find((a) => a.slug === s) || feed.find((a) => a.slug === s)); });
     }
   } catch (e) { console.warn('une.yml illisible :', e.message); }
   une.forEach(pushB); arts.filter((a) => a.a_cote).forEach(pushB); feed.forEach((a) => { if (bentoList.length < 6) pushB(a); });
