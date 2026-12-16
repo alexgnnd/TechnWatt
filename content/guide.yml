@@ -23,12 +23,6 @@ sections:
     chapo: En hiver, l'autonomie baisse, surtout à cause du chauffage. Quelques réflexes simples suffisent à garder un maximum de kilomètres.
     image: img/us-hiver-route-neige.jpg
     credit: Yannik Zimmermann
-  - id: technos
-    tag: Technologies
-    titre: Les petites révolutions techniques
-    chapo: La voiture électrique est aussi un ordinateur sur roues. Voici les technologies à connaître, déjà présentes ou en train d'arriver.
-    image: img/guide-onduleur.jpg
-    credit: Daniel Andraski
   - id: aides
     tag: Aides 2026
     titre: Qui paie quoi ? Les coups de pouce de 2026
