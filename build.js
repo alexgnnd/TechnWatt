@@ -535,13 +535,49 @@ ${GA ? `<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.
 
 const PUB = { '@type': 'Organization', name: 'Tech ⓝ Watt', alternateName: ['TechnWatt', 'Technwatt', 'Tech n Watt', 'technwatt.com'], url: SITE + '/', sameAs: ['https://www.instagram.com/technwatt/'], logo: { '@type': 'ImageObject', url: SITE + '/img/logo-512.png' } };
 
-const FOCUS = (() => { try { return JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'image-focus.json'), 'utf8')); } catch (e) { return {}; } })();
+const FOCUS = (() => {
+  let out = {};
+  try { out = JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'image-focus.json'), 'utf8')) || {}; } catch (e) {}
+  try {
+    const adminFile = path.join(ROOT, 'content', 'image-focus-admin.yml');
+    if (fs.existsSync(adminFile)) {
+      const admin = matter(fs.readFileSync(adminFile, 'utf8')).data || {};
+      (admin.images || []).forEach((item) => {
+        const src = String(item.src || '').replace(/^\/+/, '');
+        if (!src) return;
+        const x = Math.max(0, Math.min(100, Number(item.x == null ? 50 : item.x)));
+        const y = Math.max(0, Math.min(100, Number(item.y == null ? 50 : item.y)));
+        if (item.fit === 'contain') out[src] = { ...(out[src] || {}), fit: 'contain', bg: item.bg || (out[src] || {}).bg || '#ffffff' };
+        else out[src] = { ...(out[src] || {}), fit: 'cover', pos: x + '% ' + y + '%' };
+      });
+    }
+  } catch (e) { console.warn('Lecture des cadrages administrables impossible :', e.message); }
+  return out;
+})();
 function focusImgs(html) {
   return html.replace(/<img([^>]*?) src="(\/?)(img\/[^"]+)"([^>]*)>/g, (m, a, sl, src, b) => {
     const f = FOCUS[src];
-    if (!f || /style=/.test(a + b)) return m;
-    const st = f.fit === 'contain' ? `object-fit:contain;background:${f.bg}` : `object-position:${f.pos}`;
-    return `<img${a} src="${sl}${src}" style="${st}"${b}>`;
+    if (!f) return m;
+    let before = a, after = b, style = '';
+    const original = (before + after).match(/\sstyle="([^"]*)"/);
+    if (original) {
+      style = original[1];
+      before = before.replace(/\sstyle="[^"]*"/, '');
+      after = after.replace(/\sstyle="[^"]*"/, '');
+    }
+    const setCss = (name, value) => {
+      const re = new RegExp('(^|;)\\s*' + name + '\\s*:[^;]*', 'i');
+      if (re.test(style)) style = style.replace(re, '$1' + name + ':' + value);
+      else style = (style ? style.replace(/;?$/, ';') : '') + name + ':' + value + ';';
+    };
+    if (f.fit === 'contain') {
+      setCss('object-fit', 'contain');
+      setCss('background', f.bg || '#ffffff');
+    } else {
+      setCss('object-fit', 'cover');
+      if (f.pos) setCss('object-position', f.pos);
+    }
+    return '<img' + before + ' src="' + sl + src + '" style="' + esc(style) + '"' + after + '>';
   });
 }
 function finalize(page, lang, o) {
