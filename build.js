@@ -570,6 +570,8 @@ function focusImgs(html) {
       if (re.test(style)) style = style.replace(re, '$1' + name + ':' + value);
       else style = (style ? style.replace(/;?$/, ';') : '') + name + ':' + value + ';';
     };
+    const zoom = Math.max(100, Math.min(300, Number(f.zoom) || 100));
+    setCss('scale', String(zoom / 100));
     if (f.fit === 'contain') {
       setCss('object-fit', 'contain');
       setCss('background', f.bg || '#ffffff');
