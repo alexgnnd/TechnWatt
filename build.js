@@ -286,7 +286,7 @@ ${m.prix ? keys([m.prix], L.from) : ''}
   const cards = mods.filter((m) => !m.alternative).map((m, i) => card(m, i, false)).join('');
   const altm = mods.filter((m) => m.alternative);
   const alts = altm.length ? `<h3 class="cmp-alt-title">${esc(c.alternatives_titre || 'Les alternatives')}</h3>${c.alternatives_intro ? `<p class="cmp-alt-intro">${esc(c.alternatives_intro)}</p>` : ''}<div class="cmp-alts">${altm.map((m, i) => card(m, i, true)).join('')}</div>` : '';
-  const picks = (c.conseils || []).length ? `<div class="cmp-pick"><h3>${esc(c.conseils_titre || L.which)}</h3><div class="picks">${c.conseils.map((p) => `<div><b>${esc(p.profil)}</b><span>${esc(p.conseil)}</span></div>`).join('')}</div></div>` : '';
+  const picks = (c.conseils || []).length ? `<div class="cmp-pick"><h3>${esc(c.conseils_titre || L.which)}</h3><div class="picks${c.slug === 'familiales-electriques' ? ' picks-familiales' : ''}">${c.conseils.map((p) => `<div><b>${esc(p.profil)}</b><span>${esc(p.conseil)}</span></div>`).join('')}</div></div>` : '';
   return `<section class="alt" id="${esc(c.slug)}">
 <div class="wrap">
 ${c.image ? `<figure class="photo has-img cmp-hero" style="margin:0 0 32px;border-radius:18px;overflow:hidden;aspect-ratio:1800/820"><img alt="${esc(c.titre)}" src="${esc(rel(c.image))}" style="width:100%;height:100%;object-fit:cover"/>${c.credit ? `<figcaption>© ${esc(c.credit)}</figcaption>` : ''}</figure>` : ''}
