@@ -70,7 +70,7 @@
       if(dx||dy)props.update(index,{x:clamp(x-dx*100/Math.max(rect.width,1)),y:clamp(y-dy*100/Math.max(rect.height,1))});
     };
     const stop=()=>{drag.current=null;};
-    return h('article',{style:{border:'1px solid #d8dce2',borderRadius:12,padding:12,background:'#fff',display:'grid',gridTemplateColumns:'minmax(230px, .9fr) minmax(320px, 1.4fr)',gap:14,minWidth:0,alignItems:'start'}},
+    return h('article',{className:'image-focus-card',style:{border:'1px solid #d8dce2',borderRadius:12,padding:12,background:'#fff',display:'grid',gridTemplateColumns:'minmax(230px, .9fr) minmax(320px, 1.4fr)',gap:14,minWidth:0,alignItems:'start'}},
       h('div',{style:{display:'flex',flexDirection:'column',gap:9,minWidth:0}},
         h('div',{style:{fontSize:12,fontWeight:700,color:'#273243',overflowWrap:'anywhere'}},src.split('/').pop()),
         h('div',{style:{height:150,width:'100%',overflow:'hidden',borderRadius:8,background:bg,position:'relative',border:'1px solid #e1e4e9'}},
