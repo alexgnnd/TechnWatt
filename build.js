@@ -290,7 +290,7 @@ ${m.prix ? keys([m.prix], L.from) : ''}
   return `<section class="alt" id="${esc(c.slug)}">
 <div class="wrap">
 ${c.image ? `<figure class="photo has-img cmp-hero" style="margin:0 0 32px;border-radius:18px;overflow:hidden;aspect-ratio:1800/820"><img alt="${esc(c.titre)}" src="${esc(rel(c.image))}" style="width:100%;height:100%;object-fit:cover"/>${c.credit ? `<figcaption>© ${esc(c.credit)}</figcaption>` : ''}</figure>` : ''}
-<div class="sec-head"><span class="tag">${L.cmp}</span><h2>${esc(c.titre)}</h2>${c.chapo ? `<p>${esc(c.chapo)}</p>` : ''}${c.note ? `<p class="disclaim">${esc(c.note)}</p>` : ''}</div>
+<div class="sec-head"><span class="tag">${L.cmp}</span><h2>${esc(c.titre)}</h2>${c.chapo ? `<div class="cmp-chapo">${bodyHtml(c.chapo)}</div>` : ''}${c.note ? `<p class="disclaim">${esc(c.note)}</p>` : ''}</div>
 <!--FULL:${esc(c.slug)}-->
 ${c.intro ? `<div class="cmp-intro">${bodyHtml(c.intro)}</div>` : ''}
 <div class="cmp-list">${cards}</div>
