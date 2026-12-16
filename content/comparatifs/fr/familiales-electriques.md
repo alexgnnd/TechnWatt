@@ -213,21 +213,21 @@ tableau:
         meilleur: true
   - critere: Autonomie WLTP
     valeurs:
-      - v: 520 à 680 km
+      - v: Jusqu’à 520 km
         meilleur: false
-      - v: 430 à 642 km
+      - v: Jusqu’à 467 km
         meilleur: false
-      - v: 340 à 480 km
+      - v: Jusqu’à 340 km
         meilleur: false
-      - v: 525 à 700 km
+      - v: Jusqu’à 529 km
         meilleur: true
-      - v: 452 à 576 km
+      - v: 447 à 452 km
         meilleur: false
-      - v: 534 km
+      - v: 572 km
         meilleur: false
       - v: 525 km
         meilleur: false
-      - v: 530 km
+      - v: Jusqu’à 530 km
         meilleur: false
   - critere: |-
       Temps de recharge rapide
@@ -267,7 +267,7 @@ modeles:
     image: /img/1e20e7eaa3.webp
     credit: Renault
     texte: |-
-      Le Scenic reste la référence des familles qui n’ont qu’une seule voiture pour tout faire, des trajets de l’école aux départs en vacances ! Le coffre de 545 litres avale les valises, les places arrière sont vraiment accueillantes et la grosse batterie de 89 kWh annonce jusqu’à 642 km, de quoi traverser la France avec un seul arrêt. La consommation, autour de 17 à 18 kWh/100 km, reste plus élevée que celle d’une berline profilée, et le gabarit se ressent en ville.
+      Le Scenic reste la référence des familles qui n’ont qu’une seule voiture pour tout faire, des trajets de l’école aux départs en vacances ! Le coffre de 545 litres avale les valises, les places arrière sont vraiment accueillantes et la grosse batterie de 89 kWh annonce jusqu’à 467 km, de quoi traverser la France avec un seul arrêt. La consommation, autour de 17 à 18 kWh/100 km, reste plus élevée que celle d’une berline profilée, et le gabarit se ressent en ville.
 
       L’offre de décembre est l’une des plus agressives du marché, mais elle repose sur une grosse prime. En LLD sur 37 mois et 30 000 km, la version techno 220 ch autonomie confort s’affiche à 240 € par mois, après un premier loyer de 13 620 € ramené à 4 200 € grâce à la prime Coup de pouce bonifiée de 9 420 €. Coût réel lissé : 347 € par mois avec la prime, mais 602 € sans elle ! Offre valable du 1er décembre 2026 au 4 janvier 2027.
     plus: Coffre de 545 L, habitabilité, jusqu’à 642 km, confort de voyage.
@@ -291,7 +291,7 @@ modeles:
     image: img/fam-e3008.jpg
     credit: Peugeot
     texte: |-
-      Le e-3008 séduit par sa présentation intérieure, son grand écran incurvé et sa position de conduite surélevée, avec un coffre de 520 litres et jusqu’à 527 km d’autonomie selon la version. Le i-Cockpit et son petit volant demandent un essai, et la visibilité arrière reste limitée.
+      Le e-3008 séduit par sa présentation intérieure, son grand écran incurvé et sa position de conduite surélevée, avec un coffre de 520 litres et jusqu’à 529 km avec la batterie de 73 kWh de la version proposée. Le i-Cockpit et son petit volant demandent un essai, et la visibilité arrière reste limitée.
 
       En décembre, l’Allure Plus 210 ch 73 kWh passe en LLD sur 49 mois et 50 000 km à 385 € par mois, premier loyer compris, après déduction d’une prime CEE de 6 100 €. Attention, cette prime vise les foyers des déciles D6 à D8 classés « gros rouleurs », et l’offre exige une reprise ! Sans prime, le premier loyer monte à 6 485 € et le coût réel à 509 € par mois. Le plus long contrat du comparatif, avec le plus gros forfait kilométrique. Offre valable jusqu’au 4 janvier 2027.
     plus: Finition soignée, 50 000 km inclus, loyer sans apport avec prime.
@@ -303,7 +303,7 @@ modeles:
     image: img/fam-elroq.jpg
     credit: Škoda
     texte: |-
-      Avec 4,49 m de long, l’Elroq se gare partout tout en offrant un coffre de 470 litres, extensible à 1 580 litres, et une vraie place pour les jambes à l’arrière ! L’Elroq 60 annonce jusqu’à 452 km et l’Elroq 85 grimpe à 576 km, avec une ergonomie simple et les rangements astucieux chers à la marque.
+      Avec 4,49 m de long, l’Elroq se gare partout tout en offrant un coffre de 470 litres, extensible à 1 580 litres, et une vraie place pour les jambes à l’arrière ! L’offre concerne l’Elroq City 60, dont l’autonomie WLTP est comprise entre 447 et 452 km selon la configuration, avec une ergonomie simple et les rangements astucieux chers à la marque.
 
       Škoda propose l’Elroq City 60 en LLD sur 37 mois et 45 000 km, le meilleur forfait kilométrique de ce comparatif sur trois ans, à 419 € par mois. Le premier loyer de 3 575 € correspond à la prime CEE EDF et tombe à 0 € si le distributeur l’avance, d’où un coût réel de 408 € par mois avec la prime et 504 € sans. Garantie, entretien et assistance sont inclus pendant trois ans. Offre valable du 1er au 31 décembre 2026.
     plus: Gabarit pratique, 45 000 km inclus, entretien compris, ergonomie.
@@ -317,7 +317,7 @@ modeles:
     texte: |-
       C’est l’une des deux seules vraies LOA du moment, et elle est à taux zéro ! La Model 3 Propulsion, affichée à 37 001 €, se loue sur 36 mois et 10 000 km par an à 299 € par mois après un premier loyer de 5 830 €, sans frais de dossier. Coût réel : 453 € par mois, sous la barre des 500 €, avec une option d’achat de 20 714 € pour garder la voiture au bout de trois ans. Le dépassement kilométrique coûte de 0,20 à 0,30 € par km.
 
-      La berline reste la reine de l’efficience avec 13 à 14 kWh/100 km et 534 km d’autonomie, ce qui fait baisser la facture d’électricité à chaque recharge, et son coffre de 594 litres plus 88 litres à l’avant surprend. Elle reste moins pratique qu’un SUV pour une famille : position basse, accès arrière moins aisé et coffre à malle plutôt qu’à hayon.
+      La berline reste la reine de l’efficience avec 13 à 14 kWh/100 km et 572 km d’autonomie, ce qui fait baisser la facture d’électricité à chaque recharge, et son coffre de 594 litres plus 88 litres à l’avant surprend. Elle reste moins pratique qu’un SUV pour une famille : position basse, accès arrière moins aisé et coffre à malle plutôt qu’à hayon.
     plus: Consommation record, LOA à 0 %, réseau Superchargeur.
     moins: Moins pratique qu’un SUV, 30 000 km seulement, gros premier loyer.
     prix: 299 €/mois en LOA
