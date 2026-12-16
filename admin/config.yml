@@ -184,31 +184,37 @@ collections:
         file: content/tuile-1.yml
         fields:
           - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "La plus visible : grande photo à gauche, sur deux rangées." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
       - name: tuile2
         label: "② Tuile large en haut à droite"
         file: content/tuile-2.yml
         fields:
           - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "À droite de la grande tuile, en haut." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
       - name: tuile3
         label: "③ Petite tuile en haut, à gauche"
         file: content/tuile-3.yml
         fields:
           - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Sous la tuile ②, à gauche." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
       - name: tuile4
         label: "④ Petite tuile en haut, à droite"
         file: content/tuile-4.yml
         fields:
           - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Sous la tuile ②, à droite." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
       - name: tuile5
         label: "⑤ Tuile large en bas à gauche"
         file: content/tuile-5.yml
         fields:
           - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Dernière rangée, à gauche." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
       - name: tuile6
         label: "⑥ Tuile large en bas à droite"
         file: content/tuile-6.yml
         fields:
           - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Dernière rangée, à droite." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
 
   - name: reglages
     label: Réglages
