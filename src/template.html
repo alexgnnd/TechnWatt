@@ -517,7 +517,6 @@ footer a{color:#424245}
   .logo{flex:1;height:46px}
   nav.menu{order:3;flex:0 0 100%;justify-content:flex-start;margin:0 0 6px -10px;padding:0}
   nav.menu a{padding:7px 10px;font-size:.92rem}
-  .subnav{top:112px}
 }
 
 .hub-tiles{padding:10px 0 90px}
@@ -1208,6 +1207,14 @@ window.twAds) setTimeout(twAds,60); if(window.twCalc) setTimeout(twCalc,60);
 
   /* En-tête au défilement */
   const hdr=document.querySelector('header.top');
+  const subnav=document.querySelector('.subnav');
+  function syncSubnavTop(){
+    if(!hdr||!subnav)return;
+    subnav.style.top=matchMedia('(max-width:640px)').matches?(hdr.getBoundingClientRect().height+'px'):'';
+  }
+  syncSubnavTop();
+  addEventListener('resize',syncSubnavTop,{passive:true});
+  addEventListener('load',syncSubnavTop,{once:true});
   addEventListener('scroll',()=>hdr.classList.toggle('scrolled',scrollY>10),{passive:true});
 
   /* Apparitions façon Apple : seulement pour ce qui est sous la ligne de flottaison */
