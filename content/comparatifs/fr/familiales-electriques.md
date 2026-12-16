@@ -255,7 +255,7 @@ modeles:
     image: img/fam-ec5.jpg
     credit: Citroën
     texte: |-
-      Le grand SUV de Citroën joue la carte du confort avant tout, avec ses suspensions moelleuses, ses sièges épais et un coffre de 565 litres, le plus grand des SUV de ce comparatif ! La version autonomie étendue annonce jusqu’à 680 km, un record ici, au prix d’une consommation de 17,8 à 18,1 kWh/100 km et d’un poids élevé.
+      Le grand SUV de Citroën joue la carte du confort avant tout, avec ses suspensions moelleuses, ses sièges épais et un coffre de 565 litres, le plus grand des SUV de ce comparatif ! La version retenue pour l’offre à 229 € par mois est l’Autonomie Confort de 73 kWh, annoncée jusqu’à 520 km WLTP. La batterie de 97 kWh et ses 680 km concernent une autre motorisation, plus chère.
 
       En LLD sur 37 mois et 30 000 km, la version 210 ch autonomie confort finition Plus passe à 229 € par mois après un premier loyer de 3 000 €, une fois déduites la prime CEE de 7 000 € et une prime reprise de 1 500 €. C’est le coût réel le plus bas du comparatif, 304 € par mois, mais il grimpe à 534 € sans ces deux aides. La version 230 ch autonomie étendue est à 369 € par mois après 3 000 €, prime CEE de 9 400 € déduite. Offre réservée aux particuliers, sous condition de reprise, jusqu’au 3 janvier 2027.
     plus: Confort de suspension, coffre de 565 L, jusqu’à 680 km, loyer très bas avec aides.
@@ -270,7 +270,7 @@ modeles:
       Le Scenic reste la référence des familles qui n’ont qu’une seule voiture pour tout faire, des trajets de l’école aux départs en vacances ! Le coffre de 545 litres avale les valises, les places arrière sont vraiment accueillantes et la grosse batterie de 89 kWh annonce jusqu’à 467 km, de quoi traverser la France avec un seul arrêt. La consommation, autour de 17 à 18 kWh/100 km, reste plus élevée que celle d’une berline profilée, et le gabarit se ressent en ville.
 
       L’offre de décembre est l’une des plus agressives du marché, mais elle repose sur une grosse prime. En LLD sur 37 mois et 30 000 km, la version techno 220 ch autonomie confort s’affiche à 240 € par mois, après un premier loyer de 13 620 € ramené à 4 200 € grâce à la prime Coup de pouce bonifiée de 9 420 €. Coût réel lissé : 347 € par mois avec la prime, mais 602 € sans elle ! Offre valable du 1er décembre 2026 au 4 janvier 2027.
-    plus: Coffre de 545 L, habitabilité, jusqu’à 642 km, confort de voyage.
+    plus: Coffre de 545 L, habitabilité, jusqu’à 467 km, confort de voyage.
     moins: Consommation un peu élevée, offre très dépendante de la prime, 30 000 km seulement.
     prix: 240 €/mois en LLD
     galerie: []
@@ -279,7 +279,7 @@ modeles:
     image: img/fam-mgs5.jpg
     credit: MG Motor
     texte: |-
-      Le S5 EV mise tout sur le rapport prix et équipement, avec un coffre de 453 litres, jusqu’à 480 km d’autonomie selon la batterie et une longue garantie constructeur de 7 ans ou 150 000 km. La petite batterie de 49 kWh limite les longs trajets, et la valeur de revente reste à surveiller.
+      Le S5 EV mise tout sur le rapport prix et équipement, avec un coffre de 453 litres, jusqu’à 340 km avec la batterie de 49 kWh retenue pour l’offre et une longue garantie constructeur de 7 ans ou 150 000 km. La petite batterie de 49 kWh limite les longs trajets, et la valeur de revente reste à surveiller.
 
       C’est la seule offre de ce comparatif qui ne dépend d’aucune prime ! Le S5 EV Comfort 49 kWh est proposé en LLD sur 48 mois et 40 000 km à 359 € par mois, sans premier loyer majoré, soit 359 € réels. Commande jusqu’au 31 décembre 2026, livraison au plus tard le 31 janvier 2027. Le forfait de 10 000 km par an devra être relevé pour une famille qui roule davantage.
     plus: Loyer sans apport ni prime, équipement, garantie de 7 ans.
