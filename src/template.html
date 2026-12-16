@@ -545,11 +545,11 @@ footer a{color:#424245}
 .cmp-rank{position:absolute;top:16px;left:16px;z-index:2;width:44px;height:44px;border-radius:50%;background:var(--vert);color:#fff;display:grid;place-items:center;font-weight:700;font-size:1.2rem;box-shadow:0 6px 18px rgba(10,125,59,.35)}
 .cmp-pick{margin-top:40px;background:#0b0b0d;color:#f5f5f7;border-radius:14px;padding:34px}
 .cmp-pick h3{font-size:1.5rem;margin-bottom:18px}
-.picks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.picks{display:grid;grid-template-columns:repeat(6,1fr);gap:14px}.picks div:nth-child(-n+3){grid-column:span 2}.picks div:nth-child(n+4){grid-column:span 3}
 .picks div{background:#1c1c1e;border-radius:14px;padding:18px;display:flex;flex-direction:column;gap:6px}
 .picks b{color:var(--vert-clair)}
 .picks span{color:#a1a1a6;font-size:.92rem}
-@media (max-width:900px){.cmp-card{grid-template-columns:1fr}.cmp-card .photo{min-height:200px;border-width:0 0 1.5px 0}.picks{grid-template-columns:1fr 1fr}.view[data-view="watt"] .hub-tiles .tiles,.view[data-view="tech"] .hub-tiles .tiles{grid-template-columns:1fr}}
+@media (max-width:900px){.cmp-card{grid-template-columns:1fr}.cmp-card .photo{min-height:200px;border-width:0 0 1.5px 0}.picks{grid-template-columns:1fr 1fr}.picks div:nth-child(n){grid-column:auto}.view[data-view="watt"] .hub-tiles .tiles,.view[data-view="tech"] .hub-tiles .tiles{grid-template-columns:1fr}}
 
 .photo.has-img{background:#e8e8ed;border:0}
 .photo.has-img img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
