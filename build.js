@@ -663,7 +663,7 @@ ${SITE}/#contact
     return `<item><title>${x(a.titre)}</title><link>${urlOf('fr', a.slug)}</link><guid>${urlOf('fr', a.slug)}</guid><pubDate>${d}</pubDate><description>${x(a.chapo)}</description>${im ? `<enclosure url="${x(im)}" type="image/jpeg" length="0"/>` : ''}</item>`;
   }).join('\n');
   fs.writeFileSync(path.join(OUT, 'rss.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0"><channel><title>Tech ⓝ Watt</title><link>${SITE}/</link><description>La tech et l'électrique, en toute simplicité.</description><language>fr-FR</language>\n${rssItems}\n</channel></rss>\n`);
-  const sm = urls.map((u) => `<url><loc>${urlOf('fr', u.slug)}</loc>${u.lastmod ? `<lastmod>${dateStr(u.lastmod)}</lastmod>` : ''}</url>`).join('\\n');
+  const sm = urls.map((u) => `<url><loc>${urlOf('fr', u.slug)}</loc>${u.lastmod ? `<lastmod>${dateStr(u.lastmod)}</lastmod>` : ''}</url>`).join('\n');
   fs.writeFileSync(path.join(OUT, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sm}\n</urlset>\n`);
   if (ADS) fs.writeFileSync(path.join(OUT, 'ads.txt'), `google.com, ${ADS.replace(/^ca-/, '')}, DIRECT, f08c47fec0942fa0\n`);
   for (const file of ['favicon.ico', 'robots.txt', '_headers', '_redirects']) {
