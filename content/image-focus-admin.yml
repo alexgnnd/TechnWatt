@@ -1,0 +1,446 @@
+images:
+  - src: "img/a2-arriere-vert.jpg"
+    x: 50
+    y: 100
+    fit: "cover"
+  - src: "img/a2-avant-vert.jpg"
+    x: 50
+    y: 100
+    fit: "cover"
+  - src: "img/a2-habitacle.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/a2-places-arriere.jpg"
+    x: 15
+    y: 50
+    fit: "cover"
+  - src: "img/a2-planche.jpg"
+    x: 50
+    y: 100
+    fit: "cover"
+  - src: "img/alpine-a110-sculpture.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#000001"
+  - src: "img/android-robot.jpg"
+    x: 50
+    y: 35
+    fit: "cover"
+  - src: "img/android-t3-2026.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fefefe"
+  - src: "img/apple-red-airpods-max.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/apple-red-collection.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/apple-red-homepod-mini.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/apple-red-watch.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/aw12-blanc.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/aw12-bronze.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/aw12-capteur.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/aw12-forme.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/aw12-jour.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/aw12-nuit.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/aw12-pas.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/aw12-titane.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/benq-tk715i.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#b7b7b7"
+  - src: "img/cle-numerique-montre.jpg"
+    x: 50
+    y: 3
+    fit: "cover"
+  - src: "img/cle-numerique-partage.jpg"
+    x: 50
+    y: 100
+    fit: "cover"
+  - src: "img/dma-homeview.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/dma-mac.jpg"
+    x: 41
+    y: 50
+    fit: "cover"
+  - src: "img/dma-siri-conversation.jpg"
+    x: 50
+    y: 20
+    fit: "cover"
+  - src: "img/dma-siri-une.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/gta-affiche.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#1d002e"
+  - src: "img/gta-garage.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/gta-jason-lucia.jpg"
+    x: 37
+    y: 50
+    fit: "cover"
+  - src: "img/gta-pickup.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/gta-roadster.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/gta-supercar.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/gta-tout-terrain.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/gta-vice-city.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/hisense-xr10-salon.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/hisense-xr10.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#ffffff"
+  - src: "img/id3-batiment.jpg"
+    x: 50
+    y: 0
+    fit: "cover"
+  - src: "img/id3-route.jpg"
+    x: 50
+    y: 100
+    fit: "cover"
+  - src: "img/id3-sieges.jpg"
+    x: 50
+    y: 0
+    fit: "cover"
+  - src: "img/insta360-toast-bureau.jpg"
+    x: 50
+    y: 100
+    fit: "cover"
+  - src: "img/insta360-toast-frigo.jpg"
+    x: 50
+    y: 0
+    fit: "cover"
+  - src: "img/ioniq3-arriere-places.jpg"
+    x: 75
+    y: 50
+    fit: "cover"
+  - src: "img/ioniq3-arriere.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fcfbfc"
+  - src: "img/ioniq3-avant.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fdfcfd"
+  - src: "img/ioniq3-megabox.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/ioniq3-planche.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/ioniq3-route-2.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/ioniq3-route-3.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/ioniq3-route-blanche.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/ioniq3-route.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/ioniq3-virage.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/iphone-duo-couleurs.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#fafafc"
+  - src: "img/iphone-duo-tailles.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/megane-arriere.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/megane-avant.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/megane-compteur.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/megane-phare.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/megane-planche.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/megane-profil.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/megane-route-arriere.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/megane-route-avant.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/megane-sieges.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/mercedes-lunettes-meta.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/meta-display-bracelet.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/meta-display-eclate.jpg"
+    x: 50
+    y: 44
+    fit: "cover"
+  - src: "img/muse-charm.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/nissan-juke.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/peugeot-e-t16.jpg"
+    x: 50
+    y: 50
+    fit: "cover"
+  - src: "img/picoflix-chambre.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/picoflix-main.jpg"
+    x: 50
+    y: 100
+    fit: "cover"
+  - src: "img/picoflix-ventilateur.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#000000"
+  - src: "img/pixel-watch-5-cadran.jpg"
+    x: 50
+    y: 0
+    fit: "cover"
+  - src: "img/pixel-watch-5-charge.jpg"
+    x: 50
+    y: 32
+    fit: "cover"
+  - src: "img/pixel-watch-5-duo.jpg"
+    x: 50
+    y: 100
+    fit: "cover"
+  - src: "img/pixel11-couleurs.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#ffffff"
+  - src: "img/pixel11-givre.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#ffffff"
+  - src: "img/pixel11-hibiscus.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#ffffff"
+  - src: "img/pixel11-obsidienne.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#ffffff"
+  - src: "img/pixel11-pistache.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#ffffff"
+  - src: "img/porsche-boxster-prototype.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/renault-5-turbo-3e.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/schema-solaire-recharge.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#ffffff"
+  - src: "img/solaire-batterie-murale.jpg"
+    x: 55
+    y: 50
+    fit: "cover"
+  - src: "img/solaire-batterie-prise.jpg"
+    x: 50
+    y: 100
+    fit: "cover"
+  - src: "img/solaire-borne.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/solaire-maison-une.jpg"
+    x: 2
+    y: 50
+    fit: "cover"
+  - src: "img/switch-2.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/tesla-conduite-assistee.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/tesla-cybercab.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-arriere.jpg"
+    x: 50
+    y: 62
+    fit: "cover"
+  - src: "img/xgimi-horizon-30-nuit.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/xgimi-horizon-30-salon.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/xgimi-horizon-30.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#ffffff"
+  - src: "img/xiaomi-yu7.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/xpeng-l05.jpg"
+    x: 50
+    y: 100
+    fit: "cover"
+  - src: "img/xpeng-p7-arriere.jpg"
+    x: 100
+    y: 50
+    fit: "cover"
+  - src: "img/xpeng-p7-face.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/xpeng-p7-habitacle.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/xpeng-p7.jpg"
+    x: 0
+    y: 50
+    fit: "cover"
+  - src: "img/galaxy-a18-bleu.jpg"
+    x: 50
+    y: 50
+    fit: "contain"
+    bg: "#ffffff"
+  - src: "img/ec3-route.jpg"
+    x: 51
+    y: 50
+    fit: "cover"
+  - src: "img/twingo-route-avant.jpg"
+    x: 50
+    y: 78
+    fit: "cover"
+  - src: "img/ec3-lac.jpg"
+    x: 50
+    y: 65
+    fit: "cover"
