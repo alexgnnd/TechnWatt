@@ -1,0 +1,14 @@
+section:
+  id: hiver
+  tag: Hiver
+  titre: Rouler électrique quand il fait froid
+  chapo: En hiver, l'autonomie baisse, surtout à cause du chauffage. Quelques réflexes simples suffisent à garder un maximum de kilomètres.
+  image: img/us-hiver-route-neige.jpg
+  credit: Yannik Zimmermann
+pictogrammes:
+  kilometrage: { image: img/hiver-kilometrage.svg, taille_picto: normal }
+  chauffage: { image: img/hiver-chauffage.svg, taille_picto: normal }
+  prechauffage: { image: img/hiver-prechauffage.svg, taille_picto: normal }
+  sieges: { image: img/hiver-sieges-chauffants.svg, taille_picto: normal }
+  recharge: { image: img/hiver-batterie.svg, taille_picto: normal }
+  batterie_froide: { image: img/hiver-conduite.svg, taille_picto: normal }
