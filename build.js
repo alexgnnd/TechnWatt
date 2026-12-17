@@ -22,7 +22,7 @@ const GUIDE = (() => {
   const read = (name) => {
     const p = path.join(ROOT, 'content', name + '.yml');
     if (!fs.existsSync(p)) return {};
-    try { return matter('---\\n' + fs.readFileSync(p, 'utf8') + '\\n---\\n').data || {}; } catch (e) { return {}; }
+    try { return matter('---\n' + fs.readFileSync(p, 'utf8') + '\n---\n').data || {}; } catch (e) { return {}; }
   };
   const accueil = read('guide-accueil');
   const recharge = read('guide-recharge');
