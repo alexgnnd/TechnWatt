@@ -1,0 +1,7 @@
+pictogrammes:
+  electra: { image: "", taille_picto: normal }
+  chargemap: { image: "", taille_picto: normal }
+  atlante: { image: "", taille_picto: normal }
+  engie_vianeo: { image: "", taille_picto: normal }
+  electus: { image: "", taille_picto: normal }
+  tesla: { image: "", taille_picto: normal }
