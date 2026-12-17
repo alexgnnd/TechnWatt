@@ -210,7 +210,7 @@ tableau:
       - v: 835 L + 114 L avant
         meilleur: true
       - v: 566 L + 44 L avant
-        meilleur: true
+        meilleur: false
   - critere: Autonomie WLTP
     valeurs:
       - v: Jusqu’à 520 km
@@ -255,10 +255,10 @@ modeles:
     image: img/fam-ec5.jpg
     credit: Citroën
     texte: |-
-      Le ë-C5 Aircross mise sur le confort avant tout, avec ses suspensions moelleuses, ses sièges épais et un coffre de 565 litres. C’est un volume généreux, même si le Tesla Model Y fait nettement mieux avec 835 litres à l’arrière, auxquels s’ajoutent 114 litres à l’avant. La version retenue pour l’offre à 229 € par mois est l’Autonomie Confort de 73 kWh, annoncée jusqu’à 520 km WLTP. La batterie de 97 kWh et ses 680 km concernent une autre motorisation, plus chère.
+      Le ë-C5 Aircross mise sur le confort avant tout, avec ses suspensions moelleuses, ses sièges épais et un coffre de 565 litres. C’est un volume généreux, mais le Tesla Model Y fait nettement mieux avec 835 litres à l’arrière et 114 litres à l’avant. L’offre retenue à 229 € par mois concerne le ë-C5 Aircross 210 ch Autonomie Confort, doté d’une batterie de 73 kWh et annoncé jusqu’à 520 km WLTP. La version Grande Autonomie de 230 ch, avec sa batterie de 97 kWh et ses 680 km annoncés, est une autre motorisation et ne correspond pas à cette offre.
 
-      En LLD sur 37 mois et 30 000 km, la version 210 ch autonomie confort finition Plus passe à 229 € par mois après un premier loyer de 3 000 €, une fois déduites la prime CEE de 7 000 € et une prime reprise de 1 500 €. C’est le coût réel le plus bas du comparatif, 304 € par mois, mais il grimpe à 534 € sans ces deux aides. La version 230 ch autonomie étendue est à 369 € par mois après 3 000 €, prime CEE de 9 400 € déduite. Offre réservée aux particuliers, sous condition de reprise, jusqu’au 3 janvier 2027.
-    plus: Confort de suspension, coffre de 565 L, jusqu’à 680 km, loyer très bas avec aides.
+      En LLD sur 37 mois et 30 000 km, le 210 ch Autonomie Confort est proposé à 229 € par mois après un premier loyer de 3 000 €. Ce montant tient compte de la prime CEE de 7 000 € et de la prime reprise de 1 500 €. Le coût réel lissé est de 304 € par mois ; sans ces deux aides, il atteint 534 € par mois. Offre réservée aux particuliers, sous condition de reprise, jusqu’au 3 janvier 2027.
+    plus: Confort de suspension, coffre de 565 L, jusqu’à 520 km sur la version de l’offre, loyer très bas avec aides.
     moins: Gabarit imposant, consommation élevée, reprise obligatoire pour l’offre.
     prix: 229 €/mois en LLD
     galerie: []
@@ -353,7 +353,7 @@ conseils:
   - profil: Le budget le plus bas
     conseil: 'Citroën ë-C5 Aircross : 304 €/mois en coût réel avec les aides et la reprise, le tarif le plus bas du comparatif. Sans ces avantages, il passe à 534 €/mois.'
   - profil: Sans prime ni apport
-    conseil: 'MG S5 EV : 359 €/mois sans premier loyer majoré ni prime. C’est l’offre la plus simple à lire, mais son coffre de 453 L et son autonomie maximale de 480 km sont plus modestes.'
+    conseil: 'MG S5 EV : 359 €/mois sans premier loyer majoré ni prime. C’est l’offre la plus simple à lire, mais son coffre de 453 L et son autonomie de 340 km sur la batterie de 49 kWh retenue pour l’offre sont plus modestes.'
   - profil: Gros rouleur
     conseil: 'Peugeot e-3008 : son contrat inclut 50 000 km sur 49 mois, le forfait le plus généreux du comparatif. Attention, le coût réel dépasse 500 €/mois sans la prime CEE.'
   - profil: Pour garder la voiture
