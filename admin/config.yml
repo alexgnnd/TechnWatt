@@ -145,63 +145,53 @@ collections:
   - name: guide
     label: "Le guide de la voiture électrique"
     files:
-      - name: guide
-        label: "Contenu du guide"
-        file: content/guide.yml
+      - name: guide_accueil
+        label: "Accueil du guide"
+        file: content/guide-accueil.yml
         fields:
-          - label: "Sections"
-            name: sections
-            widget: list
-            summary: "{{fields.titre}}"
+          - label: "Dimensions des tuiles"
+            name: dimensions_tuiles_guide
+            widget: object
             fields:
-              - { label: "Identifiant (ne pas modifier)", name: id, widget: string }
+              - label: "Rubrique Hiver"
+                name: hiver
+                widget: object
+                fields:
+                  - { label: "Tuile 1 — Kilométrage", name: kilometrage, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Tuile 2 — Chauffage", name: chauffage, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Tuile 3 — Préchauffage", name: prechauffage, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Tuile 4 — Sièges chauffants", name: sieges, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Tuile 5 — Recharge en rentrant", name: recharge, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Tuile 6 — Batterie froide", name: batterie_froide, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+              - label: "Rubrique Réseaux et tarifs"
+                name: recharge_rapide
+                widget: object
+                fields:
+                  - { label: "Tuile 1 — Electra", name: electra, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Tuile 2 — Chargemap", name: chargemap, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Tuile 3 — Atlante", name: atlante, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Tuile 4 — ENGIE Vianeo", name: engie_vianeo, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Tuile 5 — Electus", name: electus, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Tuile 6 — Tesla", name: tesla, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+      - name: guide_recharge
+        label: "Recharge — Simulateur"
+        file: content/guide-recharge.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
               - { label: "Étiquette", name: tag, widget: string }
               - { label: "Titre", name: titre, widget: string }
               - { label: "Chapô", name: chapo, widget: text, required: false }
               - { label: "Photo", name: image, widget: image, required: false }
               - { label: "Crédit photo", name: credit, widget: string, required: false }
-          - label: "Pictogrammes — rubrique Hiver"
-            name: pictogrammes_hiver
-            widget: object
-            fields:
-              - label: "Tuile 1 — Combien de kilomètres en moins ?"
-                name: kilometrage
-                widget: object
-                fields:
-                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
-                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
-              - label: "Tuile 2 — Le chauffage, premier coupable"
-                name: chauffage
-                widget: object
-                fields:
-                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
-                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
-              - label: "Tuile 3 — Préchauffer branché"
-                name: prechauffage
-                widget: object
-                fields:
-                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
-                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
-              - label: "Tuile 4 — Sièges et volant chauffants"
-                name: sieges
-                widget: object
-                fields:
-                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
-                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
-              - label: "Tuile 5 — Recharger en rentrant"
-                name: recharge
-                widget: object
-                fields:
-                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
-                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
-              - label: "Tuile 6 — Une batterie froide n'est pas usée"
-                name: batterie_froide
-                widget: object
-                fields:
-                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
-                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
-          - label: "Pictogrammes — réseaux et tarifs"
-            name: pictogrammes_reseaux
+      - name: guide_reseaux
+        label: "Réseaux et tarifs"
+        file: content/guide-reseaux.yml
+        fields:
+          - label: "Pictogrammes et logos"
+            name: pictogrammes
             widget: object
             fields:
               - label: "Tuile 1 — Electra"
@@ -234,44 +224,120 @@ collections:
                 fields:
                   - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
                   - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
-              - label: "Tuile 6 — Tesla Superchargeurs"
+              - label: "Tuile 6 — Tesla"
                 name: tesla
                 widget: object
                 fields:
                   - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
                   - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
-          - label: "Dimensions des tuiles — page Guide uniquement"
-            name: dimensions_tuiles_guide
+      - name: guide_comprendre
+        label: "Comment ça marche"
+        file: content/guide-comprendre.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
             widget: object
             fields:
-              - label: "Rubrique Hiver"
-                name: hiver
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+      - name: guide_batteries
+        label: "Batteries"
+        file: content/guide-batteries.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+      - name: guide_hiver
+        label: "Hiver"
+        file: content/guide-hiver.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+          - label: "Pictogrammes des tuiles"
+            name: pictogrammes
+            widget: object
+            fields:
+              - label: "Tuile 1 — Kilométrage"
+                name: kilometrage
                 widget: object
                 fields:
-                  - { label: "Tuile 1 — Kilométrage", name: kilometrage, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Tuile 2 — Chauffage", name: chauffage, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Tuile 3 — Préchauffage", name: prechauffage, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Tuile 4 — Sièges chauffants", name: sieges, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Tuile 5 — Recharge en rentrant", name: recharge, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Tuile 6 — Batterie froide", name: batterie_froide, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-              - label: "Rubrique Réseaux et tarifs"
-                name: recharge_rapide
+                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
+                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+              - label: "Tuile 2 — Chauffage"
+                name: chauffage
                 widget: object
                 fields:
-                  - { label: "Tuile 1 — Electra", name: electra, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Tuile 2 — Chargemap", name: chargemap, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Tuile 3 — Atlante", name: atlante, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Tuile 4 — ENGIE Vianeo", name: engie_vianeo, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Tuile 5 — Electus", name: electus, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Tuile 6 — Tesla", name: tesla, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-          - label: "Idées reçues"
+                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
+                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+              - label: "Tuile 3 — Préchauffage"
+                name: prechauffage
+                widget: object
+                fields:
+                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
+                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+              - label: "Tuile 4 — Sièges chauffants"
+                name: sieges
+                widget: object
+                fields:
+                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
+                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+              - label: "Tuile 5 — Recharge en rentrant"
+                name: recharge
+                widget: object
+                fields:
+                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
+                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+              - label: "Tuile 6 — Batterie froide"
+                name: batterie_froide
+                widget: object
+                fields:
+                  - { label: "Image du pictogramme", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
+                  - { label: "Taille du pictogramme", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+      - name: guide_aides
+        label: "Aides"
+        file: content/guide-aides.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+      - name: guide_idees
+        label: "Idées reçues"
+        file: content/guide-idees.yml
+        fields:
+          - label: "Contenu des idées reçues"
             name: idees
             widget: list
             summary: "{{fields.question}}"
             fields:
               - { label: "Idée reçue", name: question, widget: string }
               - { label: "Réponse", name: reponse, widget: text }
-          - label: "Glossaire"
+      - name: guide_glossaire
+        label: "Glossaire"
+        file: content/guide-glossaire.yml
+        fields:
+          - label: "Contenu du glossaire"
             name: glossaire
             widget: list
             summary: "{{fields.terme}}"
