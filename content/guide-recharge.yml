@@ -1,0 +1,7 @@
+section:
+  id: recharge
+  tag: Simulateur
+  titre: 'Recharge : quel prix, combien de temps ?'
+  chapo: La grande majorité des recharges se fait à domicile ou au travail. Les bornes rapides servent surtout sur les longs trajets.
+  image: img/guide-prise.jpg
+  credit: smart-me AG
