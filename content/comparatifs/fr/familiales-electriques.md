@@ -49,6 +49,24 @@ tableau:
         meilleur: false
       - v: 447 €/mois
         meilleur: false
+  - critere: Durée et kilométrage
+    valeurs:
+      - v: 37 mois · 30 000 km
+        meilleur: false
+      - v: 37 mois · 30 000 km
+        meilleur: false
+      - v: 48 mois · 40 000 km
+        meilleur: false
+      - v: 49 mois · 50 000 km
+        meilleur: false
+      - v: 37 mois · 45 000 km
+        meilleur: false
+      - v: 36 mois · 30 000 km
+        meilleur: false
+      - v: 36 mois · 30 000 km
+        meilleur: false
+      - v: 49 mois · 40 000 km
+        meilleur: false
   - critere: Premier loyer
     valeurs:
       - v: 3 000 € (11 500 € sans aides)
@@ -103,23 +121,23 @@ tableau:
         meilleur: false
       - v: 528 €
         meilleur: false
-  - critere: Durée et kilométrage
+  - critere: Option d’achat en fin de LOA
     valeurs:
-      - v: 37 mois · 30 000 km
+      - v: –
         meilleur: false
-      - v: 37 mois · 30 000 km
+      - v: –
         meilleur: false
-      - v: 48 mois · 40 000 km
+      - v: –
         meilleur: false
-      - v: 49 mois · 50 000 km
+      - v: –
         meilleur: false
-      - v: 37 mois · 45 000 km
+      - v: –
         meilleur: false
-      - v: 36 mois · 30 000 km
+      - v: 20 714 €
         meilleur: false
-      - v: 36 mois · 30 000 km
+      - v: 23 774 €
         meilleur: false
-      - v: 49 mois · 40 000 km
+      - v: –
         meilleur: false
   - critere: Autonomie WLTP
     valeurs:
@@ -158,24 +176,6 @@ tableau:
       - v: Environ 25 min
         meilleur: true
       - v: 30 min
-        meilleur: false
-  - critere: Option d’achat en fin de LOA
-    valeurs:
-      - v: –
-        meilleur: false
-      - v: –
-        meilleur: false
-      - v: –
-        meilleur: false
-      - v: –
-        meilleur: false
-      - v: –
-        meilleur: false
-      - v: 20 714 €
-        meilleur: false
-      - v: 23 774 €
-        meilleur: false
-      - v: –
         meilleur: false
   - critere: Prix de départ
     valeurs:
