@@ -6,9 +6,9 @@ section:
   image: img/us-hiver-route-neige.jpg
   credit: Yannik Zimmermann
 pictogrammes:
-  kilometrage: { image: img/hiver-kilometrage.svg, taille_picto: normal }
-  chauffage: { image: img/hiver-chauffage.svg, taille_picto: normal }
-  prechauffage: { image: img/hiver-prechauffage.svg, taille_picto: normal }
-  sieges: { image: img/hiver-sieges-chauffants.svg, taille_picto: normal }
-  recharge: { image: img/hiver-batterie.svg, taille_picto: normal }
-  batterie_froide: { image: img/hiver-conduite.svg, taille_picto: normal }
+  kilometrage: { image: img/pictos/hiver-kilometrage.svg, taille_picto: normal }
+  chauffage: { image: img/pictos/hiver-chauffage.svg, taille_picto: normal }
+  prechauffage: { image: img/pictos/hiver-prechauffage.svg, taille_picto: normal }
+  sieges: { image: img/pictos/hiver-sieges-chauffants.svg, taille_picto: normal }
+  recharge: { image: img/pictos/hiver-batterie.svg, taille_picto: normal }
+  batterie_froide: { image: img/pictos/hiver-conduite.svg, taille_picto: normal }
