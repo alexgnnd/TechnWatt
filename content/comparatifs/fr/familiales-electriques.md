@@ -255,7 +255,7 @@ modeles:
     image: img/fam-ec5.jpg
     credit: Citroën
     texte: |-
-      Le ë-C5 Aircross mise sur le confort avant tout, avec ses suspensions moelleuses, ses sièges épais et un coffre de 565 litres. C’est un volume généreux, mais le Tesla Model Y fait nettement mieux avec 835 litres à l’arrière et 114 litres à l’avant. L’offre retenue à 229 € par mois concerne le ë-C5 Aircross 210 ch Autonomie Confort, doté d’une batterie de 73 kWh et annoncé jusqu’à 520 km WLTP. La version Grande Autonomie de 230 ch, avec sa batterie de 97 kWh et ses 680 km annoncés, est une autre motorisation et ne correspond pas à cette offre.
+      Le ë-C5 Aircross mise sur le confort avant tout, avec ses suspensions moelleuses, ses sièges épais et un coffre de 565 litres. C’est un volume généreux, mais le Tesla Model Y fait nettement mieux avec 835 litres à l’arrière et 114 litres à l’avant. Citroën propose deux offres distinctes : 229 € par mois pour le ë-C5 Aircross électrique 210 ch Autonomie Confort, finition YOU, avec sa batterie de 73 kWh et jusqu’à 520 km WLTP ; et 369 € par mois pour la version 230 ch Grande Autonomie, finition PLUS, dotée d’une batterie de 97 kWh et annoncée jusqu’à 680 km WLTP.
 
       L’offre porte sur une LLD de 37 mois et 30 000 km. Le loyer publicitaire est de 229 € par mois, avec un premier loyer de 3 000 € après déduction de la prime CEE de 7 000 € et de la prime reprise de 1 500 €. En répartissant ce premier loyer sur toute la durée du contrat, le coût réel revient à 304 € par mois. Sans ces deux aides, il atteint 534 € par mois. Offre réservée aux particuliers, sous condition de reprise, jusqu’au 3 janvier 2027.
     plus: Confort de suspension, coffre de 565 L, jusqu’à 520 km sur la version de l’offre, loyer très bas avec aides.
