@@ -1243,6 +1243,11 @@ window.GPIC={"comprendre": "<circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"currentCo
     if(rub._built) return rub._idx;
     rub._built=true;
     let items=rubItems(rub);
+    if(rub.id==='guide'){
+      const tileSettings=window.GUIDE_TILES||{};
+      items=items.map((item,index)=>({item,index,order:Number(tileSettings[item.id]?.ordre)||index+1}))
+        .sort((a,b)=>a.order-b.order||a.index-b.index).map(entry=>entry.item);
+    }
     if(rub.dataset.agg){ const dt=x=>{const t=x.querySelector('time[datetime]');return t?t.getAttribute('datetime'):'';}; items=[...rub.closest('.view').querySelectorAll('.rub:not([data-agg]) .news > article')].filter(x=>x.id).map((x,i)=>[x,i]).sort((p,q)=>dt(q[0]).localeCompare(dt(p[0]))||p[1]-q[1]).map(p=>p[0]); }
     const sec=document.createElement('section'); sec.className='rub-index';
     const head=rub.querySelector('.sec-head');
