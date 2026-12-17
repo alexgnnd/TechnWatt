@@ -262,6 +262,7 @@ modeles:
     plus: Confort de suspension, coffre de 565 L, jusqu’à 520 km sur la version de l’offre, loyer très bas avec aides.
     moins: Gabarit imposant, consommation élevée, reprise obligatoire pour l’offre.
     prix: 229 €/mois en LLD
+    lien_offre: https://www.citroen.fr/acheter/offres-particuliers/nouveau-ec5-aircross.html
     galerie: []
   - nom: Renault Scenic E-Tech
     etiquette: Le meilleur choix familial
@@ -274,6 +275,7 @@ modeles:
     plus: Coffre de 545 L, habitabilité, jusqu’à 467 km, confort de voyage.
     moins: Consommation un peu élevée, offre très dépendante de la prime, 30 000 km seulement.
     prix: 240 €/mois en LLD
+    lien_offre: https://www.renault.fr/vehicules-electriques/scenic-e-tech-electrique/offre-scenic-e-tech.html
     galerie: []
   - nom: MG S5 EV
     etiquette: Le moins cher sans aide
@@ -286,6 +288,7 @@ modeles:
     plus: Loyer sans apport ni prime, équipement, garantie de 7 ans.
     moins: Petite batterie, forfait kilométrique serré, valeur de revente incertaine.
     prix: 359 €/mois en LLD
+    lien_offre: https://www.mgmotor.fr/nosoffresdumoment/particuliers
     galerie: []
   - nom: Peugeot e-3008
     etiquette: Le SUV des gros rouleurs
@@ -298,6 +301,7 @@ modeles:
     plus: Finition soignée, 50 000 km inclus, loyer sans apport avec prime.
     moins: Prime réservée à un profil précis, reprise obligatoire, i-Cockpit à essayer.
     prix: 385 €/mois en LLD
+    lien_offre: https://www.peugeot.fr/offres.html
     galerie: []
   - nom: Škoda Elroq
     etiquette: Le compromis malin
@@ -310,6 +314,7 @@ modeles:
     plus: Gabarit pratique, 45 000 km inclus, entretien compris, ergonomie.
     moins: Coffre plus petit que les grands SUV, Elroq 85 nettement plus chère.
     prix: 419 €/mois en LLD
+    lien_offre: https://www.skoda.fr/promotions/promotion-detail/offre-elroq
     galerie: []
   - nom: Tesla Model 3
     etiquette: LOA à taux zéro
@@ -322,6 +327,7 @@ modeles:
     plus: Consommation record, LOA à 0 %, réseau Superchargeur.
     moins: Moins pratique qu’un SUV, 30 000 km seulement, gros premier loyer.
     prix: 299 €/mois en LOA
+    lien_offre: https://www.tesla.com/fr_fr/model3/design
     galerie: []
   - nom: Tesla Model Y
     etiquette: LOA à taux zéro
@@ -334,6 +340,7 @@ modeles:
     plus: LOA à 0 %, grand volume de chargement, sobriété, Superchargeurs.
     moins: Gros premier loyer, 30 000 km seulement, suspension ferme.
     prix: 229 €/mois en LOA
+    lien_offre: https://www.tesla.com/fr_fr/modely/design
     galerie: []
   - nom: Kia EV5
     etiquette: Le grand SUV costaud
@@ -346,6 +353,7 @@ modeles:
     plus: Espace, grosse batterie, garantie de 7 ans.
     moins: Coût réel au-dessus de 500 €, consommation, recharge moyenne.
     prix: 447 €/mois en LLD
+    lien_offre: https://www.kia.com/fr/achat-location/offres-commerciales/ev5/
     galerie: []
 conseils_titre: Laquelle choisir ?
 conseils:
