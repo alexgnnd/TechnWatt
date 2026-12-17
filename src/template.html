@@ -509,7 +509,9 @@ footer a{color:#424245}
 }
 @media (max-width:560px){
   section,.home-block{padding:60px 0}
-  .tiles,.chain,.levels,.cards,.aides,.gloss{grid-template-columns:1fr}
+  .tiles,.chain,.cards,.aides,.gloss{grid-template-columns:1fr}
+  .levels{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .lvl{padding:14px}
   .verdict{grid-template-columns:1fr}
   .essai article{padding:26px 22px}
   .slide-txt{padding:36px 20px 22px}
