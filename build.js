@@ -19,9 +19,28 @@ const T = {
 let L = T.fr;
 const CFG = fs.existsSync(path.join(ROOT, 'content', 'reglages.yml')) ? (matter('---\n' + fs.readFileSync(path.join(ROOT, 'content', 'reglages.yml'), 'utf8') + '\n---\n').data || {}) : {};
 const GUIDE = (() => {
-  const p = path.join(ROOT, 'content', 'guide.yml');
-  if (!fs.existsSync(p)) return null;
-  try { return matter('---\n' + fs.readFileSync(p, 'utf8') + '\n---\n').data || null; } catch (e) { return null; }
+  const read = (name) => {
+    const p = path.join(ROOT, 'content', name + '.yml');
+    if (!fs.existsSync(p)) return {};
+    try { return matter('---\\n' + fs.readFileSync(p, 'utf8') + '\\n---\\n').data || {}; } catch (e) { return {}; }
+  };
+  const accueil = read('guide-accueil');
+  const recharge = read('guide-recharge');
+  const reseaux = read('guide-reseaux');
+  const comprendre = read('guide-comprendre');
+  const batteries = read('guide-batteries');
+  const hiver = read('guide-hiver');
+  const aides = read('guide-aides');
+  const idees = read('guide-idees');
+  const glossaire = read('guide-glossaire');
+  return {
+    sections: [comprendre, batteries, recharge, hiver, aides, idees, glossaire].map((x) => x.section).filter(Boolean),
+    dimensions_tuiles_guide: accueil.dimensions_tuiles_guide || {},
+    pictogrammes_hiver: hiver.pictogrammes || {},
+    pictogrammes_reseaux: reseaux.pictogrammes || {},
+    idees: idees.idees || [],
+    glossaire: glossaire.glossaire || []
+  };
 })();
 
 const SITE = String(process.env.TW_SITE || CFG.site_url || process.env.URL || 'https://technwatt.com').replace(/\/+$/, '');
