@@ -315,7 +315,7 @@ ${c.intro ? `<div class="cmp-intro">${bodyHtml(c.intro)}</div>` : ''}
 <div class="cmp-list">${cards}</div>
 ${alts}
 ${picks}
-${rows ? `<h3 class="cmp-tbl-title">${esc(c.tableau_titre || 'Le récapitulatif')}</h3><div class="tbl-wrap"><table class="cmp-tbl"><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table></div>` : ''}
+${rows ? `<div class="cmp-tbl-head"><h3 class="cmp-tbl-title" id="${esc(c.slug)}-tableau">${esc(c.tableau_titre || 'Le récapitulatif')}</h3>${c.slug === 'familiales-electriques' ? `<a class="cmp-tbl-jump" href="#${esc(c.slug)}-tableau">Accéder au tableau ↓</a>` : ''}</div><div class="tbl-wrap"><table class="cmp-tbl"><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table></div>` : ''}
 ${ad(CFG.pub_article)}
 <!--/FULL:${esc(c.slug)}-->
 </div>
