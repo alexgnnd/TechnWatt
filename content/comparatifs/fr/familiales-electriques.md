@@ -67,6 +67,24 @@ tableau:
         meilleur: false
       - v: 3 700 € (4 430 € sans prime)
         meilleur: false
+  - critere: Durée et kilométrage
+    valeurs:
+      - v: 37 mois · 30 000 km
+        meilleur: false
+      - v: 37 mois · 30 000 km
+        meilleur: false
+      - v: 48 mois · 40 000 km
+        meilleur: false
+      - v: 49 mois · 50 000 km
+        meilleur: false
+      - v: 37 mois · 45 000 km
+        meilleur: false
+      - v: 36 mois · 30 000 km
+        meilleur: false
+      - v: 36 mois · 30 000 km
+        meilleur: false
+      - v: 49 mois · 40 000 km
+        meilleur: false
   - critere: Autonomie WLTP
     valeurs:
       - v: Jusqu’à 520 km
@@ -104,24 +122,6 @@ tableau:
       - v: Environ 25 min
         meilleur: true
       - v: 30 min
-        meilleur: false
-  - critere: Durée et kilométrage
-    valeurs:
-      - v: 37 mois · 30 000 km
-        meilleur: false
-      - v: 37 mois · 30 000 km
-        meilleur: false
-      - v: 48 mois · 40 000 km
-        meilleur: false
-      - v: 49 mois · 50 000 km
-        meilleur: false
-      - v: 37 mois · 45 000 km
-        meilleur: false
-      - v: 36 mois · 30 000 km
-        meilleur: false
-      - v: 36 mois · 30 000 km
-        meilleur: false
-      - v: 49 mois · 40 000 km
         meilleur: false
   - critere: Coût réel par mois (avec prime)
     valeurs:
