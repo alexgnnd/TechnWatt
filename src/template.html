@@ -846,8 +846,12 @@ a.aff{font-weight:600}
 <input id="conso" max="25" min="12" step="0.5" type="range" value="16"/>
 </div>
 <div class="field">
-<label for="from">Charger de… à 80 % <output for="from" id="fromO">20 %</output></label>
-<input id="from" max="70" min="0" step="5" type="range" value="20"/>
+<label for="from">Charge de départ <output for="from" id="fromO">20 %</output></label>
+<input id="from" max="95" min="0" step="5" type="range" value="20"/>
+</div>
+<div class="field">
+<label for="to">Charge visée <output for="to" id="toO">80 %</output></label>
+<input id="to" max="100" min="5" step="5" type="range" value="80"/>
 </div>
 <div class="field">
 <label for="mode">Type de recharge</label><div class="modes" role="group" aria-label="Type de recharge"><button type="button" data-v="2.3|0.21">Prise classique<small>2,3 kW · 220 V</small></button><button type="button" data-v="3.7|0.21">Prise renforcée<small>3,7 kW</small></button><button type="button" data-v="7.4|0.21" class="on">Wallbox maison<small>7,4 kW</small></button><button type="button" data-v="11|0.30">Borne publique<small>11 kW</small></button><button type="button" data-v="150|0.55">Borne rapide<small>150 kW</small></button></div>
@@ -1115,17 +1119,37 @@ a.aff{font-weight:600}
   const fmt = (n,d=0) => n.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
   function update(){
     const bat = +$('bat').value, conso = +$('conso').value, from = +$('from').value;
+    const to = +$('to').value;
     const [kw, price] = $('mode').value.split('|').map(Number);
     $('batO').textContent = bat + ' kWh';
     $('consoO').textContent = fmt(conso,1) + ' kWh/100 km';
     $('fromO').textContent = from + ' %';
-    const energy = bat * (80 - from) / 100;          // kWh stockés
-    const drawn = energy / 0.9;                       // pertes 10 %
+    $('toO').textContent = to + ' %';
+    const energy = bat * Math.max(0,to-from) / 100;
+    const drawn = energy / 0.9;
     let eff = kw;
-    if (kw > 22) eff = Math.min(kw, bat * 2.2) * 0.75; // puissance moyenne réaliste en DC
+    if (kw > 22) eff = Math.min(kw, bat * 2.2) * 0.75;
     eff = Math.min(eff, kw);
-    const hours = drawn / eff;
-    const h = Math.floor(hours), m = Math.round((hours - h) * 60);
+    // En courant continu, la puissance baisse progressivement à mesure que la batterie se remplit.
+    // Ce modèle générique reste indicatif : seule la courbe propre au véhicule donne une durée précise.
+    let hours = 0;
+    if (to > from) {
+      if (kw > 22) {
+        const bands = [{end:50,factor:1},{end:80,factor:0.8},{end:90,factor:0.45},{end:100,factor:0.25}];
+        let start = from;
+        bands.forEach(band => {
+          const end = Math.min(to,band.end);
+          if (end > start) {
+            hours += (bat * (end-start) / 100 / 0.9) / (eff * band.factor);
+            start = end;
+          }
+        });
+      } else {
+        hours = drawn / eff;
+      }
+    }
+    const totalMinutes = Math.round(hours * 60);
+    const h = Math.floor(totalMinutes / 60), m = totalMinutes % 60;
     $('rTime').textContent = energy <= 0 ? '0 min' : (h ? h + ' h ' + String(m).padStart(2,'0') : m + ' min');
     const cost = drawn * price;
     const km = energy / conso * 100;
@@ -1137,7 +1161,7 @@ a.aff{font-weight:600}
     $('barEv').style.width = (ev100 / max * 100) + '%';
     $('barFuel').style.width = (fuel100 / max * 100) + '%';
   }
-  if($('bat')){ ['bat','conso','from','mode'].forEach(id => $(id).addEventListener('input', update));
+  if($('bat')){ ['bat','conso','from','to','mode'].forEach(id => $(id).addEventListener('input', update));
   update(); }
 
 
