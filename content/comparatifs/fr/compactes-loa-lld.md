@@ -24,9 +24,7 @@ tableau:
         meilleur: false
       - v: LLD
         meilleur: false
-        meilleur: false
       - v: LLD
-        meilleur: false
         meilleur: false
       - v: LLD
         meilleur: false
@@ -44,9 +42,7 @@ tableau:
         meilleur: false
       - v: Urban Comfort 43 kWh
         meilleur: false
-        meilleur: false
       - v: Style 156 ch 51 kWh
-        meilleur: false
         meilleur: false
       - v: Plus 113 ch 54 kWh
         meilleur: false
@@ -64,9 +60,7 @@ tableau:
         meilleur: false
       - v: 299 €/mois
         meilleur: false
-        meilleur: false
       - v: 250 €/mois
-        meilleur: false
         meilleur: false
       - v: 189 €/mois
         meilleur: true
@@ -84,9 +78,7 @@ tableau:
         meilleur: false
       - v: 48 mois · 40 000 km
         meilleur: false
-        meilleur: false
       - v: 49 mois · 40 000 km
-        meilleur: false
         meilleur: false
       - v: 37 mois · 30 000 km
         meilleur: false
@@ -107,7 +99,6 @@ tableau:
         meilleur: false
       - v: 250 €
         meilleur: false
-        meilleur: false
       - v: 2 500 €
         meilleur: false
       - v: 0 €
@@ -127,7 +118,6 @@ tableau:
         meilleur: false
       - v: 7 250 €
         meilleur: false
-        meilleur: false
       - v: 10 500 €
         meilleur: false
       - v: 6 000 €
@@ -144,9 +134,7 @@ tableau:
         meilleur: false
       - v: 299 €
         meilleur: false
-        meilleur: false
       - v: 250 €
-        meilleur: false
         meilleur: false
       - v: 251 €
         meilleur: false
@@ -167,7 +155,6 @@ tableau:
         meilleur: false
       - v: 393 €
         meilleur: false
-        meilleur: false
       - v: 468 €
         meilleur: false
       - v: 416 €
@@ -184,9 +171,7 @@ tableau:
         meilleur: false
       - v: –
         meilleur: false
-        meilleur: false
       - v: –
-        meilleur: false
         meilleur: false
       - v: –
         meilleur: false
@@ -204,9 +189,7 @@ tableau:
         meilleur: false
       - v: 325 km
         meilleur: false
-        meilleur: false
       - v: Jusqu’à 406 km
-        meilleur: false
         meilleur: false
       - v: Jusqu’à 400 km
         meilleur: false
@@ -224,9 +207,7 @@ tableau:
         meilleur: false
       - v: 28 min
         meilleur: false
-        meilleur: false
       - v: Environ 30 min
-        meilleur: false
         meilleur: false
       - v: 27 min
         meilleur: false
@@ -244,9 +225,7 @@ tableau:
         meilleur: false
       - v: 4,39 m
         meilleur: false
-        meilleur: false
       - v: 4,30 m
-        meilleur: false
         meilleur: false
       - v: 4,39 m
         meilleur: false
@@ -264,9 +243,7 @@ tableau:
         meilleur: false
       - v: '5'
         meilleur: false
-        meilleur: false
       - v: '5'
-        meilleur: false
         meilleur: false
       - v: '5'
         meilleur: false
@@ -284,9 +261,7 @@ tableau:
         meilleur: false
       - v: 479 L
         meilleur: false
-        meilleur: false
       - v: 434 L
-        meilleur: false
         meilleur: false
       - v: 460 L
         meilleur: false
