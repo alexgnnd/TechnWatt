@@ -255,7 +255,7 @@ modeles:
     image: img/fam-ec5.jpg
     credit: Citroën
     texte: |-
-      Le grand SUV de Citroën joue la carte du confort avant tout, avec ses suspensions moelleuses, ses sièges épais et un coffre de 565 litres, presque le plus grand des SUV de ce comparatif : le Kia EV5 fait légèrement mieux avec 566 litres. La version retenue pour l’offre à 229 € par mois est l’Autonomie Confort de 73 kWh, annoncée jusqu’à 520 km WLTP. La batterie de 97 kWh et ses 680 km concernent une autre motorisation, plus chère.
+      Le ë-C5 Aircross mise sur le confort avant tout, avec ses suspensions moelleuses, ses sièges épais et un coffre de 565 litres. C’est presque autant que le Kia EV5, qui dispose du plus grand coffre arrière du comparatif avec 566 litres. La version retenue pour l’offre à 229 € par mois est l’Autonomie Confort de 73 kWh, annoncée jusqu’à 520 km WLTP. La batterie de 97 kWh et ses 680 km concernent une autre motorisation, plus chère.
 
       En LLD sur 37 mois et 30 000 km, la version 210 ch autonomie confort finition Plus passe à 229 € par mois après un premier loyer de 3 000 €, une fois déduites la prime CEE de 7 000 € et une prime reprise de 1 500 €. C’est le coût réel le plus bas du comparatif, 304 € par mois, mais il grimpe à 534 € sans ces deux aides. La version 230 ch autonomie étendue est à 369 € par mois après 3 000 €, prime CEE de 9 400 € déduite. Offre réservée aux particuliers, sous condition de reprise, jusqu’au 3 janvier 2027.
     plus: Confort de suspension, coffre de 565 L, jusqu’à 680 km, loyer très bas avec aides.
