@@ -412,6 +412,20 @@ function applyGuide(page, lang) {
       return open + attrs + gt + body + close;
     });
   }
+  if (Array.isArray(GUIDE.hiver_pictos) && GUIDE.hiver_pictos.length) {
+    const icons = GUIDE.hiver_pictos.slice(0, 6);
+    const re = /(<section class="alt" id="hiver"[^>]*>[\\s\\S]*?<div class="cards">)([\\s\\S]*?)(<\\/div>\\s*<\\/div>\\s*<\\/section>)/;
+    page = page.replace(re, (whole, before, cards, after) => {
+      let i = 0;
+      cards = cards.replace(/<div class="ico">[\\s\\S]*?<\\/div>/g, (old) => {
+        const item = icons[i++];
+        if (!item || !item.image) return old;
+        const src = '/' + rel(item.image);
+        return '<div class="ico"><img src="' + esc(src) + '" alt="' + esc(item.titre || 'Pictogramme') + '"/></div>';
+      });
+      return before + cards + after;
+    });
+  }
   if (Array.isArray(GUIDE.idees) && GUIDE.idees.length) {
     const html = GUIDE.idees.map((d, i) => '<details' + (i ? '' : ' open=""') + '><summary>' + esc(d.question || '') + '</summary><p>' + esc(d.reponse || '') + '</p></details>').join('\n');
     page = page.replace(/<details[\s\S]*<\/details>/, html);
