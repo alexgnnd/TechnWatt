@@ -1,0 +1,22 @@
+section:
+  id: idees-recues
+  tag: Idées reçues
+  titre: On démêle le vrai du faux
+  chapo: ''
+  image: img/guide-idees.jpg
+  credit: Vahap Demir
+idees:
+  - question: « L'autonomie ne suffit pas au quotidien »
+    reponse: "Un Français parcourt en moyenne moins de 40 km par jour. Une électrique récente affiche 300 à 600 km d'autonomie : la plupart des conducteurs ne rechargent qu'une ou deux fois par semaine."
+  - question: « La batterie est morte au bout de 5 ans »
+    reponse: Faux. Les constructeurs garantissent généralement la batterie 8 ans ou 160 000 km avec au moins 70 % de capacité. Dans les faits, la perte reste souvent modérée bien au-delà.
+  - question: « On ne trouve pas de bornes »
+    reponse: La France a dépassé les 200 000 points de recharge publics en juillet 2026, dont plus de 5 000 à 350 kW ou plus. La disponibilité reste perfectible (89 % des points opérationnels en juillet 2026).
+  - question: « Les batteries ne se recyclent pas »
+    reponse: 'Elles se recyclent : lithium, nickel et cobalt peuvent être récupérés à plus de 90 % par les procédés industriels actuels. Avant cela, beaucoup connaissent une seconde vie en stockage stationnaire.'
+  - question: « Les électriques prennent feu »
+    reponse: C'est l'inverse. En Suède, les secours ont recensé des départs de feu sur 0,01 % du parc électrique et hybride, contre 0,08 % du parc thermique. Un incendie d'électrique fait du bruit parce qu'il est rare et plus long à éteindre, pas parce qu'il est fréquent.
+  - question: « Une électrique pollue autant qu'une thermique »
+    reponse: Sa fabrication émet plus de CO₂, surtout à cause de la batterie. Mais en France, avec une électricité très décarbonée, cette dette est remboursée en quelques années d'usage, puis l'avantage se creuse.
+  - question: « En hiver, la batterie s'use »
+    reponse: Faux. Le froid réduit temporairement l'autonomie, surtout à cause du chauffage, mais la batterie retrouve tous ses kilomètres aux beaux jours. Elle n'est pas abîmée, simplement froide.
