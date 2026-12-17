@@ -73,3 +73,17 @@ glossaire:
     definition: Prise standard européenne pour la recharge en courant alternatif (maison, bornes publiques AC).
   - terme: One-pedal
     definition: "Conduite à une pédale : relâcher l'accélérateur freine fortement grâce à la récupération d'énergie."
+
+hiver_pictos:
+  - titre: "Kilométrage"
+    image: img/hiver-kilometrage.svg
+  - titre: "Chauffage"
+    image: img/hiver-chauffage.svg
+  - titre: "Préchauffage"
+    image: img/hiver-prechauffage.svg
+  - titre: "Sièges et volant chauffants"
+    image: img/hiver-sieges-chauffants.svg
+  - titre: "Batterie"
+    image: img/hiver-batterie.svg
+  - titre: "Conduite"
+    image: img/hiver-conduite.svg
