@@ -493,7 +493,7 @@ function applyGuide(page, lang) {
   const homeTiles = GUIDE.accueil_tuiles || {};
   const homeTileCss = '<style>#guide .cards-grid .guide-home-wide{grid-column:span 2}#guide .cards-grid .guide-home-full{grid-column:1/-1}#guide .ca-ico img{width:100%;height:100%;object-fit:contain;display:block}@media(max-width:1000px){#guide .cards-grid .guide-home-wide,#guide .cards-grid .guide-home-full{grid-column:1/-1}}</style>';
   const homeTileScript = '<script>window.GUIDE_TILES=' + JSON.stringify(homeTiles).replace(/</g, '\\u003c') + ';</script>';
-  page = page.replace('</body>', homeTileCss + homeTileScript + '</body>');
+  page = page.replace('</head>', homeTileCss + homeTileScript + '</head>');
   return page;
 }
 
