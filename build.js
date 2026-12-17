@@ -300,6 +300,7 @@ ${bodyHtml(m.texte, m.credit)}
 ${alt ? '' : gallery(m.galerie, m.credit, m.nom, false)}
 ${verdict(m)}
 ${m.prix ? keys([m.prix], L.from) : ''}
+${m.lien_offre ? `<p class="cmp-offer"><a href="${esc(m.lien_offre)}" target="_blank" rel="noopener noreferrer">Voir l’offre sur le site du constructeur ↗</a></p>` : ''}
 </div>
 </article>`;
   const cards = mods.filter((m) => !m.alternative).map((m, i) => card(m, i, false)).join('');
