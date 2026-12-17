@@ -390,7 +390,7 @@ modeles:
 
       Le constructeur affiche 285 € par mois en LLD sur 48 mois et 40 000 km. Le premier loyer est de 2 000 € après déduction de la prime CEE de 370 €, soit 2 370 € avant aide. En lissant le premier versement sur la durée du contrat, le coût réel ressort à environ 321 € par mois avec la prime et 328 € sans. Attention : l’offre de 239 € par mois concerne la petite batterie de 39,8 kWh et seulement 292 km d’autonomie ; elle n’est pas retenue ici. Offre valable jusqu’au 31 décembre 2026.
     plus: 382 km WLTP, coffre de 510 L, recharge rapide annoncée en 16 min, loyer sous 300 €.
-    moins: Coût réel supérieur au loyer affiché, offre de 285 € soumise aux conditions de la prime, autonomie moins élevée que la B05.
+    moins: Coût réel supérieur au loyer affiché, offre de 285 € soumise aux conditions de la prime.
     prix: 285 €/mois en LLD
     lien_offre: https://www.leapmotor.net/fr-fr/modeles/b03x
     galerie: []
