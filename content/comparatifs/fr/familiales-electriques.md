@@ -177,24 +177,6 @@ tableau:
         meilleur: true
       - v: 30 min
         meilleur: false
-  - critere: Prix de départ
-    valeurs:
-      - v: 40 290 €
-        meilleur: false
-      - v: 35 160 € (prix affiché)
-        meilleur: false
-      - v: 32 490 €
-        meilleur: true
-      - v: 45 090 €
-        meilleur: false
-      - v: 36 460 €
-        meilleur: false
-      - v: 37 001 €
-        meilleur: false
-      - v: 41 001 €
-        meilleur: false
-      - v: 44 990 €
-        meilleur: false
   - critere: Longueur
     valeurs:
       - v: 4,65 m
@@ -370,3 +352,21 @@ intro: |-
   Sources : offres officielles de [Citroën](https://www.citroen.fr/acheter/offres-particuliers/nouveau-ec5-aircross.html), [Renault](https://www.renault.fr/vehicules-electriques/scenic-e-tech-electrique/offre-scenic-e-tech.html), [MG](https://www.mgmotor.fr/nosoffresdumoment/particuliers), [Peugeot](https://www.peugeot.fr/offres.html), [Škoda](https://www.skoda.fr/promotions/promotion-detail/offre-elroq), [Tesla](https://www.tesla.com/fr_fr) et [Kia](https://www.kia.com/fr/achat-location/offres-commerciales/ev5/).
 tableau_titre: Le grand tableau comparatif
 ---
+  - critere: Prix catalogue
+    valeurs:
+      - v: 40 290 €
+        meilleur: false
+      - v: 35 160 € (prix affiché)
+        meilleur: false
+      - v: 32 490 €
+        meilleur: true
+      - v: 45 090 €
+        meilleur: false
+      - v: 36 460 €
+        meilleur: false
+      - v: 37 001 €
+        meilleur: false
+      - v: 41 001 €
+        meilleur: false
+      - v: 44 990 €
+        meilleur: false
