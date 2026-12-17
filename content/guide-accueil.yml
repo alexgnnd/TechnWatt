@@ -4,7 +4,7 @@ tuiles:
     image: null
   recharge-rapide:
     taille: wide
-    image: /img/pictos/hiver-chauffage.svg
+    image: null
   comprendre:
     taille: standard
     image: null
