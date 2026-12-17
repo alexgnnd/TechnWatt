@@ -83,7 +83,7 @@ hiver_pictos:
     image: img/hiver-prechauffage.svg
   - titre: "Sièges et volant chauffants"
     image: img/hiver-sieges-chauffants.svg
-  - titre: "Batterie"
+  - titre: "Recharger en rentrant"
     image: img/hiver-batterie.svg
-  - titre: "Conduite"
+  - titre: "Une batterie froide n’est pas usée"
     image: img/hiver-conduite.svg
