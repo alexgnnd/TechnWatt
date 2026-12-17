@@ -35,7 +35,7 @@ const GUIDE = (() => {
   const glossaire = read('guide-glossaire');
   return {
     sections: [comprendre, batteries, recharge, hiver, aides, idees, glossaire].map((x) => x.section).filter(Boolean),
-    dimensions_tuiles_guide: accueil.dimensions_tuiles_guide || {},
+    accueil_tuiles: accueil.tuiles || {},
     pictogrammes_hiver: hiver.pictogrammes || {},
     pictogrammes_reseaux: reseaux.pictogrammes || {},
     idees: idees.idees || [],
@@ -490,6 +490,10 @@ function applyGuide(page, lang) {
     const col = (a) => '<dl>\n' + a.map((d) => '<div><dt>' + esc(d.terme || '') + '</dt><dd>' + esc(d.definition || '') + '</dd></div>').join('\n') + '\n</dl>';
     page = page.replace(/<dl>[\s\S]*<\/dl>/, col(g.slice(0, half)) + '\n' + col(g.slice(half)));
   }
+  const homeTiles = GUIDE.accueil_tuiles || {};
+  const homeTileCss = '<style>#guide .cards-grid .guide-home-wide{grid-column:span 2}#guide .cards-grid .guide-home-full{grid-column:1/-1}#guide .ca-ico img{width:100%;height:100%;object-fit:contain;display:block}@media(max-width:1000px){#guide .cards-grid .guide-home-wide,#guide .cards-grid .guide-home-full{grid-column:1/-1}}</style>';
+  const homeTileScript = '<script>window.GUIDE_TILES=' + JSON.stringify(homeTiles).replace(/</g, '\\u003c') + ';</script>';
+  page = page.replace('</body>', homeTileCss + homeTileScript + '</body>');
   return page;
 }
 
