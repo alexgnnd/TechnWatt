@@ -67,6 +67,42 @@ tableau:
         meilleur: false
       - v: 3 700 € (4 430 € sans prime)
         meilleur: false
+  - critere: Coût réel par mois (avec prime)
+    valeurs:
+      - v: 304 €
+        meilleur: true
+      - v: 347 €
+        meilleur: false
+      - v: 359 €
+        meilleur: false
+      - v: 385 €
+        meilleur: false
+      - v: 408 €
+        meilleur: false
+      - v: 453 €
+        meilleur: false
+      - v: 478 €
+        meilleur: false
+      - v: 513 €
+        meilleur: false
+  - critere: Coût réel par mois (sans prime)
+    valeurs:
+      - v: 534 €
+        meilleur: false
+      - v: 602 €
+        meilleur: false
+      - v: 359 €
+        meilleur: true
+      - v: 509 €
+        meilleur: false
+      - v: 504 €
+        meilleur: false
+      - v: 453 €
+        meilleur: false
+      - v: 478 €
+        meilleur: false
+      - v: 528 €
+        meilleur: false
   - critere: Durée et kilométrage
     valeurs:
       - v: 37 mois · 30 000 km
@@ -122,42 +158,6 @@ tableau:
       - v: Environ 25 min
         meilleur: true
       - v: 30 min
-        meilleur: false
-  - critere: Coût réel par mois (avec prime)
-    valeurs:
-      - v: 304 €
-        meilleur: true
-      - v: 347 €
-        meilleur: false
-      - v: 359 €
-        meilleur: false
-      - v: 385 €
-        meilleur: false
-      - v: 408 €
-        meilleur: false
-      - v: 453 €
-        meilleur: false
-      - v: 478 €
-        meilleur: false
-      - v: 513 €
-        meilleur: false
-  - critere: Coût réel par mois (sans prime)
-    valeurs:
-      - v: 534 €
-        meilleur: false
-      - v: 602 €
-        meilleur: false
-      - v: 359 €
-        meilleur: true
-      - v: 509 €
-        meilleur: false
-      - v: 504 €
-        meilleur: false
-      - v: 453 €
-        meilleur: false
-      - v: 478 €
-        meilleur: false
-      - v: 528 €
         meilleur: false
   - critere: Option d’achat en fin de LOA
     valeurs:
