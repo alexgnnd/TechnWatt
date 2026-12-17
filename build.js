@@ -287,7 +287,7 @@ ${inner}
 }
 
 function renderComparatif(c) {
-  const head = (c.colonnes || []).map((h) => `<th>${esc(h)}</th>`).join('');
+  const head = (c.colonnes || []).map((h) => `<th style="position:sticky;top:0;z-index:3;background:#18342b;color:#fff;font-weight:800;">${esc(h)}</th>`).join('');
   const rows = (c.tableau || []).map((r) => `<tr><th>${esc(r.critere).replace(/\n/g, '<br>')}</th>${(r.valeurs || []).map((v) => `<td${v.meilleur ? ' class="best"' : ''}>${esc(v.v)}</td>`).join('')}</tr>`).join('');
   const mods = (c.modeles || []);
   const card = (m, i, alt) => `<article class="cmp-card${alt ? ' cmp-alt' : ''}" id="${esc(c.slug)}-${alt ? 'alt-' : ''}${i + 1}">
@@ -316,7 +316,7 @@ ${c.intro ? `<div class="cmp-intro">${bodyHtml(c.intro)}</div>` : ''}
 <div class="cmp-list">${cards}</div>
 ${alts}
 ${picks}
-${rows ? `<h3 class="cmp-tbl-title" id="${esc(c.slug)}-tableau">${esc(c.tableau_titre || 'Le récapitulatif')}</h3><div class="tbl-wrap"><table class="cmp-tbl"><thead><tr><th></th>${head}</tr></thead><tbody>${rows}</tbody></table></div>` : ''}
+${rows ? `<h3 class="cmp-tbl-title" id="${esc(c.slug)}-tableau">${esc(c.tableau_titre || 'Le récapitulatif')}</h3><div class="tbl-wrap"><table class="cmp-tbl"><thead><tr><th style="position:sticky;top:0;z-index:3;background:#18342b;color:#fff;font-weight:800;"></th>${head}</tr></thead><tbody>${rows}</tbody></table></div>` : ''}
 ${ad(CFG.pub_article)}
 <!--/FULL:${esc(c.slug)}-->
 </div>
