@@ -1,1 +1,15 @@
-dimensions_tuiles_guide: {}
+dimensions_tuiles_guide:
+  hiver:
+    kilometrage: standard
+    chauffage: standard
+    prechauffage: standard
+    sieges: standard
+    recharge: standard
+    batterie_froide: standard
+  recharge_rapide:
+    electra: standard
+    chargemap: standard
+    atlante: standard
+    engie_vianeo: standard
+    electus: standard
+    tesla: standard
