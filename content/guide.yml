@@ -74,16 +74,76 @@ glossaire:
   - terme: One-pedal
     definition: "Conduite à une pédale : relâcher l'accélérateur freine fortement grâce à la récupération d'énergie."
 
-hiver_pictos:
-  - titre: "Kilométrage"
+cartes:
+  - section: hiver
+    position: 1
+    titre: Kilométrage
     image: img/hiver-kilometrage.svg
-  - titre: "Chauffage"
+    taille_picto: normal
+    taille_tuile: standard
+  - section: hiver
+    position: 2
+    titre: Chauffage
     image: img/hiver-chauffage.svg
-  - titre: "Préchauffage"
+    taille_picto: normal
+    taille_tuile: standard
+  - section: hiver
+    position: 3
+    titre: Préchauffage
     image: img/hiver-prechauffage.svg
-  - titre: "Sièges et volant chauffants"
+    taille_picto: normal
+    taille_tuile: standard
+  - section: hiver
+    position: 4
+    titre: Sièges et volant chauffants
     image: img/hiver-sieges-chauffants.svg
-  - titre: "Recharger en rentrant"
+    taille_picto: normal
+    taille_tuile: standard
+  - section: hiver
+    position: 5
+    titre: Recharger en rentrant
     image: img/hiver-batterie.svg
-  - titre: "Une batterie froide n’est pas usée"
+    taille_picto: normal
+    taille_tuile: standard
+  - section: hiver
+    position: 6
+    titre: Une batterie froide n’est pas usée
     image: img/hiver-conduite.svg
+    taille_picto: normal
+    taille_tuile: standard
+  - section: recharge-rapide
+    position: 1
+    titre: Electra
+    image: ""
+    taille_picto: normal
+    taille_tuile: standard
+  - section: recharge-rapide
+    position: 2
+    titre: Chargemap
+    image: ""
+    taille_picto: normal
+    taille_tuile: standard
+  - section: recharge-rapide
+    position: 3
+    titre: Atlante
+    image: ""
+    taille_picto: normal
+    taille_tuile: standard
+  - section: recharge-rapide
+    position: 4
+    titre: ENGIE Vianeo
+    image: ""
+    taille_picto: normal
+    taille_tuile: standard
+  - section: recharge-rapide
+    position: 5
+    titre: Electus
+    image: ""
+    taille_picto: normal
+    taille_tuile: standard
+  - section: recharge-rapide
+    position: 6
+    titre: Tesla Superchargeurs
+    image: ""
+    taille_picto: normal
+    taille_tuile: standard
