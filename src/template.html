@@ -216,6 +216,7 @@ td:first-child{font-weight:600}
 .lvl p{font-size:.9rem;color:var(--muted)}
 .calc{display:grid;grid-template-columns:1fr 1fr;gap:30px;background:#fff;border-radius:14px;padding:34px;box-shadow:var(--shadow)}
 .calc h3{margin-bottom:18px}
+.calc-label{margin:0 0 14px}
 .field{display:flex;flex-direction:column;gap:8px;margin-bottom:18px}
 .field label{font-size:.9rem;color:var(--muted);display:flex;justify-content:space-between}
 .field label output{font-weight:600;color:var(--ink);font-variant-numeric:tabular-nums}
@@ -512,7 +513,7 @@ footer a{color:#424245}
   .tiles,.chain,.cards,.aides,.gloss{grid-template-columns:1fr}
   .levels{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
   .lvl{padding:14px}
-  .lvl .kw{font-size:1.2rem;white-space:nowrap}
+  .lvl .kw{font-size:1.05rem;white-space:nowrap;letter-spacing:-.04em}
   .verdict{grid-template-columns:1fr}
   .essai article{padding:26px 22px}
   .slide-txt{padding:36px 20px 22px}
@@ -830,6 +831,7 @@ a.aff{font-weight:600}
 <div class="lvl"><h3>Borne publique AC</h3><div class="kw">11 à 22 kW</div><div class="bar"><i style="width:22%"></i></div><p>Parkings, commerces, voirie. Pratique pendant les courses ou au bureau.</p></div>
 <div class="lvl"><h3>Borne rapide DC</h3><div class="kw">50 à 400 kW</div><div class="bar"><i style="width:100%"></i></div><p>Autoroutes et grands axes. De 10 à 80 % en 20 à 40 minutes selon la voiture.</p></div>
 </div>
+<div class="tag calc-label">Simulateur</div>
 <div class="calc" id="calculateur">
 <div>
 <h3>Combien de temps, combien d'euros ?</h3>
