@@ -1,0 +1,7 @@
+section:
+  id: comprendre
+  tag: Comprendre
+  titre: Comment ça roule ?
+  chapo: Pas de moteur à explosion, pas de boîte de vitesses, beaucoup moins de pièces en mouvement. L'énergie suit une chaîne simple, de la prise jusqu'aux roues.
+  image: img/guide-moteur.jpg
+  credit: Cede Joey
