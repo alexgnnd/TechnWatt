@@ -307,7 +307,7 @@ ${m.lien_offre ? `<p class="cmp-offer"><a href="${esc(m.lien_offre)}" target="_b
   const altm = mods.filter((m) => m.alternative);
   const alts = altm.length ? `<h3 class="cmp-alt-title">${esc(c.alternatives_titre || 'Les alternatives')}</h3>${c.alternatives_intro ? `<p class="cmp-alt-intro">${esc(c.alternatives_intro)}</p>` : ''}<div class="cmp-alts">${altm.map((m, i) => card(m, i, true)).join('')}</div>` : '';
   const picks = (c.conseils || []).length ? `<div class="cmp-pick"><h3>${esc(c.conseils_titre || L.which)}</h3><div class="picks${c.slug === 'familiales-electriques' ? ' picks-familiales' : ''}">${c.conseils.map((p) => `<div><b>${esc(p.profil)}</b><span>${esc(p.conseil)}</span></div>`).join('')}</div></div>` : '';
-  return `<section class="alt" id="${esc(c.slug)}">
+  return `<section class="alt${c.non_repertorie ? ' cmp-unlisted' : ''}" id="${esc(c.slug)}">
 <div class="wrap">
 ${c.image ? `<figure class="photo has-img cmp-hero" style="margin:0 0 32px;border-radius:18px;overflow:hidden;aspect-ratio:1800/820"><img alt="${esc(c.titre)}" src="${esc(rel(c.image))}" style="width:100%;height:100%;object-fit:cover"/>${c.credit ? `<figcaption>© ${esc(c.credit)}</figcaption>` : ''}</figure>` : ''}
 <div class="sec-head"><span class="tag">${L.cmp}</span>${`<div class="cmp-title-row"><h2>${esc(c.titre)}</h2>${c.slug === 'familiales-electriques' ? `<a class="cmp-tbl-jump" href="#${esc(c.slug)}-tableau" onclick="event.preventDefault();document.getElementById(\'${esc(c.slug)}-tableau\')?.scrollIntoView({behavior:\'smooth\',block:\'start\'});">Voir le tableau comparatif</a>` : ''}</div>`}${c.chapo ? `<div class="cmp-chapo">${bodyHtml(c.chapo)}</div>` : ''}${c.note ? `<p class="disclaim">${esc(c.note)}</p>` : ''}</div>
@@ -343,6 +343,7 @@ function buildLang(lang) {
   L = T[lang]; LANG = lang; RUBS = lang === 'en' ? RUBS_EN : RUBS_FR;
   const arts = load('articles', lang);
   const cmps = load('comparatifs', lang);
+  const listedCmps = cmps.filter((c) => !c.non_repertorie);
   let page = fs.readFileSync(path.join(ROOT, 'src', 'template.html'), 'utf8');
   page = applyGuide(page, lang);
   if (lang === 'en') page = translateTemplate(page);
@@ -366,7 +367,7 @@ function buildLang(lang) {
   page = page.replace('<!--SLIDES-->', slides);
 
   // Derniers articles
-  const feed = [...arts, ...cmps.map((c) => ({ ...c, rubrique: 'watt-actualites', image: c.image || ((c.modeles || [])[0] || {}).image }))].sort((x, y) => String(y.date).localeCompare(String(x.date)));
+  const feed = [...arts, ...listedCmps.map((c) => ({ ...c, rubrique: 'watt-actualites', image: c.image || ((c.modeles || [])[0] || {}).image }))].sort((x, y) => String(y.date).localeCompare(String(x.date)));
   const miniOf = (a) => {
     const R = RUBS[a.rubrique] || {};
     const meta = (a.reperes || []).slice(0, 2).join(' · ') || (a.prix ? a.prix : '');
@@ -592,7 +593,7 @@ function headTags(lang, o) {
 <meta name="apple-mobile-web-app-title" content="TechnWatt"/>
 <link rel="manifest" href="/site.webmanifest"/>
 <link rel="canonical" href="${alt(lang)}"/>
-<meta name="robots" content="index,follow,max-image-preview:large"/>
+<meta name="robots" content="${o.noindex ? 'noindex,nofollow' : 'index,follow,max-image-preview:large'}"/>
 <meta property="og:site_name" content="TechnWatt"/>
 <meta property="og:locale" content="${TXT[lang].loc}"/>
 <meta property="og:type" content="${o.slug ? 'article' : 'website'}"/>
@@ -662,6 +663,7 @@ function focusImgs(html) {
 function finalize(page, lang, o) {
   page = page.replace(/href="\/#(apropos|mentions|cgu|confidentialite|contact)"/g, 'href="/$1"');
   page = page.replace(/<!--FULL:([^>]+)-->[\s\S]*?<!--\/FULL:\1-->/g, (m, id) => (id === o.slug ? m : `<i class="stub-flag" data-for="${id}" data-ids="${[...m.matchAll(/ id="([^"]+)"/g)].map((x) => x[1]).join(' ')}" hidden></i>`));
+  page = page.replace(/<section class="alt cmp-unlisted" id="([^"]+)">/g, (m, id) => id === o.slug ? m : m.replace('>', ' hidden>'));
   page = focusImgs(page);
   page = page.replace(/<title>[^<]*<\/title>/, headTags(lang, o));
   page = page.replace(/<html lang="(fr|en)"[^>]*>/, `<html lang="${lang}"${o.slug ? ` data-open="${esc(o.slug)}"` : ''} data-base="${lang === 'en' ? '/en/' : '/'}">`);
@@ -702,9 +704,9 @@ function build() {
     }
     for (const c of b.cmps) {
       const img = ((c.modeles || [])[0] || {}).image;
-      const o = { slug: c.slug, title: `${c.titre} | TechnWatt`, ogTitle: c.titre, desc: clip(c.chapo || c.titre), image: img, date: c.date, ld: articleLd(lang, c, urlOf(lang, c.slug), img) };
+      const o = { slug: c.slug, title: `${c.titre} | TechnWatt`, ogTitle: c.titre, desc: clip(c.chapo || c.titre), image: img, date: c.date, noindex: !!c.non_repertorie, ld: articleLd(lang, c, urlOf(lang, c.slug), img) };
       fs.writeFileSync(path.join(dir, c.slug + '.html'), finalize(b.page, lang, o));
-      if (lang === 'fr') urls.push({ slug: c.slug, lastmod: c.dateModified || c.modified || c.updated || '', titre: c.titre });
+      if (lang === 'fr' && !c.non_repertorie) urls.push({ slug: c.slug, lastmod: c.dateModified || c.modified || c.updated || '', titre: c.titre });
     }
   }
   fs.writeFileSync(path.join(OUT, 'site.webmanifest'), JSON.stringify({ name: 'TechnWatt', short_name: 'TechnWatt', start_url: '/', display: 'standalone', background_color: '#ffffff', theme_color: '#0a7d3b', icons: [{ src: '/img/icon-192.png', sizes: '192x192', type: 'image/png' }] }, null, 2) + '\n');
