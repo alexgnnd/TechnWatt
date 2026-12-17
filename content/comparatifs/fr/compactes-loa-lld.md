@@ -2,16 +2,14 @@
 non_repertorie: true
 titre: "Quelle compacte électrique choisir en LOA ou LLD jusqu’à 300 € par mois ?"
 date: 2026-12-18
-chapo: 'Dix compactes et SUV compacts électriques passés au crible à partir des offres de location publiées par les constructeurs en décembre 2026. Loyer affiché, premier versement, coût réel mensualisé, autonomie WLTP et recharge : le comparatif distingue les offres réellement accessibles des mensualités qui dépendent fortement des aides.'
+chapo: 'Huit compactes et SUV compacts électriques passés au crible à partir des offres de location publiées par les constructeurs en décembre 2026. Loyer affiché, premier versement, coût réel mensualisé, autonomie WLTP et recharge : le comparatif distingue les offres réellement accessibles des mensualités qui dépendent fortement des aides.'
 note: 'Offres relevées le 18 décembre 2026 sur les sites officiels des constructeurs. Sélection limitée aux offres LLD publiées par les marques, avec une autonomie WLTP minimale de 325 km et un loyer annoncé de 300 €/mois maximum. Les primes CEE, Coup de pouce et reprises sont soumises à conditions : le premier loyer sans aide est indiqué pour mesurer leur effet. Offres susceptibles d’évoluer et valables jusqu’au 31 décembre 2026 ou au 3/4 janvier 2027 selon les marques.'
 colonnes:
   - Renault Mégane E-Tech
   - Kia EV4
   - CUPRA Born
   - MG4 Urban
-  - Hyundai IONIQ 3
   - Peugeot E-2008
-  - Leapmotor B05
   - Citroën ë-C3 Aircross
   - Volvo EX30
   - Leapmotor B03X
@@ -26,11 +24,9 @@ tableau:
         meilleur: false
       - v: LLD
         meilleur: false
-      - v: LLD
         meilleur: false
       - v: LLD
         meilleur: false
-      - v: LLD
         meilleur: false
       - v: LLD
         meilleur: false
@@ -48,11 +44,9 @@ tableau:
         meilleur: false
       - v: Urban Comfort 43 kWh
         meilleur: false
-      - v: Select 42,2 kWh
         meilleur: false
       - v: Style 156 ch 51 kWh
         meilleur: false
-      - v: Look Pro 56,2 kWh
         meilleur: false
       - v: Plus 113 ch 54 kWh
         meilleur: false
@@ -70,11 +64,9 @@ tableau:
         meilleur: false
       - v: 299 €/mois
         meilleur: false
-      - v: 199 €/mois
         meilleur: false
       - v: 250 €/mois
         meilleur: false
-      - v: 279 €/mois
         meilleur: false
       - v: 189 €/mois
         meilleur: true
@@ -92,11 +84,9 @@ tableau:
         meilleur: false
       - v: 48 mois · 40 000 km
         meilleur: false
-      - v: 37 mois · 30 000 km
         meilleur: false
       - v: 49 mois · 40 000 km
         meilleur: false
-      - v: 48 mois · 40 000 km
         meilleur: false
       - v: 37 mois · 30 000 km
         meilleur: false
@@ -114,11 +104,9 @@ tableau:
         meilleur: false
       - v: Aucun
         meilleur: true
-      - v: 2 700 €
         meilleur: false
       - v: 250 €
         meilleur: false
-      - v: 2 500 €
         meilleur: false
       - v: 2 500 €
         meilleur: false
@@ -136,11 +124,9 @@ tableau:
         meilleur: false
       - v: Aucun
         meilleur: true
-      - v: 8 700 €
         meilleur: false
       - v: 7 250 €
         meilleur: false
-      - v: 2 870 €
         meilleur: false
       - v: 10 500 €
         meilleur: false
@@ -158,11 +144,9 @@ tableau:
         meilleur: false
       - v: 299 €
         meilleur: false
-      - v: 267 €
         meilleur: false
       - v: 250 €
         meilleur: false
-      - v: 325 €
         meilleur: false
       - v: 251 €
         meilleur: false
@@ -180,11 +164,9 @@ tableau:
         meilleur: false
       - v: 299 €
         meilleur: true
-      - v: 429 €
         meilleur: false
       - v: 393 €
         meilleur: false
-      - v: 333 €
         meilleur: false
       - v: 468 €
         meilleur: false
@@ -202,11 +184,9 @@ tableau:
         meilleur: false
       - v: –
         meilleur: false
-      - v: –
         meilleur: false
       - v: –
         meilleur: false
-      - v: –
         meilleur: false
       - v: –
         meilleur: false
@@ -224,11 +204,9 @@ tableau:
         meilleur: false
       - v: 325 km
         meilleur: false
-      - v: 344 km
         meilleur: false
       - v: Jusqu’à 406 km
         meilleur: false
-      - v: 401 km
         meilleur: false
       - v: Jusqu’à 400 km
         meilleur: false
@@ -246,11 +224,9 @@ tableau:
         meilleur: false
       - v: 28 min
         meilleur: false
-      - v: 29 min
         meilleur: false
       - v: Environ 30 min
         meilleur: false
-      - v: 24 min
         meilleur: false
       - v: 27 min
         meilleur: false
@@ -268,11 +244,9 @@ tableau:
         meilleur: false
       - v: 4,39 m
         meilleur: false
-      - v: 4,16 m
         meilleur: false
       - v: 4,30 m
         meilleur: false
-      - v: 4,43 m
         meilleur: false
       - v: 4,39 m
         meilleur: false
@@ -290,11 +264,9 @@ tableau:
         meilleur: false
       - v: '5'
         meilleur: false
-      - v: '5'
         meilleur: false
       - v: '5'
         meilleur: false
-      - v: '5'
         meilleur: false
       - v: '5'
         meilleur: false
@@ -312,11 +284,9 @@ tableau:
         meilleur: false
       - v: 479 L
         meilleur: false
-      - v: 441 L
         meilleur: false
       - v: 434 L
         meilleur: false
-      - v: 345 L
         meilleur: false
       - v: 460 L
         meilleur: false
@@ -375,19 +345,6 @@ modeles:
     prix: 299 €/mois en LLD
     lien_offre: https://www.mgmotor.fr/nosoffresdumoment/particuliers/offres-lld-mg4-urban
     galerie: []
-  - nom: Hyundai IONIQ 3
-    etiquette: Le petit gabarit bien optimisé
-    image: img/ioniq3-route.jpg
-    credit: Hyundai
-    texte: |-
-      L’offre Hyundai concerne la IONIQ 3 Select de 42,2 kWh, annoncée à 344 km WLTP avec les jantes de 16 pouces. Elle mesure 4,16 m, dispose d’un coffre de 441 litres (dont un compartiment sous plancher) et peut passer de 10 à 80 % en environ 29 minutes. La version 61 kWh offre jusqu’à 497 km, mais elle n’est pas proposée au loyer de 199 €.
-
-      La LLD porte sur 37 mois et 30 000 km. Le premier loyer de 8 700 € est ramené à 2 700 € après déduction d’une prime CEE de 6 000 €, puis viennent 36 loyers de 199 €. Le coût réel mensualisé est d’environ 267 € avec l’aide et 429 € sans. Offre valable jusqu’au 31 décembre 2026, sous conditions d’éligibilité et d’acceptation.
-    plus: 344 km WLTP sur la version de l’offre, recharge en 29 min, coffre modulable de 441 L.
-    moins: Gabarit plus court que les autres modèles, loyer attractif dépendant d’une prime importante, petite batterie.
-    prix: 199 €/mois en LLD
-    lien_offre: https://www.hyundai.com/fr/fr/modeles/ioniq3.html
-    galerie: []
   - nom: Peugeot E-2008
     etiquette: Le SUV compact polyvalent
     credit: Peugeot
@@ -399,18 +356,6 @@ modeles:
     moins: Prime soumise à des conditions de revenus, reprise exigée, durée de 49 mois.
     prix: 250 €/mois en LLD
     lien_offre: https://www.peugeot.fr/offres/e-2008.html
-    galerie: []
-  - nom: Leapmotor B05
-    etiquette: La berline chinoise bien placée
-    credit: Leapmotor
-    texte: |-
-      La B05 Look Pro de 56,2 kWh est la version concernée par l’offre à 279 € par mois. Elle annonce 401 km WLTP, développe 218 ch, mesure 4,43 m et offre un coffre de 345 litres. La recharge rapide de 10 à 80 % est annoncée en 24 minutes.
-
-      Leapmotor propose une LLD de 48 mois et 40 000 km. Le premier loyer de 2 500 € tient compte d’une prime CEE de 370 €, soit 2 870 € avant cette aide, puis le loyer mensuel affiché est de 279 €. Le coût réel mensualisé ressort à environ 325 € avec la prime et 333 € sans. La version ProMax de 67,1 kWh et 482 km coûte 315 €/mois et ne répond donc pas au plafond retenu. Offre valable jusqu’au 31 décembre 2026.
-    plus: 401 km WLTP, 218 ch, recharge rapide en 24 min, loyer affiché sous 300 €.
-    moins: Coût réel supérieur au loyer affiché, coffre de 345 L, la grande batterie dépasse le budget.
-    prix: 279 €/mois en LLD
-    lien_offre: https://www.leapmotor.net/fr-fr/modeles/b05
     galerie: []
   - nom: Citroën ë-C3 Aircross
     etiquette: Le SUV familial accessible
@@ -466,9 +411,9 @@ image: img/megane-route-avant.jpg
 intro: |-
   Le montant affiché en gros dans une publicité ne suffit pas pour comparer deux locations. Pour chaque voiture, le premier loyer est ajouté aux mensualités suivantes puis divisé par la durée totale du contrat : c’est le coût réel mensualisé. Deux montants sont présentés lorsque l’offre dépend d’une prime ou d’une reprise : le coût avec les aides annoncées et le coût sans ces aides. Cela permet de voir immédiatement si une mensualité attractive repose sur un avantage auquel tout le monde n’a pas droit.
 
-  Le filtre de cette sélection est volontairement strict : offres LLD publiées par les constructeurs, véhicules 100 % électriques, autonomie WLTP d’au moins 325 km sur la version réellement proposée, et loyer affiché de 300 € par mois maximum. Le Volvo EX30 est conservé à 300 € exactement. Les offres de la CUPRA Born, de la Mégane, de la Kia, de la MG, de la Hyundai, de la Peugeot, de la Citroën et des deux Leapmotor portent sur des versions précises : les autonomies maximales annoncées pour d’autres batteries ou finitions ne sont pas substituées à celles des véhicules loués.
+  Le filtre de cette sélection est volontairement strict : offres LLD publiées par les constructeurs, véhicules 100 % électriques, autonomie WLTP d’au moins 325 km sur la version réellement proposée, et loyer affiché de 300 € par mois maximum. Le Volvo EX30 est conservé à 300 € exactement. Les offres de la CUPRA Born, de la Mégane, de la Kia, de la MG, de de la Peugeot, de la Citroën et de la Leapmotor B03X porte sur des versions précises : les autonomies maximales annoncées pour d’autres batteries ou finitions ne sont pas substituées à celles des véhicules loués.
 
   Les durées et kilométrages ne sont pas identiques : 30 000 km sur 37 mois chez plusieurs constructeurs, 40 000 km sur 48 ou 49 mois pour d’autres. Il faut donc comparer le forfait kilométrique à son usage réel, et pas seulement le loyer. Les frais de remise en état, les kilomètres supplémentaires, les assurances facultatives et les frais de mise à la route ne sont pas inclus dans les calculs.
 
-  Sources : offres officielles de [Renault](https://www.renault.fr/vehicules-electriques/nouvelle-megane/offre-megane-e-tech-electrique.html), [Kia](https://www.kia.com/fr/achat-location/offres-commerciales/ev4/), [CUPRA](https://www.cupra.com/fr-fr/new-offres/lld/nouvelle-cupra-born-plus), [MG](https://www.mgmotor.fr/nosoffresdumoment/particuliers/offres-lld-mg4-urban), [Hyundai](https://www.hyundai.com/fr/fr/modeles/ioniq3.html), [Peugeot](https://www.peugeot.fr/offres/e-2008.html), [Leapmotor B05](https://www.leapmotor.net/fr-fr/modeles/b05), [Citroën](https://www.citroen.fr/acheter/offres-particuliers/ec3-aircross.html), [Volvo](https://www.volvocars.com/fr/l/offres-particuliers/volvo-ex30/) et [Leapmotor B03X](https://www.leapmotor.net/fr-fr/modeles/b03x).
+  Sources : offres officielles de [Renault](https://www.renault.fr/vehicules-electriques/nouvelle-megane/offre-megane-e-tech-electrique.html), [Kia](https://www.kia.com/fr/achat-location/offres-commerciales/ev4/), [CUPRA](https://www.cupra.com/fr-fr/new-offres/lld/nouvelle-cupra-born-plus), [MG](https://www.mgmotor.fr/nosoffresdumoment/particuliers/offres-lld-mg4-urban), [Peugeot](https://www.peugeot.fr/offres/e-2008.html), [Citroën](https://www.citroen.fr/acheter/offres-particuliers/ec3-aircross.html), [Volvo](https://www.volvocars.com/fr/l/offres-particuliers/volvo-ex30/) et [Leapmotor B03X](https://www.leapmotor.net/fr-fr/modeles/b03x).
 tableau_titre: Le grand tableau comparatif
