@@ -1,5 +1,5 @@
 ---
-titre: "Quelle compacte électrique choisir en LOA ou LLD à moins de 300 € par mois ?"
+titre: "Quelle compacte électrique choisir en LOA ou LLD jusqu’à 300 € par mois ?"
 date: 2026-12-18
 chapo: 'Dix compactes et SUV compacts électriques passés au crible à partir des offres de location publiées par les constructeurs en décembre 2026. Loyer affiché, premier versement, coût réel mensualisé, autonomie WLTP et recharge : le comparatif distingue les offres réellement accessibles des mensualités qui dépendent fortement des aides.'
 note: 'Offres relevées le 18 décembre 2026 sur les sites officiels des constructeurs. Sélection limitée aux offres LLD publiées par les marques, avec une autonomie WLTP minimale de 325 km et un loyer annoncé de 300 €/mois maximum. Les primes CEE, Coup de pouce et reprises sont soumises à conditions : le premier loyer sans aide est indiqué pour mesurer leur effet. Offres susceptibles d’évoluer et valables jusqu’au 31 décembre 2026 ou au 3/4 janvier 2027 selon les marques.'
@@ -64,7 +64,7 @@ tableau:
       - v: 220 €/mois
         meilleur: false
       - v: 237 €/mois
-        meilleur: true
+        meilleur: false
       - v: 299 €/mois
         meilleur: false
       - v: 299 €/mois
@@ -76,7 +76,7 @@ tableau:
       - v: 279 €/mois
         meilleur: false
       - v: 189 €/mois
-        meilleur: false
+        meilleur: true
       - v: 300 €/mois
         meilleur: false
       - v: 285 €/mois
@@ -250,7 +250,7 @@ tableau:
       - v: Environ 30 min
         meilleur: false
       - v: 24 min
-        meilleur: true
+        meilleur: false
       - v: 27 min
         meilleur: false
       - v: 26,5 min
@@ -310,7 +310,7 @@ tableau:
       - v: 385 L
         meilleur: false
       - v: 479 L
-        meilleur: true
+        meilleur: false
       - v: 441 L
         meilleur: false
       - v: 434 L
