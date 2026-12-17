@@ -207,8 +207,8 @@ tableau:
         meilleur: false
       - v: 594 L + 88 L avant
         meilleur: false
-      - v: 2 118 L sièges rabattus
-        meilleur: false
+      - v: 835 L + 114 L avant
+        meilleur: true
       - v: 566 L + 44 L avant
         meilleur: true
   - critere: Autonomie WLTP
@@ -255,7 +255,7 @@ modeles:
     image: img/fam-ec5.jpg
     credit: Citroën
     texte: |-
-      Le ë-C5 Aircross mise sur le confort avant tout, avec ses suspensions moelleuses, ses sièges épais et un coffre de 565 litres. C’est presque autant que le Kia EV5, qui dispose du plus grand coffre arrière du comparatif avec 566 litres. La version retenue pour l’offre à 229 € par mois est l’Autonomie Confort de 73 kWh, annoncée jusqu’à 520 km WLTP. La batterie de 97 kWh et ses 680 km concernent une autre motorisation, plus chère.
+      Le ë-C5 Aircross mise sur le confort avant tout, avec ses suspensions moelleuses, ses sièges épais et un coffre de 565 litres. C’est un volume généreux, même si le Tesla Model Y fait nettement mieux avec 835 litres à l’arrière, auxquels s’ajoutent 114 litres à l’avant. La version retenue pour l’offre à 229 € par mois est l’Autonomie Confort de 73 kWh, annoncée jusqu’à 520 km WLTP. La batterie de 97 kWh et ses 680 km concernent une autre motorisation, plus chère.
 
       En LLD sur 37 mois et 30 000 km, la version 210 ch autonomie confort finition Plus passe à 229 € par mois après un premier loyer de 3 000 €, une fois déduites la prime CEE de 7 000 € et une prime reprise de 1 500 €. C’est le coût réel le plus bas du comparatif, 304 € par mois, mais il grimpe à 534 € sans ces deux aides. La version 230 ch autonomie étendue est à 369 € par mois après 3 000 €, prime CEE de 9 400 € déduite. Offre réservée aux particuliers, sous condition de reprise, jusqu’au 3 janvier 2027.
     plus: Confort de suspension, coffre de 565 L, jusqu’à 680 km, loyer très bas avec aides.
@@ -329,7 +329,7 @@ modeles:
     texte: |-
       L’autre LOA à taux zéro, et la plus familiale des deux ! Le Model Y Propulsion, affiché à 41 001 €, se loue sur 36 mois et 10 000 km par an à 229 € par mois après un premier loyer majoré de 9 200 €, qui intègre selon Tesla la prime Coup de pouce de 3 600 €. Coût réel : 478 € par mois, juste sous la barre, avec une option d’achat de 23 774 € pour garder la voiture. Dossier à déposer avant le 31 décembre 2026.
 
-      Le SUV le plus vendu d’Europe coche presque toutes les cases : un hayon, 2 118 litres de chargement sièges rabattus, une consommation officielle de 14,0 kWh/100 km, 525 km d’autonomie et le réseau Superchargeur pour les vacances. La suspension ferme et l’ergonomie tout écran demandent un essai.
+      Le SUV le plus vendu d’Europe coche presque toutes les cases : un hayon et un coffre de 835 litres, complété par un coffre avant de 114 litres, lorsque les cinq places sont utilisées. Sièges arrière rabattus, le volume de chargement maximal atteint 2 118 litres. Sa consommation officielle est de 14,0 kWh/100 km, pour 525 km d’autonomie, avec le réseau Superchargeur pour les vacances. La suspension ferme et l’ergonomie tout écran demandent un essai.
     plus: LOA à 0 %, grand volume de chargement, sobriété, Superchargeurs.
     moins: Gros premier loyer, 30 000 km seulement, suspension ferme.
     prix: 229 €/mois en LOA
@@ -357,7 +357,7 @@ conseils:
   - profil: Gros rouleur
     conseil: 'Peugeot e-3008 : son contrat inclut 50 000 km sur 49 mois, le forfait le plus généreux du comparatif. Attention, le coût réel dépasse 500 €/mois sans la prime CEE.'
   - profil: Pour garder la voiture
-    conseil: 'Tesla Model Y : la LOA à taux zéro permet de l’acheter en fin de contrat. Son grand hayon et ses 2 118 L sièges rabattus sont pratiques en famille, pour un coût réel de 478 €/mois.'
+    conseil: 'Tesla Model Y : la LOA à taux zéro permet de l’acheter en fin de contrat. Son coffre de 835 L, plus 114 L à l’avant, est le plus généreux du comparatif, pour un coût réel de 478 €/mois.'
 credit: Tesla
 image: img/fam-modely.jpg
 intro: |-
