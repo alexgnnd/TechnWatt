@@ -157,48 +157,56 @@ collections:
                 name: "recharge"
                 widget: object
                 fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 1, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
                   - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
               - label: "Réseaux et tarifs"
                 name: "recharge-rapide"
                 widget: object
                 fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 2, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
                   - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
               - label: "Comment ça marche"
                 name: "comprendre"
                 widget: object
                 fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 3, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
                   - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
               - label: "Batteries"
                 name: "batteries"
                 widget: object
                 fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 4, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
                   - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
               - label: "Hiver"
                 name: "hiver"
                 widget: object
                 fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 5, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
                   - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
               - label: "Aides"
                 name: "aides"
                 widget: object
                 fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 6, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
                   - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
               - label: "Idées reçues"
                 name: "idees-recues"
                 widget: object
                 fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 7, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
                   - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
               - label: "Glossaire"
                 name: "glossaire"
                 widget: object
                 fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 8, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
                   - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
       - name: guide_recharge
