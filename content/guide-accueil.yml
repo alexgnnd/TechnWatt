@@ -1,6 +1,6 @@
 tuiles:
   recharge:
-    taille: standard
+    taille: wide
     image: null
   recharge-rapide:
     taille: wide
