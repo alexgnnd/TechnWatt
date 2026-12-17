@@ -1,15 +1,25 @@
-dimensions_tuiles_guide:
+tuiles:
+  recharge:
+    taille: standard
+    image:
+  recharge-rapide:
+    taille: standard
+    image:
+  comprendre:
+    taille: standard
+    image:
+  batteries:
+    taille: standard
+    image:
   hiver:
-    kilometrage: standard
-    chauffage: standard
-    prechauffage: standard
-    sieges: standard
-    recharge: standard
-    batterie_froide: standard
-  recharge_rapide:
-    electra: standard
-    chargemap: standard
-    atlante: standard
-    engie_vianeo: standard
-    electus: standard
-    tesla: standard
+    taille: standard
+    image:
+  aides:
+    taille: standard
+    image:
+  idees-recues:
+    taille: standard
+    image:
+  glossaire:
+    taille: standard
+    image:
