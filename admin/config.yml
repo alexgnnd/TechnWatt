@@ -160,14 +160,37 @@ collections:
               - { label: "Chapô", name: chapo, widget: text, required: false }
               - { label: "Photo", name: image, widget: image, required: false }
               - { label: "Crédit photo", name: credit, widget: string, required: false }
-          - label: "Pictogrammes de la rubrique Hiver"
-            name: hiver_pictos
+          - label: "Pictogrammes et tuiles"
+            name: cartes
             widget: list
-            summary: "{{fields.titre}}"
-            hint: "Les six pictogrammes affichés dans les cartes de la rubrique Hiver. Les images sont aussi disponibles dans la médiathèque."
+            summary: "{{fields.section}} · {{fields.position}} · {{fields.titre}}"
+            hint: "Réglez les pictogrammes et la largeur des cartes des rubriques Hiver et Réseaux et tarifs. Position = ordre de la carte dans la rubrique. Les images choisies sont ajoutées à la médiathèque."
             fields:
-              - { label: "Carte", name: titre, widget: string }
-              - { label: "Pictogramme SVG", name: image, widget: image, media_folder: "/img", public_folder: "/img" }
+              - label: "Rubrique"
+                name: section
+                widget: select
+                options:
+                  - { label: "Hiver", value: hiver }
+                  - { label: "Réseaux et tarifs", value: recharge-rapide }
+              - { label: "Position de la tuile", name: position, widget: number, value_type: int, min: 1, max: 20 }
+              - { label: "Nom de la tuile", name: titre, widget: string }
+              - { label: "Pictogramme / logo", name: image, widget: image, required: false, media_folder: "/img", public_folder: "/img" }
+              - label: "Taille du pictogramme"
+                name: taille_picto
+                widget: select
+                default: normal
+                options:
+                  - { label: "Petit", value: small }
+                  - { label: "Normal", value: normal }
+                  - { label: "Grand", value: large }
+              - label: "Largeur de la tuile"
+                name: taille_tuile
+                widget: select
+                default: standard
+                options:
+                  - { label: "Normale", value: standard }
+                  - { label: "Large (2 colonnes)", value: wide }
+                  - { label: "Pleine largeur", value: full }
           - label: "Idées reçues"
             name: idees
             widget: list
