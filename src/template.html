@@ -1230,7 +1230,7 @@ window.GPIC={"comprendre": "<circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"currentCo
       if(it.id==='recharge')a.classList.add('ca-feature');
       if(homeTile.taille==='wide')a.classList.add('guide-home-wide');
       if(homeTile.taille==='full')a.classList.add('guide-home-full');
-      const iconMarkup=homeTile.image?'<img src="/'+String(homeTile.image).replace(/^\\/+/, '')+'" alt="" loading="lazy"/>':'<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+GPIC[it.id]+'</svg>';
+      const iconMarkup=homeTile.image?'<img src="/'+String(homeTile.image).replace(/^\/+/, '')+'" alt="" loading="lazy"/>':'<svg viewBox="0 0 24 24" width="34" height="34" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">'+GPIC[it.id]+'</svg>';
       a.innerHTML='<span class="ca-ico">'+iconMarkup+'</span><span class="ca-txt">'+(cat?'<span class="ca-cat">'+cat.textContent.trim()+'</span>':'')+'<b>'+(h?h.textContent.trim().replace(/ \?/g,'\\u00a0?'):'')+'</b>'+(ld?'<span class="ca-ld">'+ld.textContent.trim()+'</span>':'')+'<em>Lire</em></span>';
       return a;
     }
