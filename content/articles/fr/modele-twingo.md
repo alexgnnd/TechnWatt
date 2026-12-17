@@ -8,7 +8,7 @@ infos: Citadine · Made in Slovénie
 image: img/twingo-dessus.jpg
 credit: Renault
 picto: ''
-chapo: Jusqu'à 24 aides à la conduite, 263 km d'autonomie WLTP et une recharge rapide en option : ce qu'il faut savoir sur la Renault Twingo électrique.
+chapo: "Jusqu'à 24 aides à la conduite, 263 km d'autonomie WLTP et une recharge rapide en option : ce qu'il faut savoir sur la Renault Twingo électrique."
 plus: Un prix canon, Google intégré, une liste d'aides digne d'une voiture plus grande, une vraie modularité.
 moins: Recharge rapide en option, autonomie juste hors de la ville, OpenR Link réservé à la finition Techno.
 reperes: []
