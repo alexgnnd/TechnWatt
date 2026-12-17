@@ -663,7 +663,7 @@ function focusImgs(html) {
 function finalize(page, lang, o) {
   page = page.replace(/href="\/#(apropos|mentions|cgu|confidentialite|contact)"/g, 'href="/$1"');
   page = page.replace(/<!--FULL:([^>]+)-->[\s\S]*?<!--\/FULL:\1-->/g, (m, id) => (id === o.slug ? m : `<i class="stub-flag" data-for="${id}" data-ids="${[...m.matchAll(/ id="([^"]+)"/g)].map((x) => x[1]).join(' ')}" hidden></i>`));
-  page = page.replace(/<section class="alt cmp-unlisted" id="([^"]+)">/g, (m, id) => id === o.slug ? m : m.replace('>', ' hidden>'));
+  page = page.replace(/<section class="alt cmp-unlisted" id="([^"]+)">[\s\S]*?<\/section>/g, (m, id) => id === o.slug ? m : '');
   page = focusImgs(page);
   page = page.replace(/<title>[^<]*<\/title>/, headTags(lang, o));
   page = page.replace(/<html lang="(fr|en)"[^>]*>/, `<html lang="${lang}"${o.slug ? ` data-open="${esc(o.slug)}"` : ''} data-base="${lang === 'en' ? '/en/' : '/'}">`);
