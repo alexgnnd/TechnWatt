@@ -67,6 +67,44 @@ tableau:
         meilleur: false
       - v: 3 700 € (4 430 € sans prime)
         meilleur: false
+  - critere: Autonomie WLTP
+    valeurs:
+      - v: Jusqu’à 520 km
+        meilleur: false
+      - v: Jusqu’à 467 km
+        meilleur: false
+      - v: Jusqu’à 340 km
+        meilleur: false
+      - v: Jusqu’à 529 km
+        meilleur: true
+      - v: 447 à 452 km
+        meilleur: false
+      - v: 572 km
+        meilleur: false
+      - v: 525 km
+        meilleur: false
+      - v: Jusqu’à 530 km
+        meilleur: false
+  - critere: |-
+      Temps de recharge rapide
+      (10 à 80 %)
+    valeurs:
+      - v: Environ 35 min
+        meilleur: false
+      - v: Environ 34 min
+        meilleur: false
+      - v: 28 min
+        meilleur: false
+      - v: Environ 40 min
+        meilleur: false
+      - v: Environ 28 min
+        meilleur: true
+      - v: Environ 24 min
+        meilleur: true
+      - v: Environ 25 min
+        meilleur: true
+      - v: 30 min
+        meilleur: false
   - critere: Durée et kilométrage
     valeurs:
       - v: 37 mois · 30 000 km
@@ -210,44 +248,6 @@ tableau:
       - v: 835 L + 114 L avant
         meilleur: true
       - v: 566 L + 44 L avant
-        meilleur: false
-  - critere: Autonomie WLTP
-    valeurs:
-      - v: Jusqu’à 520 km
-        meilleur: false
-      - v: Jusqu’à 467 km
-        meilleur: false
-      - v: Jusqu’à 340 km
-        meilleur: false
-      - v: Jusqu’à 529 km
-        meilleur: true
-      - v: 447 à 452 km
-        meilleur: false
-      - v: 572 km
-        meilleur: false
-      - v: 525 km
-        meilleur: false
-      - v: Jusqu’à 530 km
-        meilleur: false
-  - critere: |-
-      Temps de recharge rapide
-      (10 à 80 %)
-    valeurs:
-      - v: Environ 35 min
-        meilleur: false
-      - v: Environ 34 min
-        meilleur: false
-      - v: 28 min
-        meilleur: false
-      - v: Environ 40 min
-        meilleur: false
-      - v: Environ 28 min
-        meilleur: true
-      - v: Environ 24 min
-        meilleur: true
-      - v: Environ 25 min
-        meilleur: true
-      - v: 30 min
         meilleur: false
 modeles:
   - nom: Citroën ë-C5 Aircross
