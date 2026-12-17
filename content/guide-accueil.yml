@@ -1,25 +1,25 @@
 tuiles:
   recharge:
     taille: standard
-    image:
+    image: null
   recharge-rapide:
-    taille: standard
-    image:
+    taille: wide
+    image: /img/hiver-chauffage.svg
   comprendre:
     taille: standard
-    image:
+    image: null
   batteries:
     taille: standard
-    image:
+    image: null
   hiver:
     taille: standard
-    image:
+    image: null
   aides:
     taille: standard
-    image:
+    image: null
   idees-recues:
     taille: standard
-    image:
+    image: null
   glossaire:
     taille: standard
-    image:
+    image: null
