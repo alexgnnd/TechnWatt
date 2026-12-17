@@ -436,10 +436,10 @@ function applyGuide(page, lang) {
           const src = '/' + rel(item.image);
           const alt = esc(item.titre || 'Pictogramme');
           if (sectionId === 'hiver') {
-            const ico = /<div class="ico">[\\s\\S]*?<\\/div>/;
+            const ico = /<div class="ico">[\s\S]*?<\/div>/;
             part = part.replace(ico, '<div class="ico"><img src="' + esc(src) + '" alt="' + alt + '"/></div>');
           } else {
-            part = part.replace(/(<span class="brand-logo">\\s*<img[^>]*src=")[^"]*("[^>]*>)/, '$1' + esc(src) + '$2');
+            part = part.replace(/(<span class="brand-logo">\s*<img[^>]*src=")[^"]*("[^>]*>)/, '$1' + esc(src) + '$2');
           }
         }
         return part;
