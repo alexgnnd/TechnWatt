@@ -412,39 +412,54 @@ function applyGuide(page, lang) {
       return open + attrs + gt + body + close;
     });
   }
-  // Personnalisation des pictogrammes et des dimensions des tuiles du guide.
-  const cardSettings = Array.isArray(GUIDE.cartes) ? GUIDE.cartes : [];
-  for (const sectionId of ['hiver', 'recharge-rapide']) {
-    const settings = cardSettings.filter((x) => x && x.section === sectionId)
-      .sort((a, b) => Number(a.position || 0) - Number(b.position || 0));
-    if (!settings.length) continue;
+  // Réglages individualisés : les pictogrammes et les dimensions sont administrés séparément.
+  const iconGroups = {
+    hiver: {
+      sectionId: 'hiver',
+      keys: ['kilometrage', 'chauffage', 'prechauffage', 'sieges', 'recharge', 'batterie_froide'],
+      settings: GUIDE.pictogrammes_hiver || {},
+      imageSelector: 'ico'
+    },
+    recharge_rapide: {
+      sectionId: 'recharge-rapide',
+      keys: ['electra', 'chargemap', 'atlante', 'engie_vianeo', 'electus', 'tesla'],
+      settings: GUIDE.pictogrammes_reseaux || {},
+      imageSelector: 'brand'
+    }
+  };
+  const tileGroups = GUIDE.dimensions_tuiles_guide || {};
+  for (const [groupName, group] of Object.entries(iconGroups)) {
+    const tileSettings = tileGroups[groupName] || {};
+    const sectionId = group.sectionId;
     const sectionRe = new RegExp('(<section\\b[^>]*id="' + sectionId + '"[^>]*>[\\s\\S]*?<div class="cards">)([\\s\\S]*?)(</div>\\s*</div>\\s*</section>)');
     page = page.replace(sectionRe, (whole, before, cards, after) => {
       const parts = cards.split(/(?=<div class="card">)/);
       let cardIndex = 0;
-      cards = parts.map((part) => {
+      const updated = parts.map((part) => {
         if (!/^<div class="card">/.test(part)) return part;
-        const item = settings[cardIndex++];
-        if (!item) return part;
+        const key = group.keys[cardIndex++];
+        if (!key) return part;
+        const icon = group.settings[key] || {};
+        const tileSize = tileSettings[key] || 'standard';
         const classes = [];
-        if (item.taille_tuile === 'wide') classes.push('guide-tile-wide');
-        if (item.taille_tuile === 'full') classes.push('guide-tile-full');
-        if (item.taille_picto === 'small') classes.push('guide-icon-small');
-        if (item.taille_picto === 'large') classes.push('guide-icon-large');
+        if (tileSize === 'wide') classes.push('guide-tile-wide');
+        if (tileSize === 'full') classes.push('guide-tile-full');
+        if (icon.taille_picto === 'small') classes.push('guide-icon-small');
+        if (icon.taille_picto === 'large') classes.push('guide-icon-large');
         if (classes.length) part = part.replace('<div class="card">', '<div class="card ' + classes.join(' ') + '">');
-        if (item.image) {
-          const src = '/' + rel(item.image);
-          const alt = esc(item.titre || 'Pictogramme');
-          if (sectionId === 'hiver') {
-            const ico = /<div class="ico">[\s\S]*?<\/div>/;
-            part = part.replace(ico, '<div class="ico"><img src="' + esc(src) + '" alt="' + alt + '"/></div>');
+        if (icon.image) {
+          const src = '/' + rel(icon.image);
+          const title = groupName === 'hiver' ? 'Pictogramme' : 'Logo';
+          const alt = esc(title + ' ' + key.replace(/_/g, ' '));
+          if (group.imageSelector === 'ico') {
+            part = part.replace(/<div class="ico">[\\s\\S]*?<\\/div>/, '<div class="ico"><img src="' + esc(src) + '" alt="' + alt + '"/></div>');
           } else {
-            part = part.replace(/(<span class="brand-logo">\s*<img[^>]*src=")[^"]*("[^>]*>)/, '$1' + esc(src) + '$2');
+            part = part.replace(/(<span class="brand-logo">\\s*<img[^>]*src=")[^"]*("[^>]*>)/, (m, a, b) => a + esc(src) + b);
           }
         }
         return part;
-      }).join('');
-      return before + cards + after;
+      });
+      return before + updated.join('') + after;
     });
   }
   if (Array.isArray(GUIDE.idees) && GUIDE.idees.length) {
