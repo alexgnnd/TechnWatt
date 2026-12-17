@@ -1,0 +1,24 @@
+section:
+  id: glossaire
+  tag: Glossaire
+  titre: Le petit dico du conducteur électrique
+  chapo: 'kWh, WLTP, SoC, recharge AC ou DC : tous les mots de la voiture électrique, expliqués simplement pour ne plus jamais être perdu !'
+  image: img/guide-glossaire.jpg
+  credit: Max Laurell
+glossaire:
+  - terme: kWh
+    definition: "Kilowattheure : quantité d'énergie stockée. C'est le « volume du réservoir »."
+  - terme: kW
+    definition: "Kilowatt : puissance. Sur une borne, c'est le « débit de la pompe »."
+  - terme: WLTP
+    definition: Cycle d'homologation européen qui donne l'autonomie officielle. En réel, comptez 10 à 20 % de moins sur autoroute.
+  - terme: SoC
+    definition: 'State of Charge : niveau de charge de la batterie en pourcentage.'
+  - terme: SoH
+    definition: "State of Health : état de santé de la batterie par rapport à sa capacité neuve. Clé pour acheter d'occasion."
+  - terme: Combo CCS
+    definition: Prise standard européenne pour la recharge rapide en courant continu.
+  - terme: Type 2
+    definition: Prise standard européenne pour la recharge en courant alternatif (maison, bornes publiques AC).
+  - terme: One-pedal
+    definition: "Conduite à une pédale : relâcher l'accélérateur freine fortement grâce à la récupération d'énergie."
