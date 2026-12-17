@@ -4,7 +4,7 @@ tuiles:
     image: null
   recharge-rapide:
     taille: wide
-    image: null
+    image: /img/pictos/borne.jpg
   comprendre:
     taille: standard
     image: null
