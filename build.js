@@ -452,9 +452,9 @@ function applyGuide(page, lang) {
           const title = groupName === 'hiver' ? 'Pictogramme' : 'Logo';
           const alt = esc(title + ' ' + key.replace(/_/g, ' '));
           if (group.imageSelector === 'ico') {
-            part = part.replace(/<div class="ico">[\\s\\S]*?<\\/div>/, '<div class="ico"><img src="' + esc(src) + '" alt="' + alt + '"/></div>');
+            part = part.replace(/<div class="ico">[\s\S]*?<\/div>/, '<div class="ico"><img src="' + esc(src) + '" alt="' + alt + '"/></div>');
           } else {
-            part = part.replace(/(<span class="brand-logo">\\s*<img[^>]*src=")[^"]*("[^>]*>)/, (m, a, b) => a + esc(src) + b);
+            part = part.replace(/(<span class="brand-logo">\s*<img[^>]*src=")[^"]*("[^>]*>)/, (m, a, b) => a + esc(src) + b);
           }
         }
         return part;
