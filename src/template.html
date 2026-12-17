@@ -1117,9 +1117,11 @@ a.aff{font-weight:600}
 (function(){
   const $ = id => document.getElementById(id);
   const fmt = (n,d=0) => n.toLocaleString('fr-FR',{minimumFractionDigits:d,maximumFractionDigits:d});
-  function update(){
-    const bat = +$('bat').value, conso = +$('conso').value, from = +$('from').value;
-    const to = +$('to').value;
+  function update(event){
+    let from = +$('from').value, to = +$('to').value;
+    if(event && event.target.id === 'from' && from >= to){ to = Math.min(100,from+5); $('to').value = to; }
+    if(event && event.target.id === 'to' && to <= from){ from = Math.max(0,to-5); $('from').value = from; }
+    const bat = +$('bat').value, conso = +$('conso').value;
     const [kw, price] = $('mode').value.split('|').map(Number);
     $('batO').textContent = bat + ' kWh';
     $('consoO').textContent = fmt(conso,1) + ' kWh/100 km';
