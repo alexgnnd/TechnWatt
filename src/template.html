@@ -1235,7 +1235,7 @@ window.GPIC={"comprendre": "<circle cx=\"12\" cy=\"12\" r=\"9\" fill=\"currentCo
     const u=new URL(a.href,location.href); if(u.origin!==location.origin||!u.pathname.startsWith(BASE)) return;
     const id=decodeURIComponent(u.pathname.slice(BASE.length)).replace(/\.html$/,'');
     if(!id||!document.getElementById(id)||[...document.querySelectorAll('.stub-flag')].some(x=>x.dataset.for===id||(' '+(x.dataset.ids||'')+' ').includes(' '+id+' '))) return;
-    e.preventDefault(); history.pushState(null,'',BASE+id); route(); if(
+    e.preventDefault(); history.pushState(null,'',BASE+id+'.html'); route(); if(
 window.twAds) setTimeout(twAds,60); if(window.twCalc) setTimeout(twCalc,60);
   });
 
