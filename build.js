@@ -412,17 +412,38 @@ function applyGuide(page, lang) {
       return open + attrs + gt + body + close;
     });
   }
-  if (Array.isArray(GUIDE.hiver_pictos) && GUIDE.hiver_pictos.length) {
-    const icons = GUIDE.hiver_pictos.slice(0, 6);
-    const re = /(<section class="alt" id="hiver"[^>]*>[\\s\\S]*?<div class="cards">)([\\s\\S]*?)(<\\/div>\\s*<\\/div>\\s*<\\/section>)/;
-    page = page.replace(re, (whole, before, cards, after) => {
-      let i = 0;
-      cards = cards.replace(/<div class="ico">[\\s\\S]*?<\\/div>/g, (old) => {
-        const item = icons[i++];
-        if (!item || !item.image) return old;
-        const src = '/' + rel(item.image);
-        return '<div class="ico"><img src="' + esc(src) + '" alt="' + esc(item.titre || 'Pictogramme') + '"/></div>';
-      });
+  // Personnalisation des pictogrammes et des dimensions des tuiles du guide.
+  const cardSettings = Array.isArray(GUIDE.cartes) ? GUIDE.cartes : [];
+  for (const sectionId of ['hiver', 'recharge-rapide']) {
+    const settings = cardSettings.filter((x) => x && x.section === sectionId)
+      .sort((a, b) => Number(a.position || 0) - Number(b.position || 0));
+    if (!settings.length) continue;
+    const sectionRe = new RegExp('(<section\\b[^>]*id="' + sectionId + '"[^>]*>[\\s\\S]*?<div class="cards">)([\\s\\S]*?)(</div>\\s*</div>\\s*</section>)');
+    page = page.replace(sectionRe, (whole, before, cards, after) => {
+      const parts = cards.split(/(?=<div class="card">)/);
+      let cardIndex = 0;
+      cards = parts.map((part) => {
+        if (!/^<div class="card">/.test(part)) return part;
+        const item = settings[cardIndex++];
+        if (!item) return part;
+        const classes = [];
+        if (item.taille_tuile === 'wide') classes.push('guide-tile-wide');
+        if (item.taille_tuile === 'full') classes.push('guide-tile-full');
+        if (item.taille_picto === 'small') classes.push('guide-icon-small');
+        if (item.taille_picto === 'large') classes.push('guide-icon-large');
+        if (classes.length) part = part.replace('<div class="card">', '<div class="card ' + classes.join(' ') + '">');
+        if (item.image) {
+          const src = '/' + rel(item.image);
+          const alt = esc(item.titre || 'Pictogramme');
+          if (sectionId === 'hiver') {
+            const ico = /<div class="ico">[\\s\\S]*?<\\/div>/;
+            part = part.replace(ico, '<div class="ico"><img src="' + esc(src) + '" alt="' + alt + '"/></div>');
+          } else {
+            part = part.replace(/(<span class="brand-logo">\\s*<img[^>]*src=")[^"]*("[^>]*>)/, '$1' + esc(src) + '$2');
+          }
+        }
+        return part;
+      }).join('');
       return before + cards + after;
     });
   }
