@@ -160,6 +160,14 @@ collections:
               - { label: "Chapô", name: chapo, widget: text, required: false }
               - { label: "Photo", name: image, widget: image, required: false }
               - { label: "Crédit photo", name: credit, widget: string, required: false }
+          - label: "Pictogrammes de la rubrique Hiver"
+            name: hiver_pictos
+            widget: list
+            summary: "{{fields.titre}}"
+            hint: "Les six pictogrammes affichés dans les cartes de la rubrique Hiver. Les images sont aussi disponibles dans la médiathèque."
+            fields:
+              - { label: "Carte", name: titre, widget: string }
+              - { label: "Pictogramme SVG", name: image, widget: image, media_folder: "/img", public_folder: "/img" }
           - label: "Idées reçues"
             name: idees
             widget: list
