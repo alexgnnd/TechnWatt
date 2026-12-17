@@ -235,7 +235,7 @@ tableau:
     valeurs:
       - v: 40 290 €
         meilleur: false
-      - v: 35 160 € (prix affiché)
+      - v: 35 160 €
         meilleur: false
       - v: 32 490 €
         meilleur: true
