@@ -842,10 +842,6 @@ a.aff{font-weight:600}
 <input id="bat" max="110" min="30" step="5" type="range" value="60"/>
 </div>
 <div class="field">
-<label for="conso">Consommation <output for="conso" id="consoO">16 kWh/100 km</output></label>
-<input id="conso" max="25" min="12" step="0.5" type="range" value="16"/>
-</div>
-<div class="field">
 <label for="from">Charge de départ <output for="from" id="fromO">20 %</output></label>
 <input id="from" max="95" min="0" step="5" type="range" value="20"/>
 </div>
@@ -863,6 +859,11 @@ a.aff{font-weight:600}
 <option value="150|0.55">Borne rapide 150 kW (~0,55 €/kWh)</option>
 </select>
 </div>
+<div class="field">
+<label for="conso">Consommation <output for="conso" id="consoO">16 kWh/100 km</output></label>
+<input id="conso" max="25" min="12" step="0.5" type="range" value="16"/>
+<small class="estimate-note">Elle ne sert pas à calculer le temps de recharge, mais à estimer les kilomètres récupérés et le coût aux 100 km.</small>
+</div>
 </div>
 <div aria-live="polite" class="results">
 <div class="res main"><small>Temps de recharge <span class="estimate-note">(estimation : la durée réelle varie selon la courbe de recharge du véhicule)</span></small><b id="rTime">—</b></div>
@@ -874,7 +875,7 @@ a.aff{font-weight:600}
 <div class="cmp-row"><span>Essence 6,5 L</span><span class="track"><i id="barFuel" style="background:#a1a1a6"></i></span><span id="vFuel">—</span></div>
 </div>
 </div>
-<p class="note">Estimations indicatives : pertes de charge de 10 % incluses, essence à 1,85 €/L. En rapide, la puissance réelle baisse au-delà de 50 à 60 % de charge, d'où le calcul jusqu'à 80 %.</p>
+<p class="note">Estimations indicatives : pertes de charge de 10 % incluses, essence à 1,85 €/L. En recharge rapide, la puissance diminue progressivement au-delà de 80 %. À titre indicatif, passer de 80 à 100 % peut prendre autant de temps que passer de 10 à 80 %.</p>
 </div>
 </div>
 <div class="recharge-guide" id="recharge-rapide">
