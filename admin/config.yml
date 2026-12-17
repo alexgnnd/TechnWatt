@@ -181,6 +181,7 @@ collections:
             name: section
             widget: object
             fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: recharge }
               - { label: "Étiquette", name: tag, widget: string }
               - { label: "Titre", name: titre, widget: string }
               - { label: "Chapô", name: chapo, widget: text, required: false }
@@ -238,6 +239,7 @@ collections:
             name: section
             widget: object
             fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: comprendre }
               - { label: "Étiquette", name: tag, widget: string }
               - { label: "Titre", name: titre, widget: string }
               - { label: "Chapô", name: chapo, widget: text, required: false }
@@ -251,6 +253,7 @@ collections:
             name: section
             widget: object
             fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: batteries }
               - { label: "Étiquette", name: tag, widget: string }
               - { label: "Titre", name: titre, widget: string }
               - { label: "Chapô", name: chapo, widget: text, required: false }
@@ -264,6 +267,7 @@ collections:
             name: section
             widget: object
             fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: hiver }
               - { label: "Étiquette", name: tag, widget: string }
               - { label: "Titre", name: titre, widget: string }
               - { label: "Chapô", name: chapo, widget: text, required: false }
@@ -317,6 +321,7 @@ collections:
             name: section
             widget: object
             fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: aides }
               - { label: "Étiquette", name: tag, widget: string }
               - { label: "Titre", name: titre, widget: string }
               - { label: "Chapô", name: chapo, widget: text, required: false }
@@ -326,6 +331,16 @@ collections:
         label: "Idées reçues"
         file: content/guide-idees.yml
         fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: idees-recues }
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
           - label: "Contenu des idées reçues"
             name: idees
             widget: list
@@ -337,6 +352,16 @@ collections:
         label: "Glossaire"
         file: content/guide-glossaire.yml
         fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: glossaire }
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
           - label: "Contenu du glossaire"
             name: glossaire
             widget: list
