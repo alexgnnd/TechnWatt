@@ -96,7 +96,6 @@ tableau:
         meilleur: false
       - v: Aucun
         meilleur: true
-        meilleur: false
       - v: 250 €
         meilleur: false
       - v: 2 500 €
