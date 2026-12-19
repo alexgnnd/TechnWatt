@@ -1134,7 +1134,7 @@ images:
     zoom: 100
   - fit: cover
     src: img/ec-hero-airpods.jpg
-    x: 50
+    x: 25
     'y': 50
     zoom: 100
   - fit: cover
