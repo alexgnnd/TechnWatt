@@ -20,23 +20,20 @@ public_folder: /img
 
 theme:
   colors:
-    accent:
-      light: '#176b3b'
-      dark: '#72d49a'
-    neutral:
-      light: '#68786d'
-      dark: '#91a398'
-    background:
-      light: '#f4f7f3'
-      dark: '#17221b'
+    accent: '#176b3b'
+    neutral: '#68786d'
+    background: '#f4f7f3'
   fonts:
     body: 'Inter, system-ui, sans-serif'
     heading: 'Inter, system-ui, sans-serif'
-  border_radius: 10
+    monospace: 'SFMono-Regular, Consolas, monospace'
+  border_radius: 12
 
 collections:
   - name: articles
     label: Articles
+    icon: newspaper
+    description: "Rédigez, classez et mettez à jour les articles publiés sur TechnWatt."
     label_singular: article
     folder: content/articles/fr
     create: true
@@ -111,6 +108,8 @@ collections:
 
   - name: comparatifs
     label: Comparatifs
+    icon: compare_arrows
+    description: "Gérez les tableaux comparatifs, les modèles et les conseils."
     label_singular: comparatif
     folder: content/comparatifs/fr
     create: true
@@ -160,8 +159,11 @@ collections:
           - { label: Profil, name: profil, widget: string }
           - { label: Conseil, name: conseil, widget: string }
 
+  - divider: true
   - name: guide
     label: "Le guide de la voiture électrique"
+    icon: menu_book
+    description: "Modifiez les rubriques du guide, leurs textes et leurs visuels."
     files:
       - name: guide_accueil
         label: "Accueil du guide"
@@ -386,6 +388,8 @@ collections:
 
   - name: accueil
     label: "Tuiles à la une"
+    icon: dashboard
+    description: "Organisez les six emplacements éditoriaux de la page d’accueil."
     description: "Cliquez sur une tuile pour choisir son article. Disposition : ① grande à gauche · ② large en haut à droite · ③ ④ petites dessous · ⑤ ⑥ larges en bas. Une tuile vide est complétée par les articles les plus récents."
     files:
       - name: tuile1
@@ -427,6 +431,8 @@ collections:
 
   - name: cadrage_photos
     label: "Cadrage des photos"
+    icon: crop
+    description: "Ajustez le cadrage des images pour les affichages ordinateur et mobile."
     files:
       - name: cadrage
         label: "Repositionner les photos"
@@ -436,6 +442,8 @@ collections:
 
   - name: reglages
     label: Réglages
+    icon: tune
+    description: "Paramètres généraux du site et options publicitaires."
     files:
       - name: reglages
         label: "Réglages du site et publicité"
