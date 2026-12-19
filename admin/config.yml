@@ -389,7 +389,6 @@ collections:
   - name: accueil
     label: "Tuiles à la une"
     icon: dashboard
-    description: "Organisez les six emplacements éditoriaux de la page d’accueil."
     description: "Cliquez sur une tuile pour choisir son article. Disposition : ① grande à gauche · ② large en haut à droite · ③ ④ petites dessous · ⑤ ⑥ larges en bas. Une tuile vide est complétée par les articles les plus récents."
     files:
       - name: tuile1
