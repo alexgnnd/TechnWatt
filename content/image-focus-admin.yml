@@ -1112,3 +1112,58 @@ images:
     src: img/xpeng-p7.jpg
     x: 0
     'y': 50
+  - fit: cover
+    src: img/apple-touch-icon.png
+    x: 50
+    'y': 50
+    zoom: 100
+  - fit: cover
+    src: img/ec-airpods-pro-3.jpg
+    x: 50
+    'y': 50
+    zoom: 100
+  - fit: cover
+    src: img/ec-bose-qc-ultra.jpg
+    x: 50
+    'y': 50
+    zoom: 100
+  - fit: cover
+    src: img/ec-buds4-pro.jpg
+    x: 50
+    'y': 50
+    zoom: 100
+  - fit: cover
+    src: img/ec-hero-airpods.jpg
+    x: 50
+    'y': 50
+    zoom: 100
+  - fit: cover
+    src: img/ec-liberty-5.jpg
+    x: 50
+    'y': 50
+    zoom: 100
+  - fit: cover
+    src: img/ec-sony-xm6.jpg
+    x: 50
+    'y': 50
+    zoom: 100
+  - fit: cover
+    src: img/favicon-32.png
+    x: 50
+    'y': 50
+    zoom: 100
+  - fit: cover
+    src: img/icon-192.png
+    x: 50
+    'y': 50
+    zoom: 100
+  - fit: cover
+    src: img/logo-512.png
+    x: 50
+    'y': 50
+    zoom: 100
+  - fit: cover
+    src: img/og-default.jpg
+    x: 50
+    'y': 50
+    zoom: 100
