@@ -11,11 +11,6 @@ backend:
     deleteMedia: "Photo supprimée : {{path}}"
 
 locale: fr
-app_title: "TechnWatt · Administration"
-logout_redirect_url: /admin/
-logo:
-  src: /img/logo-admin.svg
-  show_in_header: true
 site_url: https://technwatt.com
 display_url: https://technwatt.com
 logo_url: /img/logo-admin.svg
@@ -25,15 +20,9 @@ public_folder: /img
 
 theme:
   colors:
-    accent:
-      light: '#176b3b'
-      dark: '#72d49a'
-    neutral:
-      light: '#68786d'
-      dark: '#91a398'
-    background:
-      light: '#f4f7f3'
-      dark: '#17221b'
+    accent: '#176b3b'
+    neutral: '#68786d'
+    background: '#f4f7f3'
   fonts:
     body: 'Inter, system-ui, sans-serif'
     heading: 'Inter, system-ui, sans-serif'
