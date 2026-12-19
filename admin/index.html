@@ -92,6 +92,26 @@ html.dark .p-tech{color:#8db4ff}
 .empty{padding:40px;text-align:center;color:var(--mu)}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:500;z-index:9;display:none;max-width:90vw}
 @media (max-width:1180px){.editor{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.mi{background:var(--card);border:1px solid var(--bd);border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;padding:0}
+.mi:hover,.mi.on{border-color:var(--green)}
+.mi .im{aspect-ratio:4/3;background:var(--field);display:flex;align-items:center;justify-content:center}
+.mi .im img{width:100%;height:100%;object-fit:cover}
+.mi .im.ct img{object-fit:contain;padding:10px}
+.mi .cap{padding:8px 10px;font-size:12px}
+.mi .cap b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;font-size:13px}
+.media{display:grid;grid-template-columns:minmax(0,1fr) 320px;gap:18px;align-items:start}
+.det{position:sticky;top:20px}
+.det .pv{aspect-ratio:4/3;border-radius:12px;background:var(--field);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.det .pv img{width:100%;height:100%;object-fit:contain}
+.kv{display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:7px 0;border-top:1px solid var(--bd)}
+.ic{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:16px;text-align:center}
+.ic .sv{height:56px;display:flex;align-items:center;justify-content:center;color:var(--tx)}
+.ic .sv svg,.ic .sv img{max-width:100%;max-height:48px;width:auto;height:48px}
+.ic .sv svg{width:40px;height:40px;fill:none;stroke:currentColor}
+.ic .sv svg[fill=currentColor]{fill:currentColor;stroke:none}
+.ic small{display:block;color:var(--mu);font-size:12px;margin-top:8px;overflow-wrap:anywhere}
+@media (max-width:1180px){.media{grid-template-columns:1fr}.det{position:static}}
 @media (max-width:900px){
  .app{grid-template-columns:1fr}
  aside{position:sticky;height:auto;flex-direction:row;overflow-x:auto;padding:10px;gap:4px;z-index:5;border-right:0;border-bottom:1px solid var(--bd)}
@@ -114,7 +134,8 @@ html.dark .p-tech{color:#8db4ff}
  <a class="nav" href="/admin/cms/#/collections/articles"><i class="ti ti-news"></i><span>Articles</span></a>
  <a class="nav" href="/admin/cms/#/collections/accueil"><i class="ti ti-layout-dashboard"></i><span>Tuiles à la une</span></a>
  <button class="nav" data-view="crop"><i class="ti ti-crop"></i><span>Recadrage</span></button>
- <a class="nav" href="/admin/cms/#/assets"><i class="ti ti-photo"></i><span>Médiathèque</span></a>
+ <button class="nav" data-view="media"><i class="ti ti-photo"></i><span>Médiathèque</span></button>
+ <button class="nav" data-view="icons"><i class="ti ti-icons"></i><span>Pictos</span></button>
  <a class="nav" href="/admin/cms/#/collections/guide"><i class="ti ti-book"></i><span>Guide</span></a>
  <a class="nav" href="/admin/cms/#/collections/comparatifs"><i class="ti ti-scale"></i><span>Comparatifs</span></a>
  <div class="sp"></div>
@@ -146,6 +167,8 @@ html.dark .p-tech{color:#8db4ff}
    <a class="card tile" href="#crop" data-go="crop"><div class="ico" style="background:#FAEEDA;color:#854F0B"><i class="ti ti-crop"></i></div><b>Recadrage des photos</b><div class="mu">Avec aperçu PC et mobile du site</div></a>
    <a class="card tile" href="/admin/cms/#/collections/guide"><div class="ico" style="background:#EEEDFE;color:#534AB7"><i class="ti ti-book"></i></div><b>Guide de l’électrique</b><div class="mu" id="c-guide">…</div></a>
    <a class="card tile" href="/admin/cms/#/collections/comparatifs"><div class="ico" style="background:#FAECE7;color:#993C1D"><i class="ti ti-scale"></i></div><b>Comparatifs</b><div class="mu" id="c-cmp">…</div></a>
+   <a class="card tile" href="#media" data-go="media"><div class="ico" style="background:#E1F5EE;color:#0F6E56"><i class="ti ti-photo"></i></div><b>Médiathèque</b><div class="mu" id="c-ph">…</div></a>
+   <a class="card tile" href="#icons" data-go="icons"><div class="ico" style="background:#EFEFEF;color:#5E5E5E"><i class="ti ti-icons"></i></div><b>Pictos</b><div class="mu">Tous les pictos du site</div></a>
    <div class="card"><h2 style="margin-bottom:8px">Derniers articles</h2><div id="latest"></div></div>
   </div>
  </section>
@@ -193,6 +216,25 @@ html.dark .p-tech{color:#8db4ff}
    </div>
   </div>
  </section>
+ <section id="v-media" hidden>
+  <div class="card" style="padding:14px;margin-bottom:16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+   <input class="field" id="mq" type="search" placeholder="Rechercher une photo ou un article…" style="max-width:340px">
+   <div class="filters" id="mflt" style="margin:0"><button class="chip on" data-f="all">Toutes</button><button class="chip" data-f="used">Utilisées</button><button class="chip" data-f="unused">Pas utilisées</button><button class="chip" data-f="tech">Tech</button><button class="chip" data-f="watt">Watt</button></div>
+   <div class="filters" id="msrt" style="margin:0"><span class="mu" style="font-size:13px;align-self:center">Trier :</span><button class="chip on" data-s="date">Plus récentes</button><button class="chip" data-s="name">Nom</button><button class="chip" data-s="size">Poids</button></div>
+   <div class="sp"></div>
+   <label class="btn pri" style="cursor:pointer"><i class="ti ti-upload"></i>Ajouter des photos<input type="file" id="up" accept="image/*" multiple hidden></label>
+  </div>
+  <div class="mu" style="font-size:13px;margin-bottom:10px" id="mcount"></div>
+  <div class="media"><div class="mgrid" id="mgrid"></div>
+   <div class="card det" id="mdet"><div class="empty">Clique sur une photo pour voir ses détails</div></div></div>
+ </section>
+ <section id="v-icons" hidden>
+  <div class="mu" style="margin-bottom:14px">Tous les pictos utilisés sur le site. Clique sur un picto pour copier son nom ou son code.</div>
+  <h2 style="margin:6px 0 12px">Pictos des articles et du guide</h2>
+  <div class="mgrid" id="ifiles" style="margin-bottom:26px"></div>
+  <h2 style="margin:6px 0 12px">Icônes de l’interface du site</h2>
+  <div class="mgrid" id="isvg"></div>
+ </section>
 </main>
 </div>
 <div class="toast" id="toast"></div>
@@ -209,21 +251,21 @@ function setTheme(t){try{localStorage.setItem('tw-admin-theme',t)}catch(e){}
  $$('#theme button').forEach(b=>b.classList.toggle('on',b.dataset.t===t))}
 $$('#theme button').forEach(b=>b.onclick=()=>setTheme(b.dataset.t));
 setTheme((()=>{try{return localStorage.getItem('tw-admin-theme')||'auto'}catch(e){return 'auto'}})());
-function show(v){$('#v-home').hidden=v!=='home';$('#v-crop').hidden=v!=='crop';
+function show(v){['home','crop','media','icons'].forEach(k=>$('#v-'+k).hidden=v!==k);
  $$('.nav[data-view]').forEach(n=>n.classList.toggle('on',n.dataset.view===v));
- if(v==='crop'){history.replaceState(null,'','#crop');initCrop()}else history.replaceState(null,'','#')}
+ history.replaceState(null,'',v==='home'?'#':'#'+v);if(v==='crop')initCrop();if(v==='media')renderMedia();if(v==='icons')renderIcons()}
 $$('.nav[data-view]').forEach(n=>n.onclick=()=>show(n.dataset.view));
 $$('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.go)});
 let DATA=null;
 const fmtDate=d=>{const x=new Date(d+'T12:00:00');return isNaN(x)?d:x.toLocaleDateString('fr-FR',{day:'numeric',month:'long'})};
 fetch('/admin/data.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;
  const c=d.counts;$('#c-art').textContent=c.articles+' publiés'+(c.brouillons?' · '+c.brouillons+' brouillon'+(c.brouillons>1?'s':''):'');
- $('#c-guide').textContent=c.fiches+' rubriques';$('#c-cmp').textContent=c.comparatifs+' comparatifs';
+ $('#c-guide').textContent=c.fiches+' rubriques';$('#c-cmp').textContent=c.comparatifs+' comparatifs';$('#c-ph').textContent=c.photos+' photos';
  const last=d.articles.find(a=>!a.brouillon);
  const day=new Date().toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
  $('#subline').textContent=day.charAt(0).toUpperCase()+day.slice(1)+(last?' · dernier article : '+fmtDate(last.date):'');
  $('#latest').innerHTML=d.articles.slice(0,4).map(a=>`<a class="it" href="/admin/cms/#/collections/articles/entries/${esc(a.slug)}">${a.image?`<img src="/${esc(a.image)}" alt="" loading="lazy">`:'<span class="thumb"></span>'}<span class="t">${esc(a.titre)}</span>${a.brouillon?'<span class="pill p-draft">Brouillon</span>':`<span class="pill ${a.univers==='Tech'?'p-tech':'p-watt'}">${esc(a.univers||'')}</span>`}</a>`).join('');
- if(cropReady)renderList();
+ if(cropReady)renderList();if(!$('#v-media').hidden)renderMedia();if(!$('#v-icons').hidden)renderIcons();
 }).catch(()=>{$('#subline').textContent='Données indisponibles pour le moment.'});
 let cropReady=false,FOC={},EDIT={},CUR=null,FILTER='home',SORT='date',DEV='pc',PAGE='home',HOME=[];
 const def={x:50,y:50,zoom:100,fit:'cover'};
@@ -317,8 +359,48 @@ $('#save').onclick=async()=>{
   Object.entries(EDIT).forEach(([s,v])=>FOC[s]=v);EDIT={};updSave();renderList();toast('Enregistré ! Le site se met à jour dans 1 à 2 minutes.',5000);
  }catch(e){toast('Échec de l’enregistrement ('+e.message+'). Réessaie ou reconnecte-toi.',6000);updSave()}
 };
+
+/* médiathèque */
+let MF='all',MS='date',MSEL=null,mediaReady=false;
+const kb=n=>n>1048576?(n/1048576).toFixed(1)+' Mo':Math.round(n/1024)+' Ko';
+function artOf(i){return DATA.articles.find(a=>i.used.includes(a.slug))}
+function mediaList(){if(!DATA)return[];const q=$('#mq').value.trim().toLowerCase();
+ let L=DATA.images.filter(i=>!/\/pictos\//.test(i.src));
+ if(MF==='used')L=L.filter(i=>i.used.length);if(MF==='unused')L=L.filter(i=>!i.used.length);
+ if(MF==='tech'||MF==='watt')L=L.filter(i=>{const a=artOf(i);return a&&a.univers.toLowerCase()===MF});
+ if(q)L=L.filter(i=>i.src.toLowerCase().includes(q)||((artOf(i)||{}).titre||'').toLowerCase().includes(q));
+ const d=i=>(artOf(i)||{}).date||'';
+ L.sort((a,b)=>MS==='name'?a.src.localeCompare(b.src,'fr',{numeric:true}):MS==='size'?b.size-a.size:(d(b).localeCompare(d(a))||a.src.localeCompare(b.src)));return L}
+function renderMedia(){const L=mediaList();$('#mcount').textContent=L.length+' photo'+(L.length>1?'s':'');
+ $('#mgrid').innerHTML=L.map(i=>{const a=artOf(i);return `<button class="mi${MSEL===i.src?' on':''}" data-src="${esc(i.src)}"><div class="im${/\.svg$/.test(i.src)?' ct':''}"><img src="/${esc(i.src)}" alt="" loading="lazy"></div><div class="cap"><b>${esc(i.src.split('/').pop())}</b><span class="mu">${a?esc(a.univers)+' · '+fmtDate(a.date):'Pas utilisée'} · ${kb(i.size)}</span></div></button>`}).join('');
+ $$('#mgrid .mi').forEach(b=>b.onclick=()=>{MSEL=b.dataset.src;renderMedia();detail()})}
+function detail(){const i=DATA.images.find(x=>x.src===MSEL);if(!i)return;const arts=DATA.articles.filter(a=>i.used.includes(a.slug));
+ $('#mdet').innerHTML=`<div class="pv"><img src="/${esc(i.src)}" alt=""></div><div style="font-weight:600;margin:12px 0 6px;overflow-wrap:anywhere">${esc(i.src.split('/').pop())}</div>
+ <div class="kv"><span class="mu">Poids</span><span>${kb(i.size)}</span></div><div class="kv"><span class="mu">Dimensions</span><span id="dim">…</span></div><div class="kv"><span class="mu">Chemin</span><span style="overflow-wrap:anywhere;text-align:right">${esc(i.src)}</span></div>
+ <div style="margin:12px 0 6px;font-weight:600">${arts.length?'Utilisée dans':'Utilisée dans aucun article'}</div>${arts.map(a=>`<a class="it" href="/admin/cms/#/collections/articles/entries/${esc(a.slug)}"><span class="t">${esc(a.titre)}</span><span class="pill ${a.univers==='Tech'?'p-tech':'p-watt'}">${esc(a.univers)}</span></a>`).join('')}
+ <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:12px"><button class="btn" id="cp"><i class="ti ti-copy"></i>Copier le chemin</button><button class="btn" id="tocrop"><i class="ti ti-crop"></i>Recadrer</button></div>`;
+ const im=new Image();im.onload=()=>{const d=$('#dim');if(d)d.textContent=im.naturalWidth+' × '+im.naturalHeight+' px'};im.src='/'+i.src;
+ $('#cp').onclick=()=>{navigator.clipboard.writeText(i.src).then(()=>toast('Chemin copié : '+i.src))};
+ $('#tocrop').onclick=()=>{show('crop');FILTER='all';$$('#flt .chip').forEach(x=>x.classList.toggle('on',x.dataset.f==='all'));const go=()=>{if(cropReady&&DATA){renderList();select(i.src)}else setTimeout(go,300)};go()}}
+$('#mq').oninput=renderMedia;
+$$('#mflt .chip').forEach(c=>c.onclick=()=>{MF=c.dataset.f;$$('#mflt .chip').forEach(x=>x.classList.toggle('on',x===c));renderMedia()});
+$$('#msrt .chip').forEach(c=>c.onclick=()=>{MS=c.dataset.s;$$('#msrt .chip').forEach(x=>x.classList.toggle('on',x===c));renderMedia()});
+$('#up').onchange=async e=>{const files=[...e.target.files];e.target.value='';if(!files.length)return;const t=token();if(!t){$('#login').hidden=false;toast('Connecte-toi d’abord à l’édition.');return}
+ let ok=0;for(const f of files){const name=f.name.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9.\-]+/g,'-');toast('Envoi de '+name+'…',60000);
+  try{const buf=new Uint8Array(await f.arrayBuffer());let b='';for(let k=0;k<buf.length;k+=8192)b+=String.fromCharCode.apply(null,buf.subarray(k,k+8192));
+   const r=await fetch(`https://api.github.com/repos/${REPO}/contents/img/${name}`,{method:'PUT',headers:{Authorization:'token '+t,Accept:'application/vnd.github+json','Content-Type':'application/json'},body:JSON.stringify({message:'Photo ajoutée : img/'+name,content:btoa(b),branch:'main'})});
+   if(r.status===422)toast('Une photo porte déjà ce nom : '+name,5000);else if(!r.ok)throw new Error(r.status);else{ok++;DATA.images.unshift({src:'img/'+name,size:f.size,used:[]})}}catch(err){toast('Échec de l’envoi de '+name,5000)}}
+ if(ok){renderMedia();toast(ok+' photo'+(ok>1?'s ajoutées':' ajoutée')+' ! Visible sur le site dans 1 à 2 minutes.',5000)}};
+/* pictos */
+function renderIcons(){if(!DATA)return;
+ const files=DATA.images.filter(i=>/\/pictos\//.test(i.src)||/\.svg$/.test(i.src)&&!/logo/.test(i.src));
+ $('#ifiles').innerHTML=files.map(i=>{const n=i.src.split('/').pop().replace(/\.[a-z]+$/,'');const arts=DATA.articles.filter(a=>i.used.includes(a.slug)||a.image===''&&false);
+  return `<button class="ic mi" data-copy="${esc(/\/pictos\//.test(i.src)&&/\.jpg$/.test(i.src)?n:i.src)}"><div class="sv"><img src="/${esc(i.src)}" alt=""></div><b style="font-size:13px">${esc(n)}</b><small>${/\/pictos\/[^/]+\.jpg$/.test(i.src)?'Picto d’article · nom à copier : '+esc(n):esc(i.src)}</small></button>`}).join('');
+ $('#isvg').innerHTML=DATA.icons.map((ic,k)=>`<button class="ic mi" data-svg="${k}"><div class="sv">${ic.svg}</div><small>Sur ${ic.pages.length} page${ic.pages.length>1?'s':''} · copier le code</small></button>`).join('');
+ $$('#ifiles [data-copy]').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(b.dataset.copy).then(()=>toast('Copié : '+b.dataset.copy)));
+ $$('#isvg [data-svg]').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(DATA.icons[+b.dataset.svg].svg).then(()=>toast('Code de l’icône copié')))}
 addEventListener('beforeunload',e=>{if(Object.keys(EDIT).length){e.preventDefault();e.returnValue=''}});
-if(location.hash==='#crop')show('crop');
+if(['#crop','#media','#icons'].includes(location.hash))show(location.hash.slice(1));
 </script>
 </body>
 </html>
