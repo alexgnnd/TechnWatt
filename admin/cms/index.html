@@ -6,8 +6,21 @@
   <meta name="robots" content="noindex" />
   <title>TechnWatt · Édition</title>
   <link href="/admin/config.yml" type="application/yaml" rel="cms-config-url" />
+  <script>
+    // Même mode clair / sombre que l'accueil de l'admin
+    try {
+      var t = localStorage.getItem('tw-admin-theme') || 'auto';
+      var p = JSON.parse(localStorage.getItem('sveltia-cms.prefs') || '{}') || {};
+      if (p.theme !== t) { p.theme = t; localStorage.setItem('sveltia-cms.prefs', JSON.stringify(p)); }
+    } catch (e) {}
+  </script>
+  <style>
+    #tw-back{position:fixed;left:14px;bottom:14px;z-index:99999;display:flex;align-items:center;gap:8px;padding:10px 16px;border-radius:999px;background:#30d158;color:#06301a;font:600 14px Inter,system-ui,sans-serif;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.25)}
+    #tw-back:hover{filter:brightness(1.05)}
+  </style>
 </head>
 <body>
+  <a id="tw-back" href="/admin/" title="Revenir à l’accueil de l’admin">← Accueil admin</a>
   <script>
     window.CMS_MANUAL_INIT = true;
     const cms = document.createElement('script');
