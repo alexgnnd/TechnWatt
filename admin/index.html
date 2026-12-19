@@ -91,6 +91,12 @@ html.dark .p-tech{color:#8db4ff}
 .ctl input[type=range]{width:100%;accent-color:var(--green)}
 .empty{padding:40px;text-align:center;color:var(--mu)}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--tx);color:var(--bg);padding:12px 18px;border-radius:12px;font-weight:500;z-index:9;display:none;max-width:90vw}
+.alist .ar{display:flex;align-items:center;gap:14px;padding:12px 14px;border-radius:14px;text-decoration:none;background:var(--card);border:1px solid var(--bd);margin-bottom:8px}
+.alist .ar:hover{border-color:var(--green)}
+.alist .ar img,.alist .ar .thumb{width:84px;height:56px;border-radius:10px;object-fit:cover;flex:none;background:var(--field)}
+.alist .ar .tt{flex:1;min-width:0}.alist .ar .tt b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.alist .ar .tt span{font-size:13px;color:var(--mu)}
+@media (max-width:900px){.alist .ar img,.alist .ar .thumb{width:64px;height:48px}}
 @media (max-width:1180px){.editor{grid-template-columns:1fr}.grid4{grid-template-columns:repeat(2,minmax(0,1fr))}}
 .mgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
 .mi{background:var(--card);border:1px solid var(--bd);border-radius:14px;overflow:hidden;cursor:pointer;text-align:left;padding:0}
@@ -131,7 +137,7 @@ html.dark .p-tech{color:#8db4ff}
 <aside>
  <a class="brand" href="/admin/"><div class="logo"><i class="ti ti-bolt"></i></div><span class="bt">Tech<span class="nc">n</span>Watt</span></a>
  <button class="nav on" data-view="home"><i class="ti ti-home"></i><span>Accueil</span></button>
- <a class="nav" href="/admin/cms/#/collections/articles"><i class="ti ti-news"></i><span>Articles</span></a>
+ <button class="nav" data-view="arts"><i class="ti ti-news"></i><span>Articles</span></button>
  <a class="nav" href="/admin/cms/#/collections/accueil"><i class="ti ti-layout-dashboard"></i><span>Tuiles à la une</span></a>
  <button class="nav" data-view="crop"><i class="ti ti-crop"></i><span>Recadrage</span></button>
  <button class="nav" data-view="media"><i class="ti ti-photo"></i><span>Médiathèque</span></button>
@@ -162,7 +168,7 @@ html.dark .p-tech{color:#8db4ff}
    <a class="cta" href="/admin/cms/#/collections/articles/new"><i class="ti ti-pencil-plus"></i><div><b>Écrire un article</b>Tech ou Watt</div></a>
   </div>
   <div class="grid3">
-   <a class="card tile" href="/admin/cms/#/collections/articles"><div class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-news"></i></div><b>Articles</b><div class="mu" id="c-art">…</div></a>
+   <a class="card tile" href="#arts" data-go="arts"><div class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-news"></i></div><b>Articles</b><div class="mu" id="c-art">…</div></a>
    <a class="card tile" href="/admin/cms/#/collections/accueil"><div class="ico" style="background:#EAF3DE;color:#3B6D11"><i class="ti ti-layout-dashboard"></i></div><b>Tuiles à la une</b><div class="mu">Les 6 articles de l’accueil</div></a>
    <a class="card tile" href="#crop" data-go="crop"><div class="ico" style="background:#FAEEDA;color:#854F0B"><i class="ti ti-crop"></i></div><b>Recadrage des photos</b><div class="mu">Avec aperçu PC et mobile du site</div></a>
    <a class="card tile" href="/admin/cms/#/collections/guide"><div class="ico" style="background:#EEEDFE;color:#534AB7"><i class="ti ti-book"></i></div><b>Guide de l’électrique</b><div class="mu" id="c-guide">…</div></a>
@@ -235,6 +241,17 @@ html.dark .p-tech{color:#8db4ff}
   <h2 style="margin:6px 0 12px">Icônes de l’interface du site</h2>
   <div class="mgrid" id="isvg"></div>
  </section>
+ <section id="v-arts" hidden>
+  <div class="card" style="padding:14px;margin-bottom:16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+   <input class="field" id="aq" type="search" placeholder="Rechercher un article…" style="max-width:340px">
+   <div class="filters" id="aflt" style="margin:0"><button class="chip on" data-f="all">Tous</button><button class="chip" data-f="tech">Tech</button><button class="chip" data-f="watt">Watt</button><button class="chip" data-f="draft">Brouillons</button></div>
+   <div class="filters" id="asrt" style="margin:0"><span class="mu" style="font-size:13px;align-self:center">Trier :</span><button class="chip on" data-s="date">Plus récents</button><button class="chip" data-s="old">Plus anciens</button><button class="chip" data-s="name">Titre</button></div>
+   <div class="sp"></div>
+   <a class="btn pri" href="/admin/cms/#/collections/articles/new"><i class="ti ti-pencil-plus"></i>Nouvel article</a>
+  </div>
+  <div class="mu" style="font-size:13px;margin-bottom:10px" id="acount"></div>
+  <div class="alist" id="alist"></div>
+ </section>
 </main>
 </div>
 <div class="toast" id="toast"></div>
@@ -242,18 +259,19 @@ html.dark .p-tech{color:#8db4ff}
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
 const REPO='alexgnnd/TechnWatt',FOCUS='content/image-focus-admin.yml';
 const toast=(m,ms=3500)=>{const t=$('#toast');t.textContent=m;t.style.display='block';clearTimeout(t._h);t._h=setTimeout(()=>t.style.display='none',ms)};
+const imgUrl=s=>/^(https?:)?\/\//.test(s)?s:'/'+String(s||'').replace(/^\/+/,'');
 const esc=s=>String(s==null?'':s).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 function token(){try{const u=JSON.parse(localStorage.getItem('sveltia-cms.user')||'null');return u&&u.token||null}catch(e){return null}}
 const b64dec=s=>new TextDecoder().decode(Uint8Array.from(atob(s.replace(/\n/g,'')),c=>c.charCodeAt(0)));
 const b64enc=s=>{let b='';new TextEncoder().encode(s).forEach(x=>b+=String.fromCharCode(x));return btoa(b)};
-function setTheme(t){try{localStorage.setItem('tw-admin-theme',t)}catch(e){}
+function setTheme(t){try{localStorage.setItem('tw-admin-theme',t);const p=JSON.parse(localStorage.getItem('sveltia-cms.prefs')||'{}')||{};p.theme=t;localStorage.setItem('sveltia-cms.prefs',JSON.stringify(p))}catch(e){}
  const d=t==='dark'||(t==='auto'&&matchMedia('(prefers-color-scheme: dark)').matches);document.documentElement.classList.toggle('dark',d);
  $$('#theme button').forEach(b=>b.classList.toggle('on',b.dataset.t===t))}
 $$('#theme button').forEach(b=>b.onclick=()=>setTheme(b.dataset.t));
 setTheme((()=>{try{return localStorage.getItem('tw-admin-theme')||'auto'}catch(e){return 'auto'}})());
-function show(v){['home','crop','media','icons'].forEach(k=>$('#v-'+k).hidden=v!==k);
+function show(v){['home','crop','media','icons','arts'].forEach(k=>$('#v-'+k).hidden=v!==k);
  $$('.nav[data-view]').forEach(n=>n.classList.toggle('on',n.dataset.view===v));
- history.replaceState(null,'',v==='home'?'#':'#'+v);if(v==='crop')initCrop();if(v==='media')renderMedia();if(v==='icons')renderIcons()}
+ history.replaceState(null,'',v==='home'?'#':'#'+v);if(v==='crop')initCrop();if(v==='media')renderMedia();if(v==='icons')renderIcons();if(v==='arts')renderArts()}
 $$('.nav[data-view]').forEach(n=>n.onclick=()=>show(n.dataset.view));
 $$('[data-go]').forEach(a=>a.onclick=e=>{e.preventDefault();show(a.dataset.go)});
 let DATA=null;
@@ -264,8 +282,8 @@ fetch('/admin/data.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;
  const last=d.articles.find(a=>!a.brouillon);
  const day=new Date().toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
  $('#subline').textContent=day.charAt(0).toUpperCase()+day.slice(1)+(last?' · dernier article : '+fmtDate(last.date):'');
- $('#latest').innerHTML=d.articles.slice(0,4).map(a=>`<a class="it" href="/admin/cms/#/collections/articles/entries/${esc(a.slug)}">${a.image?`<img src="/${esc(a.image)}" alt="" loading="lazy">`:'<span class="thumb"></span>'}<span class="t">${esc(a.titre)}</span>${a.brouillon?'<span class="pill p-draft">Brouillon</span>':`<span class="pill ${a.univers==='Tech'?'p-tech':'p-watt'}">${esc(a.univers||'')}</span>`}</a>`).join('');
- if(cropReady)renderList();if(!$('#v-media').hidden)renderMedia();if(!$('#v-icons').hidden)renderIcons();
+ $('#latest').innerHTML=d.articles.slice(0,4).map(a=>`<a class="it" href="/admin/cms/#/collections/articles/entries/${esc(a.slug)}">${a.image?`<img src="${esc(imgUrl(a.image))}" alt="" loading="lazy">`:'<span class="thumb"></span>'}<span class="t">${esc(a.titre)}</span>${a.brouillon?'<span class="pill p-draft">Brouillon</span>':`<span class="pill ${a.univers==='Tech'?'p-tech':'p-watt'}">${esc(a.univers||'')}</span>`}</a>`).join('');
+ if(cropReady)renderList();if(!$('#v-media').hidden)renderMedia();if(!$('#v-icons').hidden)renderIcons();if(!$('#v-arts').hidden)renderArts();
 }).catch(()=>{$('#subline').textContent='Données indisponibles pour le moment.'});
 let cropReady=false,FOC={},EDIT={},CUR=null,FILTER='home',SORT='date',DEV='pc',PAGE='home',HOME=[];
 const def={x:50,y:50,zoom:100,fit:'cover'};
@@ -399,8 +417,34 @@ function renderIcons(){if(!DATA)return;
  $('#isvg').innerHTML=DATA.icons.map((ic,k)=>`<button class="ic mi" data-svg="${k}"><div class="sv">${ic.svg}</div><small>Sur ${ic.pages.length} page${ic.pages.length>1?'s':''} · copier le code</small></button>`).join('');
  $$('#ifiles [data-copy]').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(b.dataset.copy).then(()=>toast('Copié : '+b.dataset.copy)));
  $$('#isvg [data-svg]').forEach(b=>b.onclick=()=>navigator.clipboard.writeText(DATA.icons[+b.dataset.svg].svg).then(()=>toast('Code de l’icône copié')))}
+
+/* articles */
+let AF='all',AS='date';
+function renderArts(){if(!DATA)return;const q=$('#aq').value.trim().toLowerCase();
+ let L=DATA.articles.slice();
+ if(AF==='tech'||AF==='watt')L=L.filter(a=>a.univers.toLowerCase()===AF);if(AF==='draft')L=L.filter(a=>a.brouillon);
+ if(q)L=L.filter(a=>a.titre.toLowerCase().includes(q)||a.slug.includes(q));
+ L.sort((a,b)=>AS==='name'?a.titre.localeCompare(b.titre,'fr'):AS==='old'?String(a.date).localeCompare(String(b.date)):String(b.date).localeCompare(String(a.date)));
+ $('#acount').textContent=L.length+' article'+(L.length>1?'s':'');
+ $('#alist').innerHTML=L.map(a=>`<a class="ar" href="/admin/cms/#/collections/articles/entries/${esc(a.slug)}">${a.image?`<img src="${esc(imgUrl(a.image))}" alt="" loading="lazy">`:'<span class="thumb"></span>'}<span class="tt"><b>${esc(a.titre)}</b><span>${esc(a.rubrique)} · ${fmtDate(a.date)}</span></span>${a.brouillon?'<span class="pill p-draft">Brouillon</span>':`<span class="pill ${a.univers==='Tech'?'p-tech':'p-watt'}">${esc(a.univers)}</span>`}<span class="btn" role="link" title="Voir sur le site" onclick="event.preventDefault();event.stopPropagation();window.open('/${esc(a.slug)}','_blank')"><i class="ti ti-external-link"></i></span></a>`).join('')}
+$('#aq').oninput=renderArts;
+$$('#aflt .chip').forEach(c=>c.onclick=()=>{AF=c.dataset.f;$$('#aflt .chip').forEach(x=>x.classList.toggle('on',x===c));renderArts()});
+$$('#asrt .chip').forEach(c=>c.onclick=()=>{AS=c.dataset.s;$$('#asrt .chip').forEach(x=>x.classList.toggle('on',x===c));renderArts()});
+/* statistiques */
+fetch('/admin/stats.json?'+Date.now()).then(r=>r.ok?r.json():null).then(st=>{if(!st)return;
+ const nf=n=>n==null?'–':Number(n).toLocaleString('fr-FR');
+ const ev=(a,b)=>{if(a==null||b==null||!b)return '';const p=Math.round((a-b)/b*100);return (p>=0?'+':'')+p+' % vs semaine passée'};
+ const cards=$$('#v-home .stat');
+ const set=(i,v,sub)=>{if(!cards[i])return;cards[i].querySelector('.val').textContent=nf(v);cards[i].querySelector('.soon').textContent=sub};
+ if(st.ga){set(0,st.ga.vues,ev(st.ga.vues,st.ga.vues_prec)||'7 derniers jours');set(1,st.ga.visiteurs,ev(st.ga.visiteurs,st.ga.visiteurs_prec)||'7 derniers jours')}
+ if(st.instagram)set(2,st.instagram.abonnes,st.instagram.evol!=null?(st.instagram.evol>=0?'+':'')+st.instagram.evol+' cette semaine':'Instagram');
+ if(st.facebook)set(3,st.facebook.abonnes,st.facebook.evol!=null?(st.facebook.evol>=0?'+':'')+st.facebook.evol+' cette semaine':'Facebook');
+ if(st.ga&&Array.isArray(st.ga.jours)&&st.ga.jours.length){const mx=Math.max(1,...st.ga.jours.map(j=>j.vues));const bar=$('#v-home .bar');bar.style.opacity='1';
+  bar.innerHTML=st.ga.jours.map(j=>`<div title="${esc(j.date)} : ${j.vues} vues" style="height:${Math.max(4,Math.round(j.vues/mx*100))}%"></div>`).join('');
+  const lab=bar.parentElement.querySelector('.mu');if(lab)lab.textContent='mis à jour le '+new Date(st.maj).toLocaleDateString('fr-FR',{day:'numeric',month:'long'})}
+}).catch(()=>{});
 addEventListener('beforeunload',e=>{if(Object.keys(EDIT).length){e.preventDefault();e.returnValue=''}});
-if(['#crop','#media','#icons'].includes(location.hash))show(location.hash.slice(1));
+if(['#crop','#media','#icons','#arts'].includes(location.hash))show(location.hash.slice(1));
 </script>
 </body>
 </html>

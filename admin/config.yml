@@ -20,9 +20,9 @@ public_folder: /img
 
 theme:
   colors:
-    accent: '#176b3b'
-    neutral: '#68786d'
-    background: '#f4f7f3'
+    accent: { light: '#15803d', dark: '#30d158' }
+    neutral: { light: '#68786d', dark: '#9aa3ad' }
+    background: { light: '#f4f7f3', dark: '#0d0f14' }
   fonts:
     body: 'Inter, system-ui, sans-serif'
     heading: 'Inter, system-ui, sans-serif'
@@ -427,17 +427,6 @@ collections:
         fields:
           - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Dernière rangée, à droite." }
           - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
-
-  - name: cadrage_photos
-    label: "Cadrage des photos"
-    icon: crop
-    description: "Ajustez le cadrage des images pour les affichages ordinateur et mobile."
-    files:
-      - name: cadrage
-        label: "Repositionner les photos"
-        file: content/image-focus-admin.yml
-        fields:
-          - { label: "Photos à cadrer", name: images, widget: imageFocusList, required: false }
 
   - name: reglages
     label: Réglages
