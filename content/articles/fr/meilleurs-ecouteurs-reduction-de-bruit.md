@@ -64,7 +64,7 @@ Viennent ensuite **l’autonomie**, qui va de 6 à 8 heures par charge selon les
 
 ![Apple AirPods Pro 3](img/ec-airpods-pro-3.jpg "droite:Apple")
 
-Les AirPods Pro 3 ont décroché le meilleur résultat jamais mesuré par le site spécialisé SoundGuys, avec environ 90 % de bruit en moins en moyenne et une autonomie de 8 h 42 lors de son test ! Ils ajoutent la mesure du rythme cardiaque pendant le sport, la traduction en direct des conversations, l’audio spatial, la recharge en USB-C et une résistance à l’eau et à la poussière IP57.
+Les AirPods Pro 3 font partie des écouteurs qui coupent le mieux le bruit aujourd’hui, avec environ 90 % de bruit en moins mesuré en laboratoire et une autonomie qui approche les 9 heures ! Ils ajoutent la mesure du rythme cardiaque pendant le sport, la traduction en direct des conversations, l’audio spatial, la recharge en USB-C et une résistance à l’eau et à la poussière IP57.
 
 Avec un iPhone, l’appairage est instantané et les écouteurs passent seuls d’un appareil Apple à l’autre, ce qui en fait le choix évident. Avec un smartphone Android, ils fonctionnent, mais une bonne partie des fonctions disparaît. Ils sont affichés à 249 € sur Amazon.
 
@@ -74,7 +74,7 @@ Avec un iPhone, l’appairage est instantané et les écouteurs passent seuls d�
 
 ![Sony WF-1000XM6](img/ec-sony-xm6.jpg "droite:Sony")
 
-Les WF-1000XM6 sont les écouteurs les plus complets du moment, et ceux à choisir avec un smartphone Android ou pour passer d’un téléphone à un ordinateur ! Leur réduction de bruit atteint environ 88 % selon SoundGuys, juste derrière les AirPods, avec un son de très haut niveau compatible Hi-Res et LDAC, un égaliseur à dix bandes et des appels enfin irréprochables grâce à huit micros assistés par l’intelligence artificielle.
+Les WF-1000XM6 sont les écouteurs les plus complets du moment, et ceux à choisir avec un smartphone Android ou pour passer d’un téléphone à un ordinateur ! Leur réduction de bruit atteint près de 90 %, au niveau des AirPods, avec un son de très haut niveau compatible Hi-Res et LDAC, un égaliseur à dix bandes et des appels enfin irréprochables grâce à huit micros assistés par l’intelligence artificielle.
 
 L’autonomie grimpe jusqu’à 24 heures avec le boîtier, la connexion multipoint permet de rester relié à deux appareils et la certification IPX4 protège des éclaboussures. Le boîtier reste un peu encombrant, et la forme demande parfois quelques essais d’embouts pour trouver le bon ajustement. Lancés à 299 €, ils se trouvent aujourd’hui autour de 230 €, notamment chez Sony.
 
@@ -106,7 +106,7 @@ Leurs nouvelles lames métalliques latérales leur donnent une silhouette plus a
 
 Pas besoin de dépenser 200 € pour profiter d’une vraie réduction de bruit ! Les Liberty 5 de soundcore, la marque audio d’Anker, proposent une réduction de bruit adaptative en temps réel, le son Dolby Audio, la charge rapide et six micros assistés par l’intelligence artificielle pour les appels, avec le Bluetooth 5.4 et une application complète pour régler le son.
 
-Leur réduction de bruit ne rivalise pas avec celle des Sony ou des Bose, mais elle suffit largement pour les trajets quotidiens, et ils fonctionnent aussi bien avec un iPhone qu’avec un Android. Lancés à 99,99 €, ils se trouvent en ce moment autour de 60 € sur Amazon, et Frandroid les désigne comme les écouteurs à la meilleure autonomie parmi les modèles à moins de 100 € !
+Leur réduction de bruit ne rivalise pas avec celle des Sony ou des Bose, mais elle suffit largement pour les trajets quotidiens, et ils fonctionnent aussi bien avec un iPhone qu’avec un Android. Lancés à 99,99 €, ils se trouvent en ce moment autour de 60 € sur Amazon !
 
 [Voir les soundcore Liberty 5 sur Amazon](https://www.amazon.fr/dp/B0DT4F2NM9?tag=technwatt-21)
 
