@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
 backend:
   name: github
   repo: alexgnnd/TechnWatt
@@ -13,8 +14,25 @@ locale: fr
 site_url: https://technwatt.com
 display_url: https://technwatt.com
 logo_url: /img/logo-admin.svg
-media_folder: img
+media_folder: /img
 public_folder: /img
+
+
+theme:
+  colors:
+    accent:
+      light: '#176b3b'
+      dark: '#72d49a'
+    neutral:
+      light: '#68786d'
+      dark: '#91a398'
+    background:
+      light: '#f4f7f3'
+      dark: '#17221b'
+  fonts:
+    body: 'Inter, system-ui, sans-serif'
+    heading: 'Inter, system-ui, sans-serif'
+  border_radius: 10
 
 collections:
   - name: articles
@@ -159,56 +177,56 @@ collections:
                 fields:
                   - { label: "Ordre d'affichage", name: ordre, widget: number, default: 1, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
               - label: "Réseaux et tarifs"
                 name: "recharge-rapide"
                 widget: object
                 fields:
                   - { label: "Ordre d'affichage", name: ordre, widget: number, default: 2, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
               - label: "Comment ça marche"
                 name: "comprendre"
                 widget: object
                 fields:
                   - { label: "Ordre d'affichage", name: ordre, widget: number, default: 3, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
               - label: "Batteries"
                 name: "batteries"
                 widget: object
                 fields:
                   - { label: "Ordre d'affichage", name: ordre, widget: number, default: 4, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
               - label: "Hiver"
                 name: "hiver"
                 widget: object
                 fields:
                   - { label: "Ordre d'affichage", name: ordre, widget: number, default: 5, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
               - label: "Aides"
                 name: "aides"
                 widget: object
                 fields:
                   - { label: "Ordre d'affichage", name: ordre, widget: number, default: 6, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
               - label: "Idées reçues"
                 name: "idees-recues"
                 widget: object
                 fields:
                   - { label: "Ordre d'affichage", name: ordre, widget: number, default: 7, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
               - label: "Glossaire"
                 name: "glossaire"
                 widget: object
                 fields:
                   - { label: "Ordre d'affichage", name: ordre, widget: number, default: 8, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
                   - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
-                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
       - name: guide_recharge
         label: "Recharge — Simulateur"
         file: content/guide-recharge.yml
@@ -235,37 +253,37 @@ collections:
                 name: electra
                 widget: object
                 fields:
-                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
                   - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
               - label: "Tuile 2 — Chargemap"
                 name: chargemap
                 widget: object
                 fields:
-                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
                   - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
               - label: "Tuile 3 — Atlante"
                 name: atlante
                 widget: object
                 fields:
-                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
                   - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
               - label: "Tuile 4 — ENGIE Vianeo"
                 name: engie_vianeo
                 widget: object
                 fields:
-                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
                   - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
               - label: "Tuile 5 — Electus"
                 name: electus
                 widget: object
                 fields:
-                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
                   - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
               - label: "Tuile 6 — Tesla"
                 name: tesla
                 widget: object
                 fields:
-                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
                   - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
       - name: guide_comprendre
         label: "Comment ça marche"
