@@ -619,7 +619,7 @@ const FOCUS = (() => {
   try {
     const adminFile = path.join(ROOT, 'content', 'image-focus-admin.yml');
     if (fs.existsSync(adminFile)) {
-      const admin = matter(fs.readFileSync(adminFile, 'utf8')).data || {};
+      const admin = matter('---\n' + fs.readFileSync(adminFile, 'utf8') + '\n---\n').data || {};
       (admin.images || []).forEach((item) => {
         const src = String(item.src || '').replace(/^\/+/, '');
         if (!src) return;
@@ -748,6 +748,35 @@ ${SITE}/#contact
   for (const dir of ['img', 'admin']) {
     if (fs.existsSync(path.join(ROOT, dir))) fs.cpSync(path.join(ROOT, dir), path.join(OUT, dir), { recursive: true });
   }
+  // Données de l'accueil de l'administration (compteurs, articles, photos)
+  try {
+    const adir = path.join(ROOT, 'content', 'articles', 'fr');
+    const all = fs.readdirSync(adir).filter((f) => f.endsWith('.md')).map((f) => {
+      const d = matter(fs.readFileSync(path.join(adir, f), 'utf8')).data || {};
+      const R = RUBS[d.rubrique] || {};
+      return { slug: f.replace(/\.md$/, ''), titre: d.titre || '', univers: R.univers || '', rubrique: R.label || '', date: dateStr(d.date), image: d.image || '', une_image: d.une_image || '', credit: d.credit || '', brouillon: !!d.brouillon };
+    }).sort((a, b) => String(b.date).localeCompare(String(a.date)));
+    const used = {};
+    all.forEach((a) => {
+      const md = fs.readFileSync(path.join(adir, a.slug + '.md'), 'utf8');
+      (md.match(/img\/[A-Za-z0-9._\-\/]+\.(?:jpe?g|png|webp|svg|gif|avif)/gi) || []).forEach((src) => { (used[src] = used[src] || []).includes(a.slug) || used[src].push(a.slug); });
+    });
+    const images = [];
+    const walk = (dir) => fs.readdirSync(path.join(ROOT, dir), { withFileTypes: true }).forEach((e) => {
+      const rp = dir + '/' + e.name;
+      if (e.isDirectory()) return walk(rp);
+      if (/\.(jpe?g|png|webp|svg|gif|avif)$/i.test(e.name)) images.push({ src: rp, size: fs.statSync(path.join(ROOT, rp)).size, used: used[rp] || [] });
+    });
+    walk('img');
+    const data = {
+      generated: new Date().toISOString(),
+      counts: { articles: all.filter((a) => !a.brouillon).length, brouillons: all.filter((a) => a.brouillon).length, comparatifs: out.fr.cmps.length, fiches: ((GUIDE && GUIDE.sections) || []).length, photos: images.length },
+      articles: all,
+      images,
+    };
+    fs.mkdirSync(path.join(OUT, 'admin'), { recursive: true });
+    fs.writeFileSync(path.join(OUT, 'admin', 'data.json'), JSON.stringify(data));
+  } catch (e) { console.warn('Données de l’administration impossibles :', e.message); }
   console.log(`TechnWatt : ${out.fr.arts.length} articles, ${out.fr.cmps.length} comparatif(s), ${urls.length} pages, pub ${ADS ? 'active' : 'en attente'}, GA ${GA ? 'actif' : 'en attente'}.`);
 }
 build();
