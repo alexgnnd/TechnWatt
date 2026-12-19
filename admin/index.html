@@ -32,6 +32,36 @@
     footer a{color:inherit}
     @media(max-width:720px){.stats{grid-template-columns:repeat(2,minmax(0,1fr))}.links{grid-template-columns:repeat(2,minmax(0,1fr))}header{align-items:flex-start;flex-direction:column}.header-actions{width:100%}.main-link{flex:1}}
     @media(max-width:430px){.links{grid-template-columns:1fr}.wrap{width:calc(100% - 24px);padding-top:22px}.brand img{width:155px}.header-actions{flex-wrap:wrap}.theme-toggle,.main-link{flex:1}}
+  
+    /* Identité TechnWatt appliquée aussi aux écrans internes du CMS */
+    [data-field-type] { margin-block: 0 16px; }
+    [data-field-type] > label, [data-field-type] label {
+      color:var(--text);font-weight:650;letter-spacing:-.01em;
+    }
+    [data-field-type] input:not([type=checkbox]):not([type=radio]):not([type=range]),
+    [data-field-type] textarea,
+    [data-field-type] select {
+      border:1px solid var(--line)!important;border-radius:10px!important;
+      background:var(--surface)!important;color:var(--text)!important;
+      min-height:42px;padding:10px 12px;box-shadow:none!important;
+      transition:border-color .15s,box-shadow .15s;
+    }
+    [data-field-type] textarea { min-height:110px;line-height:1.55; }
+    [data-field-type] input:focus,
+    [data-field-type] textarea:focus,
+    [data-field-type] select:focus {
+      outline:none!important;border-color:var(--accent)!important;
+      box-shadow:0 0 0 3px color-mix(in srgb,var(--accent) 15%,transparent)!important;
+    }
+    [data-field-type] [data-key-path] { border-radius:12px; }
+    [data-field-type] [data-key-path] > label { font-size:13px; }
+    [data-field-type] button {
+      border-radius:9px;
+    }
+    @media(prefers-reduced-motion:no-preference) {
+      [data-field-type] input,[data-field-type] textarea,[data-field-type] select { transition:all .16s ease; }
+    }
+
   </style>
 </head>
 <body>
