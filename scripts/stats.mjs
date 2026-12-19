@@ -48,6 +48,7 @@ const graph = async (id, fields) => {
 };
 const weekAgo = (key) => { const h = out.historique.filter((x) => Date.now() - Date.parse(x.date) >= 6.5 * 864e5); const x = h[h.length - 1]; return x ? x[key] : null; };
 if (env.META_TOKEN) {
+  if (!env.IG_USER_ID && env.FB_PAGE_ID) try { env.IG_USER_ID = (await graph(env.FB_PAGE_ID, 'instagram_business_account')).instagram_business_account?.id; } catch (e) { console.warn(e.message); }
   if (env.IG_USER_ID) try { const n = (await graph(env.IG_USER_ID, 'followers_count')).followers_count; const p = weekAgo('instagram'); out.instagram = { abonnes: n, evol: p == null ? null : n - p }; } catch (e) { console.warn(e.message); if (old.instagram) out.instagram = old.instagram; }
   if (env.FB_PAGE_ID) try { const j = await graph(env.FB_PAGE_ID, 'followers_count,fan_count'); const n = j.followers_count ?? j.fan_count; const p = weekAgo('facebook'); out.facebook = { abonnes: n, evol: p == null ? null : n - p }; } catch (e) { console.warn(e.message); if (old.facebook) out.facebook = old.facebook; }
 } else { if (old.instagram) out.instagram = old.instagram; if (old.facebook) out.facebook = old.facebook; }
