@@ -120,15 +120,25 @@
       finally{setBusy(false);}
     };
     const q=query.trim().toLocaleLowerCase('fr');
+    const assetDate=(item)=>{
+      let asset={};
+      try{asset=props.getAsset?props.getAsset(item.src)||{}:{};}catch(_){}
+      const value=asset.commitDate||asset.date||asset.lastModified||item.commitDate||item.date||'';
+      if(value instanceof Date)return value.getTime();
+      if(typeof value==='number')return value<1e12?value*1000:value;
+      const parsed=Date.parse(value);
+      return Number.isFinite(parsed)?parsed:0;
+    };
     const visible=items.map((item,index)=>({item,index})).filter(row=>!q||String(row.item.src||'').toLocaleLowerCase('fr').includes(q));
     visible.sort((a,b)=>{
       const nameA=String(a.item.src||'').split('/').pop()||'';
       const nameB=String(b.item.src||'').split('/').pop()||'';
-      if(sortMode==='name')return nameA.localeCompare(nameB,'fr',{numeric:true,sensitivity:'base'});
-      const dateA=Date.parse((props.getAsset&&props.getAsset(a.item.src)||{}).commitDate||'')||0;
-      const dateB=Date.parse((props.getAsset&&props.getAsset(b.item.src)||{}).commitDate||'')||0;
-      return dateB-dateA||nameA.localeCompare(nameB,'fr',{numeric:true,sensitivity:'base'});
+      const byName=()=>nameA.localeCompare(nameB,'fr',{numeric:true,sensitivity:'base'});
+      if(sortMode==='name')return byName();
+      const dateDiff=assetDate(b.item)-assetDate(a.item);
+      return dateDiff||byName();
     });
+    const sortButton=(mode,label)=>h('button',{type:'button','aria-pressed':sortMode===mode,onClick:()=>setSortMode(mode),style:{appearance:'none',border:'2px solid '+(sortMode===mode?'#08783e':'#64748b'),background:sortMode===mode?'#08783e':'#ffffff',color:sortMode===mode?'#ffffff':'#172033',borderRadius:8,padding:'9px 13px',fontWeight:700,fontSize:13,cursor:'pointer',minHeight:40,boxShadow:sortMode===mode?'0 0 0 2px rgba(8,120,62,.18)':'none'}},label);
     return h('div',{id:props.forID,style:{display:'flex',flexDirection:'column',gap:14}},
       h('div',{style:{display:'flex',alignItems:'center',gap:10,flexWrap:'wrap'}},
         h('button',{type:'button',disabled:busy,onClick:add,style:{border:0,borderRadius:8,background:'#137a43',color:'#fff',padding:'10px 14px',fontWeight:600,cursor:'pointer'}},busy?'Ouverture…':'Ajouter des photos depuis la médiathèque'),
@@ -136,12 +146,11 @@
       ),
       h('p',{style:{fontSize:13,color:'#596273',margin:0}},'Toutes les photos présentes dans la médiathèque sont listées. Déplacez la photo, ajustez son zoom et vérifiez le résultat dans les formats ordinateur et mobile. Le fichier original n’est jamais modifié.'),
       h('div',{style:{display:'flex',gap:10,alignItems:'center',flexWrap:'wrap'}},
-        h('input',{type:'search',placeholder:'Rechercher une photo par son nom…',value:query,onChange:e=>setQuery(e.target.value),style:{padding:10,border:'1px solid #cbd1d9',borderRadius:8,maxWidth:420,width:'100%'}}),
-        h('label',{style:{fontSize:12,color:'#46505e',display:'flex',alignItems:'center',gap:6}},'Trier par',
-          h('select',{value:sortMode,onChange:e=>setSortMode(e.target.value),style:{padding:9,border:'1px solid #cbd1d9',borderRadius:8,background:'#fff'}},
-            h('option',{value:'date'},'Date d’ajout · récent d’abord'),
-            h('option',{value:'name'},'Nom · A à Z')
-          )
+        h('input',{type:'search',placeholder:'Rechercher une photo par son nom…',value:query,onChange:e=>setQuery(e.target.value),style:{padding:10,border:'2px solid #64748b',borderRadius:8,maxWidth:420,width:'100%',background:'#ffffff',color:'#172033',fontSize:14}}),
+        h('div',{style:{display:'flex',alignItems:'center',gap:7,flexWrap:'wrap'}},
+          h('span',{style:{fontSize:13,fontWeight:700,color:'#172033'}},'Trier par :'),
+          sortButton('date','Date · plus récentes'),
+          sortButton('name','Nom · A à Z')
         )
       ),
       h('div',{style:{display:'flex',flexDirection:'column',gap:12}},
