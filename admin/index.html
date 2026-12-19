@@ -149,6 +149,8 @@
         home.style.display='none';shell.classList.add('is-open');updateNav();
         if(cmsLoaded||cmsLoading)return;
         cmsLoading=true;
+        // Sveltia doit attendre l’enregistrement du champ personnalisé avant son initialisation.
+        window.CMS_MANUAL_INIT=true;
         var cms=document.createElement('script');cms.src='https://unpkg.com/@sveltia/cms/dist/sveltia-cms.js';
         cms.onload=function(){cmsLoaded=true;cmsLoading=false;var focus=document.createElement('script');focus.src='/admin/image-focus.js';document.body.appendChild(focus);};
         cms.onerror=function(){cmsLoading=false;document.getElementById('nc-root').innerHTML='<p style="padding:24px">Impossible de charger l’éditeur de contenus. Vérifiez votre connexion puis rechargez la page.</p>';};
