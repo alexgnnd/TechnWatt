@@ -768,7 +768,19 @@ ${SITE}/#contact
       if (/\.(jpe?g|png|webp|svg|gif|avif)$/i.test(e.name)) images.push({ src: rp, size: fs.statSync(path.join(ROOT, rp)).size, used: used[rp] || [] });
     });
     walk('img');
+    const icons = {};
+    fs.readdirSync(OUT).filter((f) => f.endsWith('.html')).forEach((f) => {
+      const html = fs.readFileSync(path.join(OUT, f), 'utf8');
+      (html.match(/<svg[\s\S]*?<\/svg>/g) || []).forEach((svg) => {
+        if (svg.length > 6000) return;
+        const k = svg.replace(/\s+/g, ' ');
+        const it = icons[k] || (icons[k] = { svg: k, pages: [] });
+        const pg = f.replace(/\.html$/, '');
+        if (!it.pages.includes(pg)) it.pages.push(pg);
+      });
+    });
     const data = {
+      icons: Object.values(icons).sort((a, b) => b.pages.length - a.pages.length),
       generated: new Date().toISOString(),
       counts: { articles: all.filter((a) => !a.brouillon).length, brouillons: all.filter((a) => a.brouillon).length, comparatifs: out.fr.cmps.length, fiches: ((GUIDE && GUIDE.sections) || []).length, photos: images.length },
       articles: all,
