@@ -48,9 +48,15 @@ const graph = async (id, fields) => {
 };
 const weekAgo = (key) => { const h = out.historique.filter((x) => Date.now() - Date.parse(x.date) >= 6.5 * 864e5); const x = h[h.length - 1]; return x ? x[key] : null; };
 if (env.META_TOKEN) {
-  if (!env.IG_USER_ID && env.FB_PAGE_ID) try { env.IG_USER_ID = (await graph(env.FB_PAGE_ID, 'instagram_business_account')).instagram_business_account?.id; } catch (e) { console.warn(e.message); }
-  if (env.IG_USER_ID) try { const n = (await graph(env.IG_USER_ID, 'followers_count')).followers_count; const p = weekAgo('instagram'); out.instagram = { abonnes: n, evol: p == null ? null : n - p }; } catch (e) { console.warn(e.message); if (old.instagram) out.instagram = old.instagram; }
-  if (env.FB_PAGE_ID) try { const j = await graph(env.FB_PAGE_ID, 'followers_count,fan_count'); const n = j.followers_count ?? j.fan_count; const p = weekAgo('facebook'); out.facebook = { abonnes: n, evol: p == null ? null : n - p }; } catch (e) { console.warn(e.message); if (old.facebook) out.facebook = old.facebook; }
+  // Jeton utilisateur (on passe par /me/accounts) ou jeton de Page (on lit /me)
+  const F = 'id,name,followers_count,fan_count,instagram_business_account{followers_count}';
+  let page = null;
+  try { const l = await graph('me/accounts', F); if (l.data && l.data.length) page = l.data.find((x) => /tech/i.test(x.name)) || l.data[0]; } catch (e) { console.warn(e.message); }
+  if (!page) try { page = await graph('me', F); } catch (e) { console.warn(e.message); }
+  const fb = page?.followers_count ?? page?.fan_count;
+  if (fb != null) { const p = weekAgo('facebook'); out.facebook = { abonnes: fb, evol: p == null ? null : fb - p }; } else if (old.facebook) out.facebook = old.facebook;
+  const ig = page?.instagram_business_account?.followers_count;
+  if (ig != null) { const p = weekAgo('instagram'); out.instagram = { abonnes: ig, evol: p == null ? null : ig - p }; } else if (old.instagram) out.instagram = old.instagram;
 } else { if (old.instagram) out.instagram = old.instagram; if (old.facebook) out.facebook = old.facebook; }
 
 out.historique.push({ date: out.maj.slice(0, 10), vues: out.ga?.vues ?? null, instagram: out.instagram?.abonnes ?? null, facebook: out.facebook?.abonnes ?? null });
