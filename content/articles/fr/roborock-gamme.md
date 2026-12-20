@@ -72,25 +72,31 @@ Les tarifs officiels vont de 589,99 € à 1 349 €, mais ils ne veulent pas di
 
 ## Nos cinq choix
 
+![droite:Qrevo S Pro](img/rr-qrevospro.jpg)
+
 **Le meilleur rapport qualité-prix : Qrevo S Pro (589,99 €).** Le modèle d’entrée de la famille Qrevo offre déjà l’essentiel : 18 500 Pa d’aspiration, deux serpillières rotatives et une station qui vide, lave et sèche toute seule. Idéal pour un appartement sans seuils ni meubles très bas. Et sur Amazon, il fait régulièrement fondre son prix : il est descendu jusqu’à 299,99 € en décembre, soit près de la moitié de son tarif officiel !
 
 [Voir l’offre sur Amazon](https://www.amazon.fr/s?k=Roborock+Qrevo+S+Pro&tag=technwatt-21)
+
+![droite:Qrevo Curv 2 Flow](img/rr-curv2flow.jpg)
 
 **Le meilleur pour laver : Qrevo Curv 2 Flow (799 €).** Le premier robot à rouleau de la marque, avec 20 000 Pa. Le bon choix pour une famille avec beaucoup de carrelage et des enfants qui renversent tout. Sur Amazon, il s’affiche souvent avec une remise de l’ordre de 30 %.
 
 [Voir l’offre sur Amazon](https://www.amazon.fr/s?k=Roborock+Qrevo+Curv+2+Flow&tag=technwatt-21)
 
-![](img/rr-curv2flow.jpg)
+![droite:Qrevo Edge 2](img/rr-edge2.jpg)
 
 **Le meilleur sous les meubles : Qrevo Edge 2 (889,99 €).** Seulement 7,98 cm de haut et 25 000 Pa, pour aller chercher la poussière sous les canapés bas, avec une station complète. Sur Amazon, il a déjà été vu à 549,99 € cet automne, près de 340 € de moins que son prix officiel !
 
 [Voir l’offre sur Amazon](https://www.amazon.fr/s?k=Roborock+Qrevo+Edge+2&tag=technwatt-21)
 
+![droite:Saros 20](img/rr-saros20.jpg)
+
 **Le meilleur pour les maisons compliquées : Saros 20 (1 299 €).** 36 000 Pa et un châssis qui se soulève pour franchir deux seuils successifs de 4,5 puis 4,3 cm. Le robot des maisons pleines de tapis, de seuils et de pièges au sol. Le prix fait peur ? Sur Amazon, il est déjà passé sous la barre des 1 000 €, avec plus de 30 % de remise.
 
 [Voir l’offre sur Amazon](https://www.amazon.fr/s?k=Roborock+Saros+20&tag=technwatt-21)
 
-![](img/rr-saros20.jpg)
+![droite:Saros Z70](img/rr-z70.jpg)
 
 **Le plus fou : Saros Z70 (1 099 €).** Un vrai bras articulé qui ramasse chaussettes et petits objets avant de passer, une première mondiale ! Pour les intérieurs qui ressemblent à un champ de bataille, ou pour les fans de gadgets. Lancé à plus de 1 500 €, il se trouve aujourd’hui beaucoup moins cher : jetez un œil à l’offre Amazon du moment !
 
