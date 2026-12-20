@@ -765,6 +765,11 @@ ${SITE}/#contact
       walkH(OUT);
     }
   } catch (e) { console.warn('webp', e.message); }
+  // Test neumorphism : boutons de l'accueil uniquement (supprimer src/neumorphism.css pour revenir en arrière)
+  try {
+    const NF = path.join(ROOT, 'src', 'neumorphism.css'), IX = path.join(OUT, 'index.html');
+    if (fs.existsSync(NF) && fs.existsSync(IX)) fs.writeFileSync(IX, fs.readFileSync(IX, 'utf8').replace('</head>', '<style id="neu">' + fs.readFileSync(NF, 'utf8') + '</style></head>'));
+  } catch (e) { console.warn('neu', e.message); }
   for (const dir of ['img', 'webp', 'admin']) {
     if (fs.existsSync(path.join(ROOT, dir))) fs.cpSync(path.join(ROOT, dir), path.join(OUT, dir), { recursive: true });
   }
