@@ -1,4 +1,5 @@
 ---
+seo_description: 'Recharger sa voiture électrique avec ses panneaux solaires et une batterie domestique : coûts, rentabilité, production et le vrai calcul en 2026.'
 titre: 'Rouler au soleil : panneaux, batterie domestique et recharge, le vrai calcul'
 rubrique: watt-actualites
 date: 2026-11-29

@@ -1,4 +1,5 @@
 ---
+seo_description: 'BenQ passe au triple laser RVB avec deux vidéoprojecteurs, dont le TK715i pour le salon. Luminosité, 4K, prix et différences pour le home cinéma.'
 titre: 'BenQ passe au Triple Laser : deux vidéoprojecteurs pour le home cinéma'
 rubrique: tech-videoprojecteurs
 date: 2026-11-07

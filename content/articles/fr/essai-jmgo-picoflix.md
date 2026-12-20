@@ -1,4 +1,5 @@
 ---
+seo_description: 'Test du JMGO PicoFlix : qualité d''image, son, autonomie de la batterie et installation. Notre avis complet sur ce vidéoprojecteur portable, et son point faible.'
 titre: 'JMGO PicoFlix : le vidéoprojecteur portable qui fait presque tout bien'
 picto: videoprojecteur
 rubrique: tech-videoprojecteurs

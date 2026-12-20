@@ -1,4 +1,5 @@
 ---
+seo_description: 'Xiaomi YU7 : jusqu''à 690 ch, autonomie, habitacle high-tech, prix et date de sortie en Europe du SUV électrique le plus attendu de 2027.'
 titre: 'Xiaomi YU7 : le SUV électrique le plus attendu de 2027 !'
 rubrique: watt-actualites
 date: 2026-12-08

@@ -1,4 +1,5 @@
 ---
+seo_description: 'BMW iX3 Neue Klasse : jusqu''à 805 km d''autonomie, recharge à 400 kW, prix en France et date de sortie. Le nouveau SUV électrique de référence en détail.'
 titre: "BMW iX3 2026 : 805 km d'autonomie, la nouvelle référence est née"
 rubrique: watt-actualites
 date: 2026-11-11

@@ -1,4 +1,5 @@
 ---
+seo_description: 'L''iPhone pliable est là ! Prix de l''iPhone Duo en France, écran, appareil photo, autonomie et date de sortie du premier smartphone pliable d''Apple.'
 titre: "iPhone Duo : Apple ose enfin le pliable, et il coûte très cher !"
 rubrique: tech-smartphones
 date: 2026-11-15

@@ -1,4 +1,5 @@
 ---
+seo_description: 'Insta360 lance un mini cadre photo numérique, à peine plus grand qu''une carte à jouer. Écran, autonomie, prix et usages du nouveau gadget connecté.'
 titre: "Un cadre photo de poche !"
 rubrique: tech-objets
 date: '2026-12-01'

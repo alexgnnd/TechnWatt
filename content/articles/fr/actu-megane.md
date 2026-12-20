@@ -1,4 +1,5 @@
 ---
+seo_description: 'Nouvelle Renault Megane E-Tech : batterie LFP de 67 kWh, plus de 500 km d''autonomie, recharge plus rapide et prix en baisse. Tout ce qui change.'
 titre: "Renault Megane E-Tech : plus d'autonomie, et un prix qui baisse"
 rubrique: watt-actualites
 date: 2026-11-15

@@ -1,4 +1,5 @@
 ---
+seo_description: 'L''Audi A2 revient en 100 % électrique ! Autonomie, consommation record de 12,8 kWh/100 km, date de sortie et prix attendu : tout sur la nouvelle A2 e-tron.'
 titre: 'Audi A2 e-tron : le retour de la compacte culte !'
 rubrique: watt-actualites
 date: 2026-11-17

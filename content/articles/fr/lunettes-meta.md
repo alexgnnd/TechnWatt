@@ -1,4 +1,5 @@
 ---
+seo_description: 'Les lunettes Meta Ray-Ban Display arrivent en France : écran intégré, messages, itinéraires, prix et disponibilité. Tout ce qu''elles savent faire.'
 titre: 'Meta Ray-Ban Display : les lunettes à écran débarquent en France'
 rubrique: tech-objets
 date: '2026-11-14'

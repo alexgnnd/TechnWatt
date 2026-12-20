@@ -1,4 +1,5 @@
 ---
+seo_description: 'Renault Twingo E-Tech électrique : avis, 263 km d''autonomie WLTP, recharge rapide en option, 24 aides à la conduite, finitions et prix. Tout savoir.'
 titre: 'Renault Twingo électrique : essai, aides à la conduite et autonomie'
 rubrique: watt-a-bord
 date: 2026-11-10

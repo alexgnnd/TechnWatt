@@ -1,4 +1,5 @@
 ---
+seo_description: 'Quelle voiture électrique familiale en LOA ou LLD à moins de 500 € par mois ? Comparatif des loyers, autonomies, coffres et places pour les familles.'
 titre: Quelle voiture électrique familiale à moins de 500 € par mois ?
 date: 2026-12-16
 chapo: 'LOA ou LLD, quelle familiale électrique peut-on vraiment s’offrir pour moins de 500 € par mois, premier loyer compris ? Huit modèles passés au crible en décembre, de la Citroën ë-C5 Aircross au Tesla Model Y en passant par le Kia EV5 ! Loyers, dimensions, coffre, autonomie et recharge : tout est dans le grand tableau comparatif. Cette sélection n’est pas exhaustive : d’autres modèles intéressants existent sur le marché, mais leurs offres de financement ne répondent pas nécessairement aux mêmes critères.'

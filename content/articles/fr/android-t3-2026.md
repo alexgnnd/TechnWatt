@@ -1,4 +1,5 @@
 ---
+seo_description: 'Android tombe à 74 % des smartphones vendus dans le monde au troisième trimestre 2026, un plus bas historique. Chiffres, causes et percée de l''iPhone.'
 titre: 'Android recule : sa plus faible part de marché pour un troisième trimestre'
 rubrique: tech-smartphones
 date: 2026-11-28

@@ -1,4 +1,5 @@
 ---
+seo_description: 'Meta Muse Charm : un petit boîtier à écran dédié à l''assistant IA de Meta. Fonctions, prix et disponibilité du nouveau gadget IA.'
 une: false
 a_cote: false
 une_ordre: 4

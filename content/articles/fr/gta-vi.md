@@ -1,4 +1,5 @@
 ---
+seo_description: 'GTA 6 est sorti : voitures électriques dans le trafic, bornes de recharge à Vice City. Tout sur la place de l''électrique dans GTA VI.'
 titre: 'GTA VI : des électriques partout à Vice City, et des bornes de recharge'
 rubrique: tech-objets
 date: 2026-11-21

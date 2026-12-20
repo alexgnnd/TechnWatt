@@ -1,4 +1,5 @@
 ---
+seo_description: '41,5 % de voitures électriques neuves vendues en France en octobre : un record national. Comparaison avec la Norvège et les modèles les plus vendus.'
 titre: '41 % d''électriques en France : un record… qui fait sourire la Norvège'
 picto: carte
 rubrique: watt-actualites

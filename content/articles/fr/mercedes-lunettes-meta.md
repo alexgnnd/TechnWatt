@@ -1,4 +1,5 @@
 ---
+seo_description: 'Mercedes devient le premier constructeur compatible avec les lunettes Meta : GPS, appels et musique pilotés depuis les verres. Fonctionnement et modèles.'
 titre: "Des lunettes Meta pour conduire sa Mercedes"
 rubrique: watt-actualites
 date: '2026-12-05'

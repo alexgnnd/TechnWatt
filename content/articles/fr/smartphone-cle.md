@@ -1,4 +1,5 @@
 ---
+seo_description: 'Clé numérique : ouvrir, démarrer et prêter sa voiture avec son smartphone. Fonctionnement, sécurité, iPhone, Android et modèles compatibles.'
 titre: "Clé numérique : votre smartphone remplace la clé de votre voiture"
 rubrique: tech-objets
 date: 2026-11-08

@@ -1,4 +1,5 @@
 ---
+seo_description: 'OpenAI, Google et Meta lancent leurs agents IA qui font les courses, trient les mails et réservent les vacances. Comparatif de Muse, Dots et Tâches.'
 une: false
 a_cote: true
 une_ordre: 1

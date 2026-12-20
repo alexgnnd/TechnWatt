@@ -1,4 +1,5 @@
 ---
+seo_description: 'Google Pixel 11, 11 Pro et 11 Pro XL : puce Tensor G6, IA photo, prix en France et date de sortie. Toutes les nouveautés des smartphones Google.'
 titre: 'Google Pixel 11 : avec la puce Tensor G6, Google mise tout sur l''IA photo'
 rubrique: tech-smartphones
 date: '2026-11-12'

@@ -1,4 +1,5 @@
 ---
+seo_description: 'L''ID.3 Neo corrige les défauts de la Volkswagen ID.3 : nouveau moteur APP350, vrais boutons, autonomie et prix. Tout ce qui change sur la compacte électrique.'
 titre: "ID.3 Neo : Volkswagen corrige enfin tout ce qu'on lui reprochait"
 rubrique: watt-actualites
 date: 2026-11-13

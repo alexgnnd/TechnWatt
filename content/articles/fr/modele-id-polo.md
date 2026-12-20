@@ -1,4 +1,5 @@
 ---
+seo_description: 'Volkswagen ID. Polo : notre avis sur la citadine électrique. Habitabilité, autonomie, recharge, équipements et prix face à la Renault 5.'
 titre: "À bord de l'ID. Polo : petite dehors, grande dedans"
 rubrique: watt-a-bord
 date: '2026-11-16'

@@ -1,4 +1,5 @@
 ---
+seo_description: 'Renault Twingo ou Dacia Spring : quelle citadine électrique pas chère choisir ? Prix, autonomie, équipements et différences entre les deux cousines.'
 titre: "Twingo ou Spring : quelle citadine électrique pas chère choisir ?"
 date: '2026-12-07'
 actualites: true

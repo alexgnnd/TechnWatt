@@ -1,4 +1,5 @@
 ---
+seo_description: 'Hyundai Ioniq 3 : notre avis sur la citadine électrique. Près de 500 km d''autonomie, espace à bord, nouveau multimédia, recharge et prix en France.'
 une: false
 a_cote: false
 une_ordre: 3
@@ -19,7 +20,8 @@ sources:
   - nom: Hyundai (lancement)
     url: https://www.hyundai.news/fr/articles/press-releases/hyundai-lance-ioniq-3.html
   - nom: Hyundai (prix France)
-    url: https://www.hyundai.news/fr/articles/press-releases/20260902---hyundai-ouvre-les-commandes-de-ioniq-3-en-france-et-d.html
+    url: https://www.hyundai.news/fr/articles/press-releases/20260902
+---hyundai-ouvre-les-commandes-de-ioniq-3-en-france-et-d.html
   - nom: Bevolt
     url: https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/340756-essai-hyundai-ioniq-3-une-citadine-electrique-taillee-pour-la-famille-vraiment/
   - nom: Que Choisir

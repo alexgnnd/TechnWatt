@@ -1,4 +1,5 @@
 ---
+seo_description: 'Volkswagen ID. Polo GTI Clubsport Concept : deux baquets Recaro, un arceau et plus de puissance. Tout sur la citadine électrique sportive de Volkswagen.'
 titre: "ID. Polo GTI Clubsport : 2 baquets, 1 arceau, 0 compromis !"
 rubrique: watt-actualites
 date: 2026-11-20

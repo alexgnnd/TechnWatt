@@ -1,4 +1,5 @@
 ---
+seo_description: 'Deux ans avec une Citroën ë-C3 en leasing social : bugs, fiabilité, autonomie réelle, recharge et vie de famille. Un avis de propriétaire sans filtre !'
 une: false
 a_cote: false
 une_ordre: 1

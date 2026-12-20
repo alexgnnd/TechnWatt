@@ -1,4 +1,5 @@
 ---
+seo_description: 'La France dit oui au FSD de Tesla. Ce que permet la conduite assistée supervisée, date d''arrivée et règles pour les conducteurs.'
 une: false
 a_cote: true
 une_ordre: 2

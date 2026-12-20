@@ -1,4 +1,5 @@
 ---
+seo_description: 'La Polo passe à l''électrique ! Prix de l''ID. Polo, autonomie des deux batteries, recharge et date de sortie : toutes les infos sur la citadine de Volkswagen.'
 titre: "Volkswagen ID. Polo : la Polo passe à l'électrique"
 rubrique: watt-actualites
 date: 2026-11-09

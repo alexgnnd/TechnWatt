@@ -1,4 +1,5 @@
 ---
+seo_description: 'Meta, Apple, Google, Samsung et Nothing préparent leurs lunettes connectées pour 2027. Avec ou sans écran, prix attendus et dates de sortie.'
 une: false
 a_cote: true
 une_ordre: null

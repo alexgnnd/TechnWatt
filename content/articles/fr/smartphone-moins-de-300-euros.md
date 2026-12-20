@@ -1,4 +1,5 @@
 ---
+seo_description: 'Quel smartphone offrir à Noël à moins de 300 € ? Notre sélection des meilleurs modèles Samsung, Xiaomi… pour bien choisir sans se ruiner.'
 titre: 'Cadeau de Noël : quel smartphone offrir à moins de 300 € ?'
 rubrique: tech-smartphones
 date: '2026-12-14'

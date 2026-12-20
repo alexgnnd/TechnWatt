@@ -1,4 +1,5 @@
 ---
+seo_description: 'XGIMI Horizon 30 : triple laser RVB, 4K à 120 Hz et jusqu''à 6 000 lumens. Prix, modèles de la gamme et avis sur ce vidéoprojecteur pour gamers.'
 titre: 'XGIMI Horizon 30 : un écran géant en 4K 120 Hz pour les gamers'
 rubrique: tech-videoprojecteurs
 date: 2026-11-09

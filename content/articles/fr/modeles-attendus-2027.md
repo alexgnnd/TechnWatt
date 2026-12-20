@@ -1,4 +1,5 @@
 ---
+seo_description: 'Les 10 voitures électriques les plus attendues en 2027 : future Peugeot 208, citadine à 20 000 €, Xiaomi en Europe, sportive de 540 ch… Le calendrier.'
 titre: Top 10 des nouveautés 2027
 rubrique: watt-actualites
 date: 2026-12-01

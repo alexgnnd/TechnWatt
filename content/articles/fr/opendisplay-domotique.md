@@ -1,4 +1,5 @@
 ---
+seo_description: 'OpenDisplay : un écran à encre électronique connecté pour afficher agenda, météo, température et consommation. Domotique simple, installation et prix.'
 titre: "OpenDisplay : un écran e-paper connecté pour piloter toute la maison"
 rubrique: tech-objets
 date: 2026-12-08

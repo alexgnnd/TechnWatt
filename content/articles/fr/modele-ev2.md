@@ -1,4 +1,5 @@
 ---
+seo_description: 'Kia EV2 : notre avis sur le petit SUV électrique fabriqué en Europe. Autonomie réelle, recharge, habitacle, coffre et prix. Tout pour bien choisir.'
 titre: "À bord du Kia EV2 : un petit SUV qui joue dans la cour des grands"
 rubrique: watt-a-bord
 date: '2026-11-12'

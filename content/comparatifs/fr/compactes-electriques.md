@@ -1,4 +1,5 @@
 ---
+seo_description: 'Megane, ID.3, Kia EV3, Audi A2, MG4 : quelle compacte électrique choisir ? Comparatif des prix, autonomies, coffres et recharge pour bien choisir.'
 titre: "Megane, ID.3, EV3, A2, MG4 : quelle compacte électrique choisir ?"
 date: '2026-11-15'
 image: img/megane-route-arriere.jpg

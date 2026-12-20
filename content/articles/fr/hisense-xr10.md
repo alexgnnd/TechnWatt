@@ -1,4 +1,5 @@
 ---
+seo_description: 'Hisense XR10 : jusqu''à 300 pouces d''image, laser, 4K et son intégré. Prix, caractéristiques et avis sur ce vidéoprojecteur pour un vrai cinéma à la maison.'
 titre: 'Hisense XR10 : jusqu''à 300 pouces d''image, un cinéma à la maison'
 picto: videoprojecteur
 rubrique: tech-videoprojecteurs

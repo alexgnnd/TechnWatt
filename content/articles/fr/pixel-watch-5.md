@@ -1,4 +1,5 @@
 ---
+seo_description: 'Google Pixel Watch 5 : la meilleure montre connectée pour Android ? Écran, santé, autonomie, prix et comparaison avec l''Apple Watch.'
 titre: 'Google Pixel Watch 5 : la meilleure montre pour les utilisateurs Android ?'
 picto: montre
 rubrique: tech-objets
