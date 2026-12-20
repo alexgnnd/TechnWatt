@@ -745,7 +745,18 @@ ${SITE}/#contact
   for (const file of ['favicon.ico', 'robots.txt', '_headers', '_redirects']) {
     if (fs.existsSync(path.join(ROOT, file))) fs.copyFileSync(path.join(ROOT, file), path.join(OUT, file));
   }
-  for (const dir of ['img', 'admin']) {
+  // Images WebP : les pages pointent vers webp/ quand une version existe
+  try {
+    const WD = path.join(ROOT, 'webp');
+    if (fs.existsSync(WD)) {
+      const have = new Set(fs.readdirSync(WD));
+      const sw = (html) => html.replace(/(<img\b[^>]*?\bsrc=")((?:\.\.\/|\/)?)img\/([^"\/]+)\.(?:jpe?g|png)"/gi, (m, a, pre, n) => have.has(n + '.webp') ? `${a}${pre}webp/${n}.webp"` : m)
+        .replace(/(<source\b[^>]*?\bsrcset=")((?:\.\.\/|\/)?)img\/([^"\/]+)\.(?:jpe?g|png)"/gi, (m, a, pre, n) => have.has(n + '.webp') ? `${a}${pre}webp/${n}.webp"` : m);
+      const walkH = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => { const fp = path.join(d, e.name); if (e.isDirectory()) { if (!['img', 'webp', 'admin'].includes(e.name)) walkH(fp); } else if (e.name.endsWith('.html')) fs.writeFileSync(fp, sw(fs.readFileSync(fp, 'utf8'))); });
+      walkH(OUT);
+    }
+  } catch (e) { console.warn('webp', e.message); }
+  for (const dir of ['img', 'webp', 'admin']) {
     if (fs.existsSync(path.join(ROOT, dir))) fs.cpSync(path.join(ROOT, dir), path.join(OUT, dir), { recursive: true });
   }
   // Données de l'accueil de l'administration (compteurs, articles, photos)
