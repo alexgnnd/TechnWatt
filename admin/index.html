@@ -45,7 +45,7 @@ h2{font-size:18px;margin:0}
 .ico{width:36px;height:36px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:20px;flex:none}
 .stat{padding:12px 14px}.stat .lab{display:flex;align-items:center;gap:8px;color:var(--mu);font-size:13px}.stat .ico{width:28px;height:28px;font-size:16px;border-radius:8px}
 .stat .val{font-size:24px;font-weight:700;margin:6px 0 0;letter-spacing:-.02em}
-.soon{font-size:12px;color:var(--mu)}.tot{font-size:13px;font-weight:600;margin:2px 0 1px}.tot:empty{display:none}
+.soon{font-size:12px;color:var(--mu)}.tot{font-size:13px;font-weight:600;margin:2px 0 1px}.tot:empty{display:none}.rsr{display:flex;gap:6px;margin-top:8px}.rsr input{width:0;flex:1;min-width:0;padding:4px 8px;font:inherit;font-size:12px;border-radius:8px;border:1px solid var(--line,#ccc);background:transparent;color:inherit}.rsr button{border:0;border-radius:8px;background:var(--green);color:var(--on-green);padding:0 8px;cursor:pointer;font-size:13px}
 .cta{background:var(--green);color:var(--on-green);border-radius:18px;padding:22px;display:flex;align-items:center;gap:16px;text-decoration:none;min-height:100%}
 .cta i{font-size:36px}.cta b{font-size:20px;display:block}
 .tile{text-decoration:none;display:block;transition:transform .15s,border-color .15s}
@@ -161,16 +161,9 @@ html.dark .logo-svg path[fill="#1d1d1f"]{fill:#f5f5f7}
   <div class="grid4">
    <div class="card stat"><div class="lab"><span class="ico" style="background:#EAF3DE;color:#3B6D11"><i class="ti ti-eye"></i></span>Vues · 7 jours</div><div class="val">–</div><div class="tot"></div><div class="soon">Google Analytics, bientôt connecté</div></div>
    <div class="card stat"><div class="lab"><span class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-users"></i></span>Visiteurs · 7 jours</div><div class="val">–</div><div class="tot"></div><div class="soon">Google Analytics, bientôt connecté</div></div>
-   <div class="card stat"><div class="lab"><span class="ico" style="background:#FBEAF0;color:#993556"><i class="ti ti-brand-instagram"></i></span>Abonnés Instagram</div><div class="val">–</div><div class="soon">À saisir ci-dessous</div></div>
-   <div class="card stat"><div class="lab"><span class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-brand-facebook"></i></span>Abonnés Facebook</div><div class="val">–</div><div class="soon">À saisir ci-dessous</div></div>
+   <div class="card stat"><div class="lab"><span class="ico" style="background:#FBEAF0;color:#993556"><i class="ti ti-brand-instagram"></i></span>Abonnés Instagram</div><div class="val">–</div><div class="soon">À saisir</div><div class="rsr"><input id="rs-ig" type="number" min="0" inputmode="numeric" placeholder="Nouveau chiffre"><button type="button" class="rs-ok" title="Enregistrer"><i class="ti ti-check"></i></button></div></div>
+   <div class="card stat"><div class="lab"><span class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-brand-facebook"></i></span>Abonnés Facebook</div><div class="val">–</div><div class="soon">À saisir</div><div class="rsr"><input id="rs-fb" type="number" min="0" inputmode="numeric" placeholder="Nouveau chiffre"><button type="button" class="rs-ok" title="Enregistrer"><i class="ti ti-check"></i></button></div></div>
   </div>
-  <form id="rs" class="card" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:10px;margin:0 0 18px;padding:12px 14px">
-   <b style="flex-basis:100%">Mettre à jour les abonnés</b>
-   <label style="display:grid;gap:4px;font-size:13px">Instagram<input id="rs-ig" type="number" min="0" inputmode="numeric" style="width:130px;padding:8px 10px;border-radius:10px;border:1px solid var(--line,#ccc);background:transparent;color:inherit;font:inherit"></label>
-   <label style="display:grid;gap:4px;font-size:13px">Facebook<input id="rs-fb" type="number" min="0" inputmode="numeric" style="width:130px;padding:8px 10px;border-radius:10px;border:1px solid var(--line,#ccc);background:transparent;color:inherit;font:inherit"></label>
-   <button class="btn" type="submit" style="background:var(--green);color:var(--on-green);border:0;padding:9px 16px;border-radius:10px;font-weight:600;cursor:pointer">Enregistrer</button>
-   <span id="rs-maj" class="mu" style="font-size:13px"></span>
-  </form>
   <div class="grid3">
    <a class="card tile" href="/admin/cms/#/collections/articles/new" style="background:var(--green);color:var(--on-green)"><div class="ico" style="background:rgba(255,255,255,.18);color:inherit"><i class="ti ti-pencil-plus"></i></div><b>Écrire un article</b><div style="opacity:.85">Tech ou Watt</div></a>
    <a class="card tile" href="#arts" data-go="arts"><div class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-news"></i></div><b>Articles</b><div class="mu" id="c-art">…</div></a>
@@ -441,9 +434,9 @@ function rsShow(){const h=RSD.historique||[];const cards=$$('#v-home .stat');if(
  const ref=h.filter(x=>Date.parse(last.date)-Date.parse(x.date)>=6.5*864e5).pop();
  [['instagram',2],['facebook',3]].forEach(([k,i])=>{const c=cards[i];if(!c||last[k]==null)return;c.querySelector('.val').textContent=Number(last[k]).toLocaleString('fr-FR');
   const d=ref&&ref[k]!=null?last[k]-ref[k]:null;c.querySelector('.soon').textContent=d==null?'saisi le '+new Date(last.date).toLocaleDateString('fr-FR',{day:'numeric',month:'long'}):(d>=0?'+':'')+d+' en une semaine'});
- $('#rs-ig').value=last.instagram??'';$('#rs-fb').value=last.facebook??'';$('#rs-maj').textContent='Dernière saisie : '+new Date(last.date).toLocaleDateString('fr-FR',{day:'numeric',month:'long'})}
+ $('#rs-ig').value=last.instagram??'';$('#rs-fb').value=last.facebook??''}
 fetch('/admin/reseaux.json?'+Date.now()).then(r=>r.ok?r.json():null).then(j=>{if(j){RSD=j;rsShow()}}).catch(()=>{});
-$('#rs').onsubmit=async e=>{e.preventDefault();const t=token();if(!t){$('#login').hidden=false;toast('Connecte-toi d’abord à l’édition.');return}
+const rsSave=async()=>{const t=token();if(!t){$('#login').hidden=false;toast('Connecte-toi d’abord à l’édition.');return}
  const ig=$('#rs-ig').value===''?null:+$('#rs-ig').value,fb=$('#rs-fb').value===''?null:+$('#rs-fb').value;if(ig==null&&fb==null){toast('Saisis au moins un chiffre.');return}
  const H={Authorization:'token '+t,Accept:'application/vnd.github+json'};
  try{const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${RS}?ref=main&t=${Date.now()}`,{headers:H});let sha,doc={historique:[]};
@@ -452,6 +445,7 @@ $('#rs').onsubmit=async e=>{e.preventDefault();const t=token();if(!t){$('#login'
   const body={message:'Abonnés réseaux du '+today,content:btoa(unescape(encodeURIComponent(JSON.stringify(doc,null,1)+'\n'))),branch:'main'};if(sha)body.sha=sha;
   const p=await fetch(`https://api.github.com/repos/${REPO}/contents/${RS}`,{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},H),body:JSON.stringify(body)});
   if(!p.ok)throw new Error(p.status);RSD=doc;rsShow();toast('Abonnés enregistrés !')}catch(err){toast('Échec de l’enregistrement ('+err.message+')')}};
+$$('.rs-ok').forEach(b=>b.onclick=rsSave);$$('.rsr input').forEach(x=>x.onkeydown=e=>{if(e.key==='Enter')rsSave()});
 /* statistiques */
 fetch('/admin/stats.json?'+Date.now()).then(r=>r.ok?r.json():null).then(st=>{if(!st)return;
  const nf=n=>n==null?'–':Number(n).toLocaleString('fr-FR');
