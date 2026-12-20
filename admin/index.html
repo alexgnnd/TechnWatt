@@ -161,9 +161,16 @@ html.dark .logo-svg path[fill="#1d1d1f"]{fill:#f5f5f7}
   <div class="grid4">
    <div class="card stat"><div class="lab"><span class="ico" style="background:#EAF3DE;color:#3B6D11"><i class="ti ti-eye"></i></span>Vues · 7 jours</div><div class="val">–</div><div class="soon">Google Analytics, bientôt connecté</div></div>
    <div class="card stat"><div class="lab"><span class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-users"></i></span>Visiteurs · 7 jours</div><div class="val">–</div><div class="soon">Google Analytics, bientôt connecté</div></div>
-   <div class="card stat"><div class="lab"><span class="ico" style="background:#FBEAF0;color:#993556"><i class="ti ti-brand-instagram"></i></span>Abonnés Instagram</div><div class="val">–</div><div class="soon">Meta, bientôt connecté</div></div>
-   <div class="card stat"><div class="lab"><span class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-brand-facebook"></i></span>Abonnés Facebook</div><div class="val">–</div><div class="soon">Meta, bientôt connecté</div></div>
+   <div class="card stat"><div class="lab"><span class="ico" style="background:#FBEAF0;color:#993556"><i class="ti ti-brand-instagram"></i></span>Abonnés Instagram</div><div class="val">–</div><div class="soon">À saisir ci-dessous</div></div>
+   <div class="card stat"><div class="lab"><span class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-brand-facebook"></i></span>Abonnés Facebook</div><div class="val">–</div><div class="soon">À saisir ci-dessous</div></div>
   </div>
+  <form id="rs" class="card" style="display:flex;flex-wrap:wrap;align-items:flex-end;gap:12px;margin-top:12px">
+   <b style="flex-basis:100%">Mettre à jour les abonnés</b>
+   <label style="display:grid;gap:4px;font-size:13px">Instagram<input id="rs-ig" type="number" min="0" inputmode="numeric" style="width:130px;padding:8px 10px;border-radius:10px;border:1px solid var(--line,#ccc);background:transparent;color:inherit;font:inherit"></label>
+   <label style="display:grid;gap:4px;font-size:13px">Facebook<input id="rs-fb" type="number" min="0" inputmode="numeric" style="width:130px;padding:8px 10px;border-radius:10px;border:1px solid var(--line,#ccc);background:transparent;color:inherit;font:inherit"></label>
+   <button class="btn" type="submit" style="background:var(--green);color:var(--on-green);border:0;padding:9px 16px;border-radius:10px;font-weight:600;cursor:pointer">Enregistrer</button>
+   <span id="rs-maj" class="mu" style="font-size:13px"></span>
+  </form>
   <div class="row">
    <div class="card"><div style="display:flex;justify-content:space-between;gap:10px"><h2>Visites des 7 derniers jours</h2><span class="mu" style="font-size:13px">bientôt</span></div>
     <div class="bar"><div style="height:30%"></div><div style="height:45%"></div><div style="height:38%"></div><div style="height:60%"></div><div style="height:52%"></div><div style="height:75%"></div><div style="height:90%"></div></div></div>
@@ -432,6 +439,23 @@ function renderArts(){if(!DATA)return;const q=$('#aq').value.trim().toLowerCase(
 $('#aq').oninput=renderArts;
 $$('#aflt .chip').forEach(c=>c.onclick=()=>{AF=c.dataset.f;$$('#aflt .chip').forEach(x=>x.classList.toggle('on',x===c));renderArts()});
 $$('#asrt .chip').forEach(c=>c.onclick=()=>{AS=c.dataset.s;$$('#asrt .chip').forEach(x=>x.classList.toggle('on',x===c));renderArts()});
+/* abonnés saisis à la main */
+const RS='content/reseaux.json';let RSD={historique:[]};
+function rsShow(){const h=RSD.historique||[];const cards=$$('#v-home .stat');if(!h.length)return;const last=h[h.length-1];
+ const ref=h.filter(x=>Date.parse(last.date)-Date.parse(x.date)>=6.5*864e5).pop();
+ [['instagram',2],['facebook',3]].forEach(([k,i])=>{const c=cards[i];if(!c||last[k]==null)return;c.querySelector('.val').textContent=Number(last[k]).toLocaleString('fr-FR');
+  const d=ref&&ref[k]!=null?last[k]-ref[k]:null;c.querySelector('.soon').textContent=d==null?'saisi le '+new Date(last.date).toLocaleDateString('fr-FR',{day:'numeric',month:'long'}):(d>=0?'+':'')+d+' en une semaine'});
+ $('#rs-ig').value=last.instagram??'';$('#rs-fb').value=last.facebook??'';$('#rs-maj').textContent='Dernière saisie : '+new Date(last.date).toLocaleDateString('fr-FR',{day:'numeric',month:'long'})}
+fetch('/admin/reseaux.json?'+Date.now()).then(r=>r.ok?r.json():null).then(j=>{if(j){RSD=j;rsShow()}}).catch(()=>{});
+$('#rs').onsubmit=async e=>{e.preventDefault();const t=token();if(!t){$('#login').hidden=false;toast('Connecte-toi d’abord à l’édition.');return}
+ const ig=$('#rs-ig').value===''?null:+$('#rs-ig').value,fb=$('#rs-fb').value===''?null:+$('#rs-fb').value;if(ig==null&&fb==null){toast('Saisis au moins un chiffre.');return}
+ const H={Authorization:'token '+t,Accept:'application/vnd.github+json'};
+ try{const r=await fetch(`https://api.github.com/repos/${REPO}/contents/${RS}?ref=main&t=${Date.now()}`,{headers:H});let sha,doc={historique:[]};
+  if(r.ok){const j=await r.json();sha=j.sha;try{doc=JSON.parse(decodeURIComponent(escape(atob(j.content.replace(/\n/g,'')))))}catch(_){}}
+  const today=new Date().toISOString().slice(0,10);doc.historique=(doc.historique||[]).filter(x=>x.date!==today);doc.historique.push({date:today,instagram:ig,facebook:fb});doc.historique=doc.historique.slice(-200);
+  const body={message:'Abonnés réseaux du '+today,content:btoa(unescape(encodeURIComponent(JSON.stringify(doc,null,1)+'\n'))),branch:'main'};if(sha)body.sha=sha;
+  const p=await fetch(`https://api.github.com/repos/${REPO}/contents/${RS}`,{method:'PUT',headers:Object.assign({'Content-Type':'application/json'},H),body:JSON.stringify(body)});
+  if(!p.ok)throw new Error(p.status);RSD=doc;rsShow();toast('Abonnés enregistrés !')}catch(err){toast('Échec de l’enregistrement ('+err.message+')')}};
 /* statistiques */
 fetch('/admin/stats.json?'+Date.now()).then(r=>r.ok?r.json():null).then(st=>{if(!st)return;
  const nf=n=>n==null?'–':Number(n).toLocaleString('fr-FR');
@@ -439,8 +463,6 @@ fetch('/admin/stats.json?'+Date.now()).then(r=>r.ok?r.json():null).then(st=>{if(
  const cards=$$('#v-home .stat');
  const set=(i,v,sub)=>{if(!cards[i])return;cards[i].querySelector('.val').textContent=nf(v);cards[i].querySelector('.soon').textContent=sub};
  if(st.ga){set(0,st.ga.vues,ev(st.ga.vues,st.ga.vues_prec)||'7 derniers jours');set(1,st.ga.visiteurs,ev(st.ga.visiteurs,st.ga.visiteurs_prec)||'7 derniers jours')}
- if(st.instagram)set(2,st.instagram.abonnes,st.instagram.evol!=null?(st.instagram.evol>=0?'+':'')+st.instagram.evol+' cette semaine':'Instagram');
- if(st.facebook)set(3,st.facebook.abonnes,st.facebook.evol!=null?(st.facebook.evol>=0?'+':'')+st.facebook.evol+' cette semaine':'Facebook');
  if(st.ga&&Array.isArray(st.ga.jours)&&st.ga.jours.length){const mx=Math.max(1,...st.ga.jours.map(j=>j.vues));const bar=$('#v-home .bar');bar.style.opacity='1';
   bar.innerHTML=st.ga.jours.map(j=>`<div title="${esc(j.date)} : ${j.vues} vues" style="height:${Math.max(4,Math.round(j.vues/mx*100))}%"></div>`).join('');
   const lab=bar.parentElement.querySelector('.mu');if(lab)lab.textContent='mis à jour le '+new Date(st.maj).toLocaleDateString('fr-FR',{day:'numeric',month:'long'})}
