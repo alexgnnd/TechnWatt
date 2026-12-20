@@ -59,6 +59,7 @@ if (env.META_TOKEN) {
   if (ig != null) { const p = weekAgo('instagram'); out.instagram = { abonnes: ig, evol: p == null ? null : ig - p }; } else if (old.instagram) out.instagram = old.instagram;
 } else { if (old.instagram) out.instagram = old.instagram; if (old.facebook) out.facebook = old.facebook; }
 
+out.historique = (out.historique || []).filter((x) => x.date !== out.maj.slice(0, 10));
 out.historique.push({ date: out.maj.slice(0, 10), vues: out.ga?.vues ?? null, instagram: out.instagram?.abonnes ?? null, facebook: out.facebook?.abonnes ?? null });
 out.historique = out.historique.filter((x, i, a) => a.findIndex((y) => y.date === x.date) === i).slice(-120);
 fs.writeFileSync(FILE, JSON.stringify(out, null, 1) + '\n');
