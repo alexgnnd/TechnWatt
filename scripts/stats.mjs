@@ -1,7 +1,7 @@
-// Récupère chaque jour les statistiques du site (Google Analytics) et des réseaux (Meta)
+// Récupère chaque jour les statistiques du site (Google Analytics)
 // et les enregistre dans content/stats.json pour l'accueil de l'administration.
-// Secrets GitHub utilisés : GA_KEY (clé JSON du compte de service), GA_PROPERTY (numéro de propriété),
-// META_TOKEN (jeton de la page), FB_PAGE_ID, IG_USER_ID.
+// Secrets GitHub utilisés : GA_KEY (clé JSON du compte de service), GA_PROPERTY (numéro de propriété).
+// Les abonnés Instagram et Facebook sont saisis à la main dans l'admin (content/reseaux.json).
 import fs from 'node:fs';
 import crypto from 'node:crypto';
 
@@ -40,28 +40,8 @@ if (env.GA_KEY && env.GA_PROPERTY) {
   } catch (e) { console.warn(e.message); if (old.ga) out.ga = old.ga; }
 } else if (old.ga) out.ga = old.ga;
 
-const graph = async (id, fields) => {
-  const r = await fetch(`https://graph.facebook.com/v21.0/${id}?fields=${fields}&access_token=${encodeURIComponent(env.META_TOKEN)}`);
-  const j = await r.json();
-  if (j.error) throw new Error('Meta : ' + j.error.message);
-  return j;
-};
-const weekAgo = (key) => { const h = out.historique.filter((x) => Date.now() - Date.parse(x.date) >= 6.5 * 864e5); const x = h[h.length - 1]; return x ? x[key] : null; };
-if (env.META_TOKEN) {
-  // Jeton utilisateur (on passe par /me/accounts) ou jeton de Page (on lit /me)
-  const F = 'id,name,followers_count,fan_count,instagram_business_account{followers_count}';
-  let page = null;
-  try { const l = await graph('me/accounts', F); console.log('Pages :', (l.data || []).map((x) => x.name).join(' | ')); if (l.data && l.data.length) page = l.data.find((x) => /tech/i.test(x.name)) || null; } catch (e) { console.warn(e.message); }
-  if (!page) try { const m = await graph('me', F); if (/tech/i.test(m.name || '')) page = m; } catch (e) { console.warn(e.message); }
-  if (page) console.log('Page Meta :', page.name, page.id, 'followers', page.followers_count, 'fans', page.fan_count, 'IG', JSON.stringify(page.instagram_business_account || null));
-  const fb = page?.fan_count ?? page?.followers_count;
-  if (fb != null) { const p = weekAgo('facebook'); out.facebook = { abonnes: fb, evol: p == null ? null : fb - p }; } 
-  const ig = page?.instagram_business_account?.followers_count;
-  if (ig != null) { const p = weekAgo('instagram'); out.instagram = { abonnes: ig, evol: p == null ? null : ig - p }; } else if (old.instagram) out.instagram = old.instagram;
-} else { if (old.instagram) out.instagram = old.instagram; if (old.facebook) out.facebook = old.facebook; }
-
 out.historique = (out.historique || []).filter((x) => x.date !== out.maj.slice(0, 10));
-out.historique.push({ date: out.maj.slice(0, 10), vues: out.ga?.vues ?? null, instagram: out.instagram?.abonnes ?? null, facebook: out.facebook?.abonnes ?? null });
+out.historique.push({ date: out.maj.slice(0, 10), vues: out.ga?.vues ?? null });
 out.historique = out.historique.filter((x, i, a) => a.findIndex((y) => y.date === x.date) === i).slice(-120);
 fs.writeFileSync(FILE, JSON.stringify(out, null, 1) + '\n');
-console.log('Statistiques mises à jour :', JSON.stringify({ ga: out.ga && { vues: out.ga.vues, visiteurs: out.ga.visiteurs }, instagram: out.instagram, facebook: out.facebook }));
+console.log('Statistiques mises à jour :', JSON.stringify({ ga: out.ga && { vues: out.ga.vues, visiteurs: out.ga.visiteurs } }));
