@@ -1,4 +1,5 @@
 ---
+seo_description: 'Apple Watch Series 12 : nouveaux capteurs santé, puce S11, recharge plus rapide, boîtier céramique et prix en France. Toutes les nouveautés de la montre.'
 titre: 'Apple Watch Series 12 : de nouveaux capteurs pour veiller sur votre santé'
 rubrique: tech-objets
 date: 2026-11-16

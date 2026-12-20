@@ -1,4 +1,5 @@
 ---
+seo_description: 'Le rouge revient chez Apple pour les 20 ans de (RED) ! Les produits (PRODUCT)RED : lesquels, à quel prix et pour quelle cause.'
 titre: Apple voit rouge !
 rubrique: tech-objets
 date: 2026-12-01

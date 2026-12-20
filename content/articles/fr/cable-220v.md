@@ -1,4 +1,5 @@
 ---
+seo_description: 'Recharger sa voiture électrique sur une prise 220 V classique : durée, puissance, sécurité, prise renforcée ou non. Le guide simple pour bien démarrer.'
 titre: 'Recharger sur une prise 220 V'
 rubrique: watt-actualites
 date: '2026-12-01'

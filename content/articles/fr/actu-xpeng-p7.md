@@ -1,4 +1,5 @@
 ---
+seo_description: 'XPeng P7 en Europe en 2027 : design de coupé, autonomie, recharge, prix attendu et date de sortie en France de la nouvelle berline électrique chinoise.'
 titre: 'XPeng P7 : la berline électrique arrive en Europe en 2027 !'
 rubrique: watt-actualites
 date: 2026-11-28

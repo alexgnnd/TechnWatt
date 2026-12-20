@@ -1,4 +1,5 @@
 ---
+seo_description: 'Volkswagen ID. Cross 52 kWh : avis, autonomie réelle sur route et autoroute, recharge en 24 min, conduite assistée, coffre et prix. Le bon choix ?'
 titre: "À bord de l'ID. Cross : le futur best-seller de Volkswagen !"
 rubrique: watt-a-bord
 date: '2026-12-20'

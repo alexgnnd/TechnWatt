@@ -1,4 +1,5 @@
 ---
+seo_description: 'La Renault Twingo E-Tech revient en 100 % électrique sous les 20 000 € ! Prix, 263 km d''autonomie, équipements et date de sortie de la petite citadine.'
 titre: "Renault Twingo E-Tech : la Twingo revient, électrique et sous les 20 000 €"
 rubrique: watt-actualites
 date: 2026-11-07

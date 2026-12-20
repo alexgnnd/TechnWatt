@@ -1,4 +1,5 @@
 ---
+seo_description: 'Kia EV2 : le petit SUV électrique fabriqué en Europe. Prix, autonomie, batteries, recharge et date de sortie en France, tout ce qu''il faut savoir.'
 titre: "Kia EV2 : le petit SUV qui voit grand"
 rubrique: watt-actualites
 date: '2026-11-08'

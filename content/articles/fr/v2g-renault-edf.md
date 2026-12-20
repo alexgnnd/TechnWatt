@@ -1,4 +1,5 @@
 ---
+seo_description: 'Recharge bidirectionnelle V2G avec Renault et EDF : comment la voiture électrique peut réduire la facture d''électricité. Fonctionnement, gains, modèles.'
 titre: Votre voiture électrique peut-elle vraiment réduire votre facture d’électricité ?
 rubrique: watt-actualites
 date: 2026-12-08

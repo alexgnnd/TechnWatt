@@ -1,4 +1,5 @@
 ---
+seo_description: 'Le bilan tech 2026 : iPhone pliable, lunettes connectées, agents IA, smartphones et objets connectés. Tout ce qu''il faut retenir de l''année en un article.'
 une: false
 a_cote: true
 une_ordre: 1

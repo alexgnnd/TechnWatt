@@ -1,4 +1,5 @@
 ---
+seo_description: 'La nouvelle Nintendo Switch 2 à batterie remplaçable passe à 429,99 € au lieu de 499,99 €. Ce qui change avec cette version et si c''est le moment d''acheter.'
 titre: "Switch 2 : la nouvelle version en promo !"
 rubrique: tech-objets
 date: '2026-12-05'

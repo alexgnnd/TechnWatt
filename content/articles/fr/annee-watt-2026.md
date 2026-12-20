@@ -1,4 +1,5 @@
 ---
+seo_description: 'Le bilan 2026 de la voiture électrique : ventes record en France, retour de la Twingo, bornes de recharge, règles européennes. Tout ce qu''il faut retenir.'
 une: false
 a_cote: true
 une_ordre: 1

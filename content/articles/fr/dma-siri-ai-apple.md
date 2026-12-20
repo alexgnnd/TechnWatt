@@ -1,4 +1,5 @@
 ---
+seo_description: 'Pourquoi Siri AI ne fonctionne pas sur les iPhone en France ? Le DMA, la loi européenne qu''Apple met en cause, expliqué simplement, avec ce qui pourrait changer.'
 titre: "Siri AI absent des iPhone en France : le DMA expliqué simplement"
 rubrique: tech-smartphones
 date: '2026-11-28'

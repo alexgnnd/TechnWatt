@@ -1,4 +1,5 @@
 ---
+seo_description: 'Qrevo, Saros, Curv, Edge, Flow : quel robot aspirateur laveur Roborock choisir ? Les différences expliquées simplement et nos 5 modèles recommandés.'
 titre: 'Perdu dans la gamme Roborock ? Suivez le guide !'
 rubrique: tech-objets
 date: '2026-12-20'

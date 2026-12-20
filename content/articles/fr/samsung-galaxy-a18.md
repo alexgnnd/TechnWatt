@@ -1,4 +1,5 @@
 ---
+seo_description: 'Samsung Galaxy A18 : grand écran, triple capteur photo et six ans de mises à jour pour moins de 300 €. Caractéristiques, prix et avis.'
 titre: "Galaxy A18 : fait pour durer"
 rubrique: tech-smartphones
 date: '2026-12-01'

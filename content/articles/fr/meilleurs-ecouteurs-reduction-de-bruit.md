@@ -1,4 +1,5 @@
 ---
+seo_description: 'Les 5 meilleurs écouteurs sans fil à réduction de bruit en 2026 : AirPods Pro, Sony, Bose, Samsung… Comparatif, prix et le bon choix selon votre usage.'
 titre: 'Les 5 meilleurs écouteurs sans fil à réduction de bruit !'
 rubrique: tech-objets
 date: '2026-12-20'

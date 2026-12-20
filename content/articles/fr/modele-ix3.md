@@ -1,4 +1,5 @@
 ---
+seo_description: 'BMW iX3 Neue Klasse : notre avis sur le SUV électrique. Panoramic iDrive, autonomie réelle sur autoroute, recharge à 400 kW, confort et prix.'
 titre: "À bord du BMW iX3 : Panoramic iDrive, 400 kW et une vraie autonomie d'autoroute"
 rubrique: watt-a-bord
 date: 2026-11-14

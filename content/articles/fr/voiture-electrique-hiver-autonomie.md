@@ -1,4 +1,5 @@
 ---
+seo_description: 'Combien d''autonomie perd une voiture électrique en hiver ? Les chiffres réels, le rôle de la pompe à chaleur et nos conseils pour limiter la perte.'
 une: false
 a_cote: true
 une_ordre: 1

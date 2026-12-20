@@ -1,4 +1,5 @@
 ---
+seo_description: 'Quelle voiture électrique neuve choisir à moins de 25 000 € ? Dacia Spring, Twingo, ë-C3, ID. Polo… Comparatif des prix, autonomies et équipements.'
 titre: "Quelle voiture électrique choisir à moins de 25 000 € ?"
 date: '2026-12-15'
 actualites: true

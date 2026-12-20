@@ -1,4 +1,5 @@
 ---
+seo_description: 'Renault Megane E-Tech 2027 : notre avis sur la compacte électrique restylée. Nouvelle batterie, autonomie, recharge, Gemini à bord et prix.'
 titre: 'À bord de la Megane E-Tech : plus affûtée, mais toujours perfectible'
 rubrique: watt-a-bord
 date: 2026-12-09
