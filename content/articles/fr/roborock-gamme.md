@@ -62,7 +62,7 @@ brouillon: false
 seo_description: 'Qrevo, Saros, Curv, Edge, Flow : quel robot aspirateur laveur Roborock choisir ? Les différences expliquées simplement et nos 5 modèles recommandés.'
 ---
 
-Ouvrir la boutique Roborock, c’est un peu comme lire la carte d’un restaurant écrite par un ingénieur : une quinzaine de robots aux noms presque identiques, des prix qui vont du simple au double et des fiches techniques remplies de pascals ! Bonne nouvelle, il n’est pas nécessaire de tout comprendre pour bien choisir : quatre questions suffisent.
+Ouvrir la boutique Roborock, c’est un peu comme lire la carte d’un restaurant écrite par un ingénieur : une quinzaine de robots aux noms et aux fiches techniques presque identiques et des prix qui vont du simple au double ! Bonne nouvelle, il n’est pas nécessaire de tout comprendre pour bien choisir : quatre questions suffisent.
 
 ## Question 1 : la maison complique-t-elle la vie du robot ?
 
