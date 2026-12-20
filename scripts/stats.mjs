@@ -32,9 +32,10 @@ if (env.GA_KEY && env.GA_PROPERTY) {
     const metrics = [{ name: 'screenPageViews' }, { name: 'activeUsers' }];
     const tot = await gaReport(t, { dateRanges: [{ startDate: '7daysAgo', endDate: 'yesterday', name: 'cur' }, { startDate: '14daysAgo', endDate: '8daysAgo', name: 'prev' }], metrics });
     const val = (name, i) => { const row = (tot.rows || []).find((r) => (r.dimensionValues || []).some((d) => d.value === name)); return row ? Number(row.metricValues[i].value) : 0; };
+    const all = await gaReport(t, { dateRanges: [{ startDate: '2015-08-14', endDate: 'today' }], metrics });
     const days = await gaReport(t, { dateRanges: [{ startDate: '7daysAgo', endDate: 'yesterday' }], dimensions: [{ name: 'date' }], metrics, orderBys: [{ dimension: { dimensionName: 'date' } }] });
     out.ga = {
-      vues: val('cur', 0), visiteurs: val('cur', 1), vues_prec: val('prev', 0), visiteurs_prec: val('prev', 1),
+      vues: val('cur', 0), visiteurs: val('cur', 1), vues_total: Number(all.rows?.[0]?.metricValues[0].value || 0), visiteurs_total: Number(all.rows?.[0]?.metricValues[1].value || 0), vues_prec: val('prev', 0), visiteurs_prec: val('prev', 1),
       jours: (days.rows || []).map((r) => ({ date: r.dimensionValues[0].value.replace(/(\d{4})(\d{2})(\d{2})/, '$1-$2-$3'), vues: Number(r.metricValues[0].value) })),
     };
   } catch (e) { console.warn(e.message); if (old.ga) out.ga = old.ga; }
