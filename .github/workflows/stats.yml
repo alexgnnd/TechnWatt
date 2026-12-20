@@ -23,7 +23,7 @@ jobs:
           GA_KEY: ${{ secrets.GA_KEY }}
           GA_PROPERTY: ${{ secrets.GA_PROPERTY || '565315959' }}
           META_TOKEN: ${{ secrets.META_TOKEN }}
-          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || '61597009184740' }}
+          FB_PAGE_ID: ${{ secrets.FB_PAGE_ID || 'me' }}
           IG_USER_ID: ${{ secrets.IG_USER_ID }}
       - name: Enregistrer et republier le site
         run: |
