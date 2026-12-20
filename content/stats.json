@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T13:04:56.151Z",
+ "maj": "2026-12-20T13:09:02.120Z",
  "historique": [
   {
    "date": "2026-12-20",
@@ -9,6 +9,8 @@
  "ga": {
   "vues": 1918,
   "visiteurs": 14,
+  "vues_total": 2923,
+  "visiteurs_total": 78,
   "vues_prec": 642,
   "visiteurs_prec": 67,
   "jours": [
