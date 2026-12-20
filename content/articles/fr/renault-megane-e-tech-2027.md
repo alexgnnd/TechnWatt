@@ -46,7 +46,7 @@ prix: 37 900 €
 prix_note: prix de départ, finition Techno, avant aides
 encadre_note: ''
 une: true
-une_ordre: 1
+une_ordre: 2
 une_titre: ''
 une_texte: ''
 une_image: ''
