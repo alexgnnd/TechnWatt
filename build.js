@@ -790,6 +790,8 @@ ${SITE}/#contact
     fs.writeFileSync(path.join(OUT, 'admin', 'data.json'), JSON.stringify(data));
     const st = path.join(ROOT, 'content', 'stats.json');
     if (fs.existsSync(st)) fs.copyFileSync(st, path.join(OUT, 'admin', 'stats.json'));
+    const rs = path.join(ROOT, 'content', 'reseaux.json');
+    if (fs.existsSync(rs)) fs.copyFileSync(rs, path.join(OUT, 'admin', 'reseaux.json'));
   } catch (e) { console.warn('Données de l’administration impossibles :', e.message); }
   console.log(`TechnWatt : ${out.fr.arts.length} articles, ${out.fr.cmps.length} comparatif(s), ${urls.length} pages, pub ${ADS ? 'active' : 'en attente'}, GA ${GA ? 'actif' : 'en attente'}.`);
 }
