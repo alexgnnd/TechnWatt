@@ -51,9 +51,10 @@ if (env.META_TOKEN) {
   // Jeton utilisateur (on passe par /me/accounts) ou jeton de Page (on lit /me)
   const F = 'id,name,followers_count,fan_count,instagram_business_account{followers_count}';
   let page = null;
-  try { const l = await graph('me/accounts', F); if (l.data && l.data.length) page = l.data.find((x) => /tech/i.test(x.name)) || l.data[0]; } catch (e) { console.warn(e.message); }
+  try { const l = await graph('me/accounts', F); console.log('Pages :', (l.data || []).map((x) => x.name).join(' | ')); if (l.data && l.data.length) page = l.data.find((x) => /tech/i.test(x.name)) || l.data[0]; } catch (e) { console.warn(e.message); }
   if (!page) try { page = await graph('me', F); } catch (e) { console.warn(e.message); }
-  const fb = page?.followers_count ?? page?.fan_count;
+  if (page) console.log('Page Meta :', page.name, page.id, 'followers', page.followers_count, 'fans', page.fan_count, 'IG', JSON.stringify(page.instagram_business_account || null));
+  const fb = page?.fan_count ?? page?.followers_count;
   if (fb != null) { const p = weekAgo('facebook'); out.facebook = { abonnes: fb, evol: p == null ? null : fb - p }; } else if (old.facebook) out.facebook = old.facebook;
   const ig = page?.instagram_business_account?.followers_count;
   if (ig != null) { const p = weekAgo('instagram'); out.instagram = { abonnes: ig, evol: p == null ? null : ig - p }; } else if (old.instagram) out.instagram = old.instagram;
