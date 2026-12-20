@@ -67,7 +67,7 @@ Volkswagen annonce 14,4 à 14,5 kWh/100 km en cycle mixte pour la version 52 kWh
 
 ## Autonomie réelle
 
-Avec 52 kWh utiles, l'ID. Cross promet jusqu'à 426 km en cycle WLTP, et la réalité se situe plutôt entre 300 et 385 km selon le rythme, la saison et la part d'autoroute. Les relevés les plus sobres correspondent à environ 385 km sur un parcours exigeant mais varié, alors qu'une conduite dynamique ramène le rayon d'action sous la barre des 300 km. Côté recharge rapide, le chiffre de 105 kW peut sembler modeste sur le papier, mais il cache une très bonne nouvelle : la courbe de recharge reste quasiment plate, autour de 96 kW en moyenne entre 10 et 80 %, si bien que l'opération prend un peu moins des 24 minutes annoncées par Volkswagen, de quoi boire un café et repartir ! À la maison, la recharge en courant alternatif monte à 11 kW.
+Avec 52 kWh utiles, l'ID. Cross promet jusqu'à 426 km en cycle WLTP, et la réalité se situe plutôt entre 300 et 385 km selon le rythme, la saison et la part d'autoroute. Les relevés les plus sobres correspondent à environ 385 km sur un parcours exigeant mais varié, alors qu'une conduite dynamique ramène le rayon d'action sous la barre des 300 km. Côté recharge rapide, le chiffre de 105 kW peut sembler modeste sur le papier, mais il cache une très bonne nouvelle : la courbe de recharge reste quasiment plate, autour de 96 kW en moyenne entre 10 et 80 %, si bien que l'opération prend un peu moins des 24 minutes annoncées par Volkswagen, de quoi boire un café et repartir ! Sur autoroute, la consommation homologuée grimpe à 19 kWh/100 km, ce qui laisse environ 190 km entre deux arrêts si l'on recharge de 10 à 80 %, soit à peu près deux heures de route avant une pause de moins de 24 minutes ! À la maison, la recharge en courant alternatif monte à 11 kW.
 
 ![](img/idcross-arriere.jpg)
 
@@ -85,7 +85,7 @@ C'est là que l'ID. Cross fait la différence avec l'ID. Polo ! Long de 4,15 mè
 
 ## Aides à la conduite
 
-Dès la finition d'entrée, l'ID. Cross embarque le Lane Assist pour le maintien dans la voie, le Front Assist pour le freinage d'urgence et l'aide au stationnement Park Pilot. La finition Life ajoute le régulateur de vitesse adaptatif et la caméra de recul, tandis que la Style passe aux phares Matrix LED IQ.Light. En option, le Travel Assist prend en charge la direction et les distances sur autoroute.
+Dès la finition d'entrée, l'ID. Cross embarque le Lane Assist pour le maintien dans la voie, le Front Assist pour le freinage d'urgence et l'aide au stationnement Park Pilot. La finition Life ajoute le régulateur de vitesse adaptatif et la caméra de recul, tandis que la Style passe aux phares Matrix LED IQ.Light. Et c'est là que l'ID. Cross marque des points, avec une conduite assistée parmi les meilleures du marché ! En option, il reçoit le Connected Travel Assist, la dernière génération de l'assistant de conduite semi-autonome de Volkswagen, regroupé dans les packs IQ.DRIVE sur la Life et IQ.DRIVE Pro sur la Style et la R-Line. Il gère à la fois la trajectoire, la vitesse et la distance avec le véhicule qui précède, et il le fait avec un naturel bluffant, sans ces petits coups de volant ou ces freinages brusques qui agacent sur bien des concurrents ! Il sait même reconnaître les feux tricolores, une rareté dans cette catégorie, et sur autoroute comme sur nationale, il devient vite un copilote auquel il est difficile de renoncer.
 
 ## Prix
 
