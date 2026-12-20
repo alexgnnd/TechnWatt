@@ -171,9 +171,7 @@ html.dark .logo-svg path[fill="#1d1d1f"]{fill:#f5f5f7}
    <button class="btn" type="submit" style="background:var(--green);color:var(--on-green);border:0;padding:9px 16px;border-radius:10px;font-weight:600;cursor:pointer">Enregistrer</button>
    <span id="rs-maj" class="mu" style="font-size:13px"></span>
   </form>
-  <div class="row">
-   <div class="card"><div style="display:flex;justify-content:space-between;gap:10px"><h2>Visites des 7 derniers jours</h2><span class="mu" style="font-size:13px">bientôt</span></div>
-    <div class="bar"><div style="height:30%"></div><div style="height:45%"></div><div style="height:38%"></div><div style="height:60%"></div><div style="height:52%"></div><div style="height:75%"></div><div style="height:90%"></div></div></div>
+  <div style="margin-bottom:18px">
    <a class="cta" href="/admin/cms/#/collections/articles/new"><i class="ti ti-pencil-plus"></i><div><b>Écrire un article</b>Tech ou Watt</div></a>
   </div>
   <div class="grid3">
@@ -184,7 +182,6 @@ html.dark .logo-svg path[fill="#1d1d1f"]{fill:#f5f5f7}
    <a class="card tile" href="/admin/cms/#/collections/comparatifs"><div class="ico" style="background:#FAECE7;color:#993C1D"><i class="ti ti-scale"></i></div><b>Comparatifs</b><div class="mu" id="c-cmp">…</div></a>
    <a class="card tile" href="#media" data-go="media"><div class="ico" style="background:#E1F5EE;color:#0F6E56"><i class="ti ti-photo"></i></div><b>Médiathèque</b><div class="mu" id="c-ph">…</div></a>
    <a class="card tile" href="#icons" data-go="icons"><div class="ico" style="background:#EFEFEF;color:#5E5E5E"><i class="ti ti-icons"></i></div><b>Pictos</b><div class="mu">Tous les pictos du site</div></a>
-   <div class="card"><h2 style="margin-bottom:8px">Derniers articles</h2><div id="latest"></div></div>
   </div>
  </section>
 
@@ -291,7 +288,7 @@ fetch('/admin/data.json?'+Date.now()).then(r=>r.json()).then(d=>{DATA=d;
  const last=d.articles.find(a=>!a.brouillon);
  const day=new Date().toLocaleDateString('fr-FR',{weekday:'long',day:'numeric',month:'long'});
  $('#subline').textContent=day.charAt(0).toUpperCase()+day.slice(1)+(last?' · dernier article : '+fmtDate(last.date):'');
- $('#latest').innerHTML=d.articles.slice(0,4).map(a=>`<a class="it" href="/admin/cms/#/collections/articles/entries/${esc(a.slug)}">${a.image?`<img src="${esc(imgUrl(a.image))}" alt="" loading="lazy">`:'<span class="thumb"></span>'}<span class="t">${esc(a.titre)}</span>${a.brouillon?'<span class="pill p-draft">Brouillon</span>':`<span class="pill ${a.univers==='Tech'?'p-tech':'p-watt'}">${esc(a.univers||'')}</span>`}</a>`).join('');
+ if($('#latest'))$('#latest').innerHTML=d.articles.slice(0,4).map(a=>`<a class="it" href="/admin/cms/#/collections/articles/entries/${esc(a.slug)}">${a.image?`<img src="${esc(imgUrl(a.image))}" alt="" loading="lazy">`:'<span class="thumb"></span>'}<span class="t">${esc(a.titre)}</span>${a.brouillon?'<span class="pill p-draft">Brouillon</span>':`<span class="pill ${a.univers==='Tech'?'p-tech':'p-watt'}">${esc(a.univers||'')}</span>`}</a>`).join('');
  if(cropReady)renderList();if(!$('#v-media').hidden)renderMedia();if(!$('#v-icons').hidden)renderIcons();if(!$('#v-arts').hidden)renderArts();
 }).catch(()=>{$('#subline').textContent='Données indisponibles pour le moment.'});
 let cropReady=false,FOC={},EDIT={},CUR=null,FILTER='home',SORT='date',DEV='pc',PAGE='home',HOME=[];
@@ -464,7 +461,7 @@ fetch('/admin/stats.json?'+Date.now()).then(r=>r.ok?r.json():null).then(st=>{if(
  const set=(i,v,sub)=>{if(!cards[i])return;cards[i].querySelector('.val').textContent=nf(v);cards[i].querySelector('.soon').textContent=sub};
  if(st.ga){set(0,st.ga.vues,ev(st.ga.vues,st.ga.vues_prec)||'7 derniers jours');set(1,st.ga.visiteurs,ev(st.ga.visiteurs,st.ga.visiteurs_prec)||'7 derniers jours')}
  if(st.ga){[['vues_total',0],['visiteurs_total',1]].forEach(([k,i])=>{const t=cards[i]&&cards[i].querySelector('.tot');if(t&&st.ga[k]!=null)t.textContent=nf(st.ga[k])+' depuis le début'})}
- if(st.ga&&Array.isArray(st.ga.jours)&&st.ga.jours.length){const mx=Math.max(1,...st.ga.jours.map(j=>j.vues));const bar=$('#v-home .bar');bar.style.opacity='1';
+ if(st.ga&&Array.isArray(st.ga.jours)&&st.ga.jours.length){const mx=Math.max(1,...st.ga.jours.map(j=>j.vues));const bar=$('#v-home .bar');if(!bar)return;bar.style.opacity='1';
   bar.innerHTML=st.ga.jours.map(j=>`<div title="${esc(j.date)} : ${j.vues} vues" style="height:${Math.max(4,Math.round(j.vues/mx*100))}%"></div>`).join('');
   const lab=bar.parentElement.querySelector('.mu');if(lab)lab.textContent='mis à jour le '+new Date(st.maj).toLocaleDateString('fr-FR',{day:'numeric',month:'long'})}
 }).catch(()=>{});
