@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T12:23:32.092Z",
+ "maj": "2026-12-20T12:27:39.672Z",
  "historique": [
   {
    "date": "2026-12-20",
@@ -7,5 +7,9 @@
    "instagram": null,
    "facebook": null
   }
- ]
+ ],
+ "facebook": {
+  "abonnes": 277,
+  "evol": null
+ }
 }
