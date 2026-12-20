@@ -1,49 +1,65 @@
 ---
-seo_description: 'Qrevo, Saros, Curv, Edge, Flow : quel robot aspirateur laveur Roborock choisir ? Les différences expliquées simplement et nos 5 modèles recommandés.'
-titre: 'Perdu dans la gamme Roborock ? Suivez le guide !'
+une: false
+a_cote: false
+une_ordre: null
+titre: Perdu dans la gamme Roborock ? Suivez le guide !
 rubrique: tech-objets
-date: '2026-12-20'
+date: 2026-12-20
 heure: '16:20'
 categorie: Guide d’achat
 infos: ''
 image: img/rr-hero.jpg
 credit: Roborock
 picto: ''
-note_affiliation: true
-chapo: 'Saros, Qrevo, Curv, Edge, Flow, Sonic, Neo… Chez Roborock, les noms de robots aspirateurs ressemblent à une liste de courses écrite en code secret ! Plutôt que de tout passer en revue, voici quatre questions simples pour trouver le bon modèle, et cinq choix clairs selon le logement et le budget.'
+chapo: Saros, Qrevo, Curv, Edge, Flow… impossible de s'y retrouver dans la gamme Roborock ! Voici enfin un guide clair pour choisir le bon robot aspirateur laveur selon son logement et son budget.
 plus: ''
 moins: ''
 reperes:
-- Quatre questions pour bien choisir
-- Cinq modèles recommandés
-- Le nom du modèle révèle le type de lavage
+  - Quatre questions pour bien choisir
+  - Cinq modèles recommandés
+  - Le nom du modèle révèle le type de lavage
 sources:
-- nom: Roborock France – boutique officielle
-  url: https://fr.roborock.com/
-- nom: Roborock – communiqué CES 2026
-  url: https://newsroom.roborock.com/gl/news/ces-2026-roborock-releases-the-world-s-first-robotic-vacuum-with-wheel-leg-architecture-as-it-joins-hands-with-real-madrid-football-club-
-- nom: Clubic – Roborock au CES 2026
-  url: https://www.clubic.com/actualite-593641-ces-2026-roborock-veut-en-finir-avec-les-limites-des-robots-aspirateurs.html
-- nom: Labo Maison – Saros 20 et Qrevo Curv 2 Flow
-  url: https://labomaison.com/entretien/aspirateur-balai/roborock-saros-20-qrevo-curv-2-flow-f25-ace-pro/
-- nom: L’Éclaireur Fnac – Roborock à l’IFA 2026
-  url: https://leclaireur.fnac.com/article/690459-ifa-2026-roborock-enchaine-les-nouveautes-et-fait-monter-un-robot-dans-les-escaliers/
-- nom: Journal du Geek – test du Saros 20
-  url: https://www.journaldugeek.com/test/test-roborock-saros-20-est-il-vraiment-le-meilleur-robot-aspirateur-de-2026/
-- nom: Roborock – différences Qrevo Edge et Qrevo Curv
-  url: https://support.roborock.com/hc/en-us/articles/43425136966681-What-are-the-differences-between-Qrevo-Edge-S5A-and-Qrevo-Curv-S5X
-- nom: Tom’s Guide – Saros 10 et S8 MaxV Ultra
-  url: https://www.aol.com/roborock-saros-10-vs-s8-082243838.html
-- nom: Labo Maison – test du Qrevo S Pro
-  url: https://labomaison.com/entretien/aspirateur-robot/roborock-qrevo-s-pro/
-- nom: Clubic – Qrevo S Pro à 299,99 € sur Amazon
-  url: https://www.clubic.com/bons-plans-643984-a-glisser-sous-le-sapin-pour-299-99-ce-robot-roborock-qrevo-s-pro-lave-seche-et-evite-les-obstacles.html
-- nom: Futura – Qrevo Edge 2 à 549,99 € sur Amazon
-  url: https://futura-sciences.com/conso/bons-plans/amazon-roborock-qrevo-edge-2-aspire-tout-son-passage-meme-son-prix-chez-amazon-11563
-- nom: Clubic – Saros 20 en promo sur Amazon
-  url: https://www.clubic.com/bons-plans-617272-avant-le-prime-day-amazon-fait-deja--500-l-aspirateur-robot-premium-saros-20-de-roborock-note-9-10.html
-- nom: The Home Picker – la gamme Roborock 2026
-  url: https://thehomepicker.com/roborock-2026-lineup-saros-vs-qrevo-vs-q/
+  - nom: Roborock France – boutique officielle
+    url: https://fr.roborock.com/
+  - nom: Roborock – communiqué CES 2026
+    url: https://newsroom.roborock.com/gl/news/ces-2026-roborock-releases-the-world-s-first-robotic-vacuum-with-wheel-leg-architecture-as-it-joins-hands-with-real-madrid-football-club-
+  - nom: Clubic – Roborock au CES 2026
+    url: https://www.clubic.com/actualite-593641-ces-2026-roborock-veut-en-finir-avec-les-limites-des-robots-aspirateurs.html
+  - nom: Labo Maison – Saros 20 et Qrevo Curv 2 Flow
+    url: https://labomaison.com/entretien/aspirateur-balai/roborock-saros-20-qrevo-curv-2-flow-f25-ace-pro/
+  - nom: L’Éclaireur Fnac – Roborock à l’IFA 2026
+    url: https://leclaireur.fnac.com/article/690459-ifa-2026-roborock-enchaine-les-nouveautes-et-fait-monter-un-robot-dans-les-escaliers/
+  - nom: Journal du Geek – test du Saros 20
+    url: https://www.journaldugeek.com/test/test-roborock-saros-20-est-il-vraiment-le-meilleur-robot-aspirateur-de-2026/
+  - nom: Roborock – différences Qrevo Edge et Qrevo Curv
+    url: https://support.roborock.com/hc/en-us/articles/43425136966681-What-are-the-differences-between-Qrevo-Edge-S5A-and-Qrevo-Curv-S5X
+  - nom: Tom’s Guide – Saros 10 et S8 MaxV Ultra
+    url: https://www.aol.com/roborock-saros-10-vs-s8-082243838.html
+  - nom: Labo Maison – test du Qrevo S Pro
+    url: https://labomaison.com/entretien/aspirateur-robot/roborock-qrevo-s-pro/
+  - nom: Clubic – Qrevo S Pro à 299,99 € sur Amazon
+    url: https://www.clubic.com/bons-plans-643984-a-glisser-sous-le-sapin-pour-299-99-ce-robot-roborock-qrevo-s-pro-lave-seche-et-evite-les-obstacles.html
+  - nom: Futura – Qrevo Edge 2 à 549,99 € sur Amazon
+    url: https://futura-sciences.com/conso/bons-plans/amazon-roborock-qrevo-edge-2-aspire-tout-son-passage-meme-son-prix-chez-amazon-11563
+  - nom: Clubic – Saros 20 en promo sur Amazon
+    url: https://www.clubic.com/bons-plans-617272-avant-le-prime-day-amazon-fait-deja--500-l-aspirateur-robot-premium-saros-20-de-roborock-note-9-10.html
+  - nom: The Home Picker – la gamme Roborock 2026
+    url: https://thehomepicker.com/roborock-2026-lineup-saros-vs-qrevo-vs-q/
+asin: ''
+lien_abord: ''
+galerie: []
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une_titre: ''
+une_texte: ''
+une_image: ''
+une_image_ordi: ''
+note_affiliation: true
+brouillon: false
+seo_description: 'Qrevo, Saros, Curv, Edge, Flow : quel robot aspirateur laveur Roborock choisir ? Les différences expliquées simplement et nos 5 modèles recommandés.'
 ---
 
 Ouvrir la boutique Roborock, c’est un peu comme lire la carte d’un restaurant écrite par un ingénieur : une quinzaine de robots aux noms presque identiques, des prix qui vont du simple au double et des fiches techniques remplies de pascals ! Bonne nouvelle, il n’est pas nécessaire de tout comprendre pour bien choisir : quatre questions suffisent.
