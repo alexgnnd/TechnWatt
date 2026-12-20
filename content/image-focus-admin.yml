@@ -1169,6 +1169,6 @@ images:
     zoom: 100
   - src: img/idcross-hero.jpg
     fit: cover
-    x: 50
-    'y': 65
+    x: 57
+    'y': 58
     zoom: 100
