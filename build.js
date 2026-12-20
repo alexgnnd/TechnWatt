@@ -750,9 +750,18 @@ ${SITE}/#contact
     const WD = path.join(ROOT, 'webp');
     if (fs.existsSync(WD)) {
       const have = new Set(fs.readdirSync(WD));
-      const sw = (html) => html.replace(/(<img\b[^>]*?\bsrc=")((?:\.\.\/|\/)?)img\/([^"\/]+)\.(?:jpe?g|png)"/gi, (m, a, pre, n) => have.has(n + '.webp') ? `${a}${pre}webp/${n}.webp"` : m)
+      const hs = new Set(fs.existsSync(path.join(WD, 's')) ? fs.readdirSync(path.join(WD, 's')) : []);
+      const hm = new Set(fs.existsSync(path.join(WD, 'm')) ? fs.readdirSync(path.join(WD, 'm')) : []);
+      const SZ = '(max-width: 760px) 100vw, 60vw';
+      const set = (pre, n) => { const w = n + '.webp'; const parts = []; if (hs.has(w)) parts.push(`${pre}webp/s/${w} 640w`); if (hm.has(w)) parts.push(`${pre}webp/m/${w} 1080w`); if (!parts.length) return ''; parts.push(`${pre}webp/${w} 1600w`); return parts.join(', '); };
+      let first = '';
+      const sw = (html) => html.replace(/<img\b[^>]*>/gi, (tag) => tag.replace(/(\bsrc=")((?:\.\.\/|\/)?)img\/([^"\/]+)\.(?:jpe?g|png)"/i, (m, a, pre, n) => { if (!have.has(n + '.webp')) return m; const ss = /\bsrcset=/.test(tag) ? '' : set(pre, n); return `${a}${pre}webp/${n}.webp"` + (ss ? ` srcset="${ss}" sizes="${SZ}"` : ''); }))
         .replace(/(<source\b[^>]*?\bsrcset=")((?:\.\.\/|\/)?)img\/([^"\/]+)\.(?:jpe?g|png)"/gi, (m, a, pre, n) => have.has(n + '.webp') ? `${a}${pre}webp/${n}.webp"` : m);
-      const walkH = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => { const fp = path.join(d, e.name); if (e.isDirectory()) { if (!['img', 'webp', 'admin'].includes(e.name)) walkH(fp); } else if (e.name.endsWith('.html')) fs.writeFileSync(fp, sw(fs.readFileSync(fp, 'utf8'))); });
+      const walkH = (d) => fs.readdirSync(d, { withFileTypes: true }).forEach((e) => { const fp = path.join(d, e.name); if (e.isDirectory()) { if (!['img', 'webp', 'admin'].includes(e.name)) walkH(fp); } else if (e.name.endsWith('.html')) { let h = sw(fs.readFileSync(fp, 'utf8'));
+        h = h.replace('<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&amp;display=swap" rel="stylesheet"/>', '<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&amp;display=swap" rel="stylesheet" media="print" onload="this.media=\'all\'"/><noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..800&amp;display=swap" rel="stylesheet"/></noscript>');
+        const fi = h.match(/<main[\s\S]*?<img\b[^>]*\bsrc="([^"]+\.webp)"(?:\s+srcset="([^"]+)")?/i);
+        if (fi && !h.includes('rel="preload" as="image"')) h = h.replace('</head>', `<link rel="preload" as="image" href="${fi[1]}"${fi[2] ? ` imagesrcset="${fi[2]}" imagesizes="${SZ}"` : ''} fetchpriority="high"/></head>`);
+        fs.writeFileSync(fp, h); } });
       walkH(OUT);
     }
   } catch (e) { console.warn('webp', e.message); }
