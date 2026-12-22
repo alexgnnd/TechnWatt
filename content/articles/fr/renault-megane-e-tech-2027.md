@@ -59,9 +59,9 @@ brouillon: false
 ## L’essentiel en 30 secondes
 
 - **Une recharge nettement plus rapide** : de 10 à 80 % en 26 minutes, avec une courbe bien plus régulière.
-- **Une conduite plus précise**, avec une direction affinée et une conduite à une pédale plus complète.
-- **Toujours pratique** au quotidien et accueillante pour une famille.
-- **Les limites** : une autonomie sur autoroute bien loin des 501 km annoncés, un confort ferme en jantes de 20 pouces, et un prix à partir de 37 900 €.
+- **Une conduite plus précise**, et toujours une compacte pratique, accueillante pour une famille.
+- **À surveiller** : une autonomie sur autoroute un peu juste, et un confort un peu ferme avec les grandes jantes de 20 pouces.
+- **Un prix qui devient intéressant** : à partir de 37 900 €, et 33 070 € avec la prime Coup de Pouce pour les foyers qui y ont droit.
 
 La Megane E-Tech garde son format de compacte facile à vivre : 4,20 m de long, cinq portes et une silhouette qui ne bouscule pas ses habitudes. Cette mise à jour se joue surtout sous la carrosserie et à bord : la batterie change de chimie et gagne en capacité, tandis que l'habitacle accueille Google Gemini et une conduite à une pédale plus complète. Les premiers essais presse viennent de tomber, tour du propriétaire !
 
