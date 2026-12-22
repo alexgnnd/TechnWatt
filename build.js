@@ -771,6 +771,15 @@ ${SITE}/#contact
     const NF = path.join(ROOT, 'src', 'neumorphism.css'), IX = path.join(OUT, 'index.html');
     if (fs.existsSync(NF) && fs.existsSync(IX)) fs.writeFileSync(IX, fs.readFileSync(IX, 'utf8').replace('</head>', '<style id="neu">' + fs.readFileSync(NF, 'utf8') + '</style></head>'));
   } catch (e) { console.warn('neu', e.message); }
+  // Encadré « L'essentiel en 30 secondes »
+  try {
+    const TLCSS = '<style id="tldr">html body details.tldr{padding:0!important;box-shadow:0 6px 18px rgba(10,125,59,.18)!important;background:#eef8f1!important;border:0!important}.tldr{margin:24px 0 30px;border-radius:16px;overflow:hidden}.tldr summary::before{display:none!important;content:none!important}.tldr summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:9px 12px!important;background:linear-gradient(135deg,#0a7d3b,#27b658);color:#fff}.tldr summary::-webkit-details-marker{display:none}.tl-i{flex:none;width:30px;height:30px;border-radius:10px;background:rgba(255,255,255,.18);display:grid;place-items:center}.tldr summary span{flex:1;min-width:0}.tldr summary b{display:block;font-size:.84rem;line-height:1.25;letter-spacing:-.01em;color:#fff!important}.tldr summary small{display:block;font-size:.7rem;opacity:.85;margin-top:2px;color:#fff}.tldr summary::after{content:"";flex:none;width:24px;height:24px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 24 24%27 fill=%27none%27 stroke=%27%230a7d3b%27 stroke-width=%273%27 stroke-linecap=%27round%27%3E%3Cpath d=%27M6 9l6 6 6-6%27/%3E%3C/svg%3E") center/13px no-repeat;transition:transform .25s}.tldr[open] summary::after{transform:rotate(180deg)}.tldr ul{margin:0!important;padding:14px 18px 14px 34px!important}.tldr li{margin:0 0 8px;line-height:1.45}.tldr li:last-child{margin-bottom:0}html.sec-tech .tldr summary{background:linear-gradient(135deg,#0058b8,#3d9bff)}html.sec-tech details.tldr{background:#eef4fd!important;box-shadow:0 6px 18px rgba(0,88,184,.18)!important}@media (prefers-color-scheme:dark){html body details.tldr{background:#1c1c1e!important}html body .tldr li{color:#e5e5ea!important}}</style>';
+    fs.readdirSync(OUT).filter((f) => f.endsWith('.html')).forEach((f) => {
+      const F = path.join(OUT, f); let h = fs.readFileSync(F, 'utf8');
+      const re = /(<h[24][^>]*>L(?:’|')essentiel en 30 secondes<\/h[24]>)\s*(<ul>[\s\S]*?<\/ul>)/;
+      if (re.test(h)) { h = h.replace(re, '<details class="tldr"><summary><i class="tl-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6M12 2v3"/></svg></i><span><b>Pas le temps de tout lire maintenant : voici l’essentiel !</b><small>Lecture : 30 secondes</small></span></summary>$2</details>').replace('</head>', TLCSS + '</head>'); fs.writeFileSync(F, h); }
+    });
+  } catch (e) { console.warn('tldr', e.message); }
   // Bandeau « Dernières actus » sur l'accueil FR
   try {
     const IXF = path.join(OUT, 'index.html');

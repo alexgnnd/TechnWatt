@@ -38,6 +38,13 @@ note_affiliation: true
 brouillon: false
 ---
 
+## L’essentiel en 30 secondes
+
+- **Une bonne citadine** : confortable, agréable en ville, mais moins à l’aise à haute vitesse.
+- **Une autonomie optimiste** : 320 km neuve, 285 km affichés aujourd’hui, et une estimation qui ne colle pas à la réalité.
+- **Une avalanche de bugs** : application jamais connectée, aides à la conduite capricieuses, Bluetooth instable, et six passages en concession sans solution.
+- **Et pourtant, la révélation** : silence, couple immédiat et recharge à la maison, impossible de revenir au thermique !
+
 Tout commence avec la première édition du leasing social. L'occasion était trop belle : une Citroën ë-C3 You, citadine électrique toute neuve, pour un loyer mensuel imbattable. Sur le papier, l'affaire parfaite pour une deuxième voiture, celle des petits trajets du quotidien, de l'école, des courses et des rendez-vous en ville.
 
 Sauf que la vie a d'autres plans, la deuxième voiture est finalement devenue la seule. C'était parti pour trois ans de leasing. Trois ans pour apprendre à vivre avec l'électrique… et avec une voiture qui n'a jamais vraiment fini d'être mise au point !
