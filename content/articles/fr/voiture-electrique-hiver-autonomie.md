@@ -44,6 +44,13 @@ note_affiliation: false
 brouillon: false
 ---
 
+## L’essentiel en 30 secondes
+
+- **Environ 22 % d’autonomie en moins à 0 °C** en moyenne, et jusqu’à 38 % de perte par grand froid.
+- **Le vrai coupable, c’est le chauffage**, bien plus que la batterie froide, surtout sur les petits trajets répétés.
+- **Le geste qui change tout** : préchauffer la voiture pendant qu’elle est encore branchée, et privilégier sièges et volant chauffants.
+- **Pas d’inquiétude** : une batterie froide n’est pas usée, elle retrouve tous ses kilomètres au printemps.
+
 ## Combien de kilomètres s’envolent ?
 
 Il n’existe pas un chiffre unique, car tout dépend de la température, du trajet et du modèle, mais les grandes études donnent un ordre de grandeur assez clair. D’après une analyse portant sur 34 modèles pendant l’hiver 2025-2026, une voiture électrique conserve en moyenne 78 % de son autonomie à 0 °C par rapport à un temps doux, et seulement 70 % autour de -7 °C. Autrement dit, une citadine qui parcourt 300 km au printemps en fera plutôt 210 à 230 par une froide matinée de janvier !
