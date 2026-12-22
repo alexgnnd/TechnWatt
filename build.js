@@ -569,7 +569,7 @@ function legalView(lang) {
 
   const apropos = `<h2>À propos</h2>
 <p>TechnWatt est un média indépendant consacré à la voiture électrique et aux nouvelles technologies. Actualités, essais, analyses et comparatifs : l’objectif est de rendre ces sujets accessibles et concrets.</p>
-<h4>Qui écrit</h4><p>Moi, Alex, et personne d'autre. J'écris parce que ces sujets me passionnent et que j'ai envie de les partager.</p>
+<h4>Qui écrit</h4><p>Moi, Alex, et personne d'autre. J'ai travaillé huit ans dans la presse automobile, une expérience qui m'a donné quelques bons réflexes que j'essaie d'appliquer ici : vérifier mes sources, croiser les informations et expliquer les choses simplement.</p><p>TechnWatt est un projet que je mène pour le plaisir, mais avec sérieux. Chaque article me demande du temps, entre les recherches, l'écriture et la relecture, même avec l'aide de l'intelligence artificielle. Elle me fait gagner du temps, mais le travail de fond reste le même.</p>
 <h4>Et l'intelligence artificielle ?</h4><p>Autant le dire franchement : je me fais aider par Claude, l'IA d'Anthropic. Je lui dicte quoi écrire, elle reformule et met en page. Le sujet, les informations et la validation finale viennent de moi : un article n'est jamais mis en ligne sans avoir été relu et corrigé.</p>
 <h4>Je me trompe parfois</h4><p>Ça arrive, et je préfère le corriger vite. Si vous voyez une erreur, écrivez-moi par le <a href="#contact">formulaire de contact</a> : je vérifie et je rectifie.</p>`;
 
