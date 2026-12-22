@@ -31,6 +31,13 @@ sources:
 seo_description: 'Acheter une voiture électrique d’occasion sans se tromper : état de santé de la batterie, garantie, câbles, pompe à chaleur et nouvelle prime 2026. Les bons réflexes.'
 ---
 
+## L’essentiel en 30 secondes
+
+- **Exiger l’état de santé de la batterie** : au-dessus de 90 %, c’est idéal.
+- **Vérifier la garantie batterie restante**, et si la batterie est achetée ou louée.
+- **Contrôler la recharge rapide et les câbles**, et penser à la pompe à chaleur si vous habitez une région froide.
+- **Profiter de la nouvelle prime** pour les électriques d’occasion achetées chez un professionnel.
+
 Le marché explose : 177 886 voitures électriques d’occasion ont changé de mains en France en 2025, soit 30 % de plus qu’en 2024, et les prix deviennent enfin vraiment intéressants ! Acheter une électrique de seconde main n’est pas plus compliqué qu’une thermique, c’est même souvent plus simple puisqu’il n’y a ni embrayage, ni courroie, ni vidange à surveiller, mais quelques points précis font toute la différence entre la bonne affaire et la mauvaise surprise.
 
 ## Exiger l’état de santé de la batterie

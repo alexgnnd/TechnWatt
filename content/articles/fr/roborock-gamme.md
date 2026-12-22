@@ -62,6 +62,13 @@ brouillon: false
 seo_description: 'Qrevo, Saros, Curv, Edge, Flow : quel robot aspirateur laveur Roborock choisir ? Les différences expliquées simplement et nos 5 modèles recommandés.'
 ---
 
+## L’essentiel en 30 secondes
+
+- **Quatre questions suffisent pour choisir** : la complexité du logement, la hauteur des meubles, le type de sol et le budget.
+- **Le meilleur rapport qualité-prix** : le Qrevo S Pro, à 589,99 €.
+- **Pour laver ou passer sous les meubles** : le Qrevo Curv 2 Flow et son rouleau, ou le Qrevo Edge 2, très plat.
+- **Pour les maisons compliquées** : le Saros 20 franchit les seuils, et le Saros Z70 ramasse même les chaussettes avec son bras articulé.
+
 Ouvrir la boutique Roborock, c’est un peu comme lire la carte d’un restaurant écrite par un ingénieur : une quinzaine de robots aux noms et aux fiches techniques presque identiques et des prix qui vont du simple au double ! Bonne nouvelle, il n’est pas nécessaire de tout comprendre pour bien choisir : quatre questions suffisent.
 
 ## Question 1 : la maison complique-t-elle la vie du robot ?

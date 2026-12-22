@@ -53,6 +53,13 @@ note_affiliation: true
 brouillon: false
 ---
 
+## L’essentiel en 30 secondes
+
+- **La nouvelle Peugeot e-208** ouvre le bal d’une année riche en nouveautés.
+- **L’électrique à 20 000 €** arrive avec la Volkswagen ID. Every1.
+- **Des sportives électriques** : Renault 5 Turbo 3E, Alpine A110, Porsche Boxster et Cayman.
+- **Les nouveaux venus** : l’arrivée de Xiaomi, deux XPeng et la rumeur d’une petite Tesla.
+
 Petites citadines abordables, sportives de rêve, nouveaux venus chinois : 2027 va gâter les amateurs de voitures électriques ! Certains modèles sont déjà presque prêts, d'autres n'existent encore que sous forme de concept, voire de rumeur. Voici notre classement des dix plus attendus.
 
 ## 1. Peugeot e-208 : la nouvelle génération

@@ -54,6 +54,13 @@ sources:
     url: https://evkx.net/de/models/volkswagen/id._cross/id._cross_155_kw/chargingcurve/
 ---
 
+## L’essentiel en 30 secondes
+
+- **Un T-Cross électrique** posé et rassurant, avec enfin de vrais boutons.
+- **Une autonomie réelle de 300 à 385 km** avec la batterie de 52 kWh, et une recharge de 10 à 80 % en moins de 24 minutes.
+- **Une conduite assistée parmi les meilleures du marché**, avec une habitabilité en hausse face à l’ID. Polo.
+- **Le hic, c’est le prix** : plus de 40 000 € avec la grande batterie bien équipée, trop cher face à la concurrence.
+
 Après l'ID. Polo, Volkswagen décline sa nouvelle citadine électrique en petit SUV, et le résultat a tout du T-Cross qui aurait troqué son réservoir contre une batterie ! Même plateforme MEB+ à traction avant, même retour au bon sens côté commandes, mais quelques centimètres de plus partout et une position de conduite surélevée qui plaît tant en ville. Côté style, en revanche, Volkswagen a joué la carte de la sagesse, peut-être un peu trop : lignes propres, aucune faute de goût, mais un design qui manque franchement de caractère. La finition R-Line, avec ses pare-chocs spécifiques, ses jantes de 19 pouces et ses vitres arrière surteintées, lui donne enfin un peu de personnalité, sauf qu'en France elle n'est proposée qu'avec la petite batterie de 37 kWh, dommage ! Assemblé à Pampelune, en Espagne, aux côtés du Skoda Epiq, l'ID. Cross arrive en France d'abord avec sa grosse batterie de 52 kWh et son moteur de 211 ch, la version à laquelle cet À bord s'intéresse.
 
 ## Au volant
