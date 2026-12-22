@@ -1,5 +1,4 @@
 ---
-seo_description: 'Le bilan tech 2026 : iPhone pliable, lunettes connectées, agents IA, smartphones et objets connectés. Tout ce qu''il faut retenir de l''année en un article.'
 une: false
 a_cote: true
 une_ordre: 1
@@ -44,11 +43,12 @@ une_image: img/iphone-duo-couleurs.jpg
 une_image_ordi: ''
 note_affiliation: false
 brouillon: false
+seo_description: "Le bilan tech 2026 : iPhone pliable, lunettes connectées, agents IA, smartphones et objets connectés. Tout ce qu'il faut retenir de l'année en un article."
 ---
 
 ## L’essentiel en 30 secondes
 
-- **L’année du pliable**, avec l’arrivée d’un iPhone qui se plie.
+- **L’année du pliable**, avec l’arrivée de l’iPhone Duo.
 - **L’IA passe des assistants aux agents**, capables d’agir à notre place.
 - **Les lunettes connectées** s’imposent comme l’objet star de l’année.
 - **Le choc des prix** : la mémoire flambe et les appareils coûtent plus cher.
