@@ -59,11 +59,13 @@ Sur les plus anciennes Renault Zoe et Nissan Leaf, un piège existe : la batteri
 
 Une électrique d’occasion doit être livrée avec ses câbles de recharge, et ce sont des accessoires qui coûtent cher à racheter. Il faut aussi vérifier la puissance acceptée, en courant alternatif pour la recharge à la maison comme en recharge rapide sur autoroute, car certains modèles anciens ou d’entrée de gamme rechargent très lentement, ce qui change complètement la vie sur les longs trajets.
 
+Surtout, mieux vaut écarter tout modèle dépourvu de recharge rapide en courant continu (DC) : sans elle, impossible de recharger en une demi-heure sur les bornes rapides, et le moindre long trajet devient une expédition !
+
 L’idéal reste de tester une recharge sur une borne rapide pendant l’essai, pour voir si la puissance monte correctement et si tout fonctionne.
 
-## Chercher la pompe à chaleur
+## Ne pas faire l’impasse sur la pompe à chaleur
 
-C’est l’option qui fait la différence en hiver ! Une pompe à chaleur chauffe l’habitacle en consommant beaucoup moins d’énergie qu’un chauffage classique, et préserve ainsi une bonne partie de l’autonomie quand il fait froid. Volant et sièges chauffants sont aussi de précieux alliés, car ils réchauffent les occupants en dépensant bien moins que le chauffage de tout l’habitacle.
+Dans une région froide, et si le budget le permet, c’est l’option à privilégier ! Une pompe à chaleur chauffe l’habitacle en consommant beaucoup moins d’énergie qu’un chauffage classique, et préserve ainsi une bonne partie de l’autonomie quand le thermomètre descend. Volant et sièges chauffants sont aussi de précieux alliés, car ils réchauffent les occupants en dépensant bien moins que le chauffage de tout l’habitacle.
 
 ## Jeter un œil aux pneus
 
