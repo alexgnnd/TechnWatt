@@ -771,6 +771,26 @@ ${SITE}/#contact
     const NF = path.join(ROOT, 'src', 'neumorphism.css'), IX = path.join(OUT, 'index.html');
     if (fs.existsSync(NF) && fs.existsSync(IX)) fs.writeFileSync(IX, fs.readFileSync(IX, 'utf8').replace('</head>', '<style id="neu">' + fs.readFileSync(NF, 'utf8') + '</style></head>'));
   } catch (e) { console.warn('neu', e.message); }
+  // Bandeau « Dernières actus » sur l'accueil FR
+  try {
+    const IXF = path.join(OUT, 'index.html');
+    if (fs.existsSync(IXF)) {
+      const AD = path.join(ROOT, 'content', 'articles', 'fr');
+      let arts = fs.readdirSync(AD).filter((f) => f.endsWith('.md')).map((f) => { const d = matter(fs.readFileSync(path.join(AD, f), 'utf8')).data || {}; return { slug: f.replace(/\.md$/, ''), ...d }; })
+        .filter((a) => !a.brouillon && a.titre && a.date)
+        .map((a) => ({ ...a, ts: new Date(String(a.date instanceof Date ? a.date.toISOString().slice(0, 10) : a.date).slice(0, 10) + 'T' + (a.heure || '08:00') + ':00+01:00').getTime() }))
+        .filter((a) => a.ts <= Date.now() + 36e5)
+        .sort((x, y) => y.ts - x.ts);
+      { const T = arts.filter((a) => /^tech/.test(a.rubrique || '')).slice(0, 2), W = arts.filter((a) => !/^tech/.test(a.rubrique || '')).slice(0, 2); arts.length = 0; arts.push(...[...T, ...W].sort((x, y) => y.ts - x.ts)); }
+      const ago = (ts) => { const m = Math.max(1, Math.round((Date.now() - ts) / 6e4)); if (m < 60) return 'il y a ' + m + ' min'; const h = Math.round(m / 60); if (h < 24) return 'il y a ' + h + ' h'; const j = Math.round(h / 24); return j === 1 ? 'hier' : 'il y a ' + j + ' j'; };
+      const items = arts.map((a) => { const tech = /^tech/.test(a.rubrique || ''); return '<a class="na-i" href="/' + esc(a.slug) + '" data-ts="' + a.ts + '"><span class="na-u ' + (tech ? 'na-t' : 'na-w') + '">' + (tech ? 'Tech' : 'Watt') + '</span><span class="na-h">' + ago(a.ts) + '</span><span class="na-x">' + esc(a.titre) + '</span></a>'; }).join('');
+      const css = '<style id="na">section.na{padding:0!important;margin:0!important}.na{border-bottom:1px solid rgba(0,0,0,.06);background:#fff}.na .wrap{display:flex;align-items:center;gap:14px;padding-top:10px;padding-bottom:10px}.na-l{flex:none;display:flex;align-items:center;gap:8px;font-size:.72rem;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#1d1d1f;position:relative;z-index:2;background:inherit;padding-right:6px}.na-l i{width:8px;height:8px;border-radius:50%;background:#ff3b30}.na-s{flex:1;min-width:0;overflow:hidden;-webkit-mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent);mask:linear-gradient(90deg,transparent,#000 4%,#000 96%,transparent)}.na-tr{display:flex;gap:10px;width:max-content;animation:naM 45s linear infinite}.na-s:hover .na-tr{animation-play-state:paused}@keyframes naM{to{transform:translateX(-50%)}}@media (prefers-reduced-motion:reduce){.na-tr{animation-duration:120s}}.na-i{flex:0 0 auto;max-width:340px;display:flex;align-items:baseline;gap:8px;padding:8px 14px;border-radius:12px;background:#f5f5f7;text-decoration:none;color:#1d1d1f;font-size:.86rem;line-height:1.3}.na-i:hover{background:#e8e8ed}.na-u{font-size:.66rem;font-weight:800;letter-spacing:.06em;text-transform:uppercase}.na-w{color:#0a7d3b}.na-t{color:#0058b8}.na-h{font-size:.72rem;color:#6e6e73;white-space:nowrap}.na-x{font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}@media(max-width:899px){.na .wrap{gap:10px;padding-top:8px;padding-bottom:8px}.na-i{max-width:78vw}.na-l span{display:none}}@media (prefers-color-scheme:dark){.na-l{color:#f5f5f7}.na{background:#000;border-color:#1c1c1e}.na-i{background:#1c1c1e;color:#f5f5f7}.na-i:hover{background:#2c2c2e}.na-w{color:#4ade80}.na-t{color:#5aa9ff}.na-h{color:#a1a1a6}}</style>';
+      const js = '<script>(function(){var n=Date.now();document.querySelectorAll(".na-i").forEach(function(a){var t=+a.dataset.ts,m=Math.max(1,Math.round((n-t)/6e4)),s;if(m<60)s="il y a "+m+" min";else{var h=Math.round(m/60);if(h<24)s="il y a "+h+" h";else{var j=Math.round(h/24);s=j===1?"hier":"il y a "+j+" j"}}a.querySelector(".na-h").textContent=s;});})();</script>';
+      const band = '<section class="na" aria-label="Dernières actualités"><div class="wrap"><span class="na-l"><i></i><span>Dernières actus</span></span><div class="na-s"><div class="na-tr">' + items + items.replace(/<a class="na-i"/g, '<a class="na-i" aria-hidden="true" tabindex="-1"') + '</div></div></div></section>' + js;
+      let h = fs.readFileSync(IXF, 'utf8');
+      if (items && !h.includes('class="na"')) { h = h.replace('</header>', '</header>' + band).replace('</head>', css + '</head>'); fs.writeFileSync(IXF, h); }
+    }
+  } catch (e) { console.warn('na', e.message); }
   for (const dir of ['img', 'webp', 'admin']) {
     if (fs.existsSync(path.join(ROOT, dir))) fs.cpSync(path.join(ROOT, dir), path.join(OUT, dir), { recursive: true });
   }
