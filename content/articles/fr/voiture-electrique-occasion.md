@@ -45,7 +45,7 @@ Depuis le 4 septembre 2026, plusieurs constructeurs et distributeurs, dont Renau
 
 Le passeport batterie européen, accessible par QR code, deviendra obligatoire pour les batteries mises sur le marché à partir du 18 février 2027, mais il ne concernera pas les voitures déjà en circulation : pour l’occasion actuelle, le certificat reste la seule vraie garantie.
 
-![](img/occasion-zoe-concession.jpg)
+![](img/ev3-route-avant.jpg "Kia")
 
 ## Vérifier ce qu’il reste de garantie batterie
 
