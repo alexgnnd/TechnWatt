@@ -52,6 +52,13 @@ note_affiliation: false
 brouillon: false
 ---
 
+## L’essentiel en 30 secondes
+
+- **Près d’un acheteur sur deux** choisit désormais l’électrique en France.
+- **Un boom porté** par l’essence à plus de 2 euros et une avalanche de nouveautés, dont la Twingo électrique.
+- **La recharge suit**, avec des bornes de plus en plus nombreuses.
+- **L’Europe assouplit la fin du thermique**, et 2027 dira ce qu’il en sera pour 2035.
+
 ## Le marché bascule
 
 En 2026, les records sont tombés les uns après les autres, au point que la voiture électrique n’a plus rien d’un marché de niche. Dès le premier semestre, 241 563 voitures électriques ont été immatriculées en France, soit 62 % de plus qu’un an plus tôt, avec une part record de 30 % en juin. L’été a confirmé la tendance, puisque l’électrique a représenté 35,1 % des immatriculations neuves en juillet selon le service statistique du ministère de la Transition écologique, avant d’atteindre 47 % en novembre selon AAA Data, devançant pour la première fois l’ensemble des motorisations hybrides, restées à 40 % !

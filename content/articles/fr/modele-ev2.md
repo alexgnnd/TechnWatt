@@ -45,6 +45,13 @@ sources:
     url: https://www.autocar.co.uk/car-review/kia/ev2
 ---
 
+## L’essentiel en 30 secondes
+
+- **Fabriqué en Europe**, l’EV2 démarre à 26 670 € avec la technologie des Kia plus chers.
+- **Une autonomie qui dépasse les promesses** : 325 km relevés en été avec la petite batterie, pour 308 km homologués.
+- **Une recharge rapide de 10 à 80 % en 30 minutes**, et la possibilité d’alimenter des appareils avec la fonction V2L.
+- **Les limites** : un coffre un peu juste et une pompe à chaleur en option.
+
 Assemblé à Žilina, en Slovaquie, sur la plateforme E-GMP de Kia, l'EV2 démarre à 26 670 € en finition Light. Il reprend une bonne partie de la technologie des modèles plus chers de la marque, dans un gabarit de 4,06 m taillé pour la ville.
 
 ## Au volant

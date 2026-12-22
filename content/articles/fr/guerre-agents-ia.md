@@ -52,6 +52,13 @@ note_affiliation: false
 brouillon: false
 ---
 
+## L’essentiel en 30 secondes
+
+- **Des assistants qui agissent** : ils font les courses, trient les mails et réservent à votre place.
+- **Dots d’OpenAI**, réservé aux abonnés payants, et **Muse de Meta**, gratuit pour l’essentiel, sont arrivés en France en décembre.
+- **Google et Apple** n’ont pas encore lancé leur équivalent chez nous.
+- **Le vrai prix, ce sont vos données** : mails, agenda, comptes… à confier les yeux ouverts.
+
 Depuis Iron Man, beaucoup rêvent d’un assistant capable de tout gérer à leur place. Le rêve prend forme ! Mais tous les géants ne sont pas sur la même ligne de départ : Google attend son feu vert pour l’Europe, et Apple reste à quai.
 
 ## De l’assistant qui répond à l’assistant qui agit

@@ -41,6 +41,13 @@ note_affiliation: false
 brouillon: false
 ---
 
+## L’essentiel en 30 secondes
+
+- **Le V2G**, c’est une voiture qui renvoie de l’électricité au réseau quand la demande grimpe.
+- **Le propriétaire est rémunéré** ou voit le coût de sa recharge baisser, selon le contrat.
+- **Renault et EDF** annoncent une offre élargie pour l’été 2027.
+- **La batterie reste protégée** : le système garde toujours une réserve pour vos trajets.
+
 Et si votre voiture électrique pouvait aussi vous rapporter quelque chose lorsqu’elle reste garée devant la maison ? C’est la promesse de la recharge bidirectionnelle. Au lieu de simplement recevoir de l’électricité, la batterie peut en restituer une partie au réseau. Une évolution qui transforme la voiture en petite réserve d’énergie… et qui pourrait alléger la facture.
 
 ## Le V2G, c’est quoi exactement ?
