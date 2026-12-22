@@ -785,7 +785,7 @@ ${SITE}/#contact
     const IXF = path.join(OUT, 'index.html');
     if (fs.existsSync(IXF)) {
       const AD = path.join(ROOT, 'content', 'articles', 'fr');
-      let arts = fs.readdirSync(AD).filter((f) => f.endsWith('.md')).map((f) => { const d = matter(fs.readFileSync(path.join(AD, f), 'utf8')).data || {}; return { slug: f.replace(/\.md$/, ''), ...d }; })
+      let arts = fs.readdirSync(AD).filter((f) => f.endsWith('.md')).map((f) => { const d = matter(fs.readFileSync(path.join(AD, f), 'utf8')).data || {}; return { slug: f.replace(/\.md$/, ''), ...d }; }).concat(fs.existsSync(path.join(ROOT, 'content', 'comparatifs', 'fr')) ? fs.readdirSync(path.join(ROOT, 'content', 'comparatifs', 'fr')).filter((f) => f.endsWith('.md')).map((f) => { const d = matter(fs.readFileSync(path.join(path.join(ROOT, 'content', 'comparatifs', 'fr'), f), 'utf8')).data || {}; return { slug: f.replace(/\.md$/, ''), rubrique: 'watt-comparatif', ...d }; }) : [])
         .filter((a) => !a.brouillon && a.titre && a.date)
         .map((a) => ({ ...a, ts: new Date(String(a.date instanceof Date ? a.date.toISOString().slice(0, 10) : a.date).slice(0, 10) + 'T' + (a.heure || '08:00') + ':00+01:00').getTime() }))
         .filter((a) => a.ts <= Date.now() + 36e5)
