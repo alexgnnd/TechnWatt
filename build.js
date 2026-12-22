@@ -31,10 +31,11 @@ const GUIDE = (() => {
   const batteries = read('guide-batteries');
   const hiver = read('guide-hiver');
   const aides = read('guide-aides');
+  const occasion = read('guide-occasion');
   const idees = read('guide-idees');
   const glossaire = read('guide-glossaire');
   return {
-    sections: [comprendre, batteries, recharge, hiver, aides, idees, glossaire].map((x) => x.section).filter(Boolean),
+    sections: [comprendre, batteries, recharge, hiver, aides, occasion, idees, glossaire].map((x) => x.section).filter(Boolean),
     accueil_tuiles: accueil.tuiles || {},
     pictogrammes_hiver: hiver.pictogrammes || {},
     pictogrammes_reseaux: reseaux.pictogrammes || {},
@@ -402,7 +403,7 @@ function buildLang(lang) {
   page = page.replace('<!--BENTO-->', bentoHtml);
   const latest = feed.filter((a) => !bento.some((s) => s.slug === a.slug)).slice(0, 8).map(miniOf).join('\n');
   page = page.replace('<!--LATEST-->', latest);
-  page = page.replace('<!--GSDATA-->', GUIDE && lang === 'fr' ? '<script>window.GSDATA=' + JSON.stringify((GUIDE.sections || []).map((s) => ({ id: s.id, tag: s.tag || '', titre: s.titre || '' }))).replace(/</g, '\\u003c') + ';</script>' : '');
+  page = page.replace('<!--GSDATA-->', GUIDE && lang === 'fr' ? '<script>window.GSDATA=' + JSON.stringify((GUIDE.sections || []).filter((s) => s.accueil !== false).map((s) => ({ id: s.id, tag: s.tag || '', titre: s.titre || '' }))).replace(/</g, '\\u003c') + ';</script>' : '');
   const allNews = feed.map((a) => {
     const R = RUBS[a.rubrique] || {};
     const img = pic(a) ? `<figure aria-hidden="true" class="photo mini-ph has-img"><img alt="" loading="lazy" src="${esc(rel(pic(a)))}"/></figure>` : '<figure aria-hidden="true" class="photo mini-ph"><span></span></figure>';
