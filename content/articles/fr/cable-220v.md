@@ -23,6 +23,14 @@ sources:
   - { nom: "SDES, ministère de la Transition écologique", url: "https://www.statistiques.developpement-durable.gouv.fr/40-millions-de-voitures-en-circulation-en-france-au-1er-janvier-2026" }
   - { nom: "Kia (manuel du propriétaire)", url: "https://ownersmanual.kia.com/" }
 ---
+
+## L’essentiel en 30 secondes
+
+- **Lent mais suffisant** : environ 100 km récupérés en 7 heures, soit une à deux recharges par semaine pour la plupart des conducteurs.
+- **Programmer la recharge en heures creuses** pour payer moins cher.
+- **Jamais de rallonge ni de multiprise**, et toujours une prise murale en bon état.
+- **La prise renforcée** recharge plus vite et rassure si l’installation électrique a quelques années.
+
 Il porte plusieurs noms : câble de recharge occasionnelle, câble domestique ou câble « mode 2 ». Mais c'est toujours le même objet ! D'un côté, une fiche de prise classique. Au milieu, un boîtier de contrôle qui surveille la recharge. De l'autre, le connecteur qui se branche sur la voiture. Avec lui, chaque prise électrique devient un point de recharge : au garage, dans une maison de vacances ou chez des amis.
 
 ## Est-il fourni avec la voiture ?

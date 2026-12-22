@@ -46,6 +46,13 @@ note_affiliation: false
 brouillon: false
 ---
 
+## L’essentiel en 30 secondes
+
+- **L’année du pliable**, avec l’arrivée d’un iPhone qui se plie.
+- **L’IA passe des assistants aux agents**, capables d’agir à notre place.
+- **Les lunettes connectées** s’imposent comme l’objet star de l’année.
+- **Le choc des prix** : la mémoire flambe et les appareils coûtent plus cher.
+
 ## Smartphones : l’année du pliable
 
 ![](/img/iphone-duo-messagerie.jpg "Apple")

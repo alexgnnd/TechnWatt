@@ -76,6 +76,13 @@ note_affiliation: true
 brouillon: false
 ---
 
+## L’essentiel en 30 secondes
+
+- **L’espace d’une compacte** dans 4,16 m, avec un coffre de 441 litres grâce à son grand double fond.
+- **Une autonomie réelle d’environ 375 km** en usage mixte avec la grande batterie de 61 kWh.
+- **Un nouveau système multimédia** sous Android Automotive, qui garde des touches physiques pour la clim.
+- **À partir de 29 995 €**, face à la Renault 5 et à l’ID. Polo, avec une recharge rapide de 10 à 80 % en 30 minutes environ.
+
 Première Hyundai 100 % électrique de la catégorie des citadines, la Ioniq 3 a été conçue en Europe et sort de l'usine turque d'İzmit. Elle se mesure à la Renault 5 et à la Volkswagen ID. Polo, avec un prix de départ de 29 995 € avant aides.
 
 ## Au volant

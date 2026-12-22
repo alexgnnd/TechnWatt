@@ -66,6 +66,13 @@ note_affiliation: true
 brouillon: false
 ---
 
+## L’essentiel en 30 secondes
+
+- **Un prix choc** : 19 490 €, environ 15 000 € une fois la prime déduite pour les foyers qui y ont droit.
+- **Très sobre en ville**, autour de 10 à 12 kWh/100 km, pour 263 km d’autonomie homologuée.
+- **Jusqu’à 24 aides à la conduite** et des sièges arrière coulissants qui portent le coffre à 360 litres.
+- **Le piège** : la recharge rapide n’est pas de série, il faut le pack Advanced Charge en option.
+
 C'est d'abord son prix qui fait tourner les têtes. Affichée 19 490 €, la Twingo tombe autour de 15 000 € une fois la prime déduite pour les foyers qui y ont droit. À ce tarif, il y a peu de concurrence sérieuse. Renault l'a mise au point en moins de deux ans, un record maison.
 
 ## Au volant

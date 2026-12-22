@@ -14,6 +14,14 @@ chapo: >-
   Image juste, son surprenant, batterie sérieuse, installation en dix secondes.
   Le « presque » tient en un mot : ventilateur.
 ---
+
+## L’essentiel en 30 secondes
+
+- **Une nacelle très pratique** pour projeter au mur comme au plafond.
+- **Google TV et Netflix intégrés d’origine**, avec jusqu’à 4,5 heures de batterie pour enchaîner deux films sans prise.
+- **Le vrai défaut** : un ventilateur qui continue de souffler en veille.
+- **Un prix divisé par deux** : lancé à 599 €, il passe désormais sous les 300 €.
+
 Un vidéoprojecteur portable, c'est toujours le même marché : on troque de la lumière contre de la liberté. Le JMGO PicoFlix pousse le curseur un peu plus loin que les autres grâce à deux arguments, une vraie batterie et un pied rotatif. Acheté et utilisé pendant plusieurs soirées, voici ce qu'il vaut.
 
 ## Ce qu'il a dans le ventre

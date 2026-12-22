@@ -55,6 +55,13 @@ note_affiliation: true
 brouillon: false
 ---
 
+## L’essentiel en 30 secondes
+
+- **Avec un iPhone** : les AirPods Pro 3. **Avec un Samsung** : les Galaxy Buds4 Pro.
+- **Les plus complets** : les Sony WF-1000XM6, pour tous les smartphones.
+- **Les plus silencieux** : les Bose QuietComfort Ultra Earbuds, parfaits pour les grands voyageurs.
+- **La bonne affaire** : les soundcore Liberty 5, à moins de 100 €, et des prix qui baissent souvent de 20 à 30 % pendant les fêtes.
+
 ## Les critères qui comptent vraiment
 
 Le premier critère est évidemment **l’efficacité de la réduction de bruit**, et les meilleurs modèles effacent aujourd’hui autour de 90 % des bruits ambiants mesurés en laboratoire, de quoi transformer un trajet en train ou en avion ! Le **téléphone utilisé** compte presque autant, car les AirPods tirent le meilleur de l’iPhone et les Galaxy Buds celui des smartphones Samsung, alors que Sony, Bose et soundcore fonctionnent aussi bien avec les deux.
