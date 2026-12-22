@@ -777,7 +777,7 @@ ${SITE}/#contact
     fs.readdirSync(OUT).filter((f) => f.endsWith('.html')).forEach((f) => {
       const F = path.join(OUT, f); let h = fs.readFileSync(F, 'utf8');
       const re = /(<h[24][^>]*>L(?:’|')essentiel en 30 secondes<\/h[24]>)\s*(<ul>[\s\S]*?<\/ul>)/;
-      if (re.test(h)) { h = h.replace(re, '<details class="tldr"><summary><i class="tl-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6M12 2v3"/></svg></i><span><b>Pas le temps de tout lire maintenant : voici l’essentiel en 4 points !</b></span></summary>$2<button type="button" class="tl-x" onclick="var d=this.closest(\'details\');d.open=false;d.scrollIntoView({block:\'nearest\'})">Finalement, je vais prendre le temps de tout lire !</button></details>').replace('</head>', TLCSS + '</head>'); fs.writeFileSync(F, h); }
+      if (re.test(h)) { h = h.replace(re, '<details class="tldr"><summary><i class="tl-i"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2M9 2h6M12 2v3"/></svg></i><span><b>Pas le temps de tout lire maintenant : voici l’essentiel en 4 points !</b></span></summary>$2<button type="button" class="tl-x" onclick="var d=this.closest(\'details\');d.open=false;d.scrollIntoView({block:\'nearest\'})">Finalement, je veux en savoir plus !</button></details>').replace('</head>', TLCSS + '</head>'); fs.writeFileSync(F, h); }
     });
   } catch (e) { console.warn('tldr', e.message); }
   // Bandeau « Dernières actus » sur l'accueil FR
