@@ -781,6 +781,7 @@ ${SITE}/#contact
         .map((a) => ({ ...a, ts: new Date(String(a.date instanceof Date ? a.date.toISOString().slice(0, 10) : a.date).slice(0, 10) + 'T' + (a.heure || '08:00') + ':00+01:00').getTime() }))
         .filter((a) => a.ts <= Date.now() + 36e5)
         .sort((x, y) => y.ts - x.ts);
+      { const H0 = fs.readFileSync(IXF, 'utf8'), m0 = H0.indexOf('<main'), d0 = H0.indexOf('id="derniers"'); const TU = new Set(m0 > -1 && d0 > m0 ? [...H0.slice(m0, d0).matchAll(/href="\/([a-z0-9-]+)"/g)].map((x) => x[1]) : []); arts = arts.filter((a) => !TU.has(a.slug)); }
       { const T = arts.filter((a) => /^tech/.test(a.rubrique || '')).slice(0, 2), W = arts.filter((a) => !/^tech/.test(a.rubrique || '')).slice(0, 2); arts.length = 0; arts.push(...[...T, ...W].sort((x, y) => y.ts - x.ts)); }
       const ago = (ts) => { const m = Math.max(1, Math.round((Date.now() - ts) / 6e4)); if (m < 60) return 'il y a ' + m + ' min'; const h = Math.round(m / 60); if (h < 24) return 'il y a ' + h + ' h'; const j = Math.round(h / 24); return j === 1 ? 'hier' : 'il y a ' + j + ' j'; };
       const items = arts.map((a) => { const tech = /^tech/.test(a.rubrique || ''); return '<a class="na-i" href="/' + esc(a.slug) + '" data-ts="' + a.ts + '"><span class="na-u ' + (tech ? 'na-t' : 'na-w') + '">' + (tech ? 'Tech' : 'Watt') + '</span><span class="na-h">' + ago(a.ts) + '</span><span class="na-x">' + esc(a.titre) + '</span></a>'; }).join('');
