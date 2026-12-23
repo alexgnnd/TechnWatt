@@ -58,7 +58,7 @@ brouillon: false
 - **Un boom porté** par l’essence à plus de 2 euros et une avalanche de nouveautés, dont la Twingo électrique.
 - **La recharge suit**, avec des bornes de plus en plus nombreuses.
 - **L’Europe assouplit la fin du thermique**, et 2027 dira ce qu’il en sera pour 2035.
-- **Pour qui ?** Ceux qui hésitent encore à passer à l’électrique et veulent comprendre où en est le marché.
+- **Le conseil TechnWatt** : vérifiez les aides juste avant de signer, car leurs montants et leurs conditions changent souvent.
 
 ## Le marché bascule
 
