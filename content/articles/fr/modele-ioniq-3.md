@@ -74,6 +74,14 @@ une_image: ''
 une_image_ordi: ''
 note_affiliation: true
 brouillon: false
+note:
+  categorie: Compacte
+  autonomie: 16
+  recharge: 14
+  espace: 15
+  confort: 14
+  techno: 15
+  prix: 15
 ---
 
 ## L’essentiel en 30 secondes

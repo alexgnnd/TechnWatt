@@ -43,6 +43,14 @@ sources:
     url: https://www.motorpoint.co.uk/car-reviews/kia/ev2
   - nom: Autocar
     url: https://www.autocar.co.uk/car-review/kia/ev2
+note:
+  categorie: SUV urbain
+  autonomie: 15
+  recharge: 14
+  espace: 12
+  confort: 14
+  techno: 15
+  prix: 15
 ---
 
 ## L’essentiel en 30 secondes

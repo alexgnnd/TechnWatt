@@ -52,6 +52,14 @@ sources:
     url: https://elektroauto-news.net/news/vw-id-cross-test-schwaeche-beim-laden
   - nom: EVKX
     url: https://evkx.net/de/models/volkswagen/id._cross/id._cross_155_kw/chargingcurve/
+note:
+  categorie: SUV urbain
+  autonomie: 14
+  recharge: 16
+  espace: 14
+  confort: 15
+  techno: 13
+  prix: 11
 ---
 
 ## L’essentiel en 30 secondes

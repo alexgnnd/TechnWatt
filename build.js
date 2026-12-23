@@ -500,6 +500,35 @@ function applyGuide(page, lang) {
   return page;
 }
 
+
+// ===== Notation des voitures (sur 20) =====
+const NOTE_CRIT = [['autonomie', 'Autonomie'], ['recharge', 'Recharge'], ['espace', 'Espace'], ['confort', 'Confort'], ['techno', 'Technologie'], ['prix', 'Prix']];
+const NOTE_CATS = ['Citadine', 'SUV urbain', 'Compacte', 'SUV compact', 'Familiale', 'SUV familial'];
+const NOTE_W = { 'Citadine': [15, 10, 10, 15, 15, 35], 'SUV urbain': [15, 10, 15, 15, 15, 30], 'Compacte': [20, 15, 15, 15, 15, 20], 'SUV compact': [20, 15, 15, 15, 15, 20], 'Familiale': [25, 20, 20, 15, 10, 10], 'SUV familial': [25, 20, 20, 15, 10, 10] };
+const noteFmt = (n) => (Math.round(n * 10) / 10).toFixed(1).replace('.', ',');
+function loadNotes() {
+  const AD = path.join(__dirname, 'content', 'articles', 'fr'); const out = [];
+  if (!fs.existsSync(AD)) return out;
+  for (const f of fs.readdirSync(AD).filter((x) => x.endsWith('.md'))) {
+    const d = matter(fs.readFileSync(path.join(AD, f), 'utf8')).data || {};
+    if (d.brouillon || !d.note || !NOTE_W[d.note.categorie]) continue;
+    const w = NOTE_W[d.note.categorie]; const vals = NOTE_CRIT.map(([k]) => Number(d.note[k]) || 0);
+    const g = vals.reduce((s, v, i) => s + v * w[i], 0) / 100;
+    out.push({ slug: f.replace(/\.md$/, ''), titre: d.titre, image: d.image, cat: d.note.categorie, vals, global: Math.round(g * 10) / 10 });
+  }
+  return out.sort((a, b) => b.global - a.global);
+}
+const NOTES = loadNotes();
+const noteTag = (g) => `<span class="nt-tag" aria-label="Note ${noteFmt(g)} sur 20"><small>Note</small><b>${noteFmt(g)}</b><i style="--p:${Math.round(g / 20 * 100)}%"></i></span>`;
+function classementHtml() {
+  let h = `<h2>Le classement TechnWatt</h2><p class="nt-intro">Toutes les voitures électriques notées par TechnWatt, classées par catégorie, de la mieux notée à la moins bien notée ! Les notes sur 20 s'appuient sur les essais publiés par la presse spécialisée et sur les données des constructeurs, avec des critères pondérés selon ce qu'on attend de chaque catégorie.</p>`;
+  for (const c of NOTE_CATS) {
+    const L = NOTES.filter((n) => n.cat === c); if (!L.length) continue;
+    h += `<h3 class="nt-cat">${c}s</h3><ol class="nt-list">` + L.map((n, i) => `<li><a href="/${n.slug}"><span class="nt-rk">${i + 1}</span><span class="nt-nm">${esc(String(n.titre).replace(/^À bord d[eu]s? (la |le |l’|l')?/i, '').split(' : ')[0])}</span>${noteTag(n.global)}</a></li>`).join('') + `</ol>`;
+  }
+  h += `<h3 class="nt-cat">Comment sont calculées les notes ?</h3><p>Chaque modèle reçoit une note sur 20 pour six critères : l'autonomie, la recharge, l'espace (places et coffre), le confort (suspension, silence, conduite), la technologie (multimédia, planificateur, aides à la conduite) et le prix (tarif réel et équipement). La note globale n'est pas une simple moyenne, car chaque critère pèse plus ou moins lourd selon la catégorie, parce qu'on n'attend pas la même chose d'une citadine que d'un SUV familial ! Pour une citadine, le prix compte pour plus d'un tiers de la note, alors que pour une familiale, ce sont l'autonomie, la recharge et l'espace qui font la différence.</p><div class="nt-wt"><table><thead><tr><th></th>${NOTE_CATS.map((c) => '<th>' + c + '</th>').join('')}</tr></thead><tbody>${NOTE_CRIT.map(([, l], i) => '<tr><th>' + l.split(' ')[0] + '</th>' + NOTE_CATS.map((c) => '<td>' + NOTE_W[c][i] + ' %</td>').join('') + '</tr>').join('')}</tbody></table></div><p class="nt-intro">Les catégories dépendent de la longueur et de la silhouette : citadine à hayon de moins de 4,10 m, SUV urbain de moins de 4,30 m, compacte de 4,10 à 4,50 m, SUV compact de 4,30 à 4,60 m, et au-delà, familiale ou SUV familial.</p>`;
+  return h;
+}
 function legalView(lang) {
   const L = lang === 'en';
   const view = (id, html) => `<div class="view" data-view="infos" hidden="" id="${id}"><section class="alt"><div class="wrap legal">${html}</div></section></div>`;
@@ -573,7 +602,7 @@ function legalView(lang) {
 <h4>Et l'intelligence artificielle ?</h4><p>Autant le dire franchement : je me fais aider par Claude, l'IA d'Anthropic. Je lui dicte quoi écrire, elle reformule et met en page. Le sujet, les informations et la validation finale viennent de moi : un article n'est jamais mis en ligne sans avoir été relu et corrigé.</p>
 <h4>Une question, une remarque ?</h4><p>Une suggestion d'article, une précision ou simplement envie d'échanger : écrivez-moi par le <a href="#contact">formulaire de contact</a>, je lis tous les messages.</p>`;
 
-  return view('apropos', apropos) + view('mentions', mentions) + view('cgu', cgu) + view('confidentialite', conf) + view('contact', contact);
+  return (lang === 'fr' ? view('classement', classementHtml()) : '') + view('apropos', apropos) + view('mentions', mentions) + view('cgu', cgu) + view('confidentialite', conf) + view('contact', contact);
 }
 
 const TXT = {
@@ -699,7 +728,7 @@ function build() {
       if (lang === 'fr') urls.push({ slug: a.slug, lastmod: a.dateModified || a.modified || a.updated || '', titre: a.titre });
     }
     for (const [slug, t, d] of [['guide', "Le guide de l'électrique", "Recharge, autonomie, aides, entretien : le guide pratique de TechnWatt pour bien vivre avec une voiture électrique."],
-      ['recharge', 'Simulateur de recharge électrique', "Estimez le temps et le coût de recharge de votre voiture électrique selon la prise ou la borne utilisée."], ['apropos', 'À propos', "Qui est derrière TechnWatt, le média indépendant de la voiture électrique et des nouvelles technologies."], ['contact', 'Contact', 'Écrire à la rédaction de TechnWatt : questions, informations, partenariats.'], ['mentions', 'Mentions légales', 'Mentions légales du site TechnWatt : éditeur, hébergement, propriété intellectuelle.'], ['cgu', "Conditions générales d'utilisation", "Conditions générales d'utilisation du site TechnWatt."], ['confidentialite', 'Politique de confidentialité', 'Données personnelles, cookies et mesure d’audience sur TechnWatt.']]) {
+      ['recharge', 'Simulateur de recharge électrique', "Estimez le temps et le coût de recharge de votre voiture électrique selon la prise ou la borne utilisée."], ['classement', 'Le classement des voitures électriques', "Le classement TechnWatt des voitures électriques par catégorie, avec une note sur 20 pour chaque modèle."], ['apropos', 'À propos', "Qui est derrière TechnWatt, le média indépendant de la voiture électrique et des nouvelles technologies."], ['contact', 'Contact', 'Écrire à la rédaction de TechnWatt : questions, informations, partenariats.'], ['mentions', 'Mentions légales', 'Mentions légales du site TechnWatt : éditeur, hébergement, propriété intellectuelle.'], ['cgu', "Conditions générales d'utilisation", "Conditions générales d'utilisation du site TechnWatt."], ['confidentialite', 'Politique de confidentialité', 'Données personnelles, cookies et mesure d’audience sur TechnWatt.']]) {
       fs.writeFileSync(path.join(dir, slug + '.html'), finalize(b.page, lang, { slug, title: `${t} | TechnWatt`, ogTitle: t, desc: d, ld: { '@context': 'https://schema.org', '@type': 'WebPage', name: t, url: urlOf(lang, slug), inLanguage: lang } }));
       urls.push({ slug, titre: t });
     }
@@ -771,6 +800,19 @@ ${SITE}/#contact
     const NF = path.join(ROOT, 'src', 'neumorphism.css'), IX = path.join(OUT, 'index.html');
     if (fs.existsSync(NF) && fs.existsSync(IX)) fs.writeFileSync(IX, fs.readFileSync(IX, 'utf8').replace('</head>', '<style id="neu">' + fs.readFileSync(NF, 'utf8') + '</style></head>'));
   } catch (e) { console.warn('neu', e.message); }
+  // Notes : étiquettes sur les tuiles, encadré dans les articles, styles
+  try {
+    const NCSS = '<style id="ntcss">.nt-tag{position:absolute;top:10px;right:10px;z-index:4;display:inline-block;min-width:54px;padding:6px 9px 6px;border-radius:12px;background:rgba(20,20,22,.72);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);color:#fff;text-align:center;border:1px solid rgba(255,255,255,.18);line-height:1;font-family:inherit}.nt-tag small{display:block;font-size:.55rem;letter-spacing:.08em;text-transform:uppercase;opacity:.8;font-weight:700}.nt-tag b{display:block;font-size:1.1rem;font-weight:800;margin-top:2px;color:#fff}.nt-tag i{display:block;height:3px;border-radius:2px;margin-top:5px;background:linear-gradient(90deg,#34d163 var(--p),rgba(255,255,255,.25) var(--p))}.nt-list{list-style:none;padding:0;margin:0 0 26px}.nt-list li{margin:0 0 10px}.nt-list a{position:relative;display:flex;align-items:center;gap:14px;padding:12px 82px 12px 14px;border-radius:16px;background:#f5f5f7;color:inherit;text-decoration:none;min-height:56px}.nt-list a:hover{background:#e8e8ed}.nt-list .nt-tag{top:50%;transform:translateY(-50%)}.nt-rk{flex:none;width:30px;height:30px;border-radius:50%;background:#0a7d3b;color:#fff;display:grid;place-items:center;font-weight:800}.nt-nm{font-weight:700}.nt-cat{margin-top:26px}.nt-wt{overflow-x:auto;margin:10px 0 14px}.nt-wt table{border-collapse:collapse;font-size:.8rem;min-width:520px}.nt-wt th,.nt-wt td{padding:6px 8px;text-align:center;border-bottom:1px solid #dcdce0;white-space:nowrap}.nt-wt tbody th{text-align:left}.nt-box{margin:30px 0;padding:20px 20px 16px;border-radius:18px;background:#f5f5f7}.nt-box h2{margin:0 0 4px!important;font-size:1.25rem!important}.nt-box .nt-sub{margin:0 0 14px;color:#6e6e73;font-size:.85rem}.nt-row{display:grid;grid-template-columns:1fr 44px;gap:4px 10px;align-items:center;margin:0 0 10px;font-size:.9rem}.nt-row span{font-weight:600}.nt-row em{font-style:normal;font-weight:800;text-align:right}.nt-row i{grid-column:1/3;height:6px;border-radius:3px;background:linear-gradient(90deg,#27b658 var(--p),#dcdce0 var(--p))}.nt-glob{display:flex;align-items:center;justify-content:space-between;margin-top:14px;padding-top:14px;border-top:1px solid #dcdce0;font-weight:800}.nt-glob .nt-tag{position:static}.nt-glob a{font-weight:600;font-size:.85rem;color:#0a7d3b}@media (prefers-color-scheme:dark){html body .nt-list a,html body .nt-box{background:#1c1c1e}html body .nt-list a:hover{background:#2c2c2e}html body .nt-row i{background:linear-gradient(90deg,#34d163 var(--p),#3a3a3c var(--p))}html body .nt-glob{border-color:#3a3a3c}html body .nt-glob a{color:#4ade80}}</style>';
+    const BY = Object.fromEntries(NOTES.map((n) => [n.slug, n]));
+    const walkN = (dir) => fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => { const F = path.join(dir, e.name); if (e.isDirectory()) { if (!['img', 'webp', 'admin', 'en'].includes(e.name)) walkN(F); return; } if (!e.name.endsWith('.html')) return; let h = fs.readFileSync(F, 'utf8'); const o = h;
+      h = h.replace(/(<a\b[^>]*href="\/([a-z0-9-]+)"[^>]*>)(?=(?:(?!<\/a>)[\s\S]){0,600}?<img)/g, (m, tag, s) => BY[s] && !/class="[^"]*(na-i|nx)/.test(tag) ? tag + noteTag(BY[s].global) : m);
+      const slug = e.name.replace(/\.html$/, ''); const N = BY[slug];
+      if (N && !h.includes('class="nt-box"')) { const w = NOTE_W[N.cat]; const box = '<section class="nt-box"><h2>La note TechnWatt</h2><p class="nt-sub">' + N.cat + ' · notes sur 20, d’après les essais de la presse spécialisée</p>' + NOTE_CRIT.map(([, l], i) => '<div class="nt-row"><span>' + l + '</span><em>' + N.vals[i] + '</em><i style="--p:' + (N.vals[i] / 20 * 100) + '%"></i></div>').join('') + '<div class="nt-glob"><span>Note globale</span>' + noteTag(N.global) + '</div><div class="nt-glob" style="border:0;padding-top:4px;margin-top:4px"><a href="/classement">Voir le classement complet ›</a></div></section>'; h = h.replace('<p class="srcs">', box + '<p class="srcs">'); }
+      if (h !== o || slug === 'classement') { if (!h.includes('id="ntcss"')) h = h.replace('</head>', NCSS + '</head>'); fs.writeFileSync(F, h); } });
+    walkN(OUT);
+    // la tuile doit servir de repère
+    for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.html'))) { const F = path.join(OUT, f); let h = fs.readFileSync(F, 'utf8'); if (h.includes('nt-tag') && !h.includes('id="ntpos"')) { h = h.replace('</head>', '<style id="ntpos">a:has(>.nt-tag){position:relative}.b-sm>.nt-tag,.mini>.nt-tag{transform:scale(.8);transform-origin:top right;top:8px;right:8px}</style></head>'); fs.writeFileSync(F, h); } }
+  } catch (e) { console.warn('notes', e.message); }
   // Liens du menu absolus hors accueil (évite article#accueil)
   try {
     const walkH = (dir, pre) => fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => { const F = path.join(dir, e.name); if (e.isDirectory()) { if (!['img', 'webp', 'admin'].includes(e.name)) walkH(F, pre + e.name + '/'); } else if (e.name.endsWith('.html') && !(e.name === 'index.html' && (pre === '' || pre === 'en/'))) { let h = fs.readFileSync(F, 'utf8'); const home = pre.startsWith('en/') ? '/en/' : '/'; const n = h.replace(/<header[\s\S]*?<\/header>/, (H) => H.replace(/href="#accueil"/g, 'href="' + home + '"').replace(/href="#([a-z][\w-]*)"/g, 'href="' + home + '#$1"')); if (n !== h) fs.writeFileSync(F, n); } });

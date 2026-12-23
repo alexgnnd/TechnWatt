@@ -54,6 +54,14 @@ une_image: ''
 une_image_ordi: ''
 note_affiliation: false
 brouillon: false
+note:
+  categorie: SUV urbain
+  autonomie: 13
+  recharge: 16
+  espace: 15
+  confort: 13
+  techno: 15
+  prix: 14
 ---
 
 ## L’essentiel en 30 secondes
