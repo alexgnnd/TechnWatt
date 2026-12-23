@@ -77,7 +77,7 @@ note:
   categorie: Compacte
   autonomie: 16
   recharge: 12
-  espace: 14
+  espace: 13
   confort: 14
   techno: 14
   prix: 15
