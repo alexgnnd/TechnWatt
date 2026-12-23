@@ -52,6 +52,15 @@ une_texte: Le premier modèle de la Neue Klasse promet 805 km d'autonomie et une
 une_image: img/ix3-avant.jpg
 note_affiliation: true
 brouillon: false
+note:
+  categorie: SUV familial
+  autonomie: 20
+  recharge: 20
+  espace: 16
+  confort: 17
+  techno: 19
+  prix: 6
+  securite: 17
 ---
 
 Jusqu'à 805 km annoncés : sur le papier, un Nantes-Lyon d'une traite. Premier modèle de la Neue Klasse, il inaugure la sixième génération de BMW eDrive et une architecture 800 V. Il est assemblé à Debrecen, en Hongrie, dans une usine conçue pour la Neue Klasse et alimentée à 100 % en électricité renouvelable.
