@@ -87,7 +87,7 @@ brouillon: false
 
 ## Une marque devenue politique
 
-Les prises de position d’Elon Musk, son soutien à Donald Trump et ses interventions dans le débat public européen ont fait fuir une partie des acheteurs, au point que Tesla a terminé l’an dernier bonne dernière d’une enquête de réputation des marques en Europe. Une étude menée auprès de 1 861 consommateurs des 27 pays de l’Union européenne montre même que l’image de Musk pèse davantage sur Tesla que les liens avec l’État chinois sur la perception de BYD, ce qui en dit long sur le niveau de défiance.
+Les prises de position d’Elon Musk, son soutien à Donald Trump et ses interventions dans le débat public européen ont fait fuir une partie des acheteurs, au point que Tesla a terminé l’an dernier bonne dernière d’une enquête de réputation des marques en Europe. Une étude menée auprès de 1 861 consommateurs dans les 27 pays de l’Union européenne va même plus loin : l’image d’Elon Musk nuit davantage à Tesla que les liens avec l’État chinois ne nuisent à BYD.
 
 ## Des propos et des gestes qui choquent
 
