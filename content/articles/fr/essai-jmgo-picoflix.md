@@ -21,7 +21,6 @@ chapo: >-
 - **Google TV et Netflix intégrés d’origine**, avec jusqu’à 4,5 heures de batterie pour enchaîner deux films sans prise.
 - **Le vrai défaut** : un ventilateur qui continue de souffler en veille.
 - **Un prix divisé par deux** : lancé à 599 €, il passe désormais sous les 300 €.
-- **Le conseil Tech ⓝ Watt** : guettez-le pendant les promotions, son prix a déjà été divisé par deux.
 
 Un vidéoprojecteur portable, c'est toujours le même marché : on troque de la lumière contre de la liberté. Le JMGO PicoFlix pousse le curseur un peu plus loin que les autres grâce à deux arguments, une vraie batterie et un pied rotatif. Acheté et utilisé pendant plusieurs soirées, voici ce qu'il vaut.
 

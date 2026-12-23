@@ -53,7 +53,6 @@ brouillon: true
 - **Le Fold8 est bien plus léger**, avec 201 g contre 254 g pour l’iPhone Duo.
 - **L’iPhone Duo séduit par sa finition**, son écran mat et sa pliure très discrète, mais il se passe de téléobjectif.
 - **Avec un iPhone**, le Duo s’impose naturellement, alors qu’avec Android, le Fold8 est le choix évident.
-- **Le conseil Tech ⓝ Watt** : un pliant se juge en main, alors prenez le temps de les essayer en magasin avant de dépenser plus de 2 000 € !
 
 ## Deux pliants, un même format
 

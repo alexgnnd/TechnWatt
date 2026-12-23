@@ -44,7 +44,6 @@ brouillon: false
 - **Une autonomie optimiste** : 320 km neuve, 285 km affichés aujourd’hui, et une estimation qui ne colle pas à la réalité.
 - **Une avalanche de bugs** : application jamais connectée, aides à la conduite capricieuses, Bluetooth instable, et six passages en concession sans solution.
 - **Et pourtant, la révélation** : silence, couple immédiat et recharge à la maison, impossible de revenir au thermique !
-- **Le conseil Tech ⓝ Watt** : faites noter chaque bug par la concession à chaque passage, pour garder une trace en cas de litige.
 
 Tout commence avec la première édition du leasing social. L'occasion était trop belle : une Citroën ë-C3 You, citadine électrique toute neuve, pour un loyer mensuel imbattable. Sur le papier, l'affaire parfaite pour une deuxième voiture, celle des petits trajets du quotidien, de l'école, des courses et des rendez-vous en ville.
 

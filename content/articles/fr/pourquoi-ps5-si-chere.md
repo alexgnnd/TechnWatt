@@ -53,7 +53,6 @@ brouillon: true
 - **La PS5 Pro coûte désormais 899,99 €**, contre 799,99 € auparavant.
 - **La cause principale** : la pénurie de mémoire vive, aspirée par les serveurs d’intelligence artificielle.
 - **Pénurie de Noël** : avec la sortie de GTA VI, la PS5 Pro s’arrache à près de 2 000 € chez certains vendeurs tiers, plus du double de son prix officiel !
-- **Le conseil Tech ⓝ Watt** : n’achetez jamais au-dessus du prix officiel de Sony, et vérifiez toujours qui est le vendeur sur les places de marché !
 
 ## Une hausse sans précédent
 

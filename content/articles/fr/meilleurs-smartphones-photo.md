@@ -53,7 +53,6 @@ brouillon: true
 - **Le meilleur Android facile à trouver** : le Pixel 11 Pro XL, à partir de 1 399 €.
 - **Les champions du zoom** : l’Oppo Find X9 Ultra et le Vivo X300 Ultra, très bien notés en laboratoire.
 - **Le Galaxy S26 Ultra** reste un excellent smartphone, mais pas le meilleur en photo.
-- **Le conseil Tech ⓝ Watt** : regardez d’abord ce que vous photographiez le plus, car le meilleur zoom ne sert à rien si vous filmez surtout vos enfants !
 
 ## Les critères qui comptent vraiment
 

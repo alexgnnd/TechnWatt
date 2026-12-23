@@ -1,0 +1,481 @@
+# yaml-language-server: $schema=https://unpkg.com/@sveltia/cms/schema/sveltia-cms.json
+backend:
+  name: github
+  repo: alexgnnd/TechnWatt
+  branch: main
+  commit_messages:
+    create: "Nouvel article : {{slug}}"
+    update: "Modification : {{slug}}"
+    delete: "Suppression : {{slug}}"
+    uploadMedia: "Photo ajoutée : {{path}}"
+    deleteMedia: "Photo supprimée : {{path}}"
+
+locale: fr
+site_url: https://technwatt.com
+display_url: https://technwatt.com
+logo_url: /img/logo-admin.svg
+media_folder: /img
+public_folder: /img
+
+
+theme:
+  colors:
+    accent: { light: '#15803d', dark: '#30d158' }
+    neutral: { light: '#68786d', dark: '#9aa3ad' }
+    background: { light: '#f4f7f3', dark: '#0d0f14' }
+  fonts:
+    body: 'Inter, system-ui, sans-serif'
+    heading: 'Inter, system-ui, sans-serif'
+    monospace: 'SFMono-Regular, Consolas, monospace'
+  border_radius: 12
+
+collections:
+  - name: articles
+    label: Articles
+    icon: newspaper
+    description: "Rédigez, classez et mettez à jour les articles publiés sur TechnWatt."
+    label_singular: article
+    folder: content/articles/fr
+    create: true
+    slug: "{{slug}}"
+    summary: "{{titre}} · {{rubrique}} · {{date}}"
+    sortable_fields: [date, titre, rubrique]
+    view_filters:
+      - { label: "Watt · Actualités", field: rubrique, pattern: watt-actualites }
+      - { label: "Watt · À bord", field: rubrique, pattern: watt-a-bord }
+      - { label: "Watt · Témoignage", field: rubrique, pattern: watt-temoignages }
+      - { label: "Tech · Smartphones", field: rubrique, pattern: tech-smartphones }
+      - { label: "Tech · Objets connectés", field: rubrique, pattern: tech-objets }
+      - { label: "Tech · Vidéoprojecteurs", field: rubrique, pattern: tech-videoprojecteurs }
+      - { label: "À la une", field: une, pattern: true }
+      - { label: "Brouillons", field: brouillon, pattern: true }
+    fields:
+      - { label: "Mettre à la une (tuiles en haut de l'accueil)", name: une, widget: boolean, required: false, default: false }
+      - { label: "Ajouter aux tuiles à la une", name: a_cote, widget: boolean, required: false, default: false, hint: "Complète les tuiles si moins de 6 articles sont à la une." }
+      - { label: "Position à la une (1 = grande tuile)", name: une_ordre, widget: number, required: false, value_type: int, min: 1 }
+      - { label: Titre, name: titre, widget: string, required: false, hint: "Titre de l'article" }
+      - label: Rubrique
+        name: rubrique
+        widget: select
+        options:
+          - { label: "Watt · Actualités", value: watt-actualites }
+          - { label: "Watt · À bord", value: watt-a-bord }
+          - { label: "Watt · Témoignage", value: watt-temoignages }
+          - { label: "Tech · Smartphones", value: tech-smartphones }
+          - { label: "Tech · Objets connectés", value: tech-objets }
+          - { label: "Tech · Vidéoprojecteurs", value: tech-videoprojecteurs }
+      - { label: "Date de publication", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, hint: "Les articles les plus récents s'affichent en premier." }
+      - { label: "Heure de publication", name: heure, widget: string, required: false, pattern: ['^([01][0-9]|2[0-3]):[0-5][0-9]$', "Format HH:MM, par exemple 18:30"], hint: "Facultatif. Départage les articles publiés le même jour (le plus tard s'affiche en premier)." }
+      - { label: "Catégorie (ou marque pour À bord)", name: categorie, widget: string, required: false, hint: "Ex. : Nouveau modèle, Smartphone, Renault…" }
+      - { label: "Infos sous le titre (À bord)", name: infos, widget: string, required: false, hint: "Ex. : Citadine · Made in Slovénie" }
+      - { label: "Photo principale", name: image, widget: image, required: false }
+      - { label: "Crédit photo", name: credit, widget: string, required: false, hint: "Ex. : Renault (le © est ajouté automatiquement)" }
+      - { label: "Picto (si pas de photo)", name: picto, widget: select, required: false, options: [{ label: "Montre", value: montre }, { label: "Vidéoprojecteur", value: videoprojecteur }, { label: "Smartphone", value: smartphone }, { label: "Smartphone-clé", value: cle }, { label: "Borne de recharge", value: borne }, { label: "Carte", value: carte }], hint: "Affiché à la place de la photo tant qu'il n'y en a pas." }
+      - { label: "Chapô (introduction)", name: chapo, widget: text, required: false }
+      - { label: "Texte de l'article", name: body, widget: markdown, buttons: [bold, italic, link, heading-two, bulleted-list], editor_components: [image], hint: "Utilisez « Titre 2 » pour les intertitres. Insérez les photos à l’endroit voulu. Pour une photo en demi-largeur à droite du texte, commencez sa description (texte alternatif) par « droite: »." }
+      - { label: "Les plus", name: plus, widget: text, required: false }
+      - { label: "Les moins", name: moins, widget: text, required: false }
+      - { label: "Repères (petites étiquettes)", name: reperes, widget: list, required: false, hint: "Ex. : 24 995 €, 450 km, Made in Espagne" }
+      - label: "Sources"
+        name: sources
+        widget: list
+        required: false
+        hint: "Affichées discrètement en fin d'article."
+        fields:
+          - { label: "Nom", name: nom, widget: string }
+          - { label: "Lien", name: url, widget: string, required: false }
+      - { label: "ASIN Amazon (affiliation)", name: asin, widget: string, required: false, hint: "Code à 10 caractères du produit sur Amazon, visible dans son URL. Laisser vide pour ne pas afficher de lien." }
+      - { label: "Renvoi vers une fiche À bord", name: lien_abord, widget: relation, collection: articles, search_fields: [titre], value_field: "{{slug}}", display_fields: [titre], required: false, filters: [{ field: rubrique, values: [watt-a-bord] }] }
+      - { label: "Galerie « Plus de photos »", name: galerie, widget: list, required: false, field: { label: Photo, name: photo, widget: image } }
+      - label: "Encadré de chiffres (fiches À bord)"
+        name: chiffres
+        widget: list
+        required: false
+        summary: "{{fields.label}} : {{fields.valeur}}"
+        fields:
+          - { label: Libellé, name: label, widget: string }
+          - { label: Valeur, name: valeur, widget: string }
+      - { label: "Titre de l'encadré", name: encadre_titre, widget: string, required: false, default: "Les chiffres" }
+      - { label: "Prix (encadré)", name: prix, widget: string, required: false }
+      - { label: "Précision sous le prix", name: prix_note, widget: string, required: false }
+      - { label: "Note en bas de l'encadré", name: encadre_note, widget: string, required: false }
+      - { label: "Titre dans le carrousel", name: une_titre, widget: string, required: false }
+      - { label: "Texte dans le carrousel", name: une_texte, widget: text, required: false }
+      - { label: "Photo du carrousel (paysage, sans fond blanc)", name: une_image, widget: image, required: false }
+      - { label: "Photo du carrousel sur ordinateur (facultatif)", name: une_image_ordi, widget: image, required: false, hint: "Si remplie, remplace la photo du carrousel sur grand écran (par exemple une version zoomée)." }
+      - { label: "Afficher la mention liens affiliés en haut de l'article", name: note_affiliation, widget: boolean, required: false, default: true }
+      - { label: "Note Tech ⓝ Watt (voitures uniquement)", name: note, widget: object, required: false, collapsed: true, hint: "Notes sur 20, 12 = moyenne de la catégorie. La note globale est calculée automatiquement selon la catégorie.", fields: [{ label: "Catégorie", name: categorie, widget: select, options: ["Citadine", "SUV urbain", "Compacte", "SUV compact", "Familiale", "SUV familial"] }, { label: "Autonomie", name: autonomie, widget: number, value_type: int, min: 0, max: 20 }, { label: "Recharge", name: recharge, widget: number, value_type: int, min: 0, max: 20 }, { label: "Espace", name: espace, widget: number, value_type: int, min: 0, max: 20 }, { label: "Confort", name: confort, widget: number, value_type: int, min: 0, max: 20 }, { label: "Technologie", name: techno, widget: number, value_type: int, min: 0, max: 20 }, { label: "Prix", name: prix, widget: number, value_type: int, min: 0, max: 20 }, { label: "Sécurité (Euro NCAP, laisser vide si non testé)", name: securite, widget: number, value_type: int, min: 0, max: 20, required: false }] }
+      - { label: "Brouillon (ne pas publier)", name: brouillon, widget: boolean, required: false, default: false }
+
+  - name: comparatifs
+    label: Comparatifs
+    icon: compare_arrows
+    description: "Gérez les tableaux comparatifs, les modèles et les conseils."
+    label_singular: comparatif
+    folder: content/comparatifs/fr
+    create: true
+    slug: "{{slug}}"
+    summary: "{{titre}} · {{date}}"
+    fields:
+      - { label: Titre, name: titre, widget: string, required: false, hint: "Titre de l'article" }
+      - { label: "Date de publication", name: date, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
+      - { label: "Introduction", name: chapo, widget: text, required: false }
+      - { label: "Note (méthode, précisions)", name: note, widget: text, required: false }
+      - { label: "Noms des colonnes du tableau (un par modèle, dans l'ordre)", name: colonnes, widget: list, required: false }
+      - label: "Tableau"
+        name: tableau
+        widget: list
+        required: false
+        summary: "{{fields.critere}}"
+        fields:
+          - { label: Critère, name: critere, widget: string }
+          - label: "Valeurs (une par modèle, dans l'ordre des colonnes)"
+            name: valeurs
+            widget: list
+            summary: "{{fields.v}}"
+            fields:
+              - { label: Valeur, name: v, widget: string }
+              - { label: "Meilleur de la ligne", name: meilleur, widget: boolean, required: false, default: false }
+      - label: "Modèles (dans l'ordre du classement)"
+        name: modeles
+        widget: list
+        summary: "{{fields.nom}}"
+        fields:
+          - { label: Nom, name: nom, widget: string }
+          - { label: "Étiquette", name: etiquette, widget: string, required: false, hint: "Ex. : Le plus complet" }
+          - { label: Photo, name: image, widget: image, required: false }
+          - { label: "Crédit photo", name: credit, widget: string, required: false }
+          - { label: Texte, name: texte, widget: text }
+          - { label: "Les plus", name: plus, widget: text, required: false }
+          - { label: "Les moins", name: moins, widget: text, required: false }
+          - { label: "Prix de départ", name: prix, widget: string, required: false }
+          - { label: "Photos supplémentaires", name: galerie, widget: list, required: false, field: { label: Photo, name: photo, widget: image } }
+      - { label: "Titre de l'encadré conseils", name: conseils_titre, widget: string, required: false, default: "Laquelle pour vous ?" }
+      - label: Conseils
+        name: conseils
+        widget: list
+        required: false
+        summary: "{{fields.profil}}"
+        fields:
+          - { label: Profil, name: profil, widget: string }
+          - { label: Conseil, name: conseil, widget: string }
+
+  - name: classement
+    label: "Classement (notes des voitures)"
+    icon: leaderboard
+    description: "Modifiez les notes sur 20 de chaque voiture. La note globale, le classement, les tuiles, les articles et L'essentiel se mettent à jour automatiquement."
+    editor: { preview: false }
+    files:
+      - name: note_modele_twingo
+        label: "Renault Twingo électrique"
+        file: content/articles/fr/modele-twingo.md
+        fields:
+          - { label: "Note Tech ⓝ Watt (voitures uniquement)", name: note, widget: object, hint: "Notes sur 20, 12 = moyenne de la catégorie. La note globale est calculée automatiquement selon la catégorie.", fields: [{ label: "Catégorie", name: categorie, widget: select, options: ["Citadine", "SUV urbain", "Compacte", "SUV compact", "Familiale", "SUV familial"] }, { label: "Autonomie", name: autonomie, widget: number, value_type: int, min: 0, max: 20 }, { label: "Recharge", name: recharge, widget: number, value_type: int, min: 0, max: 20 }, { label: "Espace", name: espace, widget: number, value_type: int, min: 0, max: 20 }, { label: "Confort", name: confort, widget: number, value_type: int, min: 0, max: 20 }, { label: "Technologie", name: techno, widget: number, value_type: int, min: 0, max: 20 }, { label: "Prix", name: prix, widget: number, value_type: int, min: 0, max: 20 }, { label: "Sécurité (Euro NCAP, laisser vide si non testé)", name: securite, widget: number, value_type: int, min: 0, max: 20, required: false }] }
+      - name: note_modele_ioniq_3
+        label: "Hyundai Ioniq 3"
+        file: content/articles/fr/modele-ioniq-3.md
+        fields:
+          - { label: "Note Tech ⓝ Watt (voitures uniquement)", name: note, widget: object, hint: "Notes sur 20, 12 = moyenne de la catégorie. La note globale est calculée automatiquement selon la catégorie.", fields: [{ label: "Catégorie", name: categorie, widget: select, options: ["Citadine", "SUV urbain", "Compacte", "SUV compact", "Familiale", "SUV familial"] }, { label: "Autonomie", name: autonomie, widget: number, value_type: int, min: 0, max: 20 }, { label: "Recharge", name: recharge, widget: number, value_type: int, min: 0, max: 20 }, { label: "Espace", name: espace, widget: number, value_type: int, min: 0, max: 20 }, { label: "Confort", name: confort, widget: number, value_type: int, min: 0, max: 20 }, { label: "Technologie", name: techno, widget: number, value_type: int, min: 0, max: 20 }, { label: "Prix", name: prix, widget: number, value_type: int, min: 0, max: 20 }, { label: "Sécurité (Euro NCAP, laisser vide si non testé)", name: securite, widget: number, value_type: int, min: 0, max: 20, required: false }] }
+      - name: note_modele_ev2
+        label: "Kia EV2"
+        file: content/articles/fr/modele-ev2.md
+        fields:
+          - { label: "Note Tech ⓝ Watt (voitures uniquement)", name: note, widget: object, hint: "Notes sur 20, 12 = moyenne de la catégorie. La note globale est calculée automatiquement selon la catégorie.", fields: [{ label: "Catégorie", name: categorie, widget: select, options: ["Citadine", "SUV urbain", "Compacte", "SUV compact", "Familiale", "SUV familial"] }, { label: "Autonomie", name: autonomie, widget: number, value_type: int, min: 0, max: 20 }, { label: "Recharge", name: recharge, widget: number, value_type: int, min: 0, max: 20 }, { label: "Espace", name: espace, widget: number, value_type: int, min: 0, max: 20 }, { label: "Confort", name: confort, widget: number, value_type: int, min: 0, max: 20 }, { label: "Technologie", name: techno, widget: number, value_type: int, min: 0, max: 20 }, { label: "Prix", name: prix, widget: number, value_type: int, min: 0, max: 20 }, { label: "Sécurité (Euro NCAP, laisser vide si non testé)", name: securite, widget: number, value_type: int, min: 0, max: 20, required: false }] }
+      - name: note_renault_megane_e_tech_2027
+        label: "Renault Megane E-Tech"
+        file: content/articles/fr/renault-megane-e-tech-2027.md
+        fields:
+          - { label: "Note Tech ⓝ Watt (voitures uniquement)", name: note, widget: object, hint: "Notes sur 20, 12 = moyenne de la catégorie. La note globale est calculée automatiquement selon la catégorie.", fields: [{ label: "Catégorie", name: categorie, widget: select, options: ["Citadine", "SUV urbain", "Compacte", "SUV compact", "Familiale", "SUV familial"] }, { label: "Autonomie", name: autonomie, widget: number, value_type: int, min: 0, max: 20 }, { label: "Recharge", name: recharge, widget: number, value_type: int, min: 0, max: 20 }, { label: "Espace", name: espace, widget: number, value_type: int, min: 0, max: 20 }, { label: "Confort", name: confort, widget: number, value_type: int, min: 0, max: 20 }, { label: "Technologie", name: techno, widget: number, value_type: int, min: 0, max: 20 }, { label: "Prix", name: prix, widget: number, value_type: int, min: 0, max: 20 }, { label: "Sécurité (Euro NCAP, laisser vide si non testé)", name: securite, widget: number, value_type: int, min: 0, max: 20, required: false }] }
+      - name: note_modele_id_cross
+        label: "Volkswagen ID. Cross"
+        file: content/articles/fr/modele-id-cross.md
+        fields:
+          - { label: "Note Tech ⓝ Watt (voitures uniquement)", name: note, widget: object, hint: "Notes sur 20, 12 = moyenne de la catégorie. La note globale est calculée automatiquement selon la catégorie.", fields: [{ label: "Catégorie", name: categorie, widget: select, options: ["Citadine", "SUV urbain", "Compacte", "SUV compact", "Familiale", "SUV familial"] }, { label: "Autonomie", name: autonomie, widget: number, value_type: int, min: 0, max: 20 }, { label: "Recharge", name: recharge, widget: number, value_type: int, min: 0, max: 20 }, { label: "Espace", name: espace, widget: number, value_type: int, min: 0, max: 20 }, { label: "Confort", name: confort, widget: number, value_type: int, min: 0, max: 20 }, { label: "Technologie", name: techno, widget: number, value_type: int, min: 0, max: 20 }, { label: "Prix", name: prix, widget: number, value_type: int, min: 0, max: 20 }, { label: "Sécurité (Euro NCAP, laisser vide si non testé)", name: securite, widget: number, value_type: int, min: 0, max: 20, required: false }] }
+
+  - divider: true
+  - name: guide
+    label: "Le guide de la voiture électrique"
+    icon: menu_book
+    description: "Modifiez les rubriques du guide, leurs textes et leurs visuels."
+    files:
+      - name: guide_accueil
+        label: "Accueil du guide"
+        file: content/guide-accueil.yml
+        fields:
+          - label: "Tuiles de la page d'accueil du guide"
+            name: tuiles
+            widget: object
+            fields:
+              - label: "Recharge — Simulateur"
+                name: "recharge"
+                widget: object
+                fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 1, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
+                  - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+              - label: "Réseaux et tarifs"
+                name: "recharge-rapide"
+                widget: object
+                fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 2, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
+                  - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+              - label: "Comment ça marche"
+                name: "comprendre"
+                widget: object
+                fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 3, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
+                  - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+              - label: "Batteries"
+                name: "batteries"
+                widget: object
+                fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 4, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
+                  - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+              - label: "Hiver"
+                name: "hiver"
+                widget: object
+                fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 5, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
+                  - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+              - label: "Aides"
+                name: "aides"
+                widget: object
+                fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 6, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
+                  - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+              - label: "Idées reçues"
+                name: "idees-recues"
+                widget: object
+                fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 7, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
+                  - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+              - label: "Glossaire"
+                name: "glossaire"
+                widget: object
+                fields:
+                  - { label: "Ordre d'affichage", name: ordre, widget: number, default: 8, value_type: int, min: 1, max: 8, hint: "Détermine la position de cette tuile sur la page d'accueil du guide." }
+                  - { label: "Taille de la tuile", name: taille, widget: select, default: standard, options: [{label: "Normale", value: standard}, {label: "Large (2 colonnes)", value: wide}, {label: "Pleine largeur", value: full}] }
+                  - { label: "Pictogramme (facultatif, remplace le picto actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+      - name: guide_recharge
+        label: "Recharge — Simulateur"
+        file: content/guide-recharge.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: recharge }
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+      - name: guide_reseaux
+        label: "Réseaux et tarifs"
+        file: content/guide-reseaux.yml
+        fields:
+          - label: "Pictogrammes et logos"
+            name: pictogrammes
+            widget: object
+            fields:
+              - label: "Tuile 1 — Electra"
+                name: electra
+                widget: object
+                fields:
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+              - label: "Tuile 2 — Chargemap"
+                name: chargemap
+                widget: object
+                fields:
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+              - label: "Tuile 3 — Atlante"
+                name: atlante
+                widget: object
+                fields:
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+              - label: "Tuile 4 — ENGIE Vianeo"
+                name: engie_vianeo
+                widget: object
+                fields:
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+              - label: "Tuile 5 — Electus"
+                name: electus
+                widget: object
+                fields:
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+              - label: "Tuile 6 — Tesla"
+                name: tesla
+                widget: object
+                fields:
+                  - { label: "Logo (laisser vide pour conserver le logo actuel)", name: image, widget: image, required: false, media_folder: "/img/pictos", public_folder: "/img/pictos" }
+                  - { label: "Taille du logo", name: taille_picto, widget: select, default: normal, options: [{label: "Petit", value: small}, {label: "Normal", value: normal}, {label: "Grand", value: large}] }
+      - name: guide_comprendre
+        label: "Comment ça marche"
+        file: content/guide-comprendre.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: comprendre }
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+      - name: guide_batteries
+        label: "Batteries"
+        file: content/guide-batteries.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: batteries }
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+      - name: guide_hiver
+        label: "Hiver"
+        file: content/guide-hiver.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: hiver }
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+      - name: guide_aides
+        label: "Aides"
+        file: content/guide-aides.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: aides }
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+      - name: guide_idees
+        label: "Idées reçues"
+        file: content/guide-idees.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: idees-recues }
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+          - label: "Contenu des idées reçues"
+            name: idees
+            widget: list
+            summary: "{{fields.question}}"
+            fields:
+              - { label: "Idée reçue", name: question, widget: string }
+              - { label: "Réponse", name: reponse, widget: text }
+      - name: guide_glossaire
+        label: "Glossaire"
+        file: content/guide-glossaire.yml
+        fields:
+          - label: "Contenu de la rubrique"
+            name: section
+            widget: object
+            fields:
+              - { label: "Identifiant", name: id, widget: hidden, default: glossaire }
+              - { label: "Étiquette", name: tag, widget: string }
+              - { label: "Titre", name: titre, widget: string }
+              - { label: "Chapô", name: chapo, widget: text, required: false }
+              - { label: "Photo", name: image, widget: image, required: false }
+              - { label: "Crédit photo", name: credit, widget: string, required: false }
+          - label: "Contenu du glossaire"
+            name: glossaire
+            widget: list
+            summary: "{{fields.terme}}"
+            fields:
+              - { label: "Terme", name: terme, widget: string }
+              - { label: "Définition", name: definition, widget: text }
+
+  - name: accueil
+    label: "Tuiles à la une"
+    icon: dashboard
+    description: "Cliquez sur une tuile pour choisir son article. Disposition : ① grande à gauche · ② large en haut à droite · ③ ④ petites dessous · ⑤ ⑥ larges en bas. Une tuile vide est complétée par les articles les plus récents."
+    files:
+      - name: tuile1
+        label: "① Grande tuile (à gauche)"
+        file: content/tuile-1.yml
+        fields:
+          - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "La plus visible : grande photo à gauche, sur deux rangées." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
+      - name: tuile2
+        label: "② Tuile large en haut à droite"
+        file: content/tuile-2.yml
+        fields:
+          - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "À droite de la grande tuile, en haut." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
+      - name: tuile3
+        label: "③ Petite tuile en haut, à gauche"
+        file: content/tuile-3.yml
+        fields:
+          - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Sous la tuile ②, à gauche." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
+      - name: tuile4
+        label: "④ Petite tuile en haut, à droite"
+        file: content/tuile-4.yml
+        fields:
+          - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Sous la tuile ②, à droite." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
+      - name: tuile5
+        label: "⑤ Tuile large en bas à gauche"
+        file: content/tuile-5.yml
+        fields:
+          - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Dernière rangée, à gauche." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
+      - name: tuile6
+        label: "⑥ Tuile large en bas à droite"
+        file: content/tuile-6.yml
+        fields:
+          - { label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Dernière rangée, à droite." }
+          - { label: "Comparatif affiché", name: comparatif, widget: relation, collection: comparatifs, value_field: "{{slug}}", search_fields: [titre], display_fields: [titre], required: false, hint: "Choisir un comparatif à afficher sur la page d’accueil." }
+
+  - name: reglages
+    label: Réglages
+    icon: tune
+    description: "Paramètres généraux du site et options publicitaires."
+    files:
+      - name: reglages
+        label: "Réglages du site et publicité"
+        file: content/reglages.yml
+        fields:
+          - { label: "Adresse du site", name: site_url, widget: string, hint: "Ex. : https://www.technwatt.fr une fois le nom de domaine acheté" }
+          - { label: "Responsable de la publication", name: editeur, widget: string, required: false, hint: "Affiché dans les mentions légales" }
+          - { label: "E-mail de contact", name: contact, widget: string, required: false }
+          - { label: "Tag affilié Amazon", name: "amazon_tag", widget: "string", required: false, hint: "Ex. technwatt-21 — laisser vide tant que le compte Amazon Partenaires n'est pas validé" }
+          - { label: "Identifiant Google Analytics (G-…)", name: ga_id, widget: string, required: false, hint: "Ex. G-AB12CD34EF — laisser vide pour désactiver la mesure d'audience" }
+          - { label: "Identifiant AdSense (ca-pub-…)", name: adsense_client, widget: string, required: false, hint: "Laisser vide tant que le compte AdSense n'est pas validé : aucune pub ne s'affiche." }
+          - { label: "Bloc pub · page d'accueil (data-ad-slot)", name: pub_accueil, widget: string, required: false }
+          - { label: "Bloc pub · fin d'article (data-ad-slot)", name: pub_article, widget: string, required: false }
+          - { label: "Bloc pub · bas de rubrique (data-ad-slot)", name: pub_rubrique, widget: string, required: false }
