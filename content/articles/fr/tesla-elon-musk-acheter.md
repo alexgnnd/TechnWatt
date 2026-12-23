@@ -46,6 +46,10 @@ sources:
   url: "https://www.publicsenat.fr/actualites/economie/tribune-anti-bollore-le-cinema-francais-peut-il-se-passer-de-canal"
 - nom: "Euronews"
   url: "https://fr.euronews.com/culture/2026/05/18/cinema-canal-annonce-boycott-des-membres-du-collectif-zapper-bollore"
+- nom: "Europe 1"
+  url: "https://www.europe1.fr/node/242495"
+- nom: "Euronews (salut)"
+  url: "https://fr.euronews.com/2025/01/22/les-extremistes-de-droite-se-rejouissent-du-salut-nazi-de-musk-tandis-que-son-ex-partenair"
 asin: ''
 lien_abord: ''
 galerie: []
@@ -86,6 +90,10 @@ Les défenseurs de l’achat rappellent que le Model Y est l’un des SUV élect
 ## Subir les humeurs du patron
 
 Acheter une Tesla, c’est aussi accepter de dépendre des décisions d’un seul homme, et les propriétaires en ont fait l’expérience. En janvier 2023, Tesla a baissé brutalement ses prix, de 8 500 € sur la Model 3 en France, puis a remis ça quelques mois plus tard, faisant fondre du jour au lendemain la valeur des voitures achetées quelques semaines plus tôt, au grand dam des clients qui ont vu leur apport s’envoler. Ces variations de prix, pensées pour relancer les ventes, se ressentent directement sur le marché de l’occasion, où la cote des Tesla reste fragile ! Le constructeur peut aussi modifier une fonction à distance par une simple mise à jour, et il a instauré un système de sanctions qui suspend la conduite assistée pendant une semaine après cinq désactivations forcées pour manque d’attention. Une mesure de sécurité défendable, mais qui rappelle qui a vraiment la main sur la voiture !
+
+## Des propos et des gestes qui choquent
+
+Impossible de parler d'Elon Musk sans évoquer ses prises de position les plus extrêmes, qui pèsent lourd dans la décision de nombreux acheteurs. Le 20 janvier 2025, lors d'un meeting de Donald Trump à Washington, il a conclu son discours par deux saluts bras tendu, qualifiés de saluts nazis par de nombreux observateurs et historiens, alors que lui-même a démenti et ironisé sur la polémique, et qu'une grande organisation de lutte contre l'antisémitisme a parlé d'un geste maladroit. Dans la même période, il a multiplié les messages de soutien au parti allemand d'extrême droite AfD et au parti britannique anti-immigration Reform UK. Pour beaucoup, ces positions dépassent largement le cadre d'un simple désaccord politique, et c'est là que la question des valeurs prend tout son sens : chacun décide s'il peut, ou non, dissocier la voiture de l'homme qui incarne la marque !
 
 ## Trop de pouvoir entre les mains d’un seul homme ?
 
