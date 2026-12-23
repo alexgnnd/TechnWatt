@@ -813,6 +813,13 @@ ${SITE}/#contact
     // la tuile doit servir de repère
     for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.html'))) { const F = path.join(OUT, f); let h = fs.readFileSync(F, 'utf8'); if (h.includes('nt-tag') && !h.includes('id="ntpos"')) { h = h.replace('</head>', '<style id="ntpos">a:has(>.nt-tag){position:relative}.b-sm>.nt-tag,.mini>.nt-tag{transform:scale(.62);transform-origin:top right;top:8px;right:8px}</style></head>'); fs.writeFileSync(F, h); } }
   } catch (e) { console.warn('notes', e.message); }
+  // Typographie : espace insécable avant : ; ! ? (jamais de ponctuation en début de ligne)
+  try {
+    const walkT = (dir) => fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => { const F = path.join(dir, e.name); if (e.isDirectory()) { if (!['img', 'webp', 'admin'].includes(e.name)) walkT(F); return; } if (!e.name.endsWith('.html')) return; const h = fs.readFileSync(F, 'utf8');
+      const n = h.split(/(<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<[^>]+>)/).map((part, i) => (i % 2 ? part : part.replace(/(\S) ([:;!?»])/g, '$1\u00a0$2').replace(/« /g, '«\u00a0'))).join('');
+      if (n !== h) fs.writeFileSync(F, n); });
+    walkT(OUT);
+  } catch (e) { console.warn('typo', e.message); }
   // Liens du menu absolus hors accueil (évite article#accueil)
   try {
     const walkH = (dir, pre) => fs.readdirSync(dir, { withFileTypes: true }).forEach((e) => { const F = path.join(dir, e.name); if (e.isDirectory()) { if (!['img', 'webp', 'admin'].includes(e.name)) walkH(F, pre + e.name + '/'); } else if (e.name.endsWith('.html') && !(e.name === 'index.html' && (pre === '' || pre === 'en/'))) { let h = fs.readFileSync(F, 'utf8'); const home = pre.startsWith('en/') ? '/en/' : '/'; const n = h.replace(/<header[\s\S]*?<\/header>/, (H) => H.replace(/href="#accueil"/g, 'href="' + home + '"').replace(/href="#([a-z][\w-]*)"/g, 'href="' + home + '#$1"')); if (n !== h) fs.writeFileSync(F, n); } });
