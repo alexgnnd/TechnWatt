@@ -50,6 +50,10 @@ sources:
   url: "https://www.europe1.fr/node/242495"
 - nom: "Euronews (salut)"
   url: "https://fr.euronews.com/2025/01/22/les-extremistes-de-droite-se-rejouissent-du-salut-nazi-de-musk-tandis-que-son-ex-partenair"
+- nom: "RSF"
+  url: "https://rsf.org/fr/pluralisme-cnews-rsf-demande-la-suspension-de-la-cha%C3%AEne-pour-un-mois"
+- nom: "La Libre"
+  url: "https://www.lalibre.be/international/europe/2025/09/18/cnews-est-une-chaine-dextreme-droite-la-patronne-de-france-televisions-charge-la-chaine-du-groupe-bollore-72UJTEDHU5B35EM7F7GSVP7CDA/"
 asin: ''
 lien_abord: ''
 galerie: []
@@ -81,7 +85,7 @@ En 2025, les immatriculations de Tesla ont fortement reculé en Europe, avec des
 
 ## Et si c’était Canal+ ?
 
-La question n’est pas propre à l’automobile, et le cinéma français vit exactement le même dilemme ! Canal+, dont Vincent Bolloré est le principal actionnaire, reste de loin le premier financeur privé du cinéma hexagonal, avec plus de 155 millions d’euros investis dans les longs-métrages français en 2025, soit près de 40 % des investissements des diffuseurs. Au printemps 2026, des centaines de professionnels du cinéma ont dénoncé son influence dans une tribune, et le patron de Canal+ a répondu qu’il ne voulait plus travailler avec les signataires. Faut-il pour autant bouder tous les films financés par la chaîne, au risque de pénaliser les réalisateurs, les acteurs et les techniciens qui n’y sont pour rien ? Chacun place le curseur où il veut, et la même question se pose devant une Tesla, assemblée près de Berlin par des milliers de salariés européens !
+La question n’est pas propre à l’automobile, et le cinéma français vit exactement le même dilemme ! Canal+, contrôlé par le groupe de Vincent Bolloré, possède aussi CNews, une chaîne d'information régulièrement accusée de favoriser l'extrême droite, mise en demeure par le régulateur pour défaut de pluralisme et que la présidente de France Télévisions a qualifiée de « chaîne d'extrême droite », ce que la chaîne conteste. Or ce même groupe reste de loin le premier financeur privé du cinéma hexagonal, avec plus de 155 millions d’euros investis dans les longs-métrages français en 2025, soit près de 40 % des investissements des diffuseurs. Au printemps 2026, des centaines de professionnels du cinéma ont dénoncé son influence dans une tribune, et le patron de Canal+ a répondu qu’il ne voulait plus travailler avec les signataires. Faut-il pour autant bouder tous les films financés par la chaîne, ou résilier son abonnement,, au risque de pénaliser les réalisateurs, les acteurs et les techniciens qui n’y sont pour rien ? Chacun place le curseur où il veut, et la même question se pose devant une Tesla, assemblée près de Berlin par des milliers de salariés européens !
 
 ## Les arguments pour séparer la voiture de l’homme
 
