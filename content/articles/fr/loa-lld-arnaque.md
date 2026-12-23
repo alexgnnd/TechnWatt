@@ -36,7 +36,6 @@ sources:
 - **La fin de contrat coûte cher** : un locataire sur quatre se voit réclamer des frais de restitution qu’il conteste.
 - **Le bon calcul** : premier loyer, plus tous les loyers, plus l’option d’achat, à comparer au prix de la voiture.
 - **La solution** : négocier le prix comptant, puis financer avec un prêt, ou viser une électrique d’occasion récente.
-- **Le conseil Tech ⓝ Watt** : demandez une offre de crédit à votre banque avant de passer en concession, pour avoir un point de comparaison.
 
 ## Le crédit auto a presque disparu
 

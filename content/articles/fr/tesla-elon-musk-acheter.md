@@ -49,7 +49,6 @@ brouillon: true
 - **Les ventes ont fortement chuté en Europe en 2025**, puis sont reparties en France début 2026 grâce au Model Y Standard.
 - **Acheter une Tesla, c’est acheter une voiture fabriquée à Berlin**, saluée pour son efficience et son réseau de recharge.
 - **Mais c’est aussi faire vivre une entreprise** dont le patron reste l’actionnaire et la figure centrale.
-- **Le conseil Tech ⓝ Watt** : posez-vous la question franchement avant de signer, car une voiture se garde plusieurs années !
 
 ## Une marque devenue politique
 

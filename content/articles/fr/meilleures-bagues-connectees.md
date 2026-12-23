@@ -53,7 +53,6 @@ brouillon: true
 - **Pour un smartphone Samsung** : la Galaxy Ring, sans abonnement, mais incompatible avec l’iPhone.
 - **La plus endurante** : l’Ultrahuman Ring Pro, jusqu’à 15 jours d’autonomie et sans abonnement.
 - **La bonne affaire** : la RingConn Gen 2 Air, autour de 240 €, sans abonnement et avec environ 8 jours d’autonomie.
-- **Le conseil Tech ⓝ Watt** : avant d’acheter, calculez le prix sur trois ans, abonnement compris, car l’écart peut dépasser 200 € !
 
 ## Les critères qui comptent vraiment
 
