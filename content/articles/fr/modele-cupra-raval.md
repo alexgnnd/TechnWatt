@@ -40,13 +40,13 @@ sources:
   - nom: "EV Database"
     url: "https://ev-database.org/car/3509/CUPRA-Raval-155-kW---52-kWh"
 note:
-  categorie: SUV urbain
-  autonomie: 14
+  categorie: Citadine
+  autonomie: 18
   recharge: 14
   espace: 15
   confort: 12
   techno: 14
-  prix: 12
+  prix: 6
   securite: 18
 note_affiliation: false
 brouillon: true

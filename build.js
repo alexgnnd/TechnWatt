@@ -504,7 +504,7 @@ function applyGuide(page, lang) {
 // ===== Notation des voitures (sur 20) =====
 const NOTE_CRIT = [['autonomie', 'Autonomie'], ['recharge', 'Recharge'], ['espace', 'Espace'], ['confort', 'Confort'], ['techno', 'Technologie'], ['prix', 'Prix'], ['securite', 'Sécurité']];
 const NOTE_CATS = ['Citadine', 'SUV urbain', 'Compacte', 'SUV compact', 'Familiale', 'SUV familial'];
-const NOTE_W = { 'Citadine': [15, 15, 10, 15, 10, 25, 10], 'SUV urbain': [20, 15, 15, 10, 10, 20, 10], 'Compacte': [20, 15, 15, 10, 10, 20, 10], 'SUV compact': [20, 15, 15, 10, 10, 20, 10], 'Familiale': [15, 15, 20, 20, 10, 10, 10], 'SUV familial': [15, 15, 20, 20, 10, 10, 10] };
+const NOTE_W = { 'Citadine': [20, 15, 10, 15, 10, 20, 10], 'SUV urbain': [20, 15, 15, 10, 10, 20, 10], 'Compacte': [20, 15, 15, 10, 10, 20, 10], 'SUV compact': [20, 15, 15, 10, 10, 20, 10], 'Familiale': [15, 15, 20, 20, 10, 10, 10], 'SUV familial': [15, 15, 20, 20, 10, 10, 10] };
 const noteFmt = (n) => (Math.round(n * 10) / 10).toFixed(1).replace('.', ',');
 function loadNotes() {
   const AD = path.join(__dirname, 'content', 'articles', 'fr'); const out = [];
