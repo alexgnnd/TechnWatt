@@ -30,7 +30,7 @@ sources:
 - **Programmer la recharge en heures creuses** pour payer moins cher.
 - **Jamais de rallonge ni de multiprise**, et toujours une prise murale en bon état.
 - **La prise renforcée** recharge plus vite et rassure si l’installation électrique a quelques années.
-- **Pour qui ?** Les conducteurs sans borne à la maison, qui roulent moins de 50 km par jour.
+- **Le conseil TechnWatt** : faites vérifier la prise et son circuit par un électricien avant la première recharge, surtout dans une maison ancienne.
 
 Il porte plusieurs noms : câble de recharge occasionnelle, câble domestique ou câble « mode 2 ». Mais c'est toujours le même objet ! D'un côté, une fiche de prise classique. Au milieu, un boîtier de contrôle qui surveille la recharge. De l'autre, le connecteur qui se branche sur la voiture. Avec lui, chaque prise électrique devient un point de recharge : au garage, dans une maison de vacances ou chez des amis.
 

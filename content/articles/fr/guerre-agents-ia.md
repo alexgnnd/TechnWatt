@@ -58,7 +58,7 @@ brouillon: false
 - **Dots d’OpenAI**, réservé aux abonnés payants, et **Muse de Meta**, gratuit pour l’essentiel, sont arrivés en France en décembre.
 - **Google et Apple** n’ont pas encore lancé leur équivalent chez nous.
 - **Le vrai prix, ce sont vos données** : mails, agenda, comptes… à confier les yeux ouverts.
-- **Pour qui ?** Les curieux tentés de confier leur quotidien à une IA, à condition de bien régler la confidentialité.
+- **Le conseil TechnWatt** : commencez par lui confier une seule tâche, comme les courses, avant de lui ouvrir vos mails et votre agenda.
 
 Depuis Iron Man, beaucoup rêvent d’un assistant capable de tout gérer à leur place. Le rêve prend forme ! Mais tous les géants ne sont pas sur la même ligne de départ : Google attend son feu vert pour l’Europe, et Apple reste à quai.
 

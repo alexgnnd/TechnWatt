@@ -52,7 +52,7 @@ seo_description: "Le bilan tech 2026 : iPhone pliable, lunettes connectées, age
 - **L’IA passe des assistants aux agents**, capables d’agir à notre place.
 - **Les lunettes connectées** s’imposent comme l’objet star de l’année.
 - **Le choc des prix** : la mémoire flambe et les appareils coûtent plus cher.
-- **Pour qui ?** Tous ceux qui veulent savoir quoi acheter, ou attendre, en 2027.
+- **Le conseil TechnWatt** : avec la hausse du prix de la mémoire, privilégiez un appareil avec assez de stockage dès l’achat, plutôt que de payer plus tard pour en ajouter.
 
 ## Smartphones : l’année du pliable
 
