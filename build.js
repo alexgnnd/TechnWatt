@@ -522,7 +522,7 @@ const NOTES = loadNotes();
 const noteTag = (g) => `<span class="nt-tag" aria-label="Note ${noteFmt(g)} sur 20"><small>Note</small><b>${noteFmt(g)}</b><i style="--p:${Math.round(g / 20 * 100)}%"></i></span>`;
 function classementHtml() {
   const nm = (n) => esc(String(n.titre).replace(/^À bord d[eu]s? (la |le |l’|l')?/i, '').split(' : ')[0]);
-  const ab = ['Auto.', 'Rech.', 'Espace', 'Confort', 'Techno', 'Prix', 'Sécu.'];
+  const ab = ['Autonomie', 'Recharge', 'Espace', 'Confort', 'Technologie', 'Prix', 'Sécurité'];
   let h = `<div class="cl-hero"><span class="cl-kick">Watt · Classement</span><h2>Le classement Tech ⓝ Watt</h2><p>Toutes les électriques notées par Tech ⓝ Watt, catégorie par catégorie, de la mieux notée à la moins bien notée !</p></div>`;
   for (const c of NOTE_CATS) {
     const L = NOTES.filter((n) => n.cat === c); if (!L.length) continue;
