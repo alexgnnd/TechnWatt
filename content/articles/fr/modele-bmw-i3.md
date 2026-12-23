@@ -43,7 +43,7 @@ note:
   categorie: Familiale
   autonomie: 17
   recharge: 16
-  espace: 12
+  espace: 11
   confort: 16
   techno: 18
   prix: 11
