@@ -6,7 +6,7 @@ note:
   espace: 16
   confort: 17
   techno: 19
-  prix: 6
+  prix: 10
   securite: 17
 asin: ''
 brouillon: false
