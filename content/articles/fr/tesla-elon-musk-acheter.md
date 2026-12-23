@@ -1,5 +1,5 @@
 ---
-seo_description: "Acheter une Tesla quand on n’aime pas Elon Musk : ce que disent les ventes, les enquêtes et les propriétaires. Les arguments pour bien décider."
+seo_description: "Acheter une Tesla sans aimer Elon Musk : ce que disent les ventes, les enquêtes et les propriétaires. Les arguments pour bien décider."
 titre: "Peut-on acheter une Tesla et détester Elon Musk ?"
 rubrique: "watt-actualites"
 date: "2026-12-24"
@@ -105,7 +105,7 @@ Tesla, SpaceX, Starlink, X ou encore xAI, Elon Musk règne sur un empire qui tou
 
 ## Un « génie » qui fait bouger les lignes
 
-Qu’on l’apprécie ou non, difficile de nier l’ampleur de ce qu’il a accompli ! Tesla a imposé la voiture électrique au reste de l’industrie, et SpaceX enchaîne les prouesses, jusqu’à rattraper en novembre 2026 l’étage supérieur de sa mégafusée Starship avec les bras géants de sa tour de lancement, au retour d’un vol orbital, avant de rattraper de nouveau son énorme propulseur en décembre. Certains y voient de très gros jouets, mais ces performances restent des exploits scientifiques et technologiques hors du commun.
+Que vous l’appréciiez ou non, difficile de nier l’ampleur de ce qu’il a accompli ! Tesla a imposé la voiture électrique au reste de l’industrie, et SpaceX enchaîne les prouesses, jusqu’à rattraper en novembre 2026 l’étage supérieur de sa mégafusée Starship avec les bras géants de sa tour de lancement, au retour d’un vol orbital, avant de rattraper de nouveau son énorme propulseur en décembre. Certains y voient de très gros jouets, mais ces performances restent des exploits scientifiques et technologiques hors du commun.
 
 ## Le côté surréaliste
 
