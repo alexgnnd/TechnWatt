@@ -117,6 +117,6 @@ Le marché n’a jamais offert autant de choix, avec les Kia EV3 et EV4, la Volk
 
 ## Une question de valeurs
 
-La cohérence vaut d'ailleurs pour tout le monde, y compris pour ceux qui réclament à longueur de discours de produire français, de défendre les marques nationales et de faire passer la France d'abord, mais qui oublient vite ces belles convictions devant le bon de commande d'une électrique chinoise affichée quelques milliers d'euros moins cher ! Les valeurs, c'est aussi ce que l'on accepte de payer pour elles.
+La cohérence vaut d'ailleurs pour tout le monde, y compris pour ceux qui réclament à longueur de discours de produire français, de défendre les marques nationales et de faire passer la France d'abord, mais qui oublient vite ces belles convictions devant le bon de commande d'une électrique chinoise affichée quelques milliers d'euros moins cher ! Les valeurs, c'est aussi ce que chacun accepte de payer pour elles.
 
 Il n’y a donc pas de bonne ou de mauvaise réponse, juste une question de valeurs, et de ce que chacun est prêt à mettre de côté pour rouler dans l’une des électriques les plus efficientes du marché. Entre l’admiration pour un entrepreneur hors norme, la méfiance envers un pouvoir aussi concentré et l’envie de rouler dans une voiture qui tient ses promesses, la décision vous appartient !
