@@ -2,12 +2,12 @@
 seo_description: "Acheter une Tesla sans aimer Elon Musk : ce que disent les ventes, les enquêtes et les propriétaires. Les arguments pour bien décider."
 titre: "Peut-on acheter une Tesla et détester Elon Musk ?"
 rubrique: "watt-actualites"
-date: "2026-12-24"
-heure: "10:00"
+date: "2026-12-23"
+heure: "13:00"
 categorie: "Actualités"
 infos: ""
-image: ""
-credit: ""
+image: "img/tesla-model-y-hero.jpg"
+credit: "Tesla"
 picto: ""
 chapo: "Les Tesla restent parmi les électriques les plus efficientes du marché, mais leur patron divise comme jamais. Entre admiration, malaise et rancœur, que pèse vraiment l’homme dans le choix de la voiture ?"
 plus: ""
@@ -66,16 +66,18 @@ sources:
   url: "https://www.lalibre.be/culture/cinema/2026/07/27/canal-annonce-un-investissement-dun-milliard-deuros-sur-5-ans-dans-le-cinema-francais-et-europeen-ROKGPWRD4FDZ5AFRBSMOOOKEWI/"
 asin: ''
 lien_abord: ''
-galerie: []
+galerie:
+- img/tesla-model-y-premium.jpg
+- img/tesla-model-y-securite.jpg
 chiffres: []
 encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: false
+une: true
 une_ordre: 1
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes

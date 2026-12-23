@@ -10,6 +10,7 @@
 ## Pages
 - [Toutes les actualités](https://technwatt.com/actualites)
 - [TechnWatt, accueil](https://technwatt.com/)
+- [Peut-on acheter une Tesla et détester Elon Musk ?](https://technwatt.com/tesla-elon-musk-acheter)
 - [Fitbit Air : le cadeau santé de dernière minute !](https://technwatt.com/google-fitbit-air)
 - [Voiture électrique d’occasion : ne signez rien avant d’avoir lu ça !](https://technwatt.com/voiture-electrique-occasion)
 - [À bord de l'ID. Cross : le futur best-seller de Volkswagen !](https://technwatt.com/modele-id-cross)
@@ -47,7 +48,6 @@
 - [Apple Watch Series 12 : de nouveaux capteurs pour veiller sur votre santé](https://technwatt.com/apple-watch-12)
 - [À bord de l'ID. Polo : petite dehors, grande dedans](https://technwatt.com/modele-id-polo)
 - [Renault Megane E-Tech : plus d'autonomie, et un prix qui baisse](https://technwatt.com/actu-megane)
-- [iPhone Duo : Apple ose enfin le pliable, et il coûte très cher !](https://technwatt.com/iphone-duo)
 
 ## Contact
 https://technwatt.com/#contact
