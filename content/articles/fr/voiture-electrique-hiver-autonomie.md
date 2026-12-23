@@ -50,6 +50,7 @@ brouillon: false
 - **Le vrai coupable, c’est le chauffage**, bien plus que la batterie froide, surtout sur les petits trajets répétés.
 - **Le geste qui change tout** : préchauffer la voiture pendant qu’elle est encore branchée, et privilégier sièges et volant chauffants.
 - **Pas d’inquiétude** : une batterie froide n’est pas usée, elle retrouve tous ses kilomètres au printemps.
+- **Pour qui ?** Tous les conducteurs d’électrique qui redoutent les grands froids.
 
 ## Combien de kilomètres s’envolent ?
 

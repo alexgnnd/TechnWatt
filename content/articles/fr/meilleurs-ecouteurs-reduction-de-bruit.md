@@ -61,6 +61,7 @@ brouillon: false
 - **Les plus complets** : les Sony WF-1000XM6, pour tous les smartphones.
 - **Les plus silencieux** : les Bose QuietComfort Ultra Earbuds, parfaits pour les grands voyageurs.
 - **La bonne affaire** : les soundcore Liberty 5, à moins de 100 €, et des prix qui baissent souvent de 20 à 30 % pendant les fêtes.
+- **Pour qui ?** Les voyageurs, les télétravailleurs et ceux qui cherchent un cadeau sûr pour les fêtes.
 
 ## Les critères qui comptent vraiment
 

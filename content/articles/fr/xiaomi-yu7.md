@@ -55,6 +55,7 @@ brouillon: false
 - **Des chiffres de sportive** : jusqu’à 690 ch et jusqu’à 740 km d’autonomie annoncée.
 - **Une recharge éclair** : de 10 à 80 % en 12 minutes sur certaines versions, grâce au 800 volts.
 - **En Europe à partir du second semestre 2027**, en commençant par l’Allemagne, sans date ni prix pour la France.
+- **Pour qui ?** Les amateurs de technologie qui guettent l’arrivée des marques chinoises en Europe.
 
 Après les smartphones et la maison connectée, Xiaomi s’attaque aux grands SUV électriques ! Présenté en Chine en mai 2025 et lancé le 26 juin suivant, le YU7 est le deuxième modèle de la marque après la berline SU7. Le démarrage a été fracassant : 240 000 commandes fermes en 18 heures ! Son arrivée en Europe est annoncée pour le second semestre 2027, de quoi faire de lui l’un des SUV électriques les plus attendus.
 
