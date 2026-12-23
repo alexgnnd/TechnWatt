@@ -64,6 +64,14 @@ une_texte: Moins de 20 000 €, 263 km d'autonomie et deux sièges arrière coul
 une_image: img/twingo-route-avant.jpg
 note_affiliation: true
 brouillon: false
+note:
+  categorie: Citadine
+  autonomie: 12
+  recharge: 10
+  espace: 13
+  confort: 13
+  techno: 15
+  prix: 18
 ---
 
 ## L’essentiel en 30 secondes
