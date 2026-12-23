@@ -1174,6 +1174,6 @@ images:
     zoom: 100
   - src: img/tesla-model-y-hero.jpg
     fit: cover
-    x: 77
-    'y': 93
+    x: 71
+    'y': 88
     zoom: 105
