@@ -62,6 +62,8 @@ sources:
   url: "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique"
 - nom: "Tesla Mag"
   url: "https://www.tesla-mag.com/tesla-fsd-en-france-et-en-europe-tout-ce-quil-faut-savoir-en-2026/imprimer/"
+- nom: "La Libre (accord Canal+)"
+  url: "https://www.lalibre.be/culture/cinema/2026/07/27/canal-annonce-un-investissement-dun-milliard-deuros-sur-5-ans-dans-le-cinema-francais-et-europeen-ROKGPWRD4FDZ5AFRBSMOOOKEWI/"
 asin: ''
 lien_abord: ''
 galerie: []
@@ -97,7 +99,7 @@ En 2025, les immatriculations de Tesla ont fortement reculé en Europe, avec des
 
 ## Le précédent Canal+
 
-Le dilemme n’a rien de propre à l’automobile. Canal+, contrôlé par le groupe de Vincent Bolloré, possède aussi CNews, une chaîne mise en demeure par le régulateur pour défaut de pluralisme et régulièrement accusée de faire la part belle à l’extrême droite. Or ce même groupe reste de loin le premier financeur privé du cinéma français, avec plus de 155 millions d’euros investis dans les longs-métrages en 2025. Faut-il bouder tous ces films, au risque de pénaliser des réalisateurs et des techniciens qui n’y sont pour rien ? La question se pose dans les mêmes termes devant une Tesla, assemblée près de Berlin par des milliers de salariés européens.
+Le dilemme n’a rien de propre à l’automobile. Canal+, contrôlé par le groupe de Vincent Bolloré, possède aussi CNews, une chaîne mise en demeure par le régulateur pour défaut de pluralisme et régulièrement accusée de faire la part belle à l’extrême droite, ce qu’elle conteste. Or ce même groupe reste de loin le premier financeur privé du cinéma français, avec plus de 155 millions d’euros investis dans les longs-métrages en 2025, soit près de 40 % de ce que les chaînes et plateformes consacrent aux films français. Au printemps 2026, des centaines de professionnels du cinéma ont dénoncé cette emprise dans une tribune, et le patron de Canal+ a répondu qu’il ne voulait plus travailler avec les signataires, avant de signer quelques semaines plus tard un accord de près d’un milliard d’euros avec les organisations du secteur. Faut-il pour autant bouder tous les films financés par la chaîne, ou résilier son abonnement, au risque de pénaliser des réalisateurs, des acteurs et des techniciens qui n’y sont pour rien ? Le parallèle avec Tesla est frappant, puisque la voiture vendue en France est assemblée près de Berlin par des milliers de salariés européens, et que l’argent de chaque vente profite autant à ces emplois qu’à l’influence de celui qui incarne la marque.
 
 ## Ce que la voiture a encore pour elle
 
