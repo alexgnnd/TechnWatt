@@ -40,13 +40,14 @@ sources:
   - nom: "La Tribune Auto"
     url: "https://www.latribuneauto.com/evaluations-automobiles/MG-4EVU-BE-26-149761/synthese"
 note:
-  categorie: "Compacte"
-  autonomie: 14
-  recharge: 12
-  espace: 17
-  confort: 13
-  techno: 13
-  prix: 18
+  categorie: Compacte
+  autonomie: 11
+  recharge: 10
+  espace: 15
+  confort: 10
+  techno: 10
+  prix: 17
+  securite: 16
 note_affiliation: false
 brouillon: true
 ---

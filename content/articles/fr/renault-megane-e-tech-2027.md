@@ -1,12 +1,13 @@
 ---
 note:
   categorie: SUV urbain
-  autonomie: 13
-  recharge: 16
-  espace: 14
-  confort: 13
-  techno: 15
-  prix: 14
+  autonomie: 15
+  recharge: 12
+  espace: 12
+  confort: 11
+  techno: 14
+  prix: 10
+  securite: null
 asin: ''
 brouillon: false
 categorie: Renault
