@@ -17,6 +17,8 @@ reperes:
 - "La PS5 Pro à 899,99 €"
 - "La mémoire vive en cause"
 sources:
+- nom: "Selectra"
+  url: "https://selectra.info/telecom/actualites/marche/ps5-rupture-stock-2026-noel-gta-6"
 - nom: "Fnac L’Éclaireur"
   url: "https://leclaireur.fnac.com/article/665051-pourquoi-le-prix-de-la-playstation-5-va-t-il-encore-augmenter/"
 - nom: "iPhoneSoft"
@@ -50,8 +52,8 @@ brouillon: true
 - **La PS5 avec lecteur est passée de 499,99 € en 2020 à 649,99 €** depuis le 2 avril 2026, et l’édition numérique de 399,99 € à 599,99 €.
 - **La PS5 Pro coûte désormais 899,99 €**, contre 799,99 € auparavant.
 - **La cause principale** : la pénurie de mémoire vive, aspirée par les serveurs d’intelligence artificielle.
-- **Sony n’est pas seul**, puisque Xbox et Nintendo ont eux aussi relevé leurs prix.
-- **Le conseil Tech ⓝ Watt** : guettez les promotions des grandes enseignes, car le prix affiché par Sony n’est pas toujours celui payé en magasin !
+- **Pénurie de Noël** : avec la sortie de GTA VI, la PS5 Pro s’arrache à près de 2 000 € chez certains vendeurs tiers, plus du double de son prix officiel !
+- **Le conseil Tech ⓝ Watt** : n’achetez jamais au-dessus du prix officiel de Sony, et vérifiez toujours qui est le vendeur sur les places de marché !
 
 ## Une hausse sans précédent
 
@@ -64,6 +66,10 @@ Les fabricants de mémoire comme Samsung et SK Hynix ont réorienté une grande 
 ## Toutes les consoles touchées
 
 Microsoft a annoncé une troisième hausse de prix de ses Xbox en un peu plus d’un an, effective au 1er août 2026, en expliquant que ses coûts de mémoire et de stockage avaient été multipliés par plus de 2,5. Nintendo a également relevé le prix de la Switch 2 à partir du 1er septembre 2026.
+
+## Noël 2026 : la PS5 introuvable
+
+La sortie de GTA VI a fait exploser la demande, et la console est en rupture de stock chez de nombreuses enseignes. Les vendeurs tiers en profitent : début décembre, une PS5 standard neuve était proposée à 1 299,99 € sur une place de marché, et la PS5 Pro à 1 979 €, soit plus du double de son prix officiel de 899,99 €. Ces prix changent d’un vendeur à l’autre, parfois d’une heure à l’autre, alors mieux vaut patienter que de céder à la panique !
 
 ## Et la suite ?
 
