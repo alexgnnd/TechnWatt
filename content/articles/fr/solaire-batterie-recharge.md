@@ -67,6 +67,7 @@ brouillon: false
 - **Le surplus ne se revend presque plus** : 1,1 centime le kWh depuis juin 2026, contre environ 20 centimes à l’achat, donc mieux vaut le consommer.
 - **Les panneaux sont rentables, la batterie beaucoup moins** : plus de 20 ans pour amortir une batterie posée par un pro.
 - **Le meilleur plan** : brancher la voiture en journée, sinon programmer la recharge en heures creuses.
+- **Pour qui ?** Les propriétaires d’une maison qui envisagent des panneaux solaires pour recharger leur voiture.
 
 Recharger sa voiture avec l'énergie tombée sur son toit : sur le papier, difficile de faire plus séduisant. Pas de station, pas de facture, et un plein qui vient littéralement du ciel ! Dans la réalité, tout dépend de trois choses : ce que produisent les panneaux, le moment où la voiture est branchée, et ce que coûte le stockage. Pas besoin d'être électricien pour s'y retrouver : on reprend tout depuis le début.
 

@@ -59,6 +59,7 @@ brouillon: false
 - **L’électrique à 20 000 €** arrive avec la Volkswagen ID. Every1.
 - **Des sportives électriques** : Renault 5 Turbo 3E, Alpine A110, Porsche Boxster et Cayman.
 - **Les nouveaux venus** : l’arrivée de Xiaomi, deux XPeng et la rumeur d’une petite Tesla.
+- **Pour qui ?** Ceux qui comptent changer de voiture en 2027 et veulent savoir s’il vaut mieux attendre.
 
 Petites citadines abordables, sportives de rêve, nouveaux venus chinois : 2027 va gâter les amateurs de voitures électriques ! Certains modèles sont déjà presque prêts, d'autres n'existent encore que sous forme de concept, voire de rumeur. Voici notre classement des dix plus attendus.
 
