@@ -1,6 +1,6 @@
 ---
 seo_description: 'Renault Twingo E-Tech électrique : avis, 263 km d''autonomie WLTP, recharge rapide en option, 24 aides à la conduite, finitions et prix. Tout savoir.'
-titre: "À bord de la Renault Twingo électrique : la petite qui veut faire oublier son prix !"
+titre: "À bord de la Renault Twingo électrique : le grand retour de la grenouille !"
 rubrique: watt-a-bord
 date: 2026-11-10
 heure: ''
@@ -9,11 +9,15 @@ infos: Citadine · Made in Slovénie
 image: img/twingo-dessus.jpg
 credit: Renault
 picto: ''
-chapo: "Jusqu'à 24 aides à la conduite, 263 km d'autonomie WLTP et une recharge rapide en option : ce qu'il faut savoir sur la Renault Twingo électrique."
+chapo: "Trente ans après la première, la Twingo retrouve sa bouille de grenouille et passe à l'électrique, avec un prix qui peut descendre sous les 16 000 € une fois la prime déduite !"
 plus: Un prix canon, Google intégré, une liste d'aides digne d'une voiture plus grande, une vraie modularité.
 moins: Recharge rapide en option, autonomie juste hors de la ville, OpenR Link réservé à la finition Techno.
 reperes: []
 sources:
+  - nom: AFP / Connaissance des énergies
+    url: https://www.connaissancedesenergies.org/afp/renault-devoile-sa-nouvelle-twingo-exclusivement-en-version-electrique-251106
+  - nom: Futura
+    url: https://www.futura-sciences.com/automobile/actualites/automobile-twingo-electrique-premieres-images-font-deja-debat-126318/
   - nom: Renault Media
     url: https://media.renault.com
   - nom: Bevolt
@@ -77,12 +81,17 @@ note:
 
 ## L’essentiel en 30 secondes
 
+- **Le retour de la grenouille** : phares en demi-lune, couleurs vives et banquette coulissante, la Twingo renoue avec le look de la première génération !
 - **Un prix choc** : 19 490 €, environ 15 000 € une fois la prime déduite pour les foyers qui y ont droit.
 - **Très sobre en ville**, autour de 10 à 12 kWh/100 km, pour 263 km d’autonomie homologuée.
 - **Jusqu’à 24 aides à la conduite** et des sièges arrière coulissants qui portent le coffre à 360 litres.
 - **Le piège** : la recharge rapide n’est pas de série, il faut le pack Advanced Charge en option.
 
 C'est d'abord son prix qui fait tourner les têtes. Affichée 19 490 €, la Twingo tombe autour de 15 000 € une fois la prime déduite pour les foyers qui y ont droit. À ce tarif, il y a peu de concurrence sérieuse. Renault l'a mise au point en moins de deux ans, un record maison.
+
+## Le retour de la grenouille
+
+Impossible de ne pas la reconnaître, car cette quatrième Twingo reprend presque trait pour trait le dessin de la toute première, lancée au début des années 1990, avec ses phares en demi-lune qui lui avaient valu le surnom de « grenouille », sa poupe arrondie et sa silhouette de petit monospace urbain ! Renault a poussé le clin d'œil jusqu'aux détails, avec un module qui rappelle la triple prise d'air sur le capot, un bouton rouge au centre de la planche de bord et quatre teintes vives, rouge, vert, jaune et noir étoilé, qui font directement écho aux couleurs de l'originale. La banquette arrière coulissante, l'une des idées géniales de la première génération, fait aussi son retour, et Renault compte bien réveiller la nostalgie d'un public qui connaît la voiture par cœur, puisque 1,8 million de Twingo roulent encore en France !
 
 ## Au volant
 
