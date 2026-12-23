@@ -9,14 +9,14 @@ infos: ""
 image: ""
 credit: ""
 picto: ""
-chapo: "Les Tesla comptent parmi les électriques les plus efficientes du marché, mais leur patron divise comme jamais. Pas de verdict ici, juste les éléments pour décider en fonction de vos valeurs !"
+chapo: "Les Tesla restent parmi les électriques les plus efficientes du marché, mais leur patron divise comme jamais. Entre admiration, malaise et rancœur, que pèse vraiment l’homme dans le choix de la voiture ?"
 plus: ""
 moins: ""
 reperes:
 - "Une marque qui divise"
 - "Les ventes repartent en France"
-- "Des arguments des deux côtés"
-- "Une question de valeurs"
+- "Une marque qui n’innove plus"
+- "Des convictions à l’épreuve du prix"
 sources:
 - nom: "Motor1"
   url: "https://fr.motor1.com/news/803707/elon-musk-nuit-plus-tesla-byd-liens-chine/"
@@ -54,6 +54,14 @@ sources:
   url: "https://rsf.org/fr/pluralisme-cnews-rsf-demande-la-suspension-de-la-cha%C3%AEne-pour-un-mois"
 - nom: "La Libre"
   url: "https://www.lalibre.be/international/europe/2025/09/18/cnews-est-une-chaine-dextreme-droite-la-patronne-de-france-televisions-charge-la-chaine-du-groupe-bollore-72UJTEDHU5B35EM7F7GSVP7CDA/"
+- nom: "Drive Tesla Canada (CAM)"
+  url: "https://driveteslacanada.ca/news/tesla-drops-out-top-10-ev-innovation-ranking/"
+- nom: "Fiches-auto"
+  url: "https://www.fiches-auto.fr/articles-auto/tesla/s-4156-les-tesla-seraient-elles-desormais-depassees-.php"
+- nom: "France 24"
+  url: "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique"
+- nom: "Tesla Mag"
+  url: "https://www.tesla-mag.com/tesla-fsd-en-france-et-en-europe-tout-ce-quil-faut-savoir-en-2026/imprimer/"
 asin: ''
 lien_abord: ''
 galerie: []
@@ -70,53 +78,55 @@ brouillon: true
 
 ## L’essentiel en 30 secondes
 
-- **Pas de bonne ou de mauvaise réponse** : acheter une Tesla est d’abord une question de valeurs, et de ce que chacun est prêt à accepter.
-- **Des voitures parmi les plus efficientes du marché**, avec un logiciel abouti et le meilleur réseau de recharge rapide.
-- **Mais aussi un patron imprévisible**, capable de baisser brutalement les prix ou de changer les règles du jeu, au détriment des propriétaires.
-- **Un génie qui fascine autant qu’il inquiète**, entre les fusées rattrapées au vol et un Roadster qui saute par-dessus des voitures.
+- **Des voitures toujours redoutables** par leur efficience, leur logiciel et leur réseau Superchargeur.
+- **Une marque qui n’innove plus guère**, rattrapée, voire dépassée, par les constructeurs européens et chinois.
+- **Un patron qui pèse sur ses clients**, entre baisses de prix brutales, fonctions modifiées à distance et prises de position extrêmes.
+- **Un choix plus facile qu’avant**, puisque les alternatives sérieuses n’ont jamais été aussi nombreuses.
 
 ## Une marque devenue politique
 
-Les prises de position d’Elon Musk, son soutien à Donald Trump et ses interventions dans le débat public européen ont éloigné une partie des acheteurs, au point que Tesla est arrivée bonne dernière d’une enquête de réputation des marques en Europe. Une étude menée auprès de 1 861 consommateurs dans les 27 pays de l’Union européenne montre même que l’image de Musk pèse davantage sur Tesla que les liens avec l’État chinois sur la perception de BYD.
-
-## Des ventes en chute, puis un rebond
-
-En 2025, les immatriculations de Tesla ont fortement reculé en Europe, avec des appels au boycott particulièrement suivis en Scandinavie. La tendance s’est inversée en France début 2026, avec des ventes en hausse de 52 % sur un an en février, portées par l’arrivée du Model Y Standard, preuve que pour beaucoup d’acheteurs, le prix et le produit finissent par compter davantage que l’image du patron !
-
-## Et si c’était Canal+ ?
-
-La question n’est pas propre à l’automobile, et le cinéma français vit exactement le même dilemme ! Canal+, contrôlé par le groupe de Vincent Bolloré, possède aussi CNews, une chaîne d'information régulièrement accusée de favoriser l'extrême droite, mise en demeure par le régulateur pour défaut de pluralisme et que la présidente de France Télévisions a qualifiée de « chaîne d'extrême droite », ce que la chaîne conteste. Or ce même groupe reste de loin le premier financeur privé du cinéma hexagonal, avec plus de 155 millions d’euros investis dans les longs-métrages français en 2025, soit près de 40 % des investissements des diffuseurs. Au printemps 2026, des centaines de professionnels du cinéma ont dénoncé son influence dans une tribune, et le patron de Canal+ a répondu qu’il ne voulait plus travailler avec les signataires. Faut-il pour autant bouder tous les films financés par la chaîne, ou résilier son abonnement,, au risque de pénaliser les réalisateurs, les acteurs et les techniciens qui n’y sont pour rien ? Chacun place le curseur où il veut, et la même question se pose devant une Tesla, assemblée près de Berlin par des milliers de salariés européens !
-
-## Les arguments pour séparer la voiture de l’homme
-
-Les défenseurs de l’achat rappellent que le Model Y est l’un des SUV électriques les plus efficients du marché, avec un logiciel abouti, des mises à jour régulières et un réseau Superchargeur sans équivalent. La conduite assistée de Tesla, désormais autorisée à l’échelle de l’Union européenne depuis le 15 décembre 2026, impressionne par sa fluidité, avec une visualisation en temps réel de l’environnement qui tient parfois du gadget, mais qui reste bluffante ! Tesla est aussi une entreprise cotée dont Musk n’est pas l’unique propriétaire, et une partie des acheteurs explique simplement choisir la meilleure voiture pour son budget.
-
-## Subir les humeurs du patron
-
-Acheter une Tesla, c’est aussi accepter de dépendre des décisions d’un seul homme, et les propriétaires en ont fait l’expérience. En janvier 2023, Tesla a baissé brutalement ses prix, de 8 500 € sur la Model 3 en France, puis a remis ça quelques mois plus tard, faisant fondre du jour au lendemain la valeur des voitures achetées quelques semaines plus tôt, au grand dam des clients qui ont vu leur apport s’envoler. Ces variations de prix, pensées pour relancer les ventes, se ressentent directement sur le marché de l’occasion, où la cote des Tesla reste fragile ! Le constructeur peut aussi modifier une fonction à distance par une simple mise à jour, et il a instauré un système de sanctions qui suspend la conduite assistée pendant une semaine après cinq désactivations forcées pour manque d’attention. Une mesure de sécurité défendable, mais qui rappelle qui a vraiment la main sur la voiture !
+Les prises de position d’Elon Musk, son soutien à Donald Trump et ses interventions dans le débat public européen ont fait fuir une partie des acheteurs, au point que Tesla a terminé l’an dernier bonne dernière d’une enquête de réputation des marques en Europe. Une étude menée auprès de 1 861 consommateurs des 27 pays de l’Union européenne montre même que l’image de Musk pèse davantage sur Tesla que les liens avec l’État chinois sur la perception de BYD, ce qui en dit long sur le niveau de défiance.
 
 ## Des propos et des gestes qui choquent
 
-Impossible de parler d'Elon Musk sans évoquer ses prises de position les plus extrêmes, qui pèsent lourd dans la décision de nombreux acheteurs. Le 20 janvier 2025, lors d'un meeting de Donald Trump à Washington, il a conclu son discours par deux saluts bras tendu, qualifiés de saluts nazis par de nombreux observateurs et historiens, alors que lui-même a démenti et ironisé sur la polémique, et qu'une grande organisation de lutte contre l'antisémitisme a parlé d'un geste maladroit. Dans la même période, il a multiplié les messages de soutien au parti allemand d'extrême droite AfD et au parti britannique anti-immigration Reform UK. Pour beaucoup, ces positions dépassent largement le cadre d'un simple désaccord politique, et c'est là que la question des valeurs prend tout son sens : chacun décide s'il peut, ou non, dissocier la voiture de l'homme qui incarne la marque !
+Le 20 janvier 2025, lors d’un meeting de Donald Trump à Washington, Elon Musk a conclu son discours par deux saluts bras tendu, qualifiés de saluts nazis par de nombreux historiens et observateurs, alors que lui-même a démenti en ironisant sur la polémique et qu’une grande organisation de lutte contre l’antisémitisme a parlé d’un geste maladroit. Dans la même période, il a multiplié les messages de soutien au parti allemand d’extrême droite AfD et au parti britannique anti-immigration Reform UK. Pour beaucoup d’automobilistes, ces positions dépassent de loin le simple désaccord politique et rendent l’achat tout simplement impossible.
+
+## Des ventes en chute, puis un rebond
+
+En 2025, les immatriculations de Tesla ont fortement reculé en Europe, avec des appels au boycott particulièrement suivis en Scandinavie. La tendance s’est inversée en France début 2026, avec des ventes en hausse de 52 % sur un an en février, portées par l’arrivée du Model Y Standard. Pour une bonne partie des acheteurs, le prix et le produit finissent donc par l’emporter sur l’image du patron.
+
+## Le précédent Canal+
+
+Le dilemme n’a rien de propre à l’automobile. Canal+, contrôlé par le groupe de Vincent Bolloré, possède aussi CNews, une chaîne mise en demeure par le régulateur pour défaut de pluralisme et régulièrement accusée de faire la part belle à l’extrême droite. Or ce même groupe reste de loin le premier financeur privé du cinéma français, avec plus de 155 millions d’euros investis dans les longs-métrages en 2025. Faut-il bouder tous ces films, au risque de pénaliser des réalisateurs et des techniciens qui n’y sont pour rien ? La question se pose dans les mêmes termes devant une Tesla, assemblée près de Berlin par des milliers de salariés européens.
+
+## Ce que la voiture a encore pour elle
+
+Le Model Y reste l’un des SUV électriques les plus efficients du marché, avec un logiciel abouti, des mises à jour régulières et un réseau Superchargeur sans équivalent. La conduite assistée de Tesla, autorisée à l’échelle de l’Union européenne depuis le 15 décembre 2026, impressionne par sa fluidité, avec une visualisation en temps réel de l’environnement qui tient en partie du gadget, mais qui reste bluffante. Tesla est enfin une entreprise cotée dont Musk n’est pas l’unique propriétaire, et beaucoup d’acheteurs expliquent simplement choisir la meilleure voiture pour leur budget.
+
+## Une avance qui fond
+
+Reste que cette supériorité n’a plus rien d’évident. Depuis le lancement du Model Y, la gamme n’a connu que des évolutions, quand les concurrents ont enchaîné les nouveautés, au point que Tesla est sortie en 2026 du top 10 des constructeurs les plus innovants dans l’électrique établi par le Center of Automotive Management, dont le directeur estime que la marque perd nettement du terrain. Les Chinois rechargent plus vite, les Coréens proposent des batteries plus grosses, et les Allemands ont presque rattrapé leur retard technologique. Le choix n’en devient que plus simple pour ceux qu’Elon Musk dérange, puisqu’ils n’ont plus à sacrifier grand-chose en renonçant à une Tesla.
+
+## Subir les humeurs du patron
+
+Acheter une Tesla, c’est aussi accepter de dépendre des décisions d’un seul homme. En janvier 2023, la marque a baissé brutalement ses prix, de 8 500 € sur la Model 3 en France, puis a recommencé quelques mois plus tard, faisant fondre du jour au lendemain la valeur des voitures achetées quelques semaines plus tôt. Ces coups de rabot, pensés pour relancer les ventes, se paient directement sur le marché de l’occasion, où la cote des Tesla reste fragile. La conduite assistée, elle, ne s’achète plus : en France, Tesla la propose désormais en abonnement à 99 € par mois, une somme qui s’ajoute au crédit ou à la location et que le constructeur reste libre de faire évoluer. Le constructeur peut aussi modifier une fonction à distance par une simple mise à jour, et il suspend la conduite assistée pendant une semaine après cinq désactivations forcées pour manque d’attention, une mesure défendable sur le fond, mais qui rappelle qui a vraiment la main sur la voiture.
 
 ## Trop de pouvoir entre les mains d’un seul homme ?
 
-Tesla, SpaceX, Starlink, X ou encore xAI, Elon Musk règne sur un empire qui touche aussi bien les voitures que l’espace, les télécommunications ou l’information, et ses prises de position peuvent avoir des conséquences concrètes pour des millions de clients. Est-il raisonnable de concentrer autant d’influence entre les mains d’une seule personne, surtout quand ce sont les clients qui encaissent les changements d’humeur ? La question mérite d’être posée, même si chacun y répondra à sa façon.
+Tesla, SpaceX, Starlink, X ou encore xAI, Elon Musk règne sur un empire qui touche à la fois l’automobile, l’espace, les télécommunications et l’information. Ses prises de position peuvent avoir des conséquences concrètes pour des millions de clients, et cette concentration d’influence a de quoi inquiéter, surtout quand ce sont les propriétaires qui encaissent ses changements d’humeur.
 
 ## Un « génie » qui fait bouger les lignes
 
-Que vous l’appréciiez ou non, difficile de nier l’ampleur de ce qu’il a accompli ! Tesla a imposé la voiture électrique au reste de l’industrie, et SpaceX enchaîne les prouesses, jusqu’à rattraper en novembre 2026 l’étage supérieur de sa mégafusée Starship avec les bras géants de sa tour de lancement, au retour d’un vol orbital, avant de rattraper de nouveau son énorme propulseur en décembre. Certains y voient de très gros jouets, mais ces performances restent des exploits scientifiques et technologiques hors du commun.
+Difficile pourtant de nier l’ampleur de ce qu’il a accompli. Tesla a imposé la voiture électrique au reste de l’industrie, et SpaceX vient de signer une première mondiale : les 21 et 22 décembre 2026, la tour de lancement du Texas a rattrapé, l’un après l’autre, le propulseur puis le vaisseau Starship de retour de l’espace, récupérant pour la première fois les deux étages d’une même fusée orbitale. Certains y voient de très gros jouets, mais il s’agit bel et bien d’exploits scientifiques et techniques hors du commun.
 
 ## Le côté surréaliste
 
-Il y a aussi le Musk du grand spectacle, parfois à la limite du ridicule. Le 15 octobre 2026, sur un site d’essais de SpaceX au Texas, le nouveau Roadster a gravi une rampe à l’envers, maintenu par un système d’aspiration, avant de s’élancer dans les airs, de faire une rotation et de se reposer au sol grâce à des propulseurs développés avec SpaceX. La démonstration technologique est bien réelle, mais à quoi bon une voiture qui saute par-dessus les autres, réservée à une poignée de clients fortunés et loin d’être homologuée ? Concrètement, l’exercice relève davantage du coup de communication que d’une avancée utile pour les automobilistes !
+Il y a aussi le Musk du grand spectacle, à la limite du ridicule. Le 15 octobre 2026, sur un site d’essais de SpaceX au Texas, le nouveau Roadster a gravi une rampe à l’envers, maintenu par un système d’aspiration, avant de s’élancer dans les airs, de pivoter et de se reposer au sol grâce à des propulseurs développés avec SpaceX. La prouesse technique est réelle, mais une voiture qui saute par-dessus les autres, réservée à une poignée de clients fortunés et loin d’être homologuée, relève davantage du coup de communication que du progrès utile aux automobilistes.
 
 ## Les alternatives
 
-Le marché n’a jamais offert autant de choix, avec les Kia EV3 et EV4, la Volkswagen ID.3 Neo, le Skoda Epiq ou encore le Xpeng L03, qui vise directement le Model Y à un prix plus bas. Une Tesla d’occasion reste aussi une option pour ceux qui veulent la voiture sans que l’argent aille directement au constructeur, à condition de surveiller la cote !
+Le marché n’a jamais offert autant de choix, avec les Kia EV3 et EV4, la Volkswagen ID.3 Neo, le Skoda Epiq ou encore le Xpeng L03, qui vise directement le Model Y à un prix plus bas. Une Tesla d’occasion reste aussi une option pour ceux qui veulent la voiture sans que l’argent aille au constructeur, à condition de surveiller la cote.
 
-## Une question de valeurs
+## Le prix des convictions
 
-La cohérence vaut d'ailleurs pour tout le monde, y compris pour ceux qui réclament à longueur de discours de produire français, de défendre les marques nationales et de faire passer la France d'abord, mais qui oublient vite ces belles convictions devant le bon de commande d'une électrique chinoise affichée quelques milliers d'euros moins cher ! Les valeurs, c'est aussi ce que chacun accepte de payer pour elles.
-
-Il n’y a donc pas de bonne ou de mauvaise réponse, juste une question de valeurs, et de ce que chacun est prêt à mettre de côté pour rouler dans l’une des électriques les plus efficientes du marché. Entre l’admiration pour un entrepreneur hors norme, la méfiance envers un pouvoir aussi concentré et l’envie de rouler dans une voiture qui tient ses promesses, la décision vous appartient !
+Au bout du compte, la décision dépend de ce que chacun est prêt à mettre de côté pour rouler dans l’une des électriques les plus efficientes du marché, et de la place accordée à l’homme derrière la marque. La cohérence vaut d’ailleurs pour tout le monde, y compris pour ceux qui réclament à longueur de discours de produire français, de défendre les marques nationales et de faire passer la France d’abord, mais qui oublient vite ces belles convictions devant le bon de commande d’une électrique chinoise affichée quelques milliers d’euros moins cher. Les valeurs, c’est aussi ce que chacun accepte de payer pour elles !
