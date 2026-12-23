@@ -50,6 +50,15 @@ sources:
     url: https://www.autobild.de/marken-modelle/vw/id-polo/1/
   - nom: Cinch
     url: https://www.cinch.co.uk/used-cars/volkswagen/id-polo/review
+note:
+  categorie: Citadine
+  autonomie: 13
+  recharge: 13
+  espace: 15
+  confort: 13
+  techno: 13
+  prix: 15
+  securite: 14
 ---
 
 Le message est limpide : 24 995 € en finition Trend, au centime près le tarif de la Renault 5. Volkswagen ne voulait pas laisser les petites électriques abordables aux Françaises. Pour l'occasion, la marque inaugure la plateforme MEB+, conçue pour les petits modèles à traction avant.
