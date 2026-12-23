@@ -811,7 +811,7 @@ ${SITE}/#contact
       if (h !== o || slug === 'classement') { if (!h.includes('id="ntcss"')) h = h.replace('</head>', NCSS + '</head>'); fs.writeFileSync(F, h); } });
     walkN(OUT);
     // la tuile doit servir de repère
-    for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.html'))) { const F = path.join(OUT, f); let h = fs.readFileSync(F, 'utf8'); if (h.includes('nt-tag') && !h.includes('id="ntpos"')) { h = h.replace('</head>', '<style id="ntpos">a:has(>.nt-tag){position:relative}.b-sm>.nt-tag,.mini>.nt-tag{transform:scale(.8);transform-origin:top right;top:8px;right:8px}</style></head>'); fs.writeFileSync(F, h); } }
+    for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.html'))) { const F = path.join(OUT, f); let h = fs.readFileSync(F, 'utf8'); if (h.includes('nt-tag') && !h.includes('id="ntpos"')) { h = h.replace('</head>', '<style id="ntpos">a:has(>.nt-tag){position:relative}.b-sm>.nt-tag,.mini>.nt-tag{transform:scale(.62);transform-origin:top right;top:8px;right:8px}</style></head>'); fs.writeFileSync(F, h); } }
   } catch (e) { console.warn('notes', e.message); }
   // Liens du menu absolus hors accueil (évite article#accueil)
   try {
