@@ -42,12 +42,12 @@ sources:
 note:
   categorie: Citadine
   autonomie: 18
-  recharge: 13
-  espace: 15
-  confort: 10
-  techno: 12
-  prix: 3
-  securite: 17
+  recharge: 14
+  espace: 16
+  confort: 12
+  techno: 14
+  prix: 6
+  securite: 18
 note_affiliation: false
 brouillon: true
 ---
