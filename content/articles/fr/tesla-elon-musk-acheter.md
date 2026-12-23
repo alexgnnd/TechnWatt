@@ -66,9 +66,7 @@ sources:
   url: "https://www.lalibre.be/culture/cinema/2026/07/27/canal-annonce-un-investissement-dun-milliard-deuros-sur-5-ans-dans-le-cinema-francais-et-europeen-ROKGPWRD4FDZ5AFRBSMOOOKEWI/"
 asin: ''
 lien_abord: ''
-galerie:
-- img/tesla-model-y-premium.jpg
-- img/tesla-model-y-securite.jpg
+galerie: []
 chiffres: []
 encadre_titre: Les chiffres
 prix: ''
@@ -97,6 +95,8 @@ Le 20 janvier 2025, lors d’un meeting de Donald Trump à Washington, Elon Musk
 
 ## Des ventes en chute, puis un rebond
 
+![droite:Tesla Model Y](img/fam-modely.jpg "Tesla")
+
 En 2025, les immatriculations de Tesla ont fortement reculé en Europe, avec des appels au boycott particulièrement suivis en Scandinavie. La tendance s’est inversée en France début 2026, avec des ventes en hausse de 52 % sur un an en février, portées par l’arrivée du Model Y Standard. Pour une bonne partie des acheteurs, le prix et le produit finissent donc par l’emporter sur l’image du patron.
 
 ## Le précédent Canal+
@@ -105,13 +105,19 @@ Le dilemme n’a rien de propre à l’automobile. Canal+, contrôlé par le gro
 
 ## Ce que la voiture a encore pour elle
 
+![droite:La conduite assistée de Tesla](img/tesla-conduite-assistee.jpg "Tesla")
+
 Le Model Y reste l’un des SUV électriques les plus efficients du marché, avec un logiciel abouti, des mises à jour régulières et un réseau Superchargeur sans équivalent. La conduite assistée de Tesla, autorisée à l’échelle de l’Union européenne depuis le 15 décembre 2026, impressionne par sa fluidité, avec une visualisation en temps réel de l’environnement qui tient en partie du gadget, mais qui reste bluffante. Tesla est enfin une entreprise cotée dont Musk n’est pas l’unique propriétaire, et beaucoup d’acheteurs expliquent simplement choisir la meilleure voiture pour leur budget.
 
 ## Une avance qui fond
 
+![droite:Tesla Model Y Premium](img/tesla-model-y-premium.jpg "Tesla")
+
 Reste que cette supériorité n’a plus rien d’évident. Depuis le lancement du Model Y, la gamme n’a connu que des évolutions, quand les concurrents ont enchaîné les nouveautés, au point que Tesla est sortie en 2026 du top 10 des constructeurs les plus innovants dans l’électrique établi par le Center of Automotive Management, dont le directeur estime que la marque perd nettement du terrain. Les Chinois rechargent plus vite, les Coréens proposent des batteries plus grosses, et les Allemands ont presque rattrapé leur retard technologique. Le choix n’en devient que plus simple pour ceux qu’Elon Musk dérange, puisqu’ils n’ont plus à sacrifier grand-chose en renonçant à une Tesla.
 
 ## Subir les humeurs du patron
+
+![droite:Tesla Model Y](img/tesla-model-y-entretien.jpg "Tesla")
 
 Acheter une Tesla, c’est aussi accepter de dépendre des décisions d’un seul homme. En janvier 2023, la marque a baissé brutalement ses prix, de 8 500 € sur la Model 3 en France, puis a recommencé quelques mois plus tard, faisant fondre du jour au lendemain la valeur des voitures achetées quelques semaines plus tôt. Ces coups de rabot, pensés pour relancer les ventes, se paient directement sur le marché de l’occasion, où la cote des Tesla reste fragile. La conduite assistée, elle, ne s’achète plus : en France, Tesla la propose désormais en abonnement à 99 € par mois, une somme qui s’ajoute au crédit ou à la location et que le constructeur reste libre de faire évoluer. Le constructeur peut aussi modifier une fonction à distance par une simple mise à jour, et il suspend la conduite assistée pendant une semaine après cinq désactivations forcées pour manque d’attention, une mesure défendable sur le fond, mais qui rappelle qui a vraiment la main sur la voiture.
 
@@ -120,6 +126,8 @@ Acheter une Tesla, c’est aussi accepter de dépendre des décisions d’un seu
 Tesla, SpaceX, Starlink, X ou encore xAI, Elon Musk règne sur un empire qui touche à la fois l’automobile, l’espace, les télécommunications et l’information. Ses prises de position peuvent avoir des conséquences concrètes pour des millions de clients, et cette concentration d’influence a de quoi inquiéter, surtout quand ce sont les propriétaires qui encaissent ses changements d’humeur.
 
 ## Un « génie » qui fait bouger les lignes
+
+![droite:Le Cybercab, le robotaxi de Tesla](img/tesla-cybercab.jpg "Tesla")
 
 Difficile pourtant de nier l’ampleur de ce qu’il a accompli. Tesla a imposé la voiture électrique au reste de l’industrie, et SpaceX vient de signer une première mondiale : les 21 et 22 décembre 2026, la tour de lancement du Texas a rattrapé, l’un après l’autre, le propulseur puis le vaisseau Starship de retour de l’espace, récupérant pour la première fois les deux étages d’une même fusée orbitale. Certains y voient de très gros jouets, mais il s’agit bel et bien d’exploits scientifiques et techniques hors du commun.
 
