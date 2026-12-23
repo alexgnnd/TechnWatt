@@ -1,34 +1,16 @@
 ---
-seo_description: 'Renault Megane E-Tech 2027 : notre avis sur la compacte électrique restylée. Nouvelle batterie, autonomie, recharge, Gemini à bord et prix.'
-titre: 'À bord de la Megane E-Tech : plus affûtée, mais toujours perfectible'
-rubrique: watt-a-bord
-date: 2026-12-09
-heure: '10:00'
-categorie: Renault
-infos: Compacte électrique · Made in France
-image: /img/Nouvelle-Megane-E-Tech-electric-Techno-4.jpg
-credit: Renault
-picto: ''
-chapo: "Batterie revue, Gemini à bord et recharge accélérée : la Megane E-Tech fait peau neuve. De quoi relancer l'intérêt pour cette compacte électrique ?"
-plus: Recharge rapide et régulière, direction plus précise, conduite à une pédale jusqu'à l'arrêt, commandes physiques bien pensées.
-moins: Autonomie limitée sur autoroute, confort ferme avec les jantes de 20 pouces, bruits d'air à 130 km/h, seuil de coffre haut, absence de rangement sous le capot.
-reperes: []
-sources:
-  - nom: Renault – médiathèque officielle
-    url: https://media.renault.com/nouvelle-renault-megane-e-tech-electric-plus-dautonomie-plus-de-technologie-et-toujours-le-meme-plaisir-de-conduite/?lang=fra
-  - nom: Bevolt – premier essai
-    url: https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/356009-essai-renault-megane-e-tech-restylee-plus-dautonomie-mais-plus-de-poids-toujours-aussi-efficace/
-  - nom: ANSA – essai sur route
-    url: https://www.ansa.it/canale_motori/notizie/novita_anticipazione/2026/12/09/nuova-renault-megane-e-tech-electric-my27-la-prova-su-strada-della-compatta_6208678c-7160-4819-ae2f-9c168c2ec8a4.html
-  - nom: L'Argus – essai, autonomie et recharge
-    url: https://www.largus.fr/actualite-automobile/essai-renault-megane-e-tech-restylee-2027-une-nouvelle-batterie-qui-change-tout-40020959.html
-  - nom: Caradisiac – essai de la Megane restylée
-    url: https://www.caradisiac.com/renault-megane-restylee-pas-qu-une-gueule-225435.htm
+note:
+  categorie: SUV urbain
+  autonomie: 13
+  recharge: 16
+  espace: 14
+  confort: 13
+  techno: 15
+  prix: 14
 asin: ''
-lien_abord: ''
-galerie:
-  - /img/Nouvelle-Megane-E-Tech-electric-Techno-5.jpg
-  - /img/Nouvelle-Megane-E-Tech-electric-Techno.jpg
+brouillon: false
+categorie: Renault
+chapo: "Batterie revue, Gemini à bord et recharge accélérée : la Megane E-Tech fait peau neuve. De quoi relancer l'intérêt pour cette compacte électrique ?"
 chiffres:
   - label: Batterie
     valeur: 67 kWh LFP
@@ -42,26 +24,44 @@ chiffres:
     valeur: 4,20 m
   - label: Coffre
     valeur: 440 L
+credit: Renault
+date: 2026-12-09
+encadre_note: ''
 encadre_titre: Les chiffres
+galerie:
+  - /img/Nouvelle-Megane-E-Tech-electric-Techno-5.jpg
+  - /img/Nouvelle-Megane-E-Tech-electric-Techno.jpg
+heure: '10:00'
+image: /img/Nouvelle-Megane-E-Tech-electric-Techno-4.jpg
+infos: Compacte électrique · Made in France
+lien_abord: ''
+moins: Autonomie limitée sur autoroute, confort ferme avec les jantes de 20 pouces, bruits d'air à 130 km/h, seuil de coffre haut, absence de rangement sous le capot.
+note_affiliation: false
+picto: ''
+plus: Recharge rapide et régulière, direction plus précise, conduite à une pédale jusqu'à l'arrêt, commandes physiques bien pensées.
 prix: 37 900 €
 prix_note: prix de départ, finition Techno, avant aides
-encadre_note: ''
+reperes: []
+rubrique: watt-a-bord
+seo_description: 'Renault Megane E-Tech 2027 : notre avis sur la compacte électrique restylée. Nouvelle batterie, autonomie, recharge, Gemini à bord et prix.'
+sources:
+  - nom: Renault – médiathèque officielle
+    url: https://media.renault.com/nouvelle-renault-megane-e-tech-electric-plus-dautonomie-plus-de-technologie-et-toujours-le-meme-plaisir-de-conduite/?lang=fra
+  - nom: Bevolt – premier essai
+    url: https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/356009-essai-renault-megane-e-tech-restylee-plus-dautonomie-mais-plus-de-poids-toujours-aussi-efficace/
+  - nom: ANSA – essai sur route
+    url: https://www.ansa.it/canale_motori/notizie/novita_anticipazione/2026/12/09/nuova-renault-megane-e-tech-electric-my27-la-prova-su-strada-della-compatta_6208678c-7160-4819-ae2f-9c168c2ec8a4.html
+  - nom: L'Argus – essai, autonomie et recharge
+    url: https://www.largus.fr/actualite-automobile/essai-renault-megane-e-tech-restylee-2027-une-nouvelle-batterie-qui-change-tout-40020959.html
+  - nom: Caradisiac – essai de la Megane restylée
+    url: https://www.caradisiac.com/renault-megane-restylee-pas-qu-une-gueule-225435.htm
+titre: 'À bord de la Megane E-Tech : plus affûtée, mais toujours perfectible'
 une: true
-une_ordre: 2
-une_titre: ''
-une_texte: ''
 une_image: ''
 une_image_ordi: ''
-note_affiliation: false
-brouillon: false
-note:
-  categorie: SUV urbain
-  autonomie: 13
-  recharge: 16
-  espace: 15
-  confort: 13
-  techno: 15
-  prix: 14
+une_ordre: 2
+une_texte: ''
+une_titre: ''
 ---
 
 ## L’essentiel en 30 secondes
