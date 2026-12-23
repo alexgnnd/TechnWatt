@@ -9,7 +9,7 @@ infos: SUV urbain · Made in Espagne
 image: img/idcross-hero.jpg
 credit: Volkswagen
 une: true
-une_ordre: 1
+une_ordre: 2
 chapo: Le T-Cross passe à l'électrique sans changer de recette, avec un vrai coffre, de vrais boutons et une batterie de 52 kWh qui promet plus de 400 km. Reste à digérer le prix !
 plus: Une recharge rapide régulière, un comportement routier rassurant, des commandes physiques, un coffre de 475 litres, une finition soignée pour la catégorie.
 moins: Un design sans caractère, une R-Line réservée à la petite batterie, un planificateur de trajet peu fiable, trop cher en grande batterie bien équipé.
