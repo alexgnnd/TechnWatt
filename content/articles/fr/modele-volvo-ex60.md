@@ -41,12 +41,12 @@ sources:
     url: "https://lesvoitures.fr/essai-volvo-ex60-p10-awd-suv-electrique/amp/"
 note:
   categorie: SUV familial
-  autonomie: 14
+  autonomie: 15
   recharge: 18
-  espace: 14
-  confort: 16
-  techno: 15
-  prix: 6
+  espace: 15
+  confort: 17
+  techno: 16
+  prix: 9
   securite: null
 note_affiliation: false
 brouillon: true

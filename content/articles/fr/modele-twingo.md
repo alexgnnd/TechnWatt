@@ -66,13 +66,13 @@ note_affiliation: true
 brouillon: false
 note:
   categorie: Citadine
-  autonomie: 8
-  recharge: 10
-  espace: 12
-  confort: 10
-  techno: 13
-  prix: 16
-  securite: 4
+  autonomie: 10
+  recharge: 12
+  espace: 14
+  confort: 12
+  techno: 14
+  prix: 17
+  securite: 7
 ---
 
 ## L’essentiel en 30 secondes

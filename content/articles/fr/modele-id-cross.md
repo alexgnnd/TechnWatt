@@ -54,13 +54,13 @@ sources:
     url: https://evkx.net/de/models/volkswagen/id._cross/id._cross_155_kw/chargingcurve/
 note:
   categorie: SUV urbain
-  autonomie: 11
-  recharge: 13
-  espace: 13
-  confort: 12
-  techno: 10
-  prix: 10
-  securite: 12
+  autonomie: 13
+  recharge: 14
+  espace: 14
+  confort: 14
+  techno: 12
+  prix: 12
+  securite: 14
 ---
 
 ## L’essentiel en 30 secondes
