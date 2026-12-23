@@ -91,6 +91,8 @@ Les prises de position d’Elon Musk, son soutien à Donald Trump et ses interve
 
 ## Des propos et des gestes qui choquent
 
+![droite:Autocollant « I bought this before Elon went crazy » sur une Tesla Model 3](img/tesla-autocollant-elon.jpg "Kai Kemmann / Wikimedia Commons, CC BY-SA 4.0")
+
 Le 20 janvier 2025, lors d’un meeting de Donald Trump à Washington, Elon Musk a conclu son discours par deux saluts bras tendu, qualifiés de saluts nazis par de nombreux historiens et observateurs, alors que lui-même a démenti en ironisant sur la polémique et qu’une grande organisation de lutte contre l’antisémitisme a parlé d’un geste maladroit. Dans la même période, il a multiplié les messages de soutien au parti allemand d’extrême droite AfD et au parti britannique anti-immigration Reform UK. Pour beaucoup d’automobilistes, ces positions dépassent de loin le simple désaccord politique et rendent l’achat tout simplement impossible.
 
 ## Des ventes en chute, puis un rebond
@@ -110,8 +112,6 @@ Le dilemme n’a rien de propre à l’automobile. Canal+, contrôlé par le gro
 Le Model Y reste l’un des SUV électriques les plus efficients du marché, avec un logiciel abouti, des mises à jour régulières et un réseau Superchargeur sans équivalent. La conduite assistée de Tesla, autorisée à l’échelle de l’Union européenne depuis le 15 décembre 2026, impressionne par sa fluidité, avec une visualisation en temps réel de l’environnement qui tient en partie du gadget, mais qui reste bluffante. Tesla est enfin une entreprise cotée dont Musk n’est pas l’unique propriétaire, et beaucoup d’acheteurs expliquent simplement choisir la meilleure voiture pour leur budget.
 
 ## Une avance qui fond
-
-![droite:Tesla Model Y Premium](img/tesla-model-y-premium.jpg "Tesla")
 
 Reste que cette supériorité n’a plus rien d’évident. Depuis le lancement du Model Y, la gamme n’a connu que des évolutions, quand les concurrents ont enchaîné les nouveautés, au point que Tesla est sortie en 2026 du top 10 des constructeurs les plus innovants dans l’électrique établi par le Center of Automotive Management, dont le directeur estime que la marque perd nettement du terrain. Les Chinois rechargent plus vite, les Coréens proposent des batteries plus grosses, et les Allemands ont presque rattrapé leur retard technologique. Le choix n’en devient que plus simple pour ceux qu’Elon Musk dérange, puisqu’ils n’ont plus à sacrifier grand-chose en renonçant à une Tesla.
 
