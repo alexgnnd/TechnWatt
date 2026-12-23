@@ -42,7 +42,7 @@ sources:
 note:
   categorie: Citadine
   autonomie: 10
-  recharge: 6
+  recharge: 12
   espace: 11
   confort: 10
   techno: 10
