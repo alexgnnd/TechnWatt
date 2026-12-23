@@ -123,15 +123,19 @@ Acheter une Tesla, c’est aussi accepter de dépendre des décisions d’un seu
 
 ## Trop de pouvoir entre les mains d’un seul homme ?
 
+![droite:Le Cybercab, le robotaxi de Tesla](img/tesla-cybercab.jpg "Tesla")
+
 Tesla, SpaceX, Starlink, X ou encore xAI, Elon Musk règne sur un empire qui touche à la fois l’automobile, l’espace, les télécommunications et l’information. Ses prises de position peuvent avoir des conséquences concrètes pour des millions de clients, et cette concentration d’influence a de quoi inquiéter, surtout quand ce sont les propriétaires qui encaissent ses changements d’humeur.
 
 ## Un « génie » qui fait bouger les lignes
 
-![droite:Le Cybercab, le robotaxi de Tesla](img/tesla-cybercab.jpg "Tesla")
+![droite:Le propulseur de Starship rattrapé par sa tour de lancement](img/spacex-starship-2.jpg "SpaceX")
 
 Difficile pourtant de nier l’ampleur de ce qu’il a accompli. Tesla a imposé la voiture électrique au reste de l’industrie, et SpaceX vient de signer une première mondiale : les 21 et 22 décembre 2026, la tour de lancement du Texas a rattrapé, l’un après l’autre, le propulseur puis le vaisseau Starship de retour de l’espace, récupérant pour la première fois les deux étages d’une même fusée orbitale. Certains y voient de très gros jouets, mais il s’agit bel et bien d’exploits scientifiques et techniques hors du commun.
 
 ## Le côté surréaliste
+
+![droite:Le Tesla Roadster et ses propulseurs](img/tesla-roadster-vol.jpg "Tesla")
 
 Il y a aussi le Musk du grand spectacle, à la limite du ridicule. Le 15 octobre 2026, sur un site d’essais de SpaceX au Texas, le nouveau Roadster a gravi une rampe à l’envers, maintenu par un système d’aspiration, avant de s’élancer dans les airs, de pivoter et de se reposer au sol grâce à des propulseurs développés avec SpaceX. La prouesse technique est réelle, mais une voiture qui saute par-dessus les autres, réservée à une poignée de clients fortunés et loin d’être homologuée, relève davantage du coup de communication que du progrès utile aux automobilistes.
 
