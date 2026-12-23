@@ -1,33 +1,17 @@
 ---
-seo_description: 'BMW iX3 Neue Klasse : notre avis sur le SUV électrique. Panoramic iDrive, autonomie réelle sur autoroute, recharge à 400 kW, confort et prix.'
-titre: "À bord du BMW iX3 : Panoramic iDrive, 400 kW et une vraie autonomie d'autoroute"
-rubrique: watt-a-bord
-date: 2026-11-14
-categorie: BMW
-infos: SUV premium · Neue Klasse
-image: img/ix3-avant.jpg
-credit: BMW Group
-picto: ''
-chapo: "800 km d'autonomie, une pause café pour refaire le plein et un cerveau électronique entièrement nouveau : avec l'iX3, BMW ouvre une nouvelle ère !"
-plus: Autonomie et recharge au sommet, affichage au pare-brise, conduite assistée très avancée.
-moins: Plus de 70 000 €, bruits de roulement, peu de rangements, bornes ultra-rapides rares, assistant vocal pas encore en France.
-reperes: []
-sources:
-  - nom: BMW Group PressClub
-    url: https://www.press.bmwgroup.com/global
-  - nom: Bevolt
-    url: https://www.bevolt.com/
-  - nom: What Car? (via BMWBlog)
-    url: https://www.bmwblog.com/2026/09/02/bmw-ix3-real-world-range-test-vs-glc-model-y-ex60/
-  - nom: Edmunds (via Electrek)
-    url: https://electrek.co/?p=491195
-  - nom: PC-Welt
-    url: https://www.pcwelt.de/article/3167469/bmw-ix3-50-xdrive-test.html
-  - nom: AutoScout24
-    url: https://www.autoscout24.de/informieren/testberichte/bmw/ix3/bmw-ix3-50-xdrive-test-neue-klasse/
+note:
+  categorie: SUV familial
+  autonomie: 19
+  recharge: 19
+  espace: 16
+  confort: 17
+  techno: 19
+  prix: 6
+  securite: 17
 asin: ''
-lien_abord: ''
-galerie: []
+brouillon: false
+categorie: BMW
+chapo: "800 km d'autonomie, une pause café pour refaire le plein et un cerveau électronique entièrement nouveau : avec l'iX3, BMW ouvre une nouvelle ère !"
 chiffres:
   - label: 0 à 100 km/h
     valeur: 4,9 s
@@ -41,26 +25,42 @@ chiffres:
     valeur: 4,78 m
   - label: Coffre
     valeur: 520 L + 58 L
+credit: BMW Group
+date: 2026-11-14
+encadre_note: ''
 encadre_titre: Les chiffres
+galerie: []
+image: img/ix3-avant.jpg
+infos: SUV premium · Neue Klasse
+lien_abord: ''
+moins: Plus de 70 000 €, bruits de roulement, peu de rangements, bornes ultra-rapides rares, assistant vocal pas encore en France.
+note_affiliation: true
+picto: ''
+plus: Autonomie et recharge au sommet, affichage au pare-brise, conduite assistée très avancée.
 prix: 71 950 €
 prix_note: prix de départ, version 50 xDrive
-encadre_note: ''
+reperes: []
+rubrique: watt-a-bord
+seo_description: 'BMW iX3 Neue Klasse : notre avis sur le SUV électrique. Panoramic iDrive, autonomie réelle sur autoroute, recharge à 400 kW, confort et prix.'
+sources:
+  - nom: BMW Group PressClub
+    url: https://www.press.bmwgroup.com/global
+  - nom: Bevolt
+    url: https://www.bevolt.com/
+  - nom: What Car? (via BMWBlog)
+    url: https://www.bmwblog.com/2026/09/02/bmw-ix3-real-world-range-test-vs-glc-model-y-ex60/
+  - nom: Edmunds (via Electrek)
+    url: https://electrek.co/?p=491195
+  - nom: PC-Welt
+    url: https://www.pcwelt.de/article/3167469/bmw-ix3-50-xdrive-test.html
+  - nom: AutoScout24
+    url: https://www.autoscout24.de/informieren/testberichte/bmw/ix3/bmw-ix3-50-xdrive-test-neue-klasse/
+titre: "À bord du BMW iX3 : Panoramic iDrive, 400 kW et une vraie autonomie d'autoroute"
 une: false
-une_ordre: 6
-une_titre: 'BMW iX3 : 800 km et dix minutes à la borne'
-une_texte: Le premier modèle de la Neue Klasse promet 805 km d'autonomie et une recharge à 400 kW.
 une_image: img/ix3-avant.jpg
-note_affiliation: true
-brouillon: false
-note:
-  categorie: SUV familial
-  autonomie: 20
-  recharge: 20
-  espace: 16
-  confort: 17
-  techno: 19
-  prix: 6
-  securite: 17
+une_ordre: 6
+une_texte: Le premier modèle de la Neue Klasse promet 805 km d'autonomie et une recharge à 400 kW.
+une_titre: 'BMW iX3 : 800 km et dix minutes à la borne'
 ---
 
 Jusqu'à 805 km annoncés : sur le papier, un Nantes-Lyon d'une traite. Premier modèle de la Neue Klasse, il inaugure la sixième génération de BMW eDrive et une architecture 800 V. Il est assemblé à Debrecen, en Hongrie, dans une usine conçue pour la Neue Klasse et alimentée à 100 % en électricité renouvelable.
