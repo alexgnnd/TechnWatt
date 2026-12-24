@@ -103,6 +103,7 @@ RUBS_EN['watt-actualites'].label = 'News'; RUBS_EN['watt-a-bord'].label = 'On bo
 let RUBS = RUBS_FR;
 
 function figInl(src, cr, alt = '', half = false) {
+  cr = String(cr || '').replace(/^\s*©\s*/, '');
   const full = /schema|infographie/i.test(src);
   return `<figure class="inl${full ? ' full' : ''}${half ? ' half' : ''}"><button aria-label="${L.zoom}" class="zoom" data-cap="" data-cr="${esc(cr)}" data-full="${esc(rel(src))}" type="button"><img alt="${esc(alt)}" loading="lazy" src="${esc(rel(src))}"/></button>${cr ? `<figcaption>© ${esc(cr)}</figcaption>` : ''}</figure>`;
 }
