@@ -1,69 +1,71 @@
 ---
-seo_description: "Acheter une Tesla sans aimer Elon Musk : ce que disent les ventes, les enquêtes et les propriétaires. Les arguments pour bien décider."
-titre: "Peut-on acheter une Tesla et détester Elon Musk ?"
-rubrique: "watt-actualites"
-date: "2026-12-23"
-heure: "13:00"
-categorie: "Actualités"
-infos: ""
-image: "img/tesla-model-y-hero.jpg"
-credit: "Tesla"
-picto: ""
-chapo: "Les Tesla restent parmi les électriques les plus efficientes du marché, mais leur patron divise comme jamais. Entre admiration, malaise et rancœur, que pèse vraiment l’homme dans le choix de la voiture ?"
-plus: ""
-moins: ""
+une: true
+a_cote: false
+une_ordre: 1
+titre: Peut-on acheter une Tesla et détester Elon Musk ?
+rubrique: watt-actualites
+date: 2026-12-23
+heure: '13:00'
+categorie: Actualités
+infos: ''
+image: img/tesla-model-y-hero.jpg
+credit: Tesla
+picto: ''
+chapo: Les Tesla restent parmi les électriques les plus efficientes du marché, mais leur patron divise comme jamais. Entre admiration, malaise et rancœur, que pèse vraiment l’homme dans le choix de la voiture ?
+plus: ''
+moins: ''
 reperes:
-- "Une marque qui divise"
-- "Les ventes repartent en France"
-- "Une marque qui n’innove plus"
-- "Des convictions à l’épreuve du prix"
+  - Une marque qui divise
+  - Les ventes repartent en France
+  - Une marque qui n’innove plus
+  - Des convictions à l’épreuve du prix
 sources:
-- nom: "Motor1"
-  url: "https://fr.motor1.com/news/803707/elon-musk-nuit-plus-tesla-byd-liens-chine/"
-- nom: "InsideEVs"
-  url: "https://insideevs.com/news/803697/tesla-elon-image-europe-survey/"
-- nom: "Automobile Propre"
-  url: "https://www.automobile-propre.com/articles/la-reputation-de-tesla-touche-le-fond-sur-ses-marches-les-plus-importants-en-europe/"
-- nom: "Tesla Mag"
-  url: "https://www.tesla-mag.com/tesla-repart-en-europe-52-en-france-mais-les-marches-boursiers-ne-croient-pas-a-ce-rebond/"
-- nom: "Le Temps"
-  url: "https://www.letemps.ch/monde/tesla-en-difficulte-en-europe"
-- nom: "Automobile Propre (BYD)"
-  url: "https://www.automobile-propre.com/articles/tesla-vs-byd-limage-delon-musk-pourrait-changer-la-donne-en-europe/"
-- nom: "Automobile Propre (baisse des prix)"
-  url: "https://www.automobile-propre.com/articles/tesla-model-3-pourquoi-la-baisse-des-prix-fait-scandale/"
-- nom: "L'argus"
-  url: "https://www.largus.fr/actualite-automobile/tesla-model-3-2023-prix-et-equipements-de-la-berline-electrique-30024299.html"
-- nom: "Journal du Geek"
-  url: "https://www.journaldugeek.com/2023/12/23/autopilot-une-suspension-temporaire-pour-les-conducteurs-tesla-pas-assez-attentifs/"
-- nom: "L'Automobiliste"
-  url: "https://lautomobiliste.fr/15/12/2026/tesla-conduite-assistee-autorisation-ue-deploiement-france-decembre-2026/"
-- nom: "Journal de l'Automobile"
-  url: "https://journalauto.com/constructeurs/tesla-fait-decoller-son-roadster/"
-- nom: "Techno-Science"
-  url: "https://www.techno-science.net/fr/actualites/spacex-starship-capture-tour-orbitale-29783"
-- nom: "Public Sénat"
-  url: "https://www.publicsenat.fr/actualites/economie/tribune-anti-bollore-le-cinema-francais-peut-il-se-passer-de-canal"
-- nom: "Euronews"
-  url: "https://fr.euronews.com/culture/2026/05/18/cinema-canal-annonce-boycott-des-membres-du-collectif-zapper-bollore"
-- nom: "Europe 1"
-  url: "https://www.europe1.fr/node/242495"
-- nom: "Euronews (salut)"
-  url: "https://fr.euronews.com/2025/01/22/les-extremistes-de-droite-se-rejouissent-du-salut-nazi-de-musk-tandis-que-son-ex-partenair"
-- nom: "RSF"
-  url: "https://rsf.org/fr/pluralisme-cnews-rsf-demande-la-suspension-de-la-cha%C3%AEne-pour-un-mois"
-- nom: "La Libre"
-  url: "https://www.lalibre.be/international/europe/2025/09/18/cnews-est-une-chaine-dextreme-droite-la-patronne-de-france-televisions-charge-la-chaine-du-groupe-bollore-72UJTEDHU5B35EM7F7GSVP7CDA/"
-- nom: "Drive Tesla Canada (CAM)"
-  url: "https://driveteslacanada.ca/news/tesla-drops-out-top-10-ev-innovation-ranking/"
-- nom: "Fiches-auto"
-  url: "https://www.fiches-auto.fr/articles-auto/tesla/s-4156-les-tesla-seraient-elles-desormais-depassees-.php"
-- nom: "France 24"
-  url: "https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique"
-- nom: "Tesla Mag"
-  url: "https://www.tesla-mag.com/tesla-fsd-en-france-et-en-europe-tout-ce-quil-faut-savoir-en-2026/imprimer/"
-- nom: "La Libre (accord Canal+)"
-  url: "https://www.lalibre.be/culture/cinema/2026/07/27/canal-annonce-un-investissement-dun-milliard-deuros-sur-5-ans-dans-le-cinema-francais-et-europeen-ROKGPWRD4FDZ5AFRBSMOOOKEWI/"
+  - nom: Motor1
+    url: https://fr.motor1.com/news/803707/elon-musk-nuit-plus-tesla-byd-liens-chine/
+  - nom: InsideEVs
+    url: https://insideevs.com/news/803697/tesla-elon-image-europe-survey/
+  - nom: Automobile Propre
+    url: https://www.automobile-propre.com/articles/la-reputation-de-tesla-touche-le-fond-sur-ses-marches-les-plus-importants-en-europe/
+  - nom: Tesla Mag
+    url: https://www.tesla-mag.com/tesla-repart-en-europe-52-en-france-mais-les-marches-boursiers-ne-croient-pas-a-ce-rebond/
+  - nom: Le Temps
+    url: https://www.letemps.ch/monde/tesla-en-difficulte-en-europe
+  - nom: Automobile Propre (BYD)
+    url: https://www.automobile-propre.com/articles/tesla-vs-byd-limage-delon-musk-pourrait-changer-la-donne-en-europe/
+  - nom: Automobile Propre (baisse des prix)
+    url: https://www.automobile-propre.com/articles/tesla-model-3-pourquoi-la-baisse-des-prix-fait-scandale/
+  - nom: L'argus
+    url: https://www.largus.fr/actualite-automobile/tesla-model-3-2023-prix-et-equipements-de-la-berline-electrique-30024299.html
+  - nom: Journal du Geek
+    url: https://www.journaldugeek.com/2023/12/23/autopilot-une-suspension-temporaire-pour-les-conducteurs-tesla-pas-assez-attentifs/
+  - nom: L'Automobiliste
+    url: https://lautomobiliste.fr/15/12/2026/tesla-conduite-assistee-autorisation-ue-deploiement-france-decembre-2026/
+  - nom: Journal de l'Automobile
+    url: https://journalauto.com/constructeurs/tesla-fait-decoller-son-roadster/
+  - nom: Techno-Science
+    url: https://www.techno-science.net/fr/actualites/spacex-starship-capture-tour-orbitale-29783
+  - nom: Public Sénat
+    url: https://www.publicsenat.fr/actualites/economie/tribune-anti-bollore-le-cinema-francais-peut-il-se-passer-de-canal
+  - nom: Euronews
+    url: https://fr.euronews.com/culture/2026/05/18/cinema-canal-annonce-boycott-des-membres-du-collectif-zapper-bollore
+  - nom: Europe 1
+    url: https://www.europe1.fr/node/242495
+  - nom: Euronews (salut)
+    url: https://fr.euronews.com/2025/01/22/les-extremistes-de-droite-se-rejouissent-du-salut-nazi-de-musk-tandis-que-son-ex-partenair
+  - nom: RSF
+    url: https://rsf.org/fr/pluralisme-cnews-rsf-demande-la-suspension-de-la-cha%C3%AEne-pour-un-mois
+  - nom: La Libre
+    url: https://www.lalibre.be/international/europe/2025/09/18/cnews-est-une-chaine-dextreme-droite-la-patronne-de-france-televisions-charge-la-chaine-du-groupe-bollore-72UJTEDHU5B35EM7F7GSVP7CDA/
+  - nom: Drive Tesla Canada (CAM)
+    url: https://driveteslacanada.ca/news/tesla-drops-out-top-10-ev-innovation-ranking/
+  - nom: Fiches-auto
+    url: https://www.fiches-auto.fr/articles-auto/tesla/s-4156-les-tesla-seraient-elles-desormais-depassees-.php
+  - nom: France 24
+    url: https://www.france24.com/fr/%C3%A9co-tech/20261222-spacex-musk-rattrape-deuxi%C3%A8me-%C3%A9tage-fus%C3%A9e-starship-double-r%C3%A9cup%C3%A9ration-historique
+  - nom: Tesla Mag
+    url: https://www.tesla-mag.com/tesla-fsd-en-france-et-en-europe-tout-ce-quil-faut-savoir-en-2026/imprimer/
+  - nom: La Libre (accord Canal+)
+    url: https://www.lalibre.be/culture/cinema/2026/07/27/canal-annonce-un-investissement-dun-milliard-deuros-sur-5-ans-dans-le-cinema-francais-et-europeen-ROKGPWRD4FDZ5AFRBSMOOOKEWI/
 asin: ''
 lien_abord: ''
 galerie: []
@@ -72,10 +74,14 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: true
-une_ordre: 1
+une_titre: ''
+une_texte: ''
+une_image: ''
+une_image_ordi: ''
 note_affiliation: false
+note: null
 brouillon: false
+seo_description: 'Acheter une Tesla sans aimer Elon Musk : ce que disent les ventes, les enquêtes et les propriétaires. Les arguments pour bien décider.'
 ---
 
 ## L’essentiel en 30 secondes
@@ -138,10 +144,6 @@ Difficile pourtant de nier l’ampleur de ce qu’il a accompli. Tesla a imposé
 ![droite:Le Tesla Roadster et ses propulseurs](img/tesla-roadster-vol.jpg "Tesla")
 
 Il y a aussi le Musk du grand spectacle, à la limite du ridicule. Le 15 octobre 2026, sur un site d’essais de SpaceX au Texas, le nouveau Roadster a gravi une rampe à l’envers, maintenu par un système d’aspiration, avant de s’élancer dans les airs, de pivoter et de se reposer au sol grâce à des propulseurs développés avec SpaceX. La prouesse technique est réelle, mais une voiture qui saute par-dessus les autres, réservée à une poignée de clients fortunés et loin d’être homologuée, relève davantage du coup de communication que du progrès utile aux automobilistes.
-
-## Les alternatives
-
-Le marché n’a jamais offert autant de choix, avec les Kia EV3 et EV4, la Volkswagen ID.3 Neo, le Skoda Epiq ou encore le Xpeng L03, qui vise directement le Model Y à un prix plus bas. Une Tesla d’occasion reste aussi une option pour ceux qui veulent la voiture sans que l’argent aille au constructeur, à condition de surveiller la cote.
 
 ## Le prix des convictions
 
