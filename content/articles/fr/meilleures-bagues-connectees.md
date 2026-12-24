@@ -72,16 +72,18 @@ seo_description: 'Bague ou bracelet connecté pour la santé : Ultrahuman, Oura 
 - **Le bon format pour la santé** : sans écran, léger et discret, un accessoire connecté se garde 24 heures sur 24, et surtout la nuit, là où les mesures sont les plus utiles.
 - **La bague l’emporte** : plus discrète, plus légère et plus élégante qu’un bracelet, elle se porte au quotidien comme un bijou.
 - **Notre coup de cœur** : l’Ultrahuman Ring, sans abonnement, avec des données précises et pertinentes, et même un module dédié à la migraine.
-- **La plus aboutie** reste l’Oura Ring 5, mais avec un abonnement indispensable.
+- **L’Oura Ring 5** séduit par sa finesse, mais son abonnement obligatoire freine sérieusement l’achat.
 - **Le petit prix** : le bracelet Fitbit Air de Google, à 99,99 €, quand les bracelets Whoop et Garmin coûtent bien plus cher.
 
 ## Pourquoi un accessoire connecté sans écran ?
+
+![droite:Bague connectée au doigt](img/bague-ultrahuman-vie-1.jpg "© Ultrahuman")
 
 Une montre connectée se recharge souvent et se retire volontiers la nuit, ce qui prive justement le suivi santé de ses mesures les plus précieuses. La bague et le bracelet sans écran prennent le problème à l’envers : légers, discrets et dotés d’une grosse autonomie, ils se font oublier au doigt ou au poignet, et se gardent tout le temps, y compris pendant le sommeil. C’est cette régularité qui fait leur intérêt, puisque la santé se lit dans les tendances sur plusieurs jours, bien plus que dans une mesure isolée.
 
 ## Bague ou bracelet ?
 
-![droite:Galaxy Ring](img/bague-galaxy-ring.jpg "© Samsung")
+![droite:Bague Ultrahuman portée au quotidien](img/bague-ultrahuman-vie-3.jpg "© Ultrahuman")
 
 La bague a une longueur d’avance, parce qu’elle se fait vraiment oublier : quelques grammes à peine, aucun écran qui clignote ni notification qui détourne l’attention, et un look de bijou qui se porte au bureau comme au restaurant, là où le bracelet en tissu reste plutôt un accessoire de sport, pas franchement élégant. Plus légère et plus agréable à porter, notamment la nuit, elle laisse aussi l’esprit tranquille pendant une séance de sport ou une journée chargée, à l’inverse d’une montre qui réclame sans cesse un coup d’œil. Ses capteurs, placés au doigt, là où les vaisseaux sanguins sont proches de la peau, donnent en prime des mesures fiables, à condition de choisir la bonne taille.
 
@@ -89,25 +91,29 @@ Le bracelet sans écran garde l’argument du prix, mais uniquement chez Google,
 
 ## Un vrai allié santé, pas un diagnostic
 
+![droite:Galaxy Ring pendant le sommeil](img/bague-galaxy-vie.jpg "© Samsung")
+
 Portée jour et nuit, une bague connectée devient un véritable allié au quotidien pour mieux dormir, mieux récupérer, gérer son stress et garder un rythme de vie plus sain, en traduisant ses mesures en conseils simples sur l’heure du coucher, le repos ou l’activité. Avec les années, ce suivi continu prend encore plus de sens, puisqu’il permet de repérer une évolution inhabituelle de la fréquence cardiaque, de la température ou du sommeil, et d’en parler à temps à son médecin.
 
 Fréquence cardiaque, variabilité cardiaque, température, oxygénation et mouvements nourrissent des scores de sommeil, de récupération et d’activité, et certains modèles vont jusqu’aux alertes d’hypertension ou d’apnée du sommeil. Ces fonctions servent à repérer un risque et à inciter à consulter, mais elles ne posent jamais de diagnostic, et un doute doit toujours être confirmé par un professionnel de santé. Ces données sont aussi particulièrement intimes, et mieux vaut vérifier où elles sont stockées et si elles peuvent être supprimées.
 
 ## Notre coup de cœur : Ultrahuman Ring
 
-![droite:Ultrahuman Ring](img/bague-ultrahuman-2.jpg "© Ultrahuman")
+![droite:Ultrahuman Ring en randonnée](img/bague-ultrahuman-vie-4.jpg "© Ultrahuman")
 
 Véritable outil du quotidien, c’est la bague qui a la préférence de Tech ⓝ Watt, d’abord parce qu’elle fonctionne sans abonnement, et ensuite pour la précision et la pertinence de ses données, présentées de façon claire et vraiment utile au quotidien. La marque mise aussi sur des modules complémentaires, comme le Migraine PowerPlug, développé avec un spécialiste des thérapies numériques, qui croise le sommeil, la variabilité cardiaque, le stress et l’activité pour aider à repérer les facteurs déclenchants et anticiper les périodes à risque, sans remplacer un suivi médical. La Ring Air est proposée à 379 €, et la Ring Pro en titane, qui grimpe jusqu’à 15 jours d’autonomie et 45 jours avec son boîtier de charge, à 499 €. Compatible iPhone et Android.
 
 [Voir l’offre sur Amazon](https://www.amazon.fr/s?k=Ultrahuman+Ring&tag=technwatt-21)
 
-## La plus aboutie : Oura Ring 5
+## Oura Ring 5 : brillante, mais freinée par l’abonnement
 
-Présentée comme la plus petite bague connectée au monde, l’Oura Ring 5 est 40 % plus petite que l’Oura Ring 4, avec une épaisseur de 2,28 mm et un poids qui démarre à 2 grammes. Son autonomie atteint 6 à 9 jours selon la taille, et elle ajoute des alertes liées à l’hypertension et à l’apnée du sommeil. Son prix démarre à 429 €, et 529 € pour les finitions premium, mais l’abonnement à 5,99 € par mois ou 59,99 € par an est indispensable pour profiter de la plupart des fonctions. Compatible iPhone et Android.
+Présentée comme la plus petite bague connectée au monde, l’Oura Ring 5 est 40 % plus petite que l’Oura Ring 4, avec une épaisseur de 2,28 mm et un poids qui démarre à 2 grammes. Son autonomie atteint 6 à 9 jours selon la taille, et elle ajoute des alertes liées à l’hypertension et à l’apnée du sommeil. Son prix démarre à 429 €, et 529 € pour les finitions premium, mais c’est surtout son abonnement qui pose problème : à 5,99 € par mois ou 59,99 € par an, il est indispensable pour profiter de la plupart des fonctions, ce qui alourdit la facture de près de 300 € sur cinq ans. Un vrai frein à l’achat, d’autant que plusieurs concurrentes offrent l’essentiel sans rien payer chaque mois. Compatible iPhone et Android.
 
 [Voir l’offre sur Amazon](https://www.amazon.fr/s?k=Oura+Ring+5&tag=technwatt-21)
 
 ## La meilleure pour Samsung : Galaxy Ring
+
+![droite:Galaxy Ring](img/bague-galaxy-ring.jpg "© Samsung")
 
 La Galaxy Ring ne pèse que 2,3 grammes, se recharge dans son boîtier et tient jusqu’à 7 jours. Elle fonctionne sans abonnement, mais uniquement avec un smartphone Android, et prend tout son sens avec un téléphone Samsung, grâce à son intégration dans Samsung Health.
 
@@ -123,12 +129,14 @@ Sans abonnement et autour de 240 €, la RingConn Gen 2 Air offre une autonomie 
 
 ## Le bracelet malin : Fitbit Air
 
-![droite:Fitbit Air](img/bracelet-fitbit-air.jpg "© Google")
+![droite:Fitbit Air au poignet](img/fitbit-air-course.jpg "© Google")
 
-Sans écran et vendu 99,99 €, le bracelet de Google ne pèse que 5,2 grammes sans son bracelet, et 12 grammes avec, pour une autonomie qui atteint une semaine. Il suit la fréquence cardiaque au repos, la variabilité cardiaque, les phases et la durée du sommeil, et fonctionne avec Android comme avec l’iPhone. L’achat inclut trois mois de Google Health Premium, facturé ensuite 8,99 € par mois, mais cet abonnement n’ajoute qu’un coach personnalisé, et toutes les mesures restent accessibles sans lui.
+Sans écran et vendu 99,99 €, le bracelet de Google ne pèse que 5,2 grammes sans son bracelet, et 12 grammes avec, pour une autonomie qui atteint une semaine. Il suit la fréquence cardiaque au repos, la variabilité cardiaque, les phases et la durée du sommeil, et fonctionne avec Android comme avec l’iPhone. L’achat inclut trois mois de Google Health Premium, facturé ensuite 8,99 € par mois, mais cet abonnement n’ajoute qu’un coach personnalisé, et toutes les mesures restent accessibles sans lui. Tous les détails sont dans [notre article consacré au Fitbit Air](/google-fitbit-air).
 
 [Voir l’offre sur Amazon](https://www.amazon.fr/s?k=google+fitbit+air&tag=technwatt-21)
 
 ## Verdict : un allié, pas un médecin
 
-Discrète, légère et élégante, la bague connectée s’impose comme le meilleur moyen de suivre sa santé au quotidien, parce qu’elle se porte tout le temps, et surtout la nuit, sans jamais accaparer l’attention. Pour un suivi précis sans payer chaque mois, l’Ultrahuman Ring est notre coup de cœur, l’Oura Ring 5 reste la plus aboutie pour qui accepte l’abonnement, et le Fitbit Air dépanne pour moins de 100 €. Sans jamais oublier que ces alertes invitent à consulter, et ne remplacent pas un avis médical !
+![Bague Ultrahuman en randonnée](img/bague-ultrahuman-velo.jpg "© Ultrahuman")
+
+Discrète, légère et élégante, la bague connectée s’impose comme le meilleur moyen de suivre sa santé au quotidien, parce qu’elle se porte tout le temps, et surtout la nuit, sans jamais accaparer l’attention. Pour un suivi précis sans payer chaque mois, l’Ultrahuman Ring est notre coup de cœur, l’Oura Ring 5 séduit mais son abonnement obligatoire pèse lourd, et le Fitbit Air dépanne pour moins de 100 €. Sans jamais oublier que ces alertes invitent à consulter, et ne remplacent pas un avis médical !
