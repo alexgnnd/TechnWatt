@@ -59,12 +59,12 @@ brouillon: true
 
 ## L’essentiel en 30 secondes
 
-- **Le bon format pour la santé** : sans écran, léger et discret, un wearable se garde 24 heures sur 24, et surtout la nuit, là où les mesures sont les plus utiles.
+- **Le bon format pour la santé** : sans écran, léger et discret, un accessoire connecté se garde 24 heures sur 24, et surtout la nuit, là où les mesures sont les plus utiles.
 - **Notre coup de cœur** : l’Ultrahuman Ring, sans abonnement, avec des données précises et pertinentes, et même un module dédié à la migraine.
 - **La plus aboutie** reste l’Oura Ring 5, mais avec un abonnement indispensable.
 - **Le petit prix** : le bracelet Fitbit Air de Google, à 99,99 €, qui fonctionne sans abonnement.
 
-## Pourquoi un wearable sans écran ?
+## Pourquoi un accessoire connecté sans écran ?
 
 Une montre connectée se recharge souvent et se retire volontiers la nuit, ce qui prive justement le suivi santé de ses mesures les plus précieuses. La bague et le bracelet sans écran prennent le problème à l’envers : légers, discrets et dotés d’une grosse autonomie, ils se font oublier au doigt ou au poignet, et se gardent tout le temps, y compris pendant le sommeil. C’est cette régularité qui fait leur intérêt, puisque la santé se lit dans les tendances sur plusieurs jours, bien plus que dans une mesure isolée.
 
@@ -108,4 +108,4 @@ Sans écran et vendu 99,99 €, le bracelet de Google ne pèse que 5,2 grammes s
 
 ## Verdict : un allié, pas un médecin
 
-Bague ou bracelet, le wearable sans écran s’impose comme le meilleur moyen de suivre sa santé au quotidien, parce qu’il se porte tout le temps, et surtout la nuit. Pour un suivi précis sans payer chaque mois, l’Ultrahuman Ring est notre coup de cœur, l’Oura Ring 5 reste la plus aboutie pour qui accepte l’abonnement, et le Fitbit Air est la porte d’entrée idéale pour moins de 100 €. Sans jamais oublier que ces alertes invitent à consulter, et ne remplacent pas un avis médical !
+Bague ou bracelet, l’accessoire connecté sans écran s’impose comme le meilleur moyen de suivre sa santé au quotidien, parce qu’il se porte tout le temps, et surtout la nuit. Pour un suivi précis sans payer chaque mois, l’Ultrahuman Ring est notre coup de cœur, l’Oura Ring 5 reste la plus aboutie pour qui accepte l’abonnement, et le Fitbit Air est la porte d’entrée idéale pour moins de 100 €. Sans jamais oublier que ces alertes invitent à consulter, et ne remplacent pas un avis médical !
