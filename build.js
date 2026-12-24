@@ -744,6 +744,9 @@ function build() {
   }
   fs.writeFileSync(path.join(OUT, 'site.webmanifest'), JSON.stringify({ name: 'TechnWatt', short_name: 'TechnWatt', start_url: '/', display: 'standalone', background_color: '#ffffff', theme_color: '#0a7d3b', icons: [{ src: '/img/icon-192.png', sizes: '192x192', type: 'image/png' }] }, null, 2) + '\n');
   // Ancienne adresse de la version anglaise
+  { const EN = path.join(OUT, 'en'); fs.mkdirSync(EN, { recursive: true }); const red = u => `<!doctype html><html lang="fr"><head><meta charset="utf-8"><title>Tech ⓝ Watt</title><link rel="canonical" href="${SITE}${u}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=${u}"><script>location.replace(${JSON.stringify(u)})</script></head><body><a href="${u}">Tech ⓝ Watt</a></body></html>\n`;
+    for (const f of fs.readdirSync(OUT)) if (f.endsWith('.html') && f !== '404.html') { const sl = f.replace(/\.html$/, ''); fs.writeFileSync(path.join(EN, f), red(sl === 'index' ? '/' : '/' + sl)); }
+    fs.writeFileSync(path.join(OUT, 'en.html'), red('/')); }
   fs.writeFileSync(path.join(OUT, '_redirects'), '/en.html / 301\n/en/* /:splat 301\n/index.html / 301\n');
   const ia = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-User', 'anthropic-ai', 'PerplexityBot', 'Perplexity-User', 'Google-Extended', 'Applebot-Extended', 'Bingbot', 'CCBot', 'meta-externalagent'].map((b) => `User-agent: ${b}\nAllow: /\n`).join('\n');
   fs.writeFileSync(path.join(OUT, 'robots.txt'), `User-agent: *\nAllow: /\nDisallow: /admin/\n\n${ia}\nSitemap: ${SITE}/sitemap.xml\n`);
