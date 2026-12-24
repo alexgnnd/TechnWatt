@@ -97,7 +97,7 @@ Portée jour et nuit, une bague connectée devient un véritable allié au quoti
 
 Fréquence cardiaque, variabilité cardiaque, température, oxygénation et mouvements nourrissent des scores de sommeil, de récupération et d’activité, et certains modèles vont jusqu’aux alertes d’hypertension ou d’apnée du sommeil. Ces fonctions servent à repérer un risque et à inciter à consulter, mais elles ne posent jamais de diagnostic, et un doute doit toujours être confirmé par un professionnel de santé. Ces données sont aussi particulièrement intimes, et mieux vaut vérifier où elles sont stockées et si elles peuvent être supprimées.
 
-## Le grand gagnant : Ultrahuman Ring (Air ou Pro)
+## La grande gagnante : la Ultrahuman Ring (Air ou Pro)
 
 ![droite:Ultrahuman Ring en randonnée](img/bague-ultrahuman-vie-4.jpg "© Ultrahuman")
 
