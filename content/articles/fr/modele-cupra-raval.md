@@ -2,10 +2,11 @@
 seo_description: "Cupra Raval Endurance 52 kWh : notre avis sur la citadine électrique sportive. Autonomie 446 km, recharge, coffre de 441 litres et prix."
 titre: "À bord de la Cupra Raval 52 kWh : la citadine qui se prend pour une GTI"
 rubrique: "watt-a-bord"
-date: "2026-12-24"
+date: "2026-12-11"
+heure: "09:00"
 categorie: "Cupra"
 infos: "Citadine · 4,05 m"
-image: ""
+image: "img/cupra-raval-hero.jpg"
 credit: "Cupra"
 chapo: "Avec son look acéré et ses 211 ch, la Cupra Raval veut remettre de l'émotion dans la citadine électrique. Et elle cache un coffre record pour sa taille !"
 plus: "Coffre record de 441 litres, 446 km d'autonomie, comportement dynamique, présentation soignée, look affirmé."
@@ -49,7 +50,7 @@ note:
   prix: 6
   securite: 18
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes
@@ -63,6 +64,8 @@ Première citadine électrique de Cupra, la Raval repose sur la nouvelle platefo
 
 ## Au volant
 
+![droite:Cupra](img/cupra-raval-rue.jpg "© Cupra")
+
 La Raval Endurance abat le 0 à 100 km/h en un peu plus de 7 secondes et invite clairement à conduire, avec un châssis vif et une direction précise. Le mode Comfort se montre idéal au quotidien, alors que la suspension reste ferme, surtout avec les jantes de 19 pouces proposées en option.
 
 ## Autonomie et consommation
@@ -71,9 +74,13 @@ Avec 446 km WLTP, la Raval Endurance fait partie des citadines les plus endurant
 
 ## Habitacle et coffre
 
+![droite:Cupra](img/cupra-raval-coffre.jpg "© Cupra")
+
 C’est la grande surprise : en déplaçant les composants vers l’avant, Cupra a libéré un coffre de 441 litres, qui monte à 1 240 litres banquette rabattue, avec un plancher réglable sur deux hauteurs. La présentation intérieure est soignée et l’habitabilité arrière intéressante pour le gabarit.
 
 ## Recharge
+
+![droite:Cupra](img/cupra-raval-recharge.jpg "© Cupra")
 
 La batterie de 52 kWh accepte jusqu’à 105 kW sur borne rapide, pour un 10 à 80 % en 24 minutes, et 11 kW en courant alternatif. C’est dans la moyenne de la catégorie.
 
@@ -82,5 +89,7 @@ La batterie de 52 kWh accepte jusqu’à 105 kW sur borne rapide, pour un 10 à 
 La gamme démarre à 25 995 € avec la petite batterie LFP de 37 kWh et 116 ch, mais la Raval Endurance 52 kWh demande 36 100 €. Seule la version 52 kWh est concernée par la prime CEE mise en avant par Cupra, ce qui réduit la facture selon le profil de l’acheteur.
 
 ## Verdict
+
+![droite:Cupra](img/cupra-raval-profil.jpg "© Cupra")
 
 La Raval Endurance réussit le pari d’une citadine à la fois amusante, pratique et endurante, mais elle se paie au prix d’une compacte. Pour une utilisation surtout urbaine, la petite batterie peut suffire et fait économiser beaucoup d’argent !

@@ -65,14 +65,14 @@ une_texte: Le premier modèle de la Neue Klasse promet 805 km d'autonomie et une
 une_titre: 'BMW iX3 : 800 km et dix minutes à la borne'
 ---
 
-Jusqu'à 805 km annoncés : sur le papier, un Nantes-Lyon d'une traite. Premier modèle de la Neue Klasse, il inaugure la sixième génération de BMW eDrive et une architecture 800 V. Il est assemblé à Debrecen, en Hongrie, dans une usine conçue pour la Neue Klasse et alimentée à 100 % en électricité renouvelable.
-
 ## L’essentiel en 30 secondes
 
 - **L’autonomie référence** : 630 km réels en usage mixte et 480 km sur autoroute, des chiffres inédits dans la catégorie.
 - **Une recharge express** : 10 à 80 % en 21 minutes, de quoi récupérer près de 400 km le temps d’un café.
 - **Le plaisir BMW intact** : un comportement à dominante propulsion, étonnamment agile pour plus de 2,3 tonnes.
 - **Le revers** : un prix qui dépasse 70 000 € en 50 xDrive et un amortissement un peu ferme.
+
+Jusqu'à 805 km annoncés : sur le papier, un Nantes-Lyon d'une traite. Premier modèle de la Neue Klasse, il inaugure la sixième génération de BMW eDrive et une architecture 800 V. Il est assemblé à Debrecen, en Hongrie, dans une usine conçue pour la Neue Klasse et alimentée à 100 % en électricité renouvelable.
 
 ## Au volant
 

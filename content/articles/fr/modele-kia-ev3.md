@@ -2,10 +2,11 @@
 seo_description: "Kia EV3 : notre avis sur le SUV compact électrique. Autonomie jusqu'à 605 km, recharge, habitacle, coffre et prix en France."
 titre: "À bord du Kia EV3 : le petit SUV qui roule comme un grand"
 rubrique: "watt-a-bord"
-date: "2026-12-24"
+date: "2026-11-18"
+heure: "09:00"
 categorie: "Kia"
 infos: "SUV compact · 4,30 m"
-image: ""
+image: "img/kia-ev3-hero.jpg"
 credit: "Kia"
 chapo: "Sous ses airs de petit SUV, le Kia EV3 cache jusqu'à 605 km d'autonomie et une habitabilité de familiale. De quoi bousculer bien des modèles plus grands !"
 plus: "Autonomie réelle de premier plan, habitabilité généreuse, agrément de conduite, équipement complet dès la première finition."
@@ -47,7 +48,7 @@ note:
   prix: 12
   securite: 14
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes
@@ -61,6 +62,8 @@ Le Kia EV3 est devenu en peu de temps l’un des SUV électriques compacts les p
 
 ## Au volant
 
+![droite:Kia](img/kia-ev3-design.jpg "© Kia")
+
 Un seul moteur de 204 ch entraîne les roues avant, quelle que soit la batterie, et il se montre largement suffisant pour s’insérer sur autoroute ou dépasser sereinement. Les essayeurs louent un agrément de conduite très homogène et un confort bien adapté à un usage familial !
 
 ## Autonomie et consommation
@@ -69,13 +72,19 @@ C’est là que l’EV3 impressionne, avec une consommation mixte homologuée de
 
 ## Écrans et système
 
+![droite:Kia](img/kia-ev3-interieur.jpg "© Kia")
+
 La planche de bord aligne deux écrans de 12,3 pouces sous une même dalle, avec un petit écran de climatisation entre les deux, souvent jugé mal placé car caché par le volant. Les mises à jour à distance et l’assistant de conduite sur autoroute sont au programme selon les finitions.
 
 ## Habitacle et coffre
 
+![droite:Kia](img/kia-ev3-coffre.jpg "© Kia")
+
 Grâce à un plancher plat et à un empattement généreux, l’EV3 accueille confortablement quatre adultes, et son coffre suffit pour une poussette et les courses de la semaine.
 
 ## Recharge
+
+![droite:Kia](img/kia-ev3-recharge.jpg "© Kia")
 
 Sur borne rapide, le passage de 10 à 80 % demande environ 31 minutes et permet de récupérer jusqu’à 424 km d’autonomie selon Kia. C’est correct, mais certains concurrents font mieux.
 

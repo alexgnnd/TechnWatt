@@ -2,10 +2,11 @@
 seo_description: "Volkswagen ID.3 Neo 58 kWh : notre avis sur la compacte électrique. Autonomie réelle, recharge, habitacle, coffre et prix en France."
 titre: "À bord de la Volkswagen ID.3 Neo 58 kWh : la version à choisir ?"
 rubrique: "watt-a-bord"
-date: "2026-12-24"
+date: "2026-12-14"
+heure: "09:00"
 categorie: "Volkswagen"
 infos: "Compacte · 4,26 m"
-image: ""
+image: "img/vw-id3-neo-1.jpg"
 credit: "Volkswagen"
 chapo: "Troisième version de la compacte électrique de Volkswagen, l'ID.3 Neo corrige enfin la plupart des défauts de ses aînées. Et la batterie de 58 kWh se montre étonnamment sobre !"
 plus: "Consommation de citadine, recharge 10 à 80 % en 22 minutes mesurées, présentation intérieure en net progrès, habitabilité."
@@ -49,7 +50,7 @@ note:
   prix: 10
   securite: null
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes
@@ -63,9 +64,13 @@ L’ID.3 Neo marque la troisième étape de la compacte électrique de Volkswage
 
 ## Au volant
 
+![droite:Volkswagen](img/vw-id3-neo-6.jpg "© Volkswagen")
+
 Avec 190 ch et 350 Nm, la version 58 kWh abat le 0 à 100 km/h en 8,0 secondes, une valeur confirmée par les essais. L’ID.3 Neo se montre très stable sur voie rapide, avec un confort un peu ferme en jantes de 19 pouces, et les bruits d’air restent perceptibles dès 80 km/h.
 
 ## Autonomie et consommation
+
+![droite:Volkswagen](img/vw-id3-neo-7.jpg "© Volkswagen")
 
 C’est la bonne surprise de cette version : un test approfondi a mesuré 14,6 kWh/100 km en parcours mixte, soit environ 400 km d’autonomie, et 19,5 kWh/100 km sur longue distance, soit environ 300 km sur autoroute. Des chiffres dignes d’une citadine pour une compacte de 4,26 m !
 
@@ -75,6 +80,8 @@ Volkswagen a enfin écouté ses clients, avec un écran central de 12,9 pouces s
 
 ## Habitacle et coffre
 
+![droite:Volkswagen](img/vw-id3-neo-8.jpg "© Volkswagen")
+
 L’habitabilité reste un point fort avec un plancher plat et une belle place à l’arrière, mais le coffre stagne à 385 litres avec un seuil de chargement haut perché, et il n’y a toujours pas de coffre avant. La fonction V2L, qui permet d’alimenter des appareils, fait en revanche son apparition.
 
 ## Recharge
@@ -82,5 +89,7 @@ L’habitabilité reste un point fort avec un plancher plat et une belle place �
 Lors d’un test approfondi, l’ID.3 Neo 58 kWh a réalisé un 10 à 80 % en 22 minutes, bien mieux que ne le laissait supposer la puissance annoncée par Volkswagen.
 
 ## Verdict
+
+![droite:Volkswagen](img/vw-id3-neo-9.jpg "© Volkswagen")
 
 L’ID.3 Neo 58 kWh est enfin la compacte électrique aboutie tant attendue chez Volkswagen, sobre et rapide à recharger, mais son prix reste son principal obstacle face à une concurrence chinoise et coréenne très agressive !

@@ -2,10 +2,11 @@
 seo_description: "Leapmotor B03X : notre avis sur le SUV urbain électrique vendu par Stellantis. Autonomie, recharge, habitacle, coffre et prix."
 titre: "À bord du Leapmotor B03X : le SUV à 23 400 € qui cache bien son jeu"
 rubrique: "watt-a-bord"
-date: "2026-12-24"
+date: "2026-12-03"
+heure: "09:00"
 categorie: "Leapmotor"
 infos: "SUV urbain · 4,27 m"
-image: ""
+image: "img/leapmotor-b03x-hero.jpg"
 credit: "Leapmotor"
 chapo: "Vendu dans le réseau Stellantis, le Leapmotor B03X démarre à 23 400 €, soit des milliers d'euros de moins que ses concurrents. Mais qu'a-t-on vraiment pour ce prix ?"
 plus: "Prix très bas, recharge rapide efficace sur la grande batterie, espace à bord, réseau de 136 concessions en France."
@@ -47,7 +48,7 @@ note:
   prix: 18
   securite: 17
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes
@@ -61,17 +62,25 @@ Leapmotor profite de son partenariat avec Stellantis pour s’appuyer sur un ré
 
 ## Au volant
 
+![droite:Leapmotor](img/leapmotor-b03x-route.jpg "© Leapmotor")
+
 Le moteur avant développe 130 kW avec la petite batterie et 145 kW avec la grande, pour un 0 à 100 km/h en 8,6 secondes et une vitesse maximale de 160 km/h. De quoi se montrer à l’aise aussi bien en ville que sur voie rapide !
 
 ## Autonomie et consommation
+
+![droite:Leapmotor](img/leapmotor-b03x-arriere.jpg "© Leapmotor")
 
 La grande batterie annonce 382 km WLTP pour une consommation homologuée de 15,5 kWh/100 km, pertes à la recharge comprises. C’est suffisant au quotidien, mais les longs trajets demanderont davantage d’arrêts que chez certains concurrents plus endurants.
 
 ## Écrans et système
 
+![droite:Leapmotor](img/leapmotor-b03x-interieur.jpg "© Leapmotor")
+
 L’habitacle mise sur le système maison Leap OS 4.0, avec la connectivité smartphone et le pilotage à distance de certaines fonctions. Le poste de conduite est toutefois jugé trop épuré, car presque toutes les commandes passent par l’écran central.
 
 ## Habitacle et coffre
+
+![droite:Leapmotor](img/leapmotor-b03x-coffre.jpg "© Leapmotor")
 
 Avec 4,27 m de long et 2,60 m d’empattement, le B03X offre une habitabilité correcte, et son coffre de 407 litres est dans la bonne moyenne. Seul bémol relevé lors d’un essai : une tablette de coffre qui ne tient pas vraiment en place.
 
@@ -80,5 +89,7 @@ Avec 4,27 m de long et 2,60 m d’empattement, le B03X offre une habitabilité c
 La grande batterie accepte jusqu’à 133 kW, et un essai a mesuré un 10 à 80 % en 23 minutes avec une puissance moyenne de 107 kW, un très bon résultat pour la catégorie. La petite batterie se limite à 100 kW. Attention, le temps de 16 minutes parfois mis en avant correspond à une recharge de 30 à 80 %.
 
 ## Verdict
+
+![droite:Leapmotor](img/leapmotor-b03x-ville.jpg "© Leapmotor")
 
 Le B03X frappe fort avec un prix difficile à battre et une recharge efficace, ce qui en fait une bonne affaire pour un usage quotidien. Il faut simplement accepter une autonomie moyenne et une ergonomie entièrement numérique !

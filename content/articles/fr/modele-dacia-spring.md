@@ -2,10 +2,11 @@
 seo_description: "Nouvelle Dacia Spring 2027 : notre avis sur la citadine électrique la moins chère. Autonomie, recharge, habitacle, coffre et prix."
 titre: "À bord de la nouvelle Dacia Spring : enfin une vraie voiture ?"
 rubrique: "watt-a-bord"
-date: "2026-12-24"
+date: "2026-11-27"
+heure: "09:00"
 categorie: "Dacia"
 infos: "Citadine · 3,85 m"
-image: ""
+image: "img/dacia-spring-2.jpg"
 credit: "Dacia"
 chapo: "Pour sa deuxième génération, la Dacia Spring change tout sauf son nom. Plus grande, plus puissante et mieux finie, elle reste la voiture électrique la moins chère de France !"
 plus: "Prix imbattable, consommation très faible, coffre généreux pour la taille, comportement routier en net progrès, fonction V2L."
@@ -49,7 +50,7 @@ note:
   prix: 18
   securite: null
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes
@@ -63,6 +64,8 @@ Fabriquée désormais en Europe, la nouvelle Spring partage sa base technique av
 
 ## Au volant
 
+![droite:Dacia](img/dacia-spring-1.jpg "© Dacia")
+
 Le moteur de 80 ch et 175 Nm change complètement la donne par rapport à l’ancienne génération, et la Spring peut désormais affronter les voies rapides, avec une vitesse maximale limitée à 130 km/h. Le comportement routier progresse nettement grâce à la nouvelle plateforme !
 
 ## Autonomie et consommation
@@ -71,16 +74,24 @@ Avec 250 km WLTP, la Spring ne promet pas de traverser la France, mais elle se m
 
 ## Habitacle et équipement
 
+![droite:Dacia](img/dacia-spring-4.jpg "© Dacia")
+
 La présentation gagne en sérieux, même si les matériaux restent basiques. La finition Expression propose la climatisation, les radars de recul et un support de smartphone, alors que la Journey ajoute l’écran tactile de 10,1 pouces, la navigation connectée, l’accès sans clé et la caméra de recul.
 
 ## Coffre
+
+![droite:Dacia](img/dacia-spring-7.jpg "© Dacia")
 
 C’est l’une des bonnes surprises de cette nouvelle génération, avec un coffre qui atteint jusqu’à 337 litres et 1 283 litres banquette rabattue, une valeur généreuse pour une citadine de cette taille.
 
 ## Recharge
 
+![droite:Dacia](img/dacia-spring-6.jpg "© Dacia")
+
 De série, le chargeur embarqué de 6,6 kW permet de passer de 15 à 80 % en 2 h 55 sur une borne murale, et en 9 heures sur une prise classique. La charge rapide de 50 kW, qui ramène le 15 à 80 % à 28 minutes, n’est disponible qu’en option sur la finition Journey. La Spring sait aussi alimenter des appareils grâce à la fonction V2L.
 
 ## Verdict
+
+![droite:Dacia](img/dacia-spring-5.jpg "© Dacia")
 
 La nouvelle Spring devient enfin une vraie voiture, capable de sortir de la ville, tout en restant l’électrique la moins chère de France. Pour un usage quotidien et urbain, difficile de faire plus malin !
