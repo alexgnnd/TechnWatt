@@ -1,26 +1,64 @@
 ---
-seo_description: 'Hyundai Ioniq 3 : notre avis sur la citadine électrique. Près de 500 km d''autonomie, espace à bord, nouveau multimédia, recharge et prix en France.'
-une: false
+note:
+  categorie: Compacte
+  batterie: '61'
+  autonomie: 14
+  recharge: 14
+  espace: 13
+  confort: 14
+  conduite: 13
+  techno: 14
+  prix: 13
+  securite: 17
 a_cote: false
-une_ordre: 3
-titre: 'À bord de la Ioniq 3 : une citadine qui voit grand'
-rubrique: watt-a-bord
-date: 2026-12-05
-heure: '19:06'
+asin: ''
+brouillon: false
 categorie: Hyundai
-infos: Citadine électrique · Made in Turquie
-image: img/ioniq3-route.jpg
-credit: Hyundai
-picto: ''
 chapo: "L'espace d'une compacte dans 4,16 m, près de 500 km d'autonomie et un tout nouveau système multimédia : la première citadine électrique de Hyundai a de sérieux arguments !"
-plus: Sobre, autonomie réelle parmi les meilleures de la catégorie, coffre de compacte, système Pleos fluide, recharge 10 à 80 % en 30 min.
+chiffres:
+  - label: 0 à 100 km/h
+    valeur: 9,0 à 9,6 s
+  - label: Autonomie WLTP
+    valeur: jusqu'à 496 km
+  - label: Sur autoroute
+    valeur: ≈ 15,5 à 20 kWh
+  - label: Recharge 10-80 %
+    valeur: ≈ 29 à 30 min
+  - label: Longueur
+    valeur: 4,16 m
+  - label: Coffre
+    valeur: 441 L
+credit: Hyundai
+date: 2026-12-05
+encadre_note: ''
+encadre_titre: 'À bord de la Ioniq 3 : une citadine qui voit grand ?'
+galerie:
+  - img/ioniq3-route-2.jpg
+  - img/ioniq3-route-3.jpg
+  - img/ioniq3-route-blanche.jpg
+  - img/ioniq3-avant.jpg
+  - img/ioniq3-arriere.jpg
+  - img/ioniq3-planche.jpg
+  - img/ioniq3-arriere-places.jpg
+  - img/ioniq3-megabox.jpg
+heure: '19:06'
+image: img/ioniq3-route.jpg
+infos: Citadine électrique · Made in Turquie
+lien_abord: ''
 moins: Plastiques durs, visibilité arrière médiocre, conduite sans grand caractère, chargeur 22 kW en option, pas de compteur numérique en entrée de gamme.
+note_affiliation: true
+picto: ''
+plus: Sobre, autonomie réelle parmi les meilleures de la catégorie, coffre de compacte, système Pleos fluide, recharge 10 à 80 % en 30 min.
+prix: 29 995 €
+prix_note: prix de départ, avant aides
 reperes: []
+rubrique: watt-a-bord
+seo_description: "Hyundai Ioniq 3 : notre avis sur la citadine électrique. Près de 500 km d'autonomie, espace à bord, nouveau multimédia, recharge et prix en France."
 sources:
   - nom: Hyundai (lancement)
     url: https://www.hyundai.news/fr/articles/press-releases/hyundai-lance-ioniq-3.html
   - nom: Hyundai (prix France)
-    url: 'https://www.hyundai.news/fr/articles/press-releases/20260902---hyundai-ouvre-les-commandes-de-ioniq-3-en-france-et-d.html'
+    url: https://www.hyundai.news/fr/articles/press-releases/20260902---hyundai-ouvre-les-commandes-de-ioniq-3-en-france-et-d.html
   - nom: Bevolt
     url: https://www.bevolt.com/fr-fr/automobile/essais-et-tests/essais-de-voitures-electriques/340756-essai-hyundai-ioniq-3-une-citadine-electrique-taillee-pour-la-famille-vraiment/
   - nom: Que Choisir
@@ -39,51 +77,13 @@ sources:
     url: https://ev-database.org/de/pkw/3555/Hyundai-IONIQ-3-61-kWh
   - nom: Auto Express
     url: https://www.autoexpress.co.uk/hyundai/ioniq-3/370830/hyundai-ioniq-3-review
-asin: ''
-lien_abord: ''
-galerie:
-  - img/ioniq3-route-2.jpg
-  - img/ioniq3-route-3.jpg
-  - img/ioniq3-route-blanche.jpg
-  - img/ioniq3-avant.jpg
-  - img/ioniq3-arriere.jpg
-  - img/ioniq3-planche.jpg
-  - img/ioniq3-arriere-places.jpg
-  - img/ioniq3-megabox.jpg
-chiffres:
-  - label: 0 à 100 km/h
-    valeur: 9,0 à 9,6 s
-  - label: Autonomie WLTP
-    valeur: jusqu'à 496 km
-  - label: Sur autoroute
-    valeur: ≈ 15,5 à 20 kWh
-  - label: Recharge 10-80 %
-    valeur: ≈ 29 à 30 min
-  - label: Longueur
-    valeur: 4,16 m
-  - label: Coffre
-    valeur: 441 L
-encadre_titre: 'À bord de la Ioniq 3 : une citadine qui voit grand ?'
-prix: 29 995 €
-prix_note: prix de départ, avant aides
-encadre_note: ''
-une_titre: ''
-une_texte: ''
+titre: 'À bord de la Ioniq 3 : une citadine qui voit grand'
+une: false
 une_image: ''
 une_image_ordi: ''
-note_affiliation: true
-brouillon: false
-note:
-  categorie: Compacte
-  batterie: '61'
-  autonomie: 14
-  recharge: 14
-  espace: 13
-  confort: 14
-  conduite: 13
-  techno: 14
-  prix: 14
-  securite: 17
+une_ordre: 3
+une_texte: ''
+une_titre: ''
 ---
 
 ## L’essentiel en 30 secondes
