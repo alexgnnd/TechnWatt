@@ -1,39 +1,50 @@
 ---
-seo_description: 'Volkswagen ID. Polo : notre avis sur la citadine électrique. Habitabilité, autonomie, recharge, équipements et prix face à la Renault 5.'
-titre: "À bord de l'ID. Polo : petite dehors, grande dedans"
-rubrique: watt-a-bord
-date: '2026-11-16'
+note:
+  categorie: Citadine
+  autonomie: 16
+  recharge: 14
+  espace: 16
+  confort: 14
+  conduite: 14
+  techno: 15
+  prix: 12
+  securite: 14
 categorie: Volkswagen
-infos: Citadine · Made in Espagne
-image: img/polo-phare.jpg
-credit: Volkswagen
 chapo: Le nom le plus connu de Volkswagen après la Golf passe à l'électrique. Et vient chatouiller la Renault 5, prix compris, avec un vrai bagage technologique !
-plus: Le retour des boutons, un grand écran, des aides de grande routière, un coffre de familiale.
-moins: Les meilleures aides sont en option, la pompe à chaleur aussi.
-encadre_titre: Les chiffres
 chiffres:
-- label: 0 à 100 km/h
-  valeur: 7,4 à 10,6 s
-- label: Conso. homologuée
-  valeur: 13,3 à 13,8 kWh
-- label: À 120 km/h
-  valeur: ≈ 16 kWh/100 km
-- label: Longueur
-  valeur: 4,05 m
-- label: Coffre
-  valeur: 441 L
-- label: Places arrière
-  valeur: adultes jusqu'à 1,90 m
+  - label: 0 à 100 km/h
+    valeur: 7,4 à 10,6 s
+  - label: Conso. homologuée
+    valeur: 13,3 à 13,8 kWh
+  - label: À 120 km/h
+    valeur: ≈ 16 kWh/100 km
+  - label: Longueur
+    valeur: 4,05 m
+  - label: Coffre
+    valeur: 441 L
+  - label: Places arrière
+    valeur: adultes jusqu'à 1,90 m
+credit: Volkswagen
+date: 2026-11-16
+encadre_titre: Les chiffres
+galerie:
+  - img/polo-calandre.jpg
+  - img/polo-feux.jpg
+  - img/polo-route-arriere.jpg
+  - img/polo-file.jpg
+image: img/polo-phare.jpg
+infos: Citadine · Made in Espagne
+moins: Les meilleures aides sont en option, la pompe à chaleur aussi.
+plus: Le retour des boutons, un grand écran, des aides de grande routière, un coffre de familiale.
 prix: 24 995 €
 prix_note: prix de départ, avant aides
-galerie:
-- img/polo-calandre.jpg
-- img/polo-feux.jpg
-- img/polo-route-arriere.jpg
-- img/polo-file.jpg
+rubrique: watt-a-bord
+seo_description: 'Volkswagen ID. Polo : notre avis sur la citadine électrique. Habitabilité, autonomie, recharge, équipements et prix face à la Renault 5.'
 sources:
-  - { nom: "Volkswagen France", url: "https://media.volkswagen.fr" }
-  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
+  - nom: Volkswagen France
+    url: https://media.volkswagen.fr
+  - nom: Bevolt
+    url: https://www.bevolt.com/
   - nom: Top Gear
     url: https://www.topgear.com/car-reviews/volkswagen/id-polo
   - nom: Autocar
@@ -50,16 +61,7 @@ sources:
     url: https://www.autobild.de/marken-modelle/vw/id-polo/1/
   - nom: Cinch
     url: https://www.cinch.co.uk/used-cars/volkswagen/id-polo/review
-note:
-  categorie: Citadine
-  autonomie: 16
-  recharge: 14
-  espace: 16
-  confort: 14
-  conduite: 13
-  techno: 13
-  prix: 12
-  securite: 14
+titre: "À bord de l'ID. Polo : petite dehors, grande dedans"
 ---
 
 Le message est limpide : 24 995 € en finition Trend, au centime près le tarif de la Renault 5. Volkswagen ne voulait pas laisser les petites électriques abordables aux Françaises. Pour l'occasion, la marque inaugure la plateforme MEB+, conçue pour les petits modèles à traction avant.
