@@ -75,6 +75,7 @@ note_affiliation: true
 brouillon: false
 note:
   categorie: Compacte
+  batterie: '61'
   autonomie: 14
   recharge: 14
   espace: 13

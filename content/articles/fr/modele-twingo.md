@@ -1,6 +1,7 @@
 ---
 note:
   categorie: Citadine
+  batterie: '27,5'
   autonomie: 11
   recharge: 11
   espace: 12
