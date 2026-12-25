@@ -2,10 +2,11 @@
 seo_description: "Tesla Model Y Standard ou Premium : autonomie, recharge, équipements, coffre et prix. Les vraies différences pour bien choisir sa version."
 titre: "À bord du Tesla Model Y Standard et Premium : ce que vous perdez vraiment pour 7 000 € de moins"
 rubrique: "watt-a-bord"
-date: "2026-12-24"
+date: "2026-11-24"
+heure: "09:00"
 categorie: "Tesla"
 infos: "SUV familial · Made in Allemagne"
-image: ""
+image: "img/tesla-model-y-hero.jpg"
 credit: "Tesla"
 chapo: "Le Model Y Standard passe sous les 40 000 € en rognant sur l'équipement, pendant que le Premium garde tout le confort de la gamme. Reste à savoir où passe vraiment la différence !"
 plus: "Espace à bord énorme, réseau Superchargeur imbattable, autonomie solide dès la version de base, logiciel parmi les meilleurs du marché."
@@ -49,7 +50,7 @@ note:
   prix: 18
   securite: 18
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes
@@ -63,6 +64,8 @@ Le Model Y reste l’électrique la plus vendue de France, et Tesla a choisi de 
 
 ## Au volant
 
+![droite:Tesla](img/tesla-model-y-premium.jpg "© Tesla")
+
 La Standard se contente d’un 0 à 100 km/h en 7,2 secondes et d’une vitesse de pointe de 201 km/h, ce qui suffit largement au quotidien, alors que le Premium Grande Autonomie revendique 5,6 secondes sur le même exercice ! Dans les deux cas, la direction reste précise et la tenue de route rassurante, mais la suspension garde une fermeté typiquement Tesla qui se fait sentir sur les routes dégradées.
 
 ## Autonomie et consommation
@@ -71,9 +74,13 @@ C’est le grand point fort du Model Y, qui fait partie des SUV les plus sobres 
 
 ## Ce que la Standard sacrifie
 
+![droite:Tesla](img/tesla-model-y-securite.jpg "© Tesla")
+
 Pour passer sous la barre des 40 000 €, Tesla a fait des choix visibles : pas de double vitrage, une isolation acoustique plus légère, 7 haut-parleurs au lieu de 9, une sellerie plus simple et pas d’écran pour les passagers arrière. L’essentiel reste pourtant là, avec le grand écran central, la connectivité et tout l’écosystème Tesla, ce qui rend la différence surtout perceptible pour une oreille attentive sur autoroute !
 
 ## Habitacle et coffre
+
+![droite:Tesla](img/tesla-model-y-entretien.jpg "© Tesla")
 
 Avec 4,80 m de long, le Model Y offre un espace aux jambes généreux à l’arrière et un volume de chargement record, qui atteint 2 123 litres sur la Standard et 2 158 litres sur le Premium en cumulant coffre arrière, sous-plancher et coffre avant. Une vraie voiture de famille, capable d’avaler poussette, valises et courses sans broncher !
 

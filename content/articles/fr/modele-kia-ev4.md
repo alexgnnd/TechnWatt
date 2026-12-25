@@ -2,10 +2,11 @@
 seo_description: "Kia EV4 : notre avis sur la compacte électrique. Autonomie jusqu'à 625 km, recharge, habitacle, coffre et prix en France."
 titre: "À bord de la Kia EV4 : la compacte qui dépasse les 600 km"
 rubrique: "watt-a-bord"
-date: "2026-12-24"
+date: "2026-11-21"
+heure: "09:00"
 categorie: "Kia"
 infos: "Compacte · Made in Slovaquie"
-image: ""
+image: "img/kia-ev4-hero.jpg"
 credit: "Kia"
 chapo: "Première compacte 100 % électrique de Kia, l'EV4 mise tout sur l'efficience et promet jusqu'à 625 km d'autonomie. Une promesse que les essais ne contredisent pas !"
 plus: "Autonomie record pour une compacte, consommation contenue, habitacle spacieux, insonorisation soignée, garantie 7 ans."
@@ -49,7 +50,7 @@ note:
   prix: 11
   securite: 14
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes
@@ -63,6 +64,8 @@ Construite sur la plateforme E-GMP du groupe Hyundai-Kia, l’EV4 se présente c
 
 ## Au volant
 
+![droite:Kia](img/kia-ev4-route.jpg "© Kia")
+
 Avec 204 ch transmis aux roues avant, l’EV4 abat le 0 à 100 km/h en 7,7 secondes et privilégie la douceur plutôt que le dynamisme. Les essayeurs saluent surtout son insonorisation et un confort de suspension bien calibré pour les longs trajets !
 
 ## Autonomie et consommation
@@ -71,9 +74,13 @@ C’est son grand atout : avec 625 km WLTP, la grande batterie la place tout en 
 
 ## Écrans et système
 
+![droite:Kia](img/kia-ev4-planche.jpg "© Kia")
+
 L’EV4 reprend la planche de bord de la famille électrique Kia, avec deux grands écrans réunis sous une même dalle et un petit écran dédié à la climatisation entre les deux. Les mises à jour à distance et les dernières aides à la conduite de la marque sont au programme.
 
 ## Habitacle et coffre
+
+![droite:Kia](img/kia-ev4-sieges.jpg "© Kia")
 
 L’empattement généreux de la plateforme E-GMP libère beaucoup de place aux jambes à l’arrière, et le coffre se montre dans la bonne moyenne des compactes. La version Fastback, plus longue avec 4,73 m, offre davantage de volume de chargement.
 
@@ -82,5 +89,7 @@ L’empattement généreux de la plateforme E-GMP libère beaucoup de place aux 
 L’architecture 400 V limite la puissance de recharge rapide à 128 kW, ce qui reste correct mais en retrait face à certaines concurrentes, surtout avec la grande batterie qui demande davantage de temps à la borne.
 
 ## Verdict
+
+![droite:Kia](img/kia-ev4-coffre.jpg "© Kia")
 
 L’EV4 s’adresse avant tout aux gros rouleurs qui veulent une autonomie de grande routière dans un format de compacte. La version 81,4 kWh en finition Air, à 43 290 €, offre le meilleur rapport entre prix et kilomètres parcourus !

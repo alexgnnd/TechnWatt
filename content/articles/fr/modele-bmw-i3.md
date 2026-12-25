@@ -2,10 +2,11 @@
 seo_description: "Nouvelle BMW i3 Neue Klasse : notre avis sur la Série 3 électrique. Autonomie jusqu'à 906 km, recharge 400 kW, habitacle et prix."
 titre: "À bord de la nouvelle BMW i3 : plus de 900 km sans recharger ?"
 rubrique: "watt-a-bord"
-date: "2026-12-24"
+date: "2026-12-17"
+heure: "09:00"
 categorie: "BMW"
 infos: "Berline · Made in Munich"
-image: ""
+image: "img/bmw-i3-4.jpg"
 credit: "BMW"
 chapo: "Oubliez le petit monospace d'autrefois : la nouvelle BMW i3 est la Série 3 électrique, avec une autonomie qui dépasse les 900 km. Un chiffre jamais vu en Europe !"
 plus: "Autonomie record, recharge jusqu'à 400 kW, performances, technologie Neue Klasse, plaisir de conduite."
@@ -49,7 +50,7 @@ note:
   prix: 11
   securite: null
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes
@@ -63,21 +64,31 @@ Deuxième modèle de la famille Neue Klasse après l’iX3, la nouvelle i3 réin
 
 ## Au volant
 
+![droite:BMW](img/bmw-i3-3.jpg "© BMW")
+
 L’i3 50 xDrive associe deux moteurs pour 469 ch et 645 Nm, avec un 0 à 100 km/h en 4,7 secondes, alors que la 40 xDrive se contente de 374 ch et de 5,4 secondes. Les deux versions sont à transmission intégrale, et les premiers essais saluent un comportement très confortable, fidèle à l’esprit routier de la Série 3 !
 
 ## Autonomie et consommation
+
+![droite:BMW](img/bmw-i3-1.jpg "© BMW")
 
 Avec sa batterie de 108,7 kWh, l’i3 50 xDrive annonce entre 758 et 906 km WLTP selon les options, et la 40 xDrive, avec 82,6 kWh, jusqu’à 710 km. Des valeurs qui permettent de traverser la France presque sans s’arrêter.
 
 ## Écrans et technologie
 
+![droite:BMW](img/bmw-i3-7.jpg "© BMW")
+
 La Neue Klasse inaugure un nouvel affichage panoramique qui s’étend sur toute la largeur du pare-brise, et une architecture informatique centrale baptisée Heart of Joy, qui gère notamment la motricité et la récupération d’énergie. Un affichage tête haute complète l’ensemble.
 
 ## Habitacle et coffre
 
+![droite:BMW](img/bmw-i3-6.jpg "© BMW")
+
 Avec 4,76 m de long, la berline offre une bonne habitabilité, mais son coffre classique de 420 litres reste modeste pour une familiale. Un break a déjà été confirmé par BMW pour ceux qui ont besoin de plus de volume.
 
 ## Recharge
+
+![droite:BMW](img/bmw-i3-recharge.jpg "© BMW")
 
 L’architecture 800 V permet d’atteindre 400 kW sur borne rapide pour la 50 xDrive, avec 423 km récupérés en seulement 10 minutes, et 300 kW pour la 40 xDrive. Un chargeur embarqué de 22 kW est proposé en option, ainsi que les fonctions permettant d’alimenter des appareils ou la maison.
 

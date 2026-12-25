@@ -65,14 +65,14 @@ sources:
 titre: "À bord de l'ID. Polo : petite dehors, grande dedans"
 ---
 
-Le message est limpide : 24 995 € en finition Trend, au centime près le tarif de la Renault 5. Volkswagen ne voulait pas laisser les petites électriques abordables aux Françaises. Pour l'occasion, la marque inaugure la plateforme MEB+, conçue pour les petits modèles à traction avant.
-
 ## L’essentiel en 30 secondes
 
 - **Une vraie Polo** : finition soignée, vrais boutons et comportement rassurant, la recette Volkswagen fonctionne toujours.
 - **Une sobriété record** : 13,6 kWh/100 km en usage mixte, soit environ 380 km réels avec la batterie de 52 kWh.
 - **Plus grande dedans** : 441 litres de coffre, du jamais-vu pour une citadine.
 - **Attention au prix** : 24 995 € en entrée de gamme, mais près de 36 000 € pour la version 52 kWh.
+
+Le message est limpide : 24 995 € en finition Trend, au centime près le tarif de la Renault 5. Volkswagen ne voulait pas laisser les petites électriques abordables aux Françaises. Pour l'occasion, la marque inaugure la plateforme MEB+, conçue pour les petits modèles à traction avant.
 
 ## Au volant
 
