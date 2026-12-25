@@ -1,10 +1,10 @@
 ---
 note:
   categorie: SUV urbain
-  autonomie: 14
+  autonomie: 13
   recharge: 15
   espace: 14
-  confort: 12
+  confort: 13
   conduite: 16
   techno: 15
   prix: 13
