@@ -75,10 +75,11 @@ note_affiliation: true
 brouillon: false
 note:
   categorie: Compacte
-  autonomie: 16
+  autonomie: 14
   recharge: 12
   espace: 13
   confort: 14
+  conduite: 13
   techno: 14
   prix: 15
   securite: 17

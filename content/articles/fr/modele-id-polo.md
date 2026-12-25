@@ -52,10 +52,11 @@ sources:
     url: https://www.cinch.co.uk/used-cars/volkswagen/id-polo/review
 note:
   categorie: Citadine
-  autonomie: 13
+  autonomie: 16
   recharge: 13
   espace: 15
-  confort: 13
+  confort: 14
+  conduite: 13
   techno: 13
   prix: 15
   securite: 14
