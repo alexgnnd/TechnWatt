@@ -5,9 +5,9 @@ note:
   recharge: 11
   espace: 12
   confort: 13
-  conduite: 16
+  conduite: 15
   techno: 14
-  prix: 18
+  prix: 17
   securite: 11
 asin: ''
 brouillon: false
