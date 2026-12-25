@@ -1,36 +1,47 @@
 ---
-seo_description: 'Kia EV2 : notre avis sur le petit SUV électrique fabriqué en Europe. Autonomie réelle, recharge, habitacle, coffre et prix. Tout pour bien choisir.'
-titre: "À bord du Kia EV2 : un petit SUV qui joue dans la cour des grands"
-rubrique: watt-a-bord
-date: '2026-11-12'
+note:
+  categorie: SUV urbain
+  autonomie: 11
+  recharge: 12
+  espace: 13
+  confort: 15
+  conduite: 12
+  techno: 15
+  prix: 16
+  securite: 17
 categorie: Kia
-infos: Petit SUV · Made in Slovaquie
-image: img/ev2-avant.jpg
-credit: Kia
 chapo: Plus petit SUV électrique de Kia, l'EV2 est fabriqué en Europe, ce qui change tout pour le portefeuille. Et il embarque la technologie des modèles plus chers !
-plus: Autonomie réelle supérieure à l'homologation, des aides de grande voiture, une clé dans le téléphone, des mises à jour gratuites, une belle autonomie.
-moins: Coffre juste en cinq places, pompe à chaleur en option, meilleur système réservé aux finitions hautes.
-encadre_titre: Les chiffres
 chiffres:
-- label: 0 à 100 km/h
-  valeur: 8,5 à 9,5 s
-- label: Conso. homologuée
-  valeur: 15,1 à 15,2 kWh
-- label: Sur autoroute
-  valeur: ≈ 20 kWh/100 km
-- label: Longueur
-  valeur: 4,06 m
-- label: Coffre
-  valeur: 362 à 403 L + 15 L
-- label: Places
-  valeur: 4 ou 5
+  - label: 0 à 100 km/h
+    valeur: 8,5 à 9,5 s
+  - label: Conso. homologuée
+    valeur: 15,1 à 15,2 kWh
+  - label: Sur autoroute
+    valeur: ≈ 20 kWh/100 km
+  - label: Longueur
+    valeur: 4,06 m
+  - label: Coffre
+    valeur: 362 à 403 L + 15 L
+  - label: Places
+    valeur: 4 ou 5
+credit: Kia
+date: 2026-11-12
+encadre_titre: Les chiffres
+galerie:
+  - img/ev2-arriere.jpg
+image: img/ev2-avant.jpg
+infos: Petit SUV · Made in Slovaquie
+moins: Coffre juste en cinq places, pompe à chaleur en option, meilleur système réservé aux finitions hautes.
+plus: Autonomie réelle supérieure à l'homologation, des aides de grande voiture, une clé dans le téléphone, des mises à jour gratuites, une belle autonomie.
 prix: 26 670 €
 prix_note: prix de départ, avant aides
-galerie:
-- img/ev2-arriere.jpg
+rubrique: watt-a-bord
+seo_description: 'Kia EV2 : notre avis sur le petit SUV électrique fabriqué en Europe. Autonomie réelle, recharge, habitacle, coffre et prix. Tout pour bien choisir.'
 sources:
-  - { nom: "Kia Press", url: "https://press.kia.com/eu" }
-  - { nom: "Bevolt", url: "https://www.bevolt.com/" }
+  - nom: Kia Press
+    url: https://press.kia.com/eu
+  - nom: Bevolt
+    url: https://www.bevolt.com/
   - nom: NAF / Motor (via Electrek)
     url: https://electrek.co/2026/06/10/kia-ev2-delivers-105-of-official-range-estimate-in-real-world/
   - nom: What Car?
@@ -43,16 +54,7 @@ sources:
     url: https://www.motorpoint.co.uk/car-reviews/kia/ev2
   - nom: Autocar
     url: https://www.autocar.co.uk/car-review/kia/ev2
-note:
-  categorie: SUV urbain
-  autonomie: 10
-  recharge: 12
-  espace: 13
-  confort: 15
-  conduite: 12
-  techno: 15
-  prix: 16
-  securite: 17
+titre: 'À bord du Kia EV2 : un petit SUV qui joue dans la cour des grands'
 ---
 
 ## L’essentiel en 30 secondes
