@@ -1,18 +1,56 @@
 ---
-seo_description: 'Renault Twingo E-Tech électrique : avis, 263 km d''autonomie WLTP, recharge rapide en option, 24 aides à la conduite, finitions et prix. Tout savoir.'
-titre: "À bord de la Renault Twingo électrique : le grand retour de la grenouille !"
-rubrique: watt-a-bord
-date: 2026-11-10
-heure: ''
+note:
+  categorie: Citadine
+  autonomie: 11
+  recharge: 12
+  espace: 12
+  confort: 12
+  conduite: 16
+  techno: 14
+  prix: 17
+  securite: 12
+asin: ''
+brouillon: false
 categorie: Renault
-infos: Citadine · Made in Slovénie
-image: img/twingo-dessus.jpg
+chapo: Trente ans après la première, la Twingo retrouve sa bouille de grenouille et passe à l'électrique, avec un prix qui peut descendre sous les 16 000 € une fois la prime déduite !
+chiffres:
+  - label: 0 à 100 km/h
+    valeur: 12,1 s
+  - label: Conso. homologuée
+    valeur: 12,2 kWh/100 km
+  - label: Sur autoroute
+    valeur: ≈ 20 à 23 kWh
+  - label: Braquage
+    valeur: 9,87 m
+  - label: Longueur
+    valeur: 3,79 m
+  - label: Coffre
+    valeur: jusqu'à 360 L
 credit: Renault
-picto: ''
-chapo: "Trente ans après la première, la Twingo retrouve sa bouille de grenouille et passe à l'électrique, avec un prix qui peut descendre sous les 16 000 € une fois la prime déduite !"
-plus: Un prix canon, Google intégré, une liste d'aides digne d'une voiture plus grande, une vraie modularité.
+date: 2026-11-10
+encadre_note: ''
+encadre_titre: Les chiffres
+galerie:
+  - img/twingo-planche-cote.jpg
+  - img/twingo-planche-detail.jpg
+  - img/twingo-compteur.jpg
+  - img/twingo-recharge.jpg
+  - img/twingo-profil.jpg
+  - img/twingo-arriere.jpg
+  - img/twingo-ville.jpg
+heure: ''
+image: img/twingo-dessus.jpg
+infos: Citadine · Made in Slovénie
+lien_abord: ''
 moins: Recharge rapide en option, autonomie juste hors de la ville, OpenR Link réservé à la finition Techno.
+note_affiliation: true
+picto: ''
+plus: Un prix canon, Google intégré, une liste d'aides digne d'une voiture plus grande, une vraie modularité.
+prix: 19 490 €
+prix_note: prix de départ, avant aides
 reperes: []
+rubrique: watt-a-bord
+seo_description: "Renault Twingo E-Tech électrique : avis, 263 km d'autonomie WLTP, recharge rapide en option, 24 aides à la conduite, finitions et prix. Tout savoir."
 sources:
   - nom: AFP / Connaissance des énergies
     url: https://www.connaissancedesenergies.org/afp/renault-devoile-sa-nouvelle-twingo-exclusivement-en-version-electrique-251106
@@ -34,50 +72,12 @@ sources:
     url: https://www.bluewin.ch/en/lifestyle/renault-twingo-e-tech-small-in-concept-clever-in-design-li.3694616
   - nom: Autotrader
     url: https://www.autotrader.co.uk/content/car-reviews/renault-twingo-e-tech-review-2026
-asin: ''
-lien_abord: ''
-galerie:
-  - img/twingo-planche-cote.jpg
-  - img/twingo-planche-detail.jpg
-  - img/twingo-compteur.jpg
-  - img/twingo-recharge.jpg
-  - img/twingo-profil.jpg
-  - img/twingo-arriere.jpg
-  - img/twingo-ville.jpg
-chiffres:
-  - label: 0 à 100 km/h
-    valeur: 12,1 s
-  - label: Conso. homologuée
-    valeur: 12,2 kWh/100 km
-  - label: Sur autoroute
-    valeur: ≈ 20 à 23 kWh
-  - label: Braquage
-    valeur: 9,87 m
-  - label: Longueur
-    valeur: 3,79 m
-  - label: Coffre
-    valeur: jusqu'à 360 L
-encadre_titre: Les chiffres
-prix: 19 490 €
-prix_note: prix de départ, avant aides
-encadre_note: ''
+titre: 'À bord de la Renault Twingo électrique : le grand retour de la grenouille !'
 une: false
-une_ordre: 3
-une_titre: 'Twingo E-Tech : la petite qui casse les prix'
-une_texte: Moins de 20 000 €, 263 km d'autonomie et deux sièges arrière coulissants.
 une_image: img/twingo-route-avant.jpg
-note_affiliation: true
-brouillon: false
-note:
-  categorie: Citadine
-  autonomie: 11
-  recharge: 12
-  espace: 12
-  confort: 12
-  conduite: 16
-  techno: 14
-  prix: 17
-  securite: 7
+une_ordre: 3
+une_texte: Moins de 20 000 €, 263 km d'autonomie et deux sièges arrière coulissants.
+une_titre: 'Twingo E-Tech : la petite qui casse les prix'
 ---
 
 ## L’essentiel en 30 secondes
