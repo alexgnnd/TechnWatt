@@ -134,3 +134,11 @@ Cinq places, et trois adultes à l'arrière selon Hyundai. Les essayeurs saluent
 ## Recharge
 
 Deux batteries au choix : 42,2 kWh en chimie LFP, plus durable et moins chère (jusqu'à 344 km WLTP) ou 61 kWh en chimie NMC (jusqu'à 496 km). La puissance de charge rapide plafonne entre 110 et 119 kW. Sur borne rapide, le 10 à 80 % prend environ 29 à 30 minutes selon Hyundai. À la maison, le chargeur embarqué de 11 kW est de série, celui de 22 kW en option, et seulement avec la grande batterie. La Ioniq 3 sait aussi alimenter des appareils électriques (V2L) et gère le Plug & Charge : brancher suffit pour lancer la recharge sur les bornes compatibles.
+
+## Prix
+
+La Ioniq 3 démarre à 29 995 € avec la batterie de 42,2 kWh. La version 61 kWh, la plus endurante, commence à 33 995 € en finition Select, puis passe à 36 300 € en Trend, 39 800 € en Vision ou N Line et 41 695 € en Prime. Un positionnement cohérent face à la Renault 5 et à l’ID. Polo, avec un équipement souvent plus généreux à prix équivalent.
+
+## Le verdict
+
+La Ioniq 3 joue la carte de l’équilibre : une vraie autonomie avec la batterie de 61 kWh, un habitacle bien pensé et plein de rangements, un équipement complet et un confort agréable au quotidien. Elle ne cherche pas les sensations, avec un peu de roulis en conduite dynamique, et sa recharge reste dans la moyenne, mais elle s’impose comme l’une des compactes électriques les plus convaincantes du moment !

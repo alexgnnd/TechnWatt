@@ -140,3 +140,11 @@ Elle ne mesure que 3,79 m mais offre une vraie modularité : les deux sièges ar
 De série, la Twingo se recharge en courant alternatif à 6,6 kW : environ 4 heures sur une wallbox de 7,4 kW, une nuit sur une prise renforcée. Le piège à connaître : la recharge rapide n'est pas de série. Il faut le pack Advanced Charge, en option, qui ajoute un chargeur AC bidirectionnel de 11 kW et la recharge DC jusqu'à 50 kW. Avec lui, il faut une trentaine de minutes pour passer de 10 à 80 %, et la voiture gère les fonctions V2L, pour alimenter un appareil électrique, et V2G.
 
 ![](img/twingo-ecran-batterie.jpg)
+
+## Prix
+
+La Twingo démarre à 19 490 € en finition Evolution et passe à 21 090 € en Techno, la version la plus équipée. Avec la prime Coup de Pouce, son prix peut descendre autour de 15 000 € pour les foyers éligibles, ce qui en fait l’une des voitures électriques les moins chères du marché. Attention, la recharge rapide à 50 kW fait partie d’un pack en option, à ne pas oublier pour qui envisage de sortir de la ville.
+
+## Le verdict
+
+Avec sa bouille de grenouille, son agilité en ville et son braquage de 9,9 m, la Twingo électrique retrouve l’esprit malin de la première génération, à un prix enfin accessible. Sobre et pratique avec ses sièges arrière coulissants, elle se montre parfaite au quotidien en ville et en périphérie. Mais sa petite batterie limite l’autonomie et la rend peu à l’aise sur autoroute : une citadine pure et dure, et c’est très bien comme ça !

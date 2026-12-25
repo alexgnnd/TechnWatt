@@ -109,6 +109,14 @@ C'est là que l'ID. Cross fait la différence avec l'ID. Polo ! Long de 4,15 mè
 
 Dès la finition d'entrée, l'ID. Cross embarque le Lane Assist pour le maintien dans la voie, le Front Assist pour le freinage d'urgence et l'aide au stationnement Park Pilot. La finition Life ajoute le régulateur de vitesse adaptatif et la caméra de recul, tandis que la Style passe aux phares Matrix LED IQ.Light. Et c'est là que l'ID. Cross marque des points, avec une conduite assistée parmi les meilleures du marché ! En option, il reçoit le Connected Travel Assist, la dernière génération de l'assistant de conduite semi-autonome de Volkswagen, regroupé dans les packs IQ.DRIVE sur la Life et IQ.DRIVE Pro sur la Style et la R-Line. Il gère à la fois la trajectoire, la vitesse et la distance avec le véhicule qui précède, et il le fait avec un naturel bluffant, sans ces petits coups de volant ou ces freinages brusques qui agacent sur bien des concurrents ! Il sait même reconnaître les feux tricolores, une rareté dans cette catégorie, et sur autoroute comme sur nationale, il devient vite un copilote auquel il est difficile de renoncer.
 
+## Recharge
+
+En courant continu, l’ID. Cross 52 kWh accepte jusqu’à 105 kW, une puissance qui peut sembler modeste, mais sa courbe de charge reste presque plate jusqu’à 80 %. Résultat, il passe de 10 à 80 % en environ 24 minutes, un temps parmi les meilleurs de la catégorie. À domicile, il se recharge en courant alternatif jusqu’à 11 kW.
+
 ## Prix
 
 En France, l'ID. Cross démarre à 27 995 € avec la petite batterie de 37 kWh et 116 ch, mais la version 52 kWh et 211 ch commence à 37 800 € en finition Life et grimpe à 41 650 € en Style. La note s'alourdit vite avec les options : 1 150 € pour la pompe à chaleur, pourtant précieuse en hiver, 870 € pour le toit panoramique, 855 € pour l'attelage et 1 110 € pour le pack Sport avec amortissement DCC sur la Style. Avec la grande batterie et un équipement digne de ce nom, la facture dépasse vite les 40 000 €, et c'est clairement trop cher face aux Renault 4, Skoda Epiq et autres concurrentes chinoises souvent mieux équipées ! Dommage, car avec son coffre généreux, ses places arrière correctes et sa conduite très aboutie, l'ID. Cross a tout pour convenir à une petite famille qui cherche un SUV électrique simple et bien fini.
+
+## Le verdict
+
+Confortable, bien fini et spacieux, avec un vrai coffre et des places arrière accueillantes, l’ID. Cross marque le grand retour des qualités Volkswagen dans l’électrique. Sa recharge efficace et sa conduite rassurante en font un compagnon idéal pour une petite famille, à condition d’accepter une autonomie modeste sur autoroute et une facture qui s’envole vite avec la grande batterie et les options !
