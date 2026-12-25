@@ -1,43 +1,53 @@
 ---
-seo_description: 'Volkswagen ID. Cross 52 kWh : avis, autonomie réelle sur route et autoroute, recharge en 24 min, conduite assistée, coffre et prix. Le bon choix ?'
-titre: "À bord de l'ID. Cross : le futur best-seller de Volkswagen !"
-rubrique: watt-a-bord
-date: '2026-12-20'
-heure: '16:30'
+note:
+  categorie: SUV urbain
+  autonomie: 13
+  recharge: 14
+  espace: 14
+  confort: 15
+  conduite: 14
+  techno: 15
+  prix: 12
+  securite: 14
 categorie: Volkswagen
-infos: SUV urbain · Made in Espagne
-image: img/idcross-hero.jpg
-credit: Volkswagen
-une: true
-une_ordre: 1
 chapo: Le T-Cross passe à l'électrique sans changer de recette, avec un vrai coffre, de vrais boutons et une batterie de 52 kWh qui promet plus de 400 km. Reste à digérer le prix !
-plus: Une recharge rapide régulière, un comportement routier rassurant, des commandes physiques, un coffre de 475 litres, une finition soignée pour la catégorie.
-moins: Un design sans caractère, une R-Line réservée à la petite batterie, un planificateur de trajet peu fiable, trop cher en grande batterie bien équipé.
-encadre_titre: Les chiffres
 chiffres:
-- label: Puissance
-  valeur: 211 ch
-- label: 0 à 100 km/h
-  valeur: 7,1 s
-- label: Conso. homologuée
-  valeur: 14,4 à 14,5 kWh
-- label: Autonomie WLTP
-  valeur: jusqu'à 426 km
-- label: Recharge 10 à 80 %
-  valeur: moins de 24 min
-- label: Coffre
-  valeur: 475 L
+  - label: Puissance
+    valeur: 211 ch
+  - label: 0 à 100 km/h
+    valeur: 7,1 s
+  - label: Conso. homologuée
+    valeur: 14,4 à 14,5 kWh
+  - label: Autonomie WLTP
+    valeur: jusqu'à 426 km
+  - label: Recharge 10 à 80 %
+    valeur: moins de 24 min
+  - label: Coffre
+    valeur: 475 L
+credit: Volkswagen
+date: 2026-12-20
+encadre_titre: Les chiffres
+galerie:
+  - img/idcross-route.jpg
+  - img/idcross-arriere.jpg
+  - img/idcross-coffre.jpg
+  - img/idcross-planche.jpg
+heure: '16:30'
+image: img/idcross-hero.jpg
+infos: SUV urbain · Made in Espagne
+moins: Un design sans caractère, une R-Line réservée à la petite batterie, un planificateur de trajet peu fiable, trop cher en grande batterie bien équipé.
+plus: Une recharge rapide régulière, un comportement routier rassurant, des commandes physiques, un coffre de 475 litres, une finition soignée pour la catégorie.
 prix: 37 800 €
 prix_note: version 52 kWh, prix de départ avant aides
-galerie:
-- img/idcross-route.jpg
-- img/idcross-arriere.jpg
-- img/idcross-coffre.jpg
-- img/idcross-planche.jpg
+rubrique: watt-a-bord
+seo_description: 'Volkswagen ID. Cross 52 kWh : avis, autonomie réelle sur route et autoroute, recharge en 24 min, conduite assistée, coffre et prix. Le bon choix ?'
 sources:
-  - { nom: "Volkswagen France", url: "https://www.volkswagen.fr/fr/modeles-et-configurateur/id-cross.html" }
-  - { nom: "Volkswagen Newsroom", url: "https://www.volkswagen-newsroom.com/en/the-new-id-cross-international-media-drive-20890" }
-  - { nom: "Bevolt", url: "https://www.automobile-propre.com/voitures/volkswagen-id-cross/" }
+  - nom: Volkswagen France
+    url: https://www.volkswagen.fr/fr/modeles-et-configurateur/id-cross.html
+  - nom: Volkswagen Newsroom
+    url: https://www.volkswagen-newsroom.com/en/the-new-id-cross-international-media-drive-20890
+  - nom: Bevolt
+    url: https://www.automobile-propre.com/voitures/volkswagen-id-cross/
   - nom: Auto Express
     url: https://www.autoexpress.co.uk/volkswagen/id-cross/368463/volkswagen-id-cross-review
   - nom: Top Gear
@@ -52,16 +62,9 @@ sources:
     url: https://elektroauto-news.net/news/vw-id-cross-test-schwaeche-beim-laden
   - nom: EVKX
     url: https://evkx.net/de/models/volkswagen/id._cross/id._cross_155_kw/chargingcurve/
-note:
-  categorie: SUV urbain
-  autonomie: 12
-  recharge: 14
-  espace: 15
-  confort: 15
-  conduite: 13
-  techno: 12
-  prix: 14
-  securite: 14
+titre: "À bord de l'ID. Cross : le futur best-seller de Volkswagen !"
+une: true
+une_ordre: 1
 ---
 
 ## L’essentiel en 30 secondes
