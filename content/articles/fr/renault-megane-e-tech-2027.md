@@ -138,6 +138,10 @@ La courbe de recharge est bien plus régulière qu'avec l'ancienne batterie de 6
 
 ![Prise de recharge de la Megane E-Tech](/img/Nouvelle-Megane-E-Tech-electric-Techno-6.jpg)
 
+## Aides à la conduite
+
+La Megane E-Tech embarque plus de 30 équipements de sécurité et d’aide à la conduite, du freinage d’urgence au maintien dans la voie. La finition Esprit Alpine ajoute la panoplie complète, avec notamment la conduite semi-autonome, la caméra 360° et l’alerte de sortie pour les passagers arrière, pour des trajets plus sereins au quotidien.
+
 ## Prix
 
 La Megane E-Tech démarre à 37 900 € en finition Techno. Son prix descend à 33 070 € après déduction de la prime Coup de Pouce de 4 830 €, sous réserve de remplir les conditions d'éligibilité. La finition Esprit Alpine ajoute des équipements et une présentation plus sportive, pour un tarif supérieur.

@@ -67,6 +67,13 @@ titre: "À bord de l'ID. Polo : petite dehors, grande dedans"
 
 Le message est limpide : 24 995 € en finition Trend, au centime près le tarif de la Renault 5. Volkswagen ne voulait pas laisser les petites électriques abordables aux Françaises. Pour l'occasion, la marque inaugure la plateforme MEB+, conçue pour les petits modèles à traction avant.
 
+## L’essentiel en 30 secondes
+
+- **Une vraie Polo** : finition soignée, vrais boutons et comportement rassurant, la recette Volkswagen fonctionne toujours.
+- **Une sobriété record** : 13,6 kWh/100 km en usage mixte, soit environ 380 km réels avec la batterie de 52 kWh.
+- **Plus grande dedans** : 441 litres de coffre, du jamais-vu pour une citadine.
+- **Attention au prix** : 24 995 € en entrée de gamme, mais près de 36 000 € pour la version 52 kWh.
+
 ## Au volant
 
 Première ID. à traction avant, l'ID. Polo se veut rassurante. La version de 211 ch abat le 0 à 100 km/h en 7,4 secondes, un chrono de petite sportive, et la vitesse est limitée à 160 km/h. Les versions d'entrée, de 116 à 135 ch, demandent 9,5 secondes ou un peu plus, largement assez au quotidien. On attend un toucher de route plus posé que la moyenne des citadines, avec un empattement long qui stabilise l'ensemble. Les premiers essais le confirment : direction précise, caisse bien tenue, suspensions confortables et une conduite étonnamment plaisante, même hors version sportive.
@@ -112,3 +119,11 @@ Le tour de force de l'ID. Polo. Avec à peine plus de 4 mètres de long, elle ac
 Bonne pioche, la recharge rapide est livrée d'office : jusqu'à 90 kW avec la batterie LFP de 37 kWh et 105 kW avec la NMC de 52 kWh, pour environ 23 à 24 minutes de 10 à 80 %. En courant alternatif, toutes les versions acceptent 11 kW. Pensez à vérifier la présence de la pompe à chaleur, bien utile l'hiver, selon la finition choisie.
 
 ![](img/polo-compteur.jpg)
+
+## Prix
+
+L’ID. Polo démarre à 24 995 € en finition Trend, avec la batterie de 37 kWh, au même prix qu’une Renault 5. Mais pour profiter de la batterie de 52 kWh et de ses 211 ch, il faut viser la Life à 35 820 €, puis la Style à 39 490 €, avant la GTI annoncée à 41 450 €. La pompe à chaleur reste en option à 990 €, et la facture grimpe donc vite pour une citadine, même si la prime Coup de Pouce vient l’alléger pour les foyers éligibles.
+
+## Le verdict
+
+L’ID. Polo coche presque toutes les cases : sobre, spacieuse, bien finie et rassurante sur la route, elle recharge vite grâce à une courbe de charge régulière et s’impose comme la citadine électrique la plus complète du moment, en tête du classement Tech ⓝ Watt. Il faut seulement accepter un diamètre de braquage un peu large pour une citadine, une direction peu bavarde et surtout un prix qui s’envole avec la grande batterie !

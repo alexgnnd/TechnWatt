@@ -112,3 +112,11 @@ Grâce à son architecture 400 V, l'EV2 passe de 10 à 80 % en environ 30 minute
 Son vrai plus : il sait rendre l'énergie. Avec la fonction V2L, jusqu'à 3,7 kW, on branche une cafetière au camping ou on recharge un vélo électrique. Il est aussi compatible V2G, pour soulager le réseau aux heures de pointe.
 
 ![](img/ev2-dessus.jpg)
+
+## Prix
+
+L’EV2 démarre à 26 670 € en finition Light, avec la batterie de 42,2 kWh, et passe à 28 820 € en Air puis 31 320 € en Earth. La grande batterie de 61 kWh, plus adaptée aux longs trajets, s’affiche de 33 320 € en Air à 37 320 € en GT-Line. Fabriqué en Europe, l’EV2 profite en prime des aides à l’achat, et Kia annonce un prix d’attaque de 19 970 € toutes aides déduites.
+
+## Le verdict
+
+Confortable comme peu de petits SUV, très bien équipé et étonnamment spacieux pour 4,06 m, l’EV2 a tout de la voiture familiale urbaine idéale. Mais avec la batterie de 42,2 kWh, l’autonomie réelle tombe autour de 250 km, et à peine 180 km sur autoroute, ce qui en fait avant tout une voiture de ville et de périphérie. Pour partir loin, mieux vaut viser la batterie de 61 kWh, plus chère mais bien plus polyvalente !
