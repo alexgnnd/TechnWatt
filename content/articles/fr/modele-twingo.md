@@ -4,7 +4,7 @@ note:
   autonomie: 11
   recharge: 12
   espace: 12
-  confort: 12
+  confort: 13
   conduite: 16
   techno: 14
   prix: 18
