@@ -46,6 +46,7 @@ note:
   recharge: 14
   espace: 14
   confort: 15
+  conduite: 14
   techno: 16
   prix: 9
 note_affiliation: false

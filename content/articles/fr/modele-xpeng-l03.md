@@ -44,12 +44,13 @@ sources:
     url: "https://www.electrive.com/2026/10/22/first-drive-in-the-xpeng-l03-finally-a-chinese-ev-that-doesnt-beep/"
 note:
   categorie: SUV familial
-  autonomie: 9
-  recharge: 15
+  autonomie: 15
+  recharge: 16
   espace: 12
   confort: 15
+  conduite: 13
   techno: 16
-  prix: 20
+  prix: 16
   securite: null
 note_affiliation: false
 brouillon: false

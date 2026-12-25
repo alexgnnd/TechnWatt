@@ -42,12 +42,13 @@ sources:
     url: "https://ev-database.org/car/3509/CUPRA-Raval-155-kW---52-kWh"
 note:
   categorie: Citadine
-  autonomie: 18
-  recharge: 14
+  autonomie: 14
+  recharge: 15
   espace: 15
   confort: 12
+  conduite: 16
   techno: 14
-  prix: 6
+  prix: 9
   securite: 18
 note_affiliation: false
 brouillon: false

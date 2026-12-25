@@ -42,12 +42,13 @@ sources:
     url: "https://www.blogtesla.fr/?p=6302"
 note:
   categorie: SUV familial
-  autonomie: 11
-  recharge: 14
+  autonomie: 15
+  recharge: 16
   espace: 18
   confort: 12
+  conduite: 14
   techno: 18
-  prix: 18
+  prix: 13
   securite: 18
 note_affiliation: false
 brouillon: false
