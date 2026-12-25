@@ -9,7 +9,7 @@ note:
   conduite: 13
   techno: 14
   prix: 13
-  securite: 17
+  securite: 16
 a_cote: false
 asin: ''
 brouillon: false
