@@ -51,7 +51,7 @@ note:
   confort: 15
   conduite: 12
   techno: 15
-  prix: 17
+  prix: 16
   securite: 17
 ---
 

@@ -7,7 +7,7 @@ note:
   confort: 12
   conduite: 16
   techno: 15
-  prix: 12
+  prix: 13
   securite: null
 asin: ''
 brouillon: false
