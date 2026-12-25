@@ -45,10 +45,11 @@ sources:
     url: https://www.autocar.co.uk/car-review/kia/ev2
 note:
   categorie: SUV urbain
-  autonomie: 13
+  autonomie: 10
   recharge: 12
   espace: 11
-  confort: 14
+  confort: 15
+  conduite: 12
   techno: 15
   prix: 17
   securite: 17

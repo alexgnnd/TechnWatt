@@ -70,10 +70,11 @@ note_affiliation: true
 brouillon: false
 note:
   categorie: Citadine
-  autonomie: 10
+  autonomie: 11
   recharge: 12
   espace: 12
   confort: 12
+  conduite: 16
   techno: 14
   prix: 17
   securite: 7
