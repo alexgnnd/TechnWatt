@@ -76,7 +76,7 @@ brouillon: false
 note:
   categorie: Compacte
   autonomie: 14
-  recharge: 12
+  recharge: 14
   espace: 13
   confort: 14
   conduite: 13
