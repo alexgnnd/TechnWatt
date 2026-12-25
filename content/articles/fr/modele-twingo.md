@@ -8,7 +8,7 @@ note:
   conduite: 16
   techno: 14
   prix: 18
-  securite: 12
+  securite: 11
 asin: ''
 brouillon: false
 categorie: Renault
