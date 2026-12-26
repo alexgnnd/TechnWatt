@@ -42,7 +42,7 @@ sources:
     url: "https://www.ayvens.com/fr-lu/a-propos/blog/guide-des-vehicules/audi-a2-e-tron-le-retour-inattendu-d-une-pionniere/"
 note:
   categorie: Compacte
-  autonomie: 14.2
+  autonomie: 12.5
   recharge: 15.2
   espace: 11.8
   confort: 15.4
@@ -50,7 +50,7 @@ note:
   techno: 18.2
   prix: 12.5
   securite: null
-  globale: 14.2
+  globale: 13.8
 note_affiliation: false
 brouillon: false
 ---
