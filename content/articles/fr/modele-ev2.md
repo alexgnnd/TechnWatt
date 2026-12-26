@@ -2,15 +2,15 @@
 note:
   categorie: SUV urbain
   batterie: '61'
-  autonomie: 14.1
-  recharge: 12.7
-  espace: 11.6
-  confort: 15.9
-  conduite: 9.9
-  techno: 14.3
-  prix: 15.6
-  securite: 15.7
-  globale: 13.8
+  autonomie: 13.4
+  recharge: 12.9
+  espace: 12.1
+  confort: 15.2
+  conduite: 10.9
+  techno: 14.1
+  prix: 15.1
+  securite: 16.0
+  globale: 13.7
 categorie: Kia
 chapo: Plus petit SUV électrique de Kia, l'EV2 est fabriqué en Europe, ce qui change tout pour le portefeuille. Et il embarque la technologie des modèles plus chers !
 chiffres:

@@ -34,6 +34,11 @@
    "date": "2026-12-26",
    "note": 15.1,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 15.7,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-bmw-i3": [
@@ -66,6 +71,11 @@
    "date": "2026-12-26",
    "note": 14.1,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.6,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-tesla-model-y": [
@@ -118,6 +128,11 @@
    "date": "2026-12-26",
    "note": 14.9,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 15.1,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-skoda-epiq": [
@@ -160,6 +175,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.5,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-id-polo": [
@@ -239,6 +259,11 @@
    "date": "2026-12-26",
    "note": 14.0,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.8,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-kia-ev4": [
@@ -291,6 +316,11 @@
    "date": "2026-12-26",
    "note": 12.4,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.0,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-kia-ev3": [
@@ -338,6 +368,11 @@
    "date": "2026-12-26",
    "note": 12.6,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.2,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -380,6 +415,11 @@
    "date": "2026-12-26",
    "note": 14.5,
    "raison": "Autonomie : efficience mixte et distance sur autoroute"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.1,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-cupra-raval": [
@@ -469,6 +509,11 @@
    "date": "2026-12-26",
    "note": 14.1,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.2,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-ioniq-3": [
@@ -511,6 +556,11 @@
    "date": "2026-12-26",
    "note": 13.4,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.3,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-id-cross": [
@@ -553,6 +603,11 @@
    "date": "2026-12-26",
    "note": 13.8,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.0,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-id3-neo": [
@@ -595,6 +650,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Notes modifiées à la main conservées"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.0,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-xpeng-l03": [
@@ -627,6 +687,11 @@
    "date": "2026-12-26",
    "note": 13.5,
    "raison": "Autonomie : efficience mixte et distance sur autoroute"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.4,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-ev2": [
@@ -674,6 +739,11 @@
    "date": "2026-12-26",
    "note": 13.8,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.7,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-leapmotor-b03x": [
@@ -716,6 +786,11 @@
    "date": "2026-12-26",
    "note": 13.5,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.8,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-dacia-spring": [
@@ -763,6 +838,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.0,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-twingo": [
@@ -810,6 +890,11 @@
    "date": "2026-12-26",
    "note": 14.8,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-tesla-model-y-premium": [
@@ -869,6 +954,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.6,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ],
  "modele-skoda-elroq": [
@@ -901,6 +991,11 @@
    "date": "2026-12-26",
    "note": 13.1,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.5,
+   "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
   }
  ]
 }

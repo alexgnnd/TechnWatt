@@ -2,15 +2,15 @@
 note:
   categorie: Compacte
   batterie: '67'
-  autonomie: 13.1
-  recharge: 17.4
-  espace: 11.8
-  confort: 13.2
-  conduite: 18.5
-  techno: 16.0
-  prix: 14.1
+  autonomie: 13.3
+  recharge: 16.0
+  espace: 12.1
+  confort: 13.3
+  conduite: 17.1
+  techno: 15.3
+  prix: 13.9
   securite: null
-  globale: 14.5
+  globale: 14.1
 asin: ''
 brouillon: false
 categorie: Renault

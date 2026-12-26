@@ -42,15 +42,15 @@ sources:
     url: "https://www.moniteurautomobile.be/modele--kia--ev4/modeles.html"
 note:
   categorie: Compacte
-  autonomie: 11.8
-  recharge: 10.8
-  espace: 16.2
-  confort: 13.2
-  conduite: 12.1
-  techno: 13.8
-  prix: 11.1
-  securite: 9.9
-  globale: 12.4
+  autonomie: 11.9
+  recharge: 11.2
+  espace: 15.3
+  confort: 13.3
+  conduite: 12.3
+  techno: 13.7
+  prix: 11.8
+  securite: 15.5
+  globale: 13.0
 note_affiliation: false
 brouillon: false
 ---

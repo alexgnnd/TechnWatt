@@ -40,15 +40,15 @@ sources:
     url: "https://www.futura-sciences.com/automobile/actualites/kia-essai-kia-ev3-nous-avons-passe-crible-voici-ce-quil-vaut-vraiment-131267/"
 note:
   categorie: SUV compact
-  autonomie: 12.0
-  recharge: 10.8
-  espace: 14.1
-  confort: 13.2
-  conduite: 12.1
-  techno: 13.8
-  prix: 13.8
-  securite: 9.9
-  globale: 12.6
+  autonomie: 14.5
+  recharge: 13.6
+  espace: 15.3
+  confort: 13.3
+  conduite: 13.9
+  techno: 13.7
+  prix: 13.7
+  securite: 15.5
+  globale: 14.2
 note_affiliation: false
 brouillon: false
 ---
