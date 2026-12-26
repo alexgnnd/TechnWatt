@@ -46,6 +46,11 @@
    "date": "2026-12-26",
    "note": 14.9,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.6,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-tesla-model-y": [
@@ -83,6 +88,11 @@
    "date": "2026-12-26",
    "note": 15.0,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.7,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-skoda-epiq": [
@@ -110,6 +120,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.5,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-id-polo": [
@@ -132,6 +147,11 @@
    "date": "2026-12-26",
    "note": 14.5,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-audi-a2": [
@@ -164,6 +184,11 @@
    "date": "2026-12-26",
    "note": 13.9,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.2,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-kia-ev4": [
@@ -201,6 +226,11 @@
    "date": "2026-12-26",
    "note": 13.1,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.9,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-kia-ev3": [
@@ -238,6 +268,11 @@
    "date": "2026-12-26",
    "note": 13.2,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.9,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -275,6 +310,11 @@
    "date": "2026-12-26",
    "note": 14.2,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.5,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-cupra-raval": [
@@ -307,6 +347,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-mg4-urban": [
@@ -339,6 +384,11 @@
    "date": "2026-12-26",
    "note": 13.1,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.4,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-ioniq-3": [
@@ -403,6 +453,11 @@
    "date": "2026-12-26",
    "note": 13.8,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.9,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-id3-neo": [
@@ -472,6 +527,11 @@
    "date": "2026-12-26",
    "note": 13.3,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.5,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-ev2": [
@@ -509,6 +569,11 @@
    "date": "2026-12-26",
    "note": 13.2,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.6,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-leapmotor-b03x": [
@@ -536,6 +601,11 @@
    "date": "2026-12-26",
    "note": 12.4,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.6,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-dacia-spring": [
@@ -568,6 +638,11 @@
    "date": "2026-12-26",
    "note": 14.1,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.2,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-twingo": [
@@ -600,6 +675,11 @@
    "date": "2026-12-26",
    "note": 14.6,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.8,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-tesla-model-y-premium": [
@@ -644,6 +724,11 @@
    "date": "2026-12-26",
    "note": 14.7,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.4,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ],
  "modele-skoda-elroq": [
@@ -661,6 +746,11 @@
    "date": "2026-12-26",
    "note": 13.2,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.4,
+   "raison": "Autonomie : efficience mixte et distance sur autoroute"
   }
  ]
 }

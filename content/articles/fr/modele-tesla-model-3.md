@@ -35,7 +35,7 @@ sources:
 note:
   categorie: Familiale
   batterie: '81,5'
-  autonomie: 18.5
+  autonomie: 16.8
   recharge: 17.0
   espace: 9.9
   confort: 11.2
@@ -43,7 +43,7 @@ note:
   techno: 18.5
   prix: 15.3
   securite: 14.0
-  globale: 14.7
+  globale: 14.4
 note_affiliation: false
 brouillon: false
 ---

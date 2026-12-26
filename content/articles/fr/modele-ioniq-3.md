@@ -2,7 +2,7 @@
 note:
   categorie: Compacte
   batterie: '61'
-  autonomie: 15.0
+  autonomie: 14.9
   recharge: 15.2
   espace: 9.6
   confort: 13.2
