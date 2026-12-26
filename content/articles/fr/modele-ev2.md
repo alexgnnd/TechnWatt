@@ -18,7 +18,7 @@ chiffres:
   - label: Conso. homologuée
     valeur: 15,1 à 15,2 kWh
   - label: Sur autoroute
-    valeur: ≈ 20 kWh/100 km
+    valeur: 20 à 25 kWh/100 km
   - label: Longueur
     valeur: 4,06 m
   - label: Coffre
@@ -77,7 +77,7 @@ Deux tempéraments. Avec la petite batterie, l'EV2 profite de 147 ch pour un 0 �
 
 ![droite:Kia](img/kia-ev2-roulant.jpg "© Kia")
 
-Homologué autour de 15,1 à 15,2 kWh/100 km selon la batterie, l'EV2 fait souvent mieux en ville, parfois sous les 12 kWh. En usage mixte, tablez sur 14 à 15,5 kWh/100 km, soit environ 300 km réels avec la petite batterie et plus de 400 km avec la grande. Sur autoroute en été, il faut compter environ 20 kWh/100 km, davantage en hiver.
+Homologué autour de 15,1 à 15,2 kWh/100 km selon la batterie, l'EV2 fait souvent mieux en ville, parfois sous les 12 kWh. En usage mixte, tablez sur 14 à 15,5 kWh/100 km, soit environ 300 km réels avec la petite batterie et plus de 400 km avec la grande. Sur autoroute, la consommation grimpe à 20 kWh/100 km en roulant tranquillement et près de 25 kWh/100 km à 130 km/h stabilisés, ce qui place l'EV2 parmi les petits SUV les plus gourmands à haute vitesse.
 
 ## Autonomie réelle
 
@@ -121,4 +121,4 @@ L’EV2 démarre à 26 670 € en finition Light, avec la batterie de 42,2 kWh, 
 
 ## Le verdict
 
-Confortable comme peu de petits SUV, très bien équipé et étonnamment spacieux pour 4,06 m, l’EV2 a tout de la voiture familiale urbaine idéale. Mais avec la batterie de 42,2 kWh, l’autonomie réelle tombe autour de 250 km, et à peine 180 km sur autoroute, ce qui en fait avant tout une voiture de ville et de périphérie. Pour partir loin, mieux vaut viser la batterie de 61 kWh, plus chère mais bien plus polyvalente !
+Confortable comme peu de petits SUV, très bien équipé et étonnamment spacieux pour 4,06 m, l’EV2 a tout de la voiture familiale urbaine idéale. La version à retenir est celle de 61 kWh, en finition Air ou Earth, qui dépasse les 400 km en usage mixte et permet d'envisager les départs en vacances, même si l'autoroute à 130 km/h ramène son rayon d'action autour de 230 km entre deux recharges complètes. La petite batterie de 42,2 kWh, plus abordable, cantonne en revanche l'EV2 à la ville et à sa périphérie, avec environ 250 km réels et à peine 180 km sur autoroute.
