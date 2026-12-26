@@ -77,9 +77,13 @@ C’est la bonne surprise de cette version : un test approfondi a mesuré 14,6 k
 
 ## Écrans et ergonomie
 
+![droite:Volkswagen](img/id3-neo-interieur-1.jpg "© Volkswagen")
+
 Volkswagen a enfin écouté ses clients, avec un écran central de 12,9 pouces sur toutes les finitions, des commandes plus logiques et un lève-vitre par porte. La présentation progresse nettement, avec moins de plastiques bas de gamme qu’auparavant.
 
 ## Habitacle et coffre
+
+![droite:Volkswagen](img/id3-neo-interieur-2.jpg "© Volkswagen")
 
 ![droite:Volkswagen](img/vw-id3-neo-8.jpg "© Volkswagen")
 

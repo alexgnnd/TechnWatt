@@ -111,12 +111,18 @@ Dès la finition d'entrée, l'ID. Cross embarque le Lane Assist pour le maintien
 
 ## Recharge
 
+![droite:Volkswagen](img/id-cross-recharge.jpg "© Volkswagen")
+
 En courant continu, l’ID. Cross 52 kWh accepte jusqu’à 105 kW, une puissance qui peut sembler modeste, mais sa courbe de charge reste presque plate jusqu’à 80 %. Résultat, il passe de 10 à 80 % en environ 24 minutes, un temps parmi les meilleurs de la catégorie. À domicile, il se recharge en courant alternatif jusqu’à 11 kW.
 
 ## Prix
 
+![droite:Volkswagen](img/id-cross-statique-1.jpg "© Volkswagen")
+
 En France, l'ID. Cross démarre à 27 995 € avec la petite batterie de 37 kWh et 116 ch, mais la version 52 kWh et 211 ch commence à 37 800 € en finition Life et grimpe à 41 650 € en Style. La note s'alourdit vite avec les options : 1 150 € pour la pompe à chaleur, pourtant précieuse en hiver, 870 € pour le toit panoramique, 855 € pour l'attelage et 1 110 € pour le pack Sport avec amortissement DCC sur la Style. Avec la grande batterie et un équipement digne de ce nom, la facture dépasse vite les 40 000 €, et c'est clairement trop cher face aux Renault 4, Skoda Epiq et autres concurrentes chinoises souvent mieux équipées ! Dommage, car avec son coffre généreux, ses places arrière correctes et sa conduite très aboutie, l'ID. Cross a tout pour convenir à une petite famille qui cherche un SUV électrique simple et bien fini.
 
 ## Le verdict
+
+![Volkswagen](img/id-cross-statique-2.jpg "© Volkswagen")
 
 Confortable, bien fini et spacieux, avec un vrai coffre et des places arrière accueillantes, l’ID. Cross marque le grand retour des qualités Volkswagen dans l’électrique. Sa recharge efficace et sa conduite rassurante en font un compagnon idéal pour une petite famille, à condition d’accepter une autonomie modeste sur autoroute et une facture qui s’envole vite avec la grande batterie et les options !
