@@ -45,6 +45,11 @@
    "date": "2026-12-26",
    "note": 14.6,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.7,
+   "raison": "Kia EV2 noté avec la batterie de 61 kWh"
   }
  ],
  "modele-id-polo": [
@@ -57,6 +62,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.6,
+   "raison": "Kia EV2 noté avec la batterie de 61 kWh"
   }
  ],
  "modele-audi-a2": [
@@ -112,6 +122,11 @@
    "date": "2026-12-26",
    "note": 14.0,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.2,
+   "raison": "Kia EV2 noté avec la batterie de 61 kWh"
   }
  ],
  "modele-mg4-urban": [
@@ -138,6 +153,11 @@
    "date": "2026-12-25",
    "note": 13.8,
    "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.9,
+   "raison": "Kia EV2 noté avec la batterie de 61 kWh"
   }
  ],
  "modele-id3-neo": [
@@ -179,6 +199,11 @@
    "date": "2026-12-26",
    "note": 13.6,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Kia EV2 noté avec la batterie de 61 kWh"
   }
  ],
  "modele-leapmotor-b03x": [
@@ -191,6 +216,11 @@
    "date": "2026-12-26",
    "note": 13.5,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.6,
+   "raison": "Kia EV2 noté avec la batterie de 61 kWh"
   }
  ],
  "modele-dacia-spring": [
@@ -215,6 +245,11 @@
    "date": "2026-12-26",
    "note": 13.1,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.0,
+   "raison": "Kia EV2 noté avec la batterie de 61 kWh"
   }
  ],
  "modele-tesla-model-y-premium": [
