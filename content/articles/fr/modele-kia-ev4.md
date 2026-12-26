@@ -87,9 +87,13 @@ L’empattement généreux de la plateforme E-GMP libère beaucoup de place aux 
 
 ## Recharge
 
+![droite:Kia](img/kia-ev4-recharge.jpg "© Kia")
+
 L’architecture 400 V limite la puissance de recharge rapide à 128 kW, ce qui reste correct mais en retrait face à certaines concurrentes, surtout avec la grande batterie qui demande davantage de temps à la borne.
 
 ## Verdict
+
+![Kia](img/kia-ev4-statique.jpg "© Kia")
 
 ![droite:Kia](img/kia-ev4-coffre.jpg "© Kia")
 

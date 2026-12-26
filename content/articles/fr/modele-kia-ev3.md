@@ -69,6 +69,8 @@ Un seul moteur de 204 ch entraîne les roues avant, quelle que soit la batterie,
 
 ## Autonomie et consommation
 
+![Kia](img/kia-ev3-roulant.jpg "© Kia")
+
 C’est là que l’EV3 impressionne, avec une consommation mixte homologuée de 14,9 kWh/100 km et des essais qui concluent qu’il est possible de dépasser les 500 km réels sans difficulté avec la grande batterie. La version Autonomie standard annonce 436 km WLTP, ce qui suffit pour la plupart des usages quotidiens.
 
 ## Écrans et système
