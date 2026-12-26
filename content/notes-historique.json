@@ -9,6 +9,11 @@
    "date": "2026-12-26",
    "note": 15.7,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 16.2,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-bmw-i3": [
@@ -21,6 +26,11 @@
    "date": "2026-12-26",
    "note": 14.8,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.9,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-tesla-model-y": [
@@ -33,6 +43,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.5,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-skoda-epiq": [
@@ -55,6 +70,11 @@
    "date": "2026-12-26",
    "note": 14.5,
    "raison": "ID. Cross et Epiq alignés (même plateforme, batterie et aides)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.4,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-id-polo": [
@@ -89,6 +109,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Prix milieu de gamme pour tous les modèles"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.8,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-kia-ev4": [
@@ -106,6 +131,11 @@
    "date": "2026-12-26",
    "note": 14.0,
    "raison": "Prix milieu de gamme pour tous les modèles"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.3,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-kia-ev3": [
@@ -123,6 +153,11 @@
    "date": "2026-12-26",
    "note": 14.0,
    "raison": "Prix milieu de gamme pour tous les modèles"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.3,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -135,6 +170,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Prix milieu de gamme pour tous les modèles"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.1,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-cupra-raval": [
@@ -157,6 +197,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Prix milieu de gamme pour tous les modèles"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-mg4-urban": [
@@ -169,6 +214,11 @@
    "date": "2026-12-26",
    "note": 13.8,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.6,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-ioniq-3": [
@@ -181,6 +231,11 @@
    "date": "2026-12-26",
    "note": 14.0,
    "raison": "Prix milieu de gamme pour tous les modèles"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.3,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-id-cross": [
@@ -203,6 +258,11 @@
    "date": "2026-12-26",
    "note": 14.2,
    "raison": "ID. Cross : confort, finition et instrumentation un peu supérieurs ; Epiq : consommation un peu plus basse"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.7,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-id3-neo": [
@@ -220,6 +280,11 @@
    "date": "2026-12-26",
    "note": 13.8,
    "raison": "Prix milieu de gamme pour tous les modèles"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.2,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-xpeng-l03": [
@@ -237,6 +302,11 @@
    "date": "2026-12-26",
    "note": 13.7,
    "raison": "Xpeng L03 noté en Grande Autonomie 71 kWh"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.4,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-ev2": [
@@ -254,6 +324,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Kia EV2 noté avec la batterie de 61 kWh"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.5,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-leapmotor-b03x": [
@@ -271,6 +346,11 @@
    "date": "2026-12-26",
    "note": 13.6,
    "raison": "Kia EV2 noté avec la batterie de 61 kWh"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.2,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-dacia-spring": [
@@ -283,6 +363,11 @@
    "date": "2026-12-26",
    "note": 12.9,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.1,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-twingo": [
@@ -300,6 +385,11 @@
    "date": "2026-12-26",
    "note": 13.0,
    "raison": "Kia EV2 noté avec la batterie de 61 kWh"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-tesla-model-y-premium": [
@@ -307,6 +397,11 @@
    "date": "2026-12-26",
    "note": 15.2,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 15.8,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ],
  "modele-tesla-model-3": [
@@ -314,6 +409,11 @@
    "date": "2026-12-26",
    "note": 14.7,
    "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.6,
+   "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
  ]
 }

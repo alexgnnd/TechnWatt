@@ -38,13 +38,13 @@ sources:
 note:
   categorie: SUV familial
   autonomie: 15.4
-  recharge: 14.6
-  espace: 17.6
-  confort: 13.8
-  conduite: 13.6
-  techno: 16.2
-  prix: 12.7
-  securite: 15.4
+  recharge: 16.8
+  espace: 18.5
+  confort: 14.0
+  conduite: 14.6
+  techno: 18.1
+  prix: 12.6
+  securite: 14.0
 note_affiliation: false
 brouillon: false
 ---

@@ -2,14 +2,14 @@
 note:
   categorie: Citadine
   batterie: '52'
-  autonomie: 16.5
-  recharge: 15.0
-  espace: 16.2
-  confort: 14.4
+  autonomie: 17.3
+  recharge: 16.0
+  espace: 18.2
+  confort: 13.7
   conduite: 14.3
-  techno: 14.3
-  prix: 12.9
-  securite: 14.0
+  techno: 14.7
+  prix: 11.6
+  securite: 11.7
 categorie: Volkswagen
 chapo: Le nom le plus connu de Volkswagen après la Golf passe à l'électrique. Et vient chatouiller la Renault 5, prix compris, avec un vrai bagage technologique !
 chiffres:
