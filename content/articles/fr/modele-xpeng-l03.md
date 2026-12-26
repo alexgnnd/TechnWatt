@@ -1,61 +1,61 @@
 ---
-seo_description: "Xpeng L03 : notre avis sur le SUV coupé électrique à partir de 34 990 €. Autonomie, recharge, habitacle, coffre et technologie."
-titre: "À bord du Xpeng L03 : le SUV chinois qui veut faire de l'ombre au Model Y"
-rubrique: "watt-a-bord"
-date: "2026-12-25"
-heure: "11:45"
-categorie: "Xpeng"
-infos: "SUV coupé · 4,65 m"
-image: "img/xpeng-l03-1.jpg"
-credit: "Xpeng"
-chapo: "Avec un prix de départ à 34 990 € et 245 ch dès la première version, le Xpeng L03 vise directement le Tesla Model Y. Il a des arguments sérieux, et un vrai point faible !"
-plus: "Prix très agressif, silence de fonctionnement, recharge rapide jusqu'à 236 kW, place aux jambes à l'arrière, équipement généreux."
-moins: "Coffre de 367 litres seulement, garde au toit limitée à l'arrière, autonomie réelle en retrait sur l'homologation."
-encadre_titre: "Les chiffres"
-chiffres:
-- label: "0 à 100 km/h"
-  valeur: "4,5 à 7,5 s"
-- label: "Autonomie WLTP"
-  valeur: "440 à 520 km"
-- label: "Recharge DC"
-  valeur: "193 à 236 kW"
-- label: "Longueur"
-  valeur: "4,65 m"
-- label: "Coffre"
-  valeur: "367 L + frunk 44 à 89 L"
-- label: "Places"
-  valeur: "5"
-prix: "34 990 €"
-prix_note: "version Autonomie standard, avant aides"
-sources:
-  - nom: "Automobile Propre"
-    url: "https://www.automobile-propre.com/voitures/xpeng-l03/"
-  - nom: "Electra"
-    url: "https://www.go-electra.com/fr/newsroom/xpeng-L03-price-range-charging/"
-  - nom: "L'argus"
-    url: "https://www.largus.fr/actualite-automobile/essai-xpeng-l03-performance-ultra-2026-un-suv-pour-technophiles-40011009.html"
-  - nom: "Mondial de l’Auto"
-    url: "https://mondial.paris/actualites/auto-pratique/essai-xpeng-l03-le-roi-du-silence-et-du-confort-94333.html"
-  - nom: "Moniteur Automobile"
-    url: "https://www.moniteurautomobile.be/essais-auto/premier-essai/xpeng-l03-awd-performance-ultra-2026-bon-plan-sur-presque-tous-les-plans.html"
-  - nom: "Journal du Geek"
-    url: "https://www.journaldugeek.com/test/essai-xpeng-l03-quand-on-confond-vitesse-et-precipitation/"
-  - nom: "Electrive"
-    url: "https://www.electrive.com/2026/10/22/first-drive-in-the-xpeng-l03-finally-a-chinese-ev-that-doesnt-beep/"
 note:
   categorie: SUV familial
   batterie: '71'
   autonomie: 14
   recharge: 15.0
-  espace: 14.5
+  espace: 14
   confort: 14.1
   conduite: 13.1
   techno: 13.4
   prix: 14.9
   securite: null
   globale: 14.3
-note_affiliation: false
 brouillon: false
+categorie: Xpeng
+chapo: Avec un prix de départ à 34 990 € et 245 ch dès la première version, le Xpeng L03 vise directement le Tesla Model Y. Il a des arguments sérieux, et un vrai point faible !
+chiffres:
+  - label: 0 à 100 km/h
+    valeur: 4,5 à 7,5 s
+  - label: Autonomie WLTP
+    valeur: 440 à 520 km
+  - label: Recharge DC
+    valeur: 193 à 236 kW
+  - label: Longueur
+    valeur: 4,65 m
+  - label: Coffre
+    valeur: 367 L + frunk 44 à 89 L
+  - label: Places
+    valeur: '5'
+credit: Xpeng
+date: 2026-12-25
+encadre_titre: Les chiffres
+heure: '11:45'
+image: img/xpeng-l03-1.jpg
+infos: SUV coupé · 4,65 m
+moins: Coffre de 367 litres seulement, garde au toit limitée à l'arrière, autonomie réelle en retrait sur l'homologation.
+note_affiliation: false
+plus: Prix très agressif, silence de fonctionnement, recharge rapide jusqu'à 236 kW, place aux jambes à l'arrière, équipement généreux.
+prix: 34 990 €
+prix_note: version Autonomie standard, avant aides
+rubrique: watt-a-bord
+seo_description: 'Xpeng L03 : notre avis sur le SUV coupé électrique à partir de 34 990 €. Autonomie, recharge, habitacle, coffre et technologie.'
+sources:
+  - nom: Automobile Propre
+    url: https://www.automobile-propre.com/voitures/xpeng-l03/
+  - nom: Electra
+    url: https://www.go-electra.com/fr/newsroom/xpeng-L03-price-range-charging/
+  - nom: L'argus
+    url: https://www.largus.fr/actualite-automobile/essai-xpeng-l03-performance-ultra-2026-un-suv-pour-technophiles-40011009.html
+  - nom: Mondial de l’Auto
+    url: https://mondial.paris/actualites/auto-pratique/essai-xpeng-l03-le-roi-du-silence-et-du-confort-94333.html
+  - nom: Moniteur Automobile
+    url: https://www.moniteurautomobile.be/essais-auto/premier-essai/xpeng-l03-awd-performance-ultra-2026-bon-plan-sur-presque-tous-les-plans.html
+  - nom: Journal du Geek
+    url: https://www.journaldugeek.com/test/essai-xpeng-l03-quand-on-confond-vitesse-et-precipitation/
+  - nom: Electrive
+    url: https://www.electrive.com/2026/10/22/first-drive-in-the-xpeng-l03-finally-a-chinese-ev-that-doesnt-beep/
+titre: "À bord du Xpeng L03 : le SUV chinois qui veut faire de l'ombre au Model Y"
 ---
 
 ## L’essentiel en 30 secondes
