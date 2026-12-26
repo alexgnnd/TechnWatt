@@ -200,6 +200,11 @@
    "date": "2026-12-27",
    "note": 14.9,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.5,
+   "raison": "Autonomie : consommation mesurée seule, sans correction manuelle"
   }
  ],
  "modele-id-polo": [
@@ -356,6 +361,11 @@
    "date": "2026-12-27",
    "note": 14.5,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.1,
+   "raison": "Autonomie : consommation mesurée seule, sans correction manuelle"
   }
  ],
  "modele-kia-ev3": [
@@ -413,6 +423,11 @@
    "date": "2026-12-27",
    "note": 14.4,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.3,
+   "raison": "Autonomie : consommation mesurée seule, sans correction manuelle"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -673,6 +688,11 @@
    "date": "2026-12-27",
    "note": 14.6,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.4,
+   "raison": "Autonomie : consommation mesurée seule, sans correction manuelle"
   }
  ],
  "modele-id3-neo": [

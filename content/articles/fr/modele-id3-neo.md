@@ -1,7 +1,7 @@
 ---
 note:
   categorie: Compacte
-  autonomie: 14.0
+  autonomie: 14.1
   recharge: 15.7
   espace: 13.0
   confort: 15.0
