@@ -10,6 +10,7 @@ note:
   techno: 16.0
   prix: 15.0
   securite: null
+  globale: 14.2
 asin: ''
 brouillon: false
 categorie: Renault

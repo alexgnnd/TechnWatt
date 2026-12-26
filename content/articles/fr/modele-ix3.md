@@ -10,6 +10,7 @@ note:
   techno: 18.5
   prix: 10.4
   securite: 11.8
+  globale: 15.9
 asin: ''
 brouillon: false
 categorie: BMW

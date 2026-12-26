@@ -10,6 +10,7 @@ note:
   techno: 13.8
   prix: 15.7
   securite: 17.6
+  globale: 13.7
 a_cote: false
 asin: ''
 brouillon: false
