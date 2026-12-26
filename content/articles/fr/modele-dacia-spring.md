@@ -42,13 +42,13 @@ sources:
     url: "https://www.motor16.com/las-ultimas-noticias/dacia-spring-2027-electrico-urbano/"
 note:
   categorie: Citadine
-  autonomie: 10
-  recharge: 9
-  espace: 11
-  confort: 10
-  conduite: 10
-  techno: 10
-  prix: 18
+  autonomie: 11.2
+  recharge: 10.6
+  espace: 11.2
+  confort: 10.4
+  conduite: 12.8
+  techno: 12.3
+  prix: 18.5
   securite: null
 note_affiliation: false
 brouillon: false

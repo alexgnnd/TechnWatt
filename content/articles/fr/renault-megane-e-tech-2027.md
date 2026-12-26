@@ -1,14 +1,14 @@
 ---
 note:
-  categorie: SUV urbain
+  categorie: Compacte
   batterie: '67'
-  autonomie: 13
-  recharge: 15
-  espace: 14
-  confort: 14
-  conduite: 16
-  techno: 15
-  prix: 13
+  autonomie: 12.6
+  recharge: 15.1
+  espace: 13.8
+  confort: 14.1
+  conduite: 16.3
+  techno: 15.0
+  prix: 13.7
   securite: null
 asin: ''
 brouillon: false

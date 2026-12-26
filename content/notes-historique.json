@@ -1,0 +1,229 @@
+{
+ "modele-ix3": [
+  {
+   "date": "2026-12-25",
+   "note": 16.6,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 15.7,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-bmw-i3": [
+  {
+   "date": "2026-12-25",
+   "note": 15.2,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.8,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-tesla-model-y": [
+  {
+   "date": "2026-12-25",
+   "note": 15.7,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-skoda-epiq": [
+  {
+   "date": "2026-12-25",
+   "note": 14.4,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.6,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-id-polo": [
+  {
+   "date": "2026-12-25",
+   "note": 14.3,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.4,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-audi-a2": [
+  {
+   "date": "2026-12-25",
+   "note": 13.7,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.5,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-kia-ev4": [
+  {
+   "date": "2026-12-25",
+   "note": 14.0,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-kia-ev3": [
+  {
+   "date": "2026-12-25",
+   "note": 14.2,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "renault-megane-e-tech-2027": [
+  {
+   "date": "2026-12-25",
+   "note": 14.1,
+   "raison": "Note initiale (ancienne méthode)"
+  }
+ ],
+ "modele-cupra-raval": [
+  {
+   "date": "2026-12-25",
+   "note": 13.3,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.0,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-mg4-urban": [
+  {
+   "date": "2026-12-25",
+   "note": 13.9,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.8,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-ioniq-3": [
+  {
+   "date": "2026-12-25",
+   "note": 13.9,
+   "raison": "Note initiale (ancienne méthode)"
+  }
+ ],
+ "modele-id-cross": [
+  {
+   "date": "2026-12-25",
+   "note": 13.8,
+   "raison": "Note initiale (ancienne méthode)"
+  }
+ ],
+ "modele-id3-neo": [
+  {
+   "date": "2026-12-25",
+   "note": 13.3,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.7,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-xpeng-l03": [
+  {
+   "date": "2026-12-25",
+   "note": 14.6,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.8,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-ev2": [
+  {
+   "date": "2026-12-25",
+   "note": 13.3,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.6,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-leapmotor-b03x": [
+  {
+   "date": "2026-12-25",
+   "note": 13.3,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.5,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-dacia-spring": [
+  {
+   "date": "2026-12-25",
+   "note": 12.5,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.9,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-twingo": [
+  {
+   "date": "2026-12-25",
+   "note": 12.2,
+   "raison": "Note initiale (ancienne méthode)"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.1,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-tesla-model-y-premium": [
+  {
+   "date": "2026-12-26",
+   "note": 15.2,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ],
+ "modele-tesla-model-3": [
+  {
+   "date": "2026-12-26",
+   "note": 14.7,
+   "raison": "Nouvelle méthode : comparaison avec la concurrence, prix de la version notée, Euro NCAP selon le protocole"
+  }
+ ]
+}
