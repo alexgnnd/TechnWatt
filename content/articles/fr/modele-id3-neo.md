@@ -4,7 +4,7 @@ note:
   batterie: ''
   autonomie: 14
   recharge: 18.5
-  espace: 12.2
+  espace: 13
   confort: 15.4
   conduite: 16.5
   techno: 14.7
