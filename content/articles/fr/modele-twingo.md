@@ -95,6 +95,8 @@ C'est d'abord son prix qui fait tourner les têtes. Affichée 19 490 €, la Twi
 
 Impossible de ne pas la reconnaître, car cette quatrième Twingo reprend presque trait pour trait le dessin de la toute première, lancée au début des années 1990, avec ses phares en demi-lune qui lui avaient valu le surnom de « grenouille », sa poupe arrondie et sa silhouette de petit monospace urbain ! Renault a poussé le clin d'œil jusqu'aux détails, avec un module qui rappelle la triple prise d'air sur le capot, un bouton rouge au centre de la planche de bord et quatre teintes vives, rouge, vert, jaune et noir étoilé, qui font directement écho aux couleurs de l'originale. La banquette arrière coulissante, l'une des idées géniales de la première génération, fait aussi son retour, et Renault compte bien réveiller la nostalgie d'un public qui connaît la voiture par cœur, puisque 1,8 million de Twingo roulent encore en France !
 
+![Renault](img/twingo-statique.jpg "© Renault")
+
 ## Au volant
 
 Avec son moteur E-Tech de 60 kW (80 ch) et sa batterie LFP de 27,5 kWh, la Twingo ne cherche pas la performance : 12,1 secondes pour atteindre 100 km/h, mais un 0 à 50 km/h bouclé en 3,8 secondes, ce qui compte vraiment aux feux rouges. Sa direction très démultipliée (2,6 tours de volant d'une butée à l'autre) et son diamètre de braquage de 9,87 m en font un vrai couteau suisse urbain. Vitesse maxi bridée à 130 km/h : l'autoroute est possible, pas son terrain de jeu. Les premiers retours parlent d'un amortissement plutôt ferme et de sièges un peu justes sur les longs trajets. D'autres essayeurs la trouvent au contraire confortable et franchement amusante à conduire.

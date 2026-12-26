@@ -67,9 +67,13 @@ L’Epiq inaugure la nouvelle génération de petits électriques du groupe Volk
 
 Avec 211 ch transmis aux roues avant, l’Epiq 55 se montre vif, avec un 0 à 100 km/h autour de 7 secondes. Plusieurs modes de conduite permettent d’adapter le comportement, et l’ensemble privilégie un confort typiquement Skoda.
 
+![Skoda](img/skoda-epiq-roulant.jpg "© Skoda")
+
 ## Autonomie et consommation
 
 L’Epiq 55 annonce jusqu’à 441 km WLTP pour une consommation homologuée de 13,7 kWh/100 km, une très bonne valeur pour un SUV urbain. De quoi envisager sereinement des escapades le week-end en plus des trajets du quotidien !
+
+![droite:Skoda](img/skoda-epiq-planche.jpg "© Skoda")
 
 ## Habitacle et coffre
 

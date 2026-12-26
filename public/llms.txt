@@ -10,7 +10,6 @@
 ## Pages
 - [Toutes les actualités](https://technwatt.com/actualites)
 - [TechnWatt, accueil](https://technwatt.com/)
-- [À bord de la Tesla Model 3 : 750 km d’autonomie, mais un détail qui coûte cher](https://technwatt.com/modele-tesla-model-3)
 - [À bord du Xpeng L03 : le SUV chinois qui veut faire de l'ombre au Model Y](https://technwatt.com/modele-xpeng-l03)
 - [La bague connectée : l’outil santé parfait ?](https://technwatt.com/meilleures-bagues-connectees)
 - [Peut-on acheter une Tesla et détester Elon Musk ?](https://technwatt.com/tesla-elon-musk-acheter)
@@ -48,6 +47,7 @@
 - [Galaxy A18 : fait pour durer](https://technwatt.com/samsung-galaxy-a18)
 - [À bord de la MG4 Urban : une compacte au prix d'une citadine](https://technwatt.com/modele-mg4-urban)
 - [Rouler au soleil : panneaux, batterie domestique et recharge, le vrai calcul](https://technwatt.com/solaire-batterie-recharge)
+- [XPeng P7 : la berline électrique arrive en Europe en 2027 !](https://technwatt.com/actu-xpeng-p7)
 
 ## Contact
 https://technwatt.com/#contact
