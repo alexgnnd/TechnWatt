@@ -75,6 +75,8 @@ Deux tempéraments. Avec la petite batterie, l'EV2 profite de 147 ch pour un 0 �
 
 ## Consommation
 
+![droite:Kia](img/kia-ev2-roulant.jpg "© Kia")
+
 Homologué autour de 15,1 à 15,2 kWh/100 km selon la batterie, l'EV2 fait souvent mieux en ville, parfois sous les 12 kWh. En usage mixte, tablez sur 14 à 15,5 kWh/100 km, soit environ 300 km réels avec la petite batterie et plus de 400 km avec la grande. Sur autoroute en été, il faut compter environ 20 kWh/100 km, davantage en hiver.
 
 ## Autonomie réelle

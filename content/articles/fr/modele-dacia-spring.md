@@ -75,13 +75,15 @@ Avec 250 km WLTP, la Spring ne promet pas de traverser la France, mais elle se m
 
 ## Habitacle et équipement
 
-![droite:Dacia](img/dacia-spring-4.jpg "© Dacia")
+![droite:Dacia](img/dacia-spring-planche.jpg "© Dacia")
 
 La présentation gagne en sérieux, même si les matériaux restent basiques. La finition Expression propose la climatisation, les radars de recul et un support de smartphone, alors que la Journey ajoute l’écran tactile de 10,1 pouces, la navigation connectée, l’accès sans clé et la caméra de recul.
 
+![Dacia](img/dacia-spring-habitacle.jpg "© Dacia")
+
 ## Coffre
 
-![droite:Dacia](img/dacia-spring-7.jpg "© Dacia")
+![droite:Dacia](img/dacia-spring-coffre.jpg "© Dacia")
 
 C’est l’une des bonnes surprises de cette nouvelle génération, avec un coffre qui atteint jusqu’à 337 litres et 1 283 litres banquette rabattue, une valeur généreuse pour une citadine de cette taille.
 
