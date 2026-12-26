@@ -519,7 +519,7 @@ function loadNotes() {
   }
   return out.sort((a, b) => b.global - a.global);
 }
-const NOTES_ON = false; // notes masquées sur le site tant que l'algorithme n'est pas au point
+const NOTES_ON = true; // notes masquées sur le site tant que l'algorithme n'est pas au point
 const NOTES = NOTES_ON ? loadNotes() : [];
 const NOTE_DATA = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'classement-infos.json'), 'utf8')); } catch (e) { return {}; } })();
 const NOTE_HIST_ON = false; // historique masqué tant que l'algorithme n'est pas définitif

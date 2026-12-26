@@ -2,15 +2,15 @@
 note:
   categorie: SUV familial
   batterie: '108,7'
-  autonomie: 12.5
-  recharge: 17.8
-  espace: 14.2
-  confort: 18.4
-  conduite: 18.5
-  techno: 18.5
-  prix: 11.4
-  securite: 16.5
-  globale: 15.7
+  autonomie: 15.0
+  recharge: 17.0
+  espace: 13.9
+  confort: 16.1
+  conduite: 17.1
+  techno: 15.4
+  prix: 11.8
+  securite: 17.0
+  globale: 15.3
 asin: ''
 brouillon: false
 categorie: BMW

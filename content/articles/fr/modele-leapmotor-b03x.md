@@ -40,15 +40,15 @@ sources:
     url: "https://rouleur-electrique.fr/leapmotor/b03x/"
 note:
   categorie: SUV urbain
-  autonomie: 16.0
-  recharge: 12.9
-  espace: 10.5
-  confort: 10.4
-  conduite: 9.3
-  techno: 12.5
-  prix: 18.5
-  securite: 17.0
-  globale: 13.8
+  autonomie: 15.2
+  recharge: 15.0
+  espace: 14.8
+  confort: 12.2
+  conduite: 11.5
+  techno: 11.5
+  prix: 16.6
+  securite: 15.5
+  globale: 14.2
 note_affiliation: false
 brouillon: false
 ---

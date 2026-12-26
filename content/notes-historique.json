@@ -39,6 +39,11 @@
    "date": "2026-12-26",
    "note": 15.7,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 15.3,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-bmw-i3": [
@@ -76,6 +81,11 @@
    "date": "2026-12-26",
    "note": 13.6,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.5,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-tesla-model-y": [
@@ -133,6 +143,11 @@
    "date": "2026-12-26",
    "note": 15.1,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.9,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-skoda-epiq": [
@@ -180,6 +195,11 @@
    "date": "2026-12-26",
    "note": 14.5,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.9,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-id-polo": [
@@ -212,6 +232,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.6,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-audi-a2": [
@@ -264,6 +289,11 @@
    "date": "2026-12-26",
    "note": 13.8,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.5,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-kia-ev4": [
@@ -321,6 +351,11 @@
    "date": "2026-12-26",
    "note": 13.0,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.5,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-kia-ev3": [
@@ -373,6 +408,11 @@
    "date": "2026-12-26",
    "note": 14.2,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.4,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -420,6 +460,11 @@
    "date": "2026-12-26",
    "note": 14.1,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.2,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-cupra-raval": [
@@ -462,6 +507,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Autonomie : consommation mixte réelle uniquement"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.7,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-mg4-urban": [
@@ -514,6 +564,11 @@
    "date": "2026-12-26",
    "note": 14.2,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.3,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-ioniq-3": [
@@ -561,6 +616,11 @@
    "date": "2026-12-26",
    "note": 13.3,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.8,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-id-cross": [
@@ -608,6 +668,11 @@
    "date": "2026-12-26",
    "note": 14.0,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.6,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-id3-neo": [
@@ -655,6 +720,11 @@
    "date": "2026-12-26",
    "note": 14.0,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.2,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-xpeng-l03": [
@@ -692,6 +762,11 @@
    "date": "2026-12-26",
    "note": 13.4,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.8,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-ev2": [
@@ -744,6 +819,11 @@
    "date": "2026-12-26",
    "note": 13.7,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.0,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-leapmotor-b03x": [
@@ -791,6 +871,11 @@
    "date": "2026-12-26",
    "note": 13.8,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.2,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-dacia-spring": [
@@ -895,6 +980,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.5,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-tesla-model-y-premium": [
@@ -922,6 +1012,11 @@
    "date": "2026-12-26",
    "note": 15.6,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 15.3,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-tesla-model-3": [
@@ -959,6 +1054,11 @@
    "date": "2026-12-26",
    "note": 14.6,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.9,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ],
  "modele-skoda-elroq": [
@@ -996,6 +1096,11 @@
    "date": "2026-12-26",
    "note": 13.5,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.3,
+   "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
   }
  ]
 }

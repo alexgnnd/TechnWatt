@@ -42,15 +42,15 @@ sources:
     url: "https://www.caroom.fr/blog/la-nouvelle-gamme-de-la-bmw-serie-3-devoile-ses-tarifs-avec-une-version-electrique-annoncee-a-912-km-dautonomie-42879.html"
 note:
   categorie: Familiale
-  autonomie: 12.6
-  recharge: 18.5
-  espace: 8
-  confort: 16.8
-  conduite: 17.8
-  techno: 17.4
-  prix: 8
+  autonomie: 13.7
+  recharge: 17.0
+  espace: 12.2
+  confort: 15.0
+  conduite: 15.0
+  techno: 14.8
+  prix: 14.1
   securite: null
-  globale: 13.6
+  globale: 14.5
 note_affiliation: false
 brouillon: false
 ---
