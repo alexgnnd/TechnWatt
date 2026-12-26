@@ -2,7 +2,7 @@
 note:
   categorie: Petite citadine
   batterie: '27,5'
-  autonomie: 13.3
+  autonomie: 14.7
   recharge: 13.4
   espace: 15.7
   confort: 17.3
@@ -10,7 +10,7 @@ note:
   techno: 13.4
   prix: 13.4
   securite: 14.0
-  globale: 14.5
+  globale: 14.6
 asin: ''
 brouillon: false
 categorie: Renault

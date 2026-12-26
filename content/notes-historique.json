@@ -24,6 +24,11 @@
    "date": "2026-12-26",
    "note": 15.9,
    "raison": "Références familiales, prix milieu de gamme Spring et Megane"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 15.4,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-bmw-i3": [
@@ -73,6 +78,11 @@
    "date": "2026-12-26",
    "note": 14.6,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 15.0,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-skoda-epiq": [
@@ -149,6 +159,11 @@
    "date": "2026-12-26",
    "note": 13.3,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.9,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-kia-ev4": [
@@ -181,6 +196,11 @@
    "date": "2026-12-26",
    "note": 13.5,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.1,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-kia-ev3": [
@@ -213,6 +233,11 @@
    "date": "2026-12-26",
    "note": 13.6,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.2,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -245,6 +270,11 @@
    "date": "2026-12-26",
    "note": 14.1,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.2,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-cupra-raval": [
@@ -304,6 +334,11 @@
    "date": "2026-12-26",
    "note": 12.7,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.1,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-ioniq-3": [
@@ -331,6 +366,11 @@
    "date": "2026-12-26",
    "note": 13.3,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.6,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-id-cross": [
@@ -427,6 +467,11 @@
    "date": "2026-12-26",
    "note": 13.4,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.3,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-ev2": [
@@ -459,6 +504,11 @@
    "date": "2026-12-26",
    "note": 13.5,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.2,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-leapmotor-b03x": [
@@ -481,6 +531,11 @@
    "date": "2026-12-26",
    "note": 12.2,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.4,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-dacia-spring": [
@@ -508,6 +563,11 @@
    "date": "2026-12-26",
    "note": 13.9,
    "raison": "Références familiales, prix milieu de gamme Spring et Megane"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.1,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-twingo": [
@@ -535,6 +595,11 @@
    "date": "2026-12-26",
    "note": 14.5,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.6,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-tesla-model-y-premium": [
@@ -557,6 +622,11 @@
    "date": "2026-12-26",
    "note": 15.8,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 15.6,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ],
  "modele-tesla-model-3": [
@@ -586,6 +656,11 @@
    "date": "2026-12-26",
    "note": 13.1,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.2,
+   "raison": "Autonomie jugée surtout sur l'efficience"
   }
  ]
 }

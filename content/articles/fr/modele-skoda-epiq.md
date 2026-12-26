@@ -40,7 +40,7 @@ sources:
     url: "https://www.fiches-auto.fr/fiches-techniques/electriques/f-684-skoda-epiq-55-211-ch-55-kwh.php"
 note:
   categorie: SUV urbain
-  autonomie: 14.3
+  autonomie: 14.5
   recharge: 16.0
   espace: 14.9
   confort: 14.8
