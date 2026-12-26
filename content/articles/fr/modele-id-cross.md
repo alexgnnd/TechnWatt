@@ -8,7 +8,7 @@ note:
   confort: 15.3
   conduite: 14.8
   techno: 14.8
-  prix: 11.8
+  prix: 12.0
   securite: 14.1
 categorie: Volkswagen
 chapo: Le T-Cross passe à l'électrique sans changer de recette, avec un vrai coffre, de vrais boutons et une batterie de 52 kWh qui promet plus de 400 km. Reste à digérer le prix !

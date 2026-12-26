@@ -48,7 +48,7 @@ note:
   confort: 14.1
   conduite: 13.3
   techno: 14.0
-  prix: 13.4
+  prix: 11.2
   securite: 12.4
 note_affiliation: false
 brouillon: false

@@ -8,7 +8,7 @@ note:
   confort: 15.4
   conduite: 12.3
   techno: 14.3
-  prix: 13.7
+  prix: 14.0
   securite: 15.8
 categorie: Kia
 chapo: Plus petit SUV électrique de Kia, l'EV2 est fabriqué en Europe, ce qui change tout pour le portefeuille. Et il embarque la technologie des modèles plus chers !
