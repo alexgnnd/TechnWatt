@@ -505,16 +505,16 @@ function applyGuide(page, lang) {
 // ===== Notation des voitures (sur 20) =====
 const NOTE_CRIT = [['autonomie', 'Autonomie'], ['recharge', 'Recharge'], ['espace', 'Espace'], ['confort', 'Confort'], ['conduite', 'Conduite'], ['techno', 'Technologie'], ['prix', 'Prix'], ['securite', 'Sécurité']];
 const NOTE_CATS = ['Petite citadine', 'Citadine', 'SUV urbain', 'Compacte', 'SUV compact', 'Familiale', 'SUV familial'];
-const NOTE_W = null; // pondération privée : la note globale est calculée par l'algorithme et lue dans l'article
+const NOTE_W = {"Petite citadine": [10, 10, 10, 15, 10, 10, 25, 10],  "Citadine": [15, 15, 10, 10, 10, 10, 20, 10],  "SUV urbain": [20, 10, 15, 10, 10, 10, 15, 10],  "Compacte": [20, 10, 15, 10, 10, 10, 15, 10],  "SUV compact": [20, 10, 15, 10, 10, 10, 15, 10],  "Familiale": [15, 15, 20, 15, 5, 10, 10, 10],  "SUV familial": [15, 15, 20, 15, 5, 10, 10, 10]}; // pondération : utilisée pour le calcul, jamais affichée sur le site
 const noteFmt = (n) => (Math.round(n * 10) / 10).toFixed(1).replace('.', ',');
 function loadNotes() {
   const AD = path.join(__dirname, 'content', 'articles', 'fr'); const out = [];
   if (!fs.existsSync(AD)) return out;
   for (const f of fs.readdirSync(AD).filter((x) => x.endsWith('.md'))) {
     const d = matter(fs.readFileSync(path.join(AD, f), 'utf8')).data || {};
-    if (d.brouillon || !d.note || !NOTE_CATS.includes(d.note.categorie) || d.note.globale === undefined) continue;
+    if (d.brouillon || !d.note || !NOTE_CATS.includes(d.note.categorie) || !NOTE_W[d.note.categorie]) continue;
     const vals = NOTE_CRIT.map(([k]) => (d.note[k] === undefined || d.note[k] === null || d.note[k] === '' ? null : Number(d.note[k])));
-    const g = Number(d.note.globale);
+    const w = NOTE_W[d.note.categorie]; const ws = vals.reduce((s, v, i) => s + (v === null ? 0 : w[i]), 0); const g = vals.reduce((s, v, i) => s + (v === null ? 0 : v * w[i]), 0) / ws;
     out.push({ slug: f.replace(/\.md$/, ''), titre: d.titre, image: d.image, cat: d.note.categorie, bat: d.note.batterie, vals, global: Math.round(g * 10) / 10 });
   }
   return out.sort((a, b) => b.global - a.global);
