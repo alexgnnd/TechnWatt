@@ -50,6 +50,11 @@
    "date": "2026-12-26",
    "note": 14.7,
    "raison": "Kia EV2 noté avec la batterie de 61 kWh"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.5,
+   "raison": "ID. Cross et Epiq alignés (même plateforme, batterie et aides)"
   }
  ],
  "modele-id-polo": [
@@ -158,6 +163,11 @@
    "date": "2026-12-26",
    "note": 13.9,
    "raison": "Kia EV2 noté avec la batterie de 61 kWh"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.1,
+   "raison": "ID. Cross et Epiq alignés (même plateforme, batterie et aides)"
   }
  ],
  "modele-id3-neo": [
