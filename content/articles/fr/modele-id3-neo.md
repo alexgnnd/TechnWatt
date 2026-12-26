@@ -69,6 +69,8 @@ L’ID.3 Neo marque la troisième étape de la compacte électrique de Volkswage
 
 Avec 190 ch et 350 Nm, la version 58 kWh abat le 0 à 100 km/h en 8,0 secondes, une valeur confirmée par les essais. L’ID.3 Neo se montre très stable sur voie rapide, avec un confort un peu ferme en jantes de 19 pouces, et les bruits d’air restent perceptibles dès 80 km/h.
 
+![](img/id3-neo-roulant.jpg)
+
 ## Autonomie et consommation
 
 ![droite:Volkswagen](img/vw-id3-neo-7.jpg "© Volkswagen")

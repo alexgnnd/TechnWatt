@@ -122,6 +122,8 @@ Bonne pioche, la recharge rapide est livrée d'office : jusqu'à 90 kW avec la b
 
 ## Prix
 
+![droite:Volkswagen](img/id-polo-statique.jpg "© Volkswagen")
+
 L’ID. Polo démarre à 24 995 € en finition Trend, avec la batterie de 37 kWh, au même prix qu’une Renault 5. Mais pour profiter de la batterie de 52 kWh et de ses 211 ch, il faut viser la Life à 35 820 €, puis la Style à 39 490 €, avant la GTI annoncée à 41 450 €. La pompe à chaleur reste en option à 990 €, et la facture grimpe donc vite pour une citadine, même si la prime Coup de Pouce vient l’alléger pour les foyers éligibles.
 
 ## Le verdict
