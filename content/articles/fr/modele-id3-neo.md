@@ -1,58 +1,59 @@
 ---
-seo_description: "Volkswagen ID.3 Neo 58 kWh : notre avis sur la compacte électrique. Autonomie réelle, recharge, habitacle, coffre et prix en France."
-titre: "À bord de la Volkswagen ID.3 Neo 58 kWh : la version à choisir ?"
-rubrique: "watt-a-bord"
-date: "2026-12-14"
-heure: "09:00"
-categorie: "Volkswagen"
-infos: "Compacte · 4,26 m"
-image: "img/vw-id3-neo-1.jpg"
-credit: "Volkswagen"
-chapo: "Troisième version de la compacte électrique de Volkswagen, l'ID.3 Neo corrige enfin la plupart des défauts de ses aînées. Et la batterie de 58 kWh se montre étonnamment sobre !"
-plus: "Consommation de citadine, recharge 10 à 80 % en 22 minutes mesurées, présentation intérieure en net progrès, habitabilité."
-moins: "Prix élevé, coffre de 385 litres avec seuil haut, pas de coffre avant, bruits d'air dès 80 km/h."
-encadre_titre: "Les chiffres"
-chiffres:
-- label: "0 à 100 km/h"
-  valeur: "8,0 s"
-- label: "Autonomie WLTP"
-  valeur: "478 à 492 km"
-- label: "Puissance"
-  valeur: "190 ch"
-- label: "Longueur"
-  valeur: "4,26 m"
-- label: "Coffre"
-  valeur: "385 L"
-- label: "Places"
-  valeur: "5"
-prix: "40 500 €"
-prix_note: "version 58 kWh Life, avant aides"
-sources:
-  - nom: "L'argus"
-    url: "https://www.largus.fr/prix-du-neuf/volkswagen/id3-neo.html"
-  - nom: "Automobile Propre (essai)"
-    url: "https://www.automobile-propre.com/articles/essai-volkswagen-id-3-neo-la-compacte-electrique-a-t-elle-corrige-ses-defauts/"
-  - nom: "Automobile Propre (Supertest)"
-    url: "https://www.automobile-propre.com/articles/supertest-volkswagen-id-3-neo-58-kwh-temps-de-recharge-et-de-voyage-encore-une-puissance-de-recharge-trompeuse/"
-  - nom: "Que Choisir"
-    url: "https://www.quechoisir.org/actualite-volkswagen-id-3-neo-2026-premieres-impressions-n178150/"
-  - nom: "Mondial de l’Auto"
-    url: "https://mondial.paris/actualites/auto-pratique/essai-volkswagen-id-3-neo-2-000-kilometres-a-son-volant-84862.html"
-  - nom: "Electrive"
-    url: "https://www.electrive.com/2026/09/10/volkswagen-id-3-neo-test-the-underrated-electric-car/"
 note:
   categorie: Compacte
-  autonomie: 13.8
+  batterie: ''
+  autonomie: 14
   recharge: 18.5
   espace: 11.8
   confort: 15.4
   conduite: 16.5
   techno: 14.7
-  prix: 9.1
+  prix: 11
   securite: null
   globale: 13.8
-note_affiliation: false
 brouillon: false
+categorie: Volkswagen
+chapo: Troisième version de la compacte électrique de Volkswagen, l'ID.3 Neo corrige enfin la plupart des défauts de ses aînées. Et la batterie de 58 kWh se montre étonnamment sobre !
+chiffres:
+  - label: 0 à 100 km/h
+    valeur: 8,0 s
+  - label: Autonomie WLTP
+    valeur: 478 à 492 km
+  - label: Puissance
+    valeur: 190 ch
+  - label: Longueur
+    valeur: 4,26 m
+  - label: Coffre
+    valeur: 385 L
+  - label: Places
+    valeur: '5'
+credit: Volkswagen
+date: 2026-12-14
+encadre_titre: Les chiffres
+heure: '09:00'
+image: img/vw-id3-neo-1.jpg
+infos: Compacte · 4,26 m
+moins: Prix élevé, coffre de 385 litres avec seuil haut, pas de coffre avant, bruits d'air dès 80 km/h.
+note_affiliation: false
+plus: Consommation de citadine, recharge 10 à 80 % en 22 minutes mesurées, présentation intérieure en net progrès, habitabilité.
+prix: 40 500 €
+prix_note: version 58 kWh Life, avant aides
+rubrique: watt-a-bord
+seo_description: 'Volkswagen ID.3 Neo 58 kWh : notre avis sur la compacte électrique. Autonomie réelle, recharge, habitacle, coffre et prix en France.'
+sources:
+  - nom: L'argus
+    url: https://www.largus.fr/prix-du-neuf/volkswagen/id3-neo.html
+  - nom: Automobile Propre (essai)
+    url: https://www.automobile-propre.com/articles/essai-volkswagen-id-3-neo-la-compacte-electrique-a-t-elle-corrige-ses-defauts/
+  - nom: Automobile Propre (Supertest)
+    url: https://www.automobile-propre.com/articles/supertest-volkswagen-id-3-neo-58-kwh-temps-de-recharge-et-de-voyage-encore-une-puissance-de-recharge-trompeuse/
+  - nom: Que Choisir
+    url: https://www.quechoisir.org/actualite-volkswagen-id-3-neo-2026-premieres-impressions-n178150/
+  - nom: Mondial de l’Auto
+    url: https://mondial.paris/actualites/auto-pratique/essai-volkswagen-id-3-neo-2-000-kilometres-a-son-volant-84862.html
+  - nom: Electrive
+    url: https://www.electrive.com/2026/09/10/volkswagen-id-3-neo-test-the-underrated-electric-car/
+titre: 'À bord de la Volkswagen ID.3 Neo 58 kWh : la version à choisir ?'
 ---
 
 ## L’essentiel en 30 secondes
