@@ -515,5 +515,12 @@
    "note": 14.6,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
   }
+ ],
+ "modele-skoda-elroq": [
+  {
+   "date": "2026-12-26",
+   "note": 13.6,
+   "raison": "Ajout du Skoda Elroq"
+  }
  ]
 }

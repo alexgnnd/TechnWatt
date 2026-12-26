@@ -82,5 +82,9 @@
  "modele-tesla-model-3": {
   "nom": "Tesla Model 3",
   "version": "Premium Grande Autonomie Propulsion 81,5 kWh"
+ },
+ "modele-skoda-elroq": {
+  "nom": "Skoda Elroq",
+  "version": "Clever 60 58 kWh"
  }
 }

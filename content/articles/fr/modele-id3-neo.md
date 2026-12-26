@@ -42,7 +42,7 @@ sources:
     url: "https://www.electrive.com/2026/09/10/volkswagen-id-3-neo-test-the-underrated-electric-car/"
 note:
   categorie: Compacte
-  autonomie: 14.0
+  autonomie: 13.8
   recharge: 18.5
   espace: 11.8
   confort: 15.4
