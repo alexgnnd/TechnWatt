@@ -29,6 +29,11 @@
    "date": "2026-12-26",
    "note": 15.4,
    "raison": "Autonomie jugée surtout sur l'efficience"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 15.1,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-bmw-i3": [
@@ -56,6 +61,11 @@
    "date": "2026-12-26",
    "note": 14.4,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.1,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-tesla-model-y": [
@@ -103,6 +113,11 @@
    "date": "2026-12-26",
    "note": 14.6,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.9,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-skoda-epiq": [
@@ -140,6 +155,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.4,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-id-polo": [
@@ -167,6 +187,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Autonomie : efficience mixte et distance sur autoroute"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.4,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-audi-a2": [
@@ -209,6 +234,11 @@
    "date": "2026-12-26",
    "note": 13.8,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.0,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-kia-ev4": [
@@ -256,6 +286,11 @@
    "date": "2026-12-26",
    "note": 12.8,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.4,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-kia-ev3": [
@@ -298,6 +333,11 @@
    "date": "2026-12-26",
    "note": 12.9,
    "raison": "Autonomie : efficience mixte et distance sur autoroute"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.6,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -377,6 +417,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Autonomie : efficience mixte et distance sur autoroute"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.4,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-mg4-urban": [
@@ -419,6 +464,11 @@
    "date": "2026-12-26",
    "note": 13.7,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.1,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-ioniq-3": [
@@ -456,6 +506,11 @@
    "date": "2026-12-26",
    "note": 13.3,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.4,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-id-cross": [
@@ -614,6 +669,11 @@
    "date": "2026-12-26",
    "note": 13.6,
    "raison": "Autonomie : efficience mixte et distance sur autoroute"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.8,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-leapmotor-b03x": [
@@ -651,6 +711,11 @@
    "date": "2026-12-26",
    "note": 13.2,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.5,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-dacia-spring": [
@@ -693,6 +758,11 @@
    "date": "2026-12-26",
    "note": 14.1,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-twingo": [
@@ -735,6 +805,11 @@
    "date": "2026-12-26",
    "note": 14.7,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.8,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-tesla-model-y-premium": [
@@ -789,6 +864,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.4,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ],
  "modele-skoda-elroq": [
@@ -816,6 +896,11 @@
    "date": "2026-12-26",
    "note": 13.2,
    "raison": "Autonomie : consommation mixte réelle mesurée"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.1,
+   "raison": "Autonomie : consommation mixte réelle uniquement"
   }
  ]
 }

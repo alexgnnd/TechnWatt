@@ -2,7 +2,7 @@
 note:
   categorie: SUV urbain
   batterie: '52'
-  autonomie: 13.8
+  autonomie: 14.0
   recharge: 16.0
   espace: 14.9
   confort: 15.6
