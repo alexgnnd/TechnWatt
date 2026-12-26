@@ -2,7 +2,7 @@
 note:
   categorie: Citadine
   batterie: '52'
-  autonomie: 17.3
+  autonomie: 17.0
   recharge: 16.0
   espace: 18.2
   confort: 13.7

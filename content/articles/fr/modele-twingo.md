@@ -2,7 +2,7 @@
 note:
   categorie: Petite citadine
   batterie: '27,5'
-  autonomie: 11.8
+  autonomie: 13.3
   recharge: 13.4
   espace: 15.7
   confort: 17.3

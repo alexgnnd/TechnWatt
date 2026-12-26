@@ -14,6 +14,11 @@
    "date": "2026-12-26",
    "note": 16.2,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 16.0,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-bmw-i3": [
@@ -48,6 +53,11 @@
    "date": "2026-12-26",
    "note": 14.5,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.8,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-skoda-epiq": [
@@ -92,6 +102,11 @@
    "date": "2026-12-26",
    "note": 14.6,
    "raison": "Kia EV2 noté avec la batterie de 61 kWh"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.5,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-audi-a2": [
@@ -114,6 +129,11 @@
    "date": "2026-12-26",
    "note": 12.8,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.3,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-kia-ev4": [
@@ -136,6 +156,11 @@
    "date": "2026-12-26",
    "note": 13.3,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.1,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-kia-ev3": [
@@ -158,6 +183,11 @@
    "date": "2026-12-26",
    "note": 13.3,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.2,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -175,6 +205,11 @@
    "date": "2026-12-26",
    "note": 14.1,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.3,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-cupra-raval": [
@@ -202,6 +237,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.4,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-mg4-urban": [
@@ -219,6 +259,11 @@
    "date": "2026-12-26",
    "note": 12.6,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.8,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-ioniq-3": [
@@ -236,6 +281,11 @@
    "date": "2026-12-26",
    "note": 13.3,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.7,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-id-cross": [
@@ -263,6 +313,11 @@
    "date": "2026-12-26",
    "note": 13.7,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.8,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-id3-neo": [
@@ -285,6 +340,11 @@
    "date": "2026-12-26",
    "note": 14.2,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.5,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-xpeng-l03": [
@@ -329,6 +389,11 @@
    "date": "2026-12-26",
    "note": 13.5,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.3,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-leapmotor-b03x": [
@@ -368,6 +433,11 @@
    "date": "2026-12-26",
    "note": 14.1,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.2,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-twingo": [
@@ -390,6 +460,11 @@
    "date": "2026-12-26",
    "note": 14.3,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.5,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-tesla-model-y-premium": [
@@ -402,6 +477,11 @@
    "date": "2026-12-26",
    "note": 15.8,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 15.7,
+   "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
   }
  ],
  "modele-tesla-model-3": [

@@ -2,7 +2,7 @@
 note:
   categorie: SUV familial
   batterie: '108,7'
-  autonomie: 18.5
+  autonomie: 17.0
   recharge: 18.5
   espace: 14.6
   confort: 18.5
