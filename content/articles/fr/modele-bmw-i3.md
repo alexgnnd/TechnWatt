@@ -45,9 +45,9 @@ note:
   autonomie: 18.5
   recharge: 18.5
   espace: 8
-  confort: 18.4
+  confort: 17.9
   conduite: 18.5
-  techno: 18.1
+  techno: 18.5
   prix: 8
   securite: null
 note_affiliation: false

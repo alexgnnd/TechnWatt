@@ -21,7 +21,7 @@
  },
  "modele-dacia-spring": {
   "nom": "Dacia Spring",
-  "version": "Expression 27,5 kWh"
+  "version": "Expression / Journey 27,5 kWh"
  },
  "modele-mg4-urban": {
   "nom": "MG4 Urban",
@@ -73,7 +73,7 @@
  },
  "renault-megane-e-tech-2027": {
   "nom": "Renault Megane E-Tech",
-  "version": "67 kWh"
+  "version": "Techno / Esprit Alpine 67 kWh"
  },
  "modele-tesla-model-y-premium": {
   "nom": "Tesla Model Y",
