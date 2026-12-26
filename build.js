@@ -520,7 +520,7 @@ function loadNotes() {
   return out.sort((a, b) => b.global - a.global);
 }
 const NOTES = loadNotes();
-const NOTE_DATA = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'donnees-notes.json'), 'utf8')); } catch (e) { return {}; } })();
+const NOTE_DATA = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'classement-infos.json'), 'utf8')); } catch (e) { return {}; } })();
 const NOTE_HIST_ON = false; // historique masqué tant que l'algorithme n'est pas définitif
 const NOTE_HIST = !NOTE_HIST_ON ? {} : (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'notes-historique.json'), 'utf8')); } catch (e) { return {}; } })();
 const noteVer = (slug) => (NOTE_DATA[slug] && NOTE_DATA[slug].version) || '';

@@ -1,0 +1,86 @@
+{
+ "modele-id-cross": {
+  "nom": "Volkswagen ID. Cross",
+  "version": "Life Edition / Style 52 kWh"
+ },
+ "modele-xpeng-l03": {
+  "nom": "Xpeng L03",
+  "version": "Grande Autonomie 71 kWh"
+ },
+ "modele-kia-ev3": {
+  "nom": "Kia EV3",
+  "version": "Earth 81,4 kWh"
+ },
+ "modele-bmw-i3": {
+  "nom": "BMW i3",
+  "version": "50 xDrive M Sport 108,7 kWh"
+ },
+ "modele-audi-a2": {
+  "nom": "Audi A2 e-tron",
+  "version": "Advanced 52 kWh"
+ },
+ "modele-dacia-spring": {
+  "nom": "Dacia Spring",
+  "version": "Expression 27,5 kWh"
+ },
+ "modele-mg4-urban": {
+  "nom": "MG4 Urban",
+  "version": "Premium 54 kWh"
+ },
+ "modele-cupra-raval": {
+  "nom": "Cupra Raval",
+  "version": "Endurance 52 kWh"
+ },
+ "modele-id-polo": {
+  "nom": "Volkswagen ID. Polo",
+  "version": "Life Edition / Style 52 kWh"
+ },
+ "modele-twingo": {
+  "nom": "Renault Twingo",
+  "version": "Evolution / Techno 27,5 kWh"
+ },
+ "modele-leapmotor-b03x": {
+  "nom": "Leapmotor B03X",
+  "version": "Life 53 kWh"
+ },
+ "modele-ev2": {
+  "nom": "Kia EV2",
+  "version": "Earth 61 kWh"
+ },
+ "modele-id3-neo": {
+  "nom": "Volkswagen ID.3 Neo",
+  "version": "Life / Style 58 kWh"
+ },
+ "modele-ioniq-3": {
+  "nom": "Hyundai Ioniq 3",
+  "version": "Trend / Vision 61 kWh"
+ },
+ "modele-tesla-model-y": {
+  "nom": "Tesla Model Y",
+  "version": "Standard Propulsion 62 kWh"
+ },
+ "modele-ix3": {
+  "nom": "BMW iX3",
+  "version": "50 xDrive M Sport 108,7 kWh"
+ },
+ "modele-skoda-epiq": {
+  "nom": "Skoda Epiq",
+  "version": "55 Element / Clever 52 kWh"
+ },
+ "modele-kia-ev4": {
+  "nom": "Kia EV4",
+  "version": "Earth / GT-Line 81,4 kWh"
+ },
+ "renault-megane-e-tech-2027": {
+  "nom": "Renault Megane E-Tech",
+  "version": "67 kWh"
+ },
+ "modele-tesla-model-y-premium": {
+  "nom": "Tesla Model Y",
+  "version": "Premium Grande Autonomie Propulsion 79 kWh"
+ },
+ "modele-tesla-model-3": {
+  "nom": "Tesla Model 3",
+  "version": "Premium Grande Autonomie Propulsion 81,5 kWh"
+ }
+}
