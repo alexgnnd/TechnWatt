@@ -5,9 +5,9 @@ note:
   autonomie: 14.0
   recharge: 15.0
   espace: 14.8
-  confort: 14.9
+  confort: 15.3
   conduite: 14.8
-  techno: 14.3
+  techno: 14.8
   prix: 11.8
   securite: 14.1
 categorie: Volkswagen
