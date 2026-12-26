@@ -2,13 +2,13 @@
 note:
   categorie: SUV urbain
   batterie: '61'
-  autonomie: 13.5
-  recharge: 12.6
+  autonomie: 14
+  recharge: 13.1
   espace: 13.0
   confort: 14.2
   conduite: 14.5
   techno: 13.7
-  prix: 14.9
+  prix: 14.2
   securite: 16.0
   globale: 14.0
 categorie: Kia

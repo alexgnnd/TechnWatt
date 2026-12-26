@@ -35,15 +35,15 @@ sources:
 note:
   categorie: SUV compact
   batterie: '58'
-  autonomie: 13.5
+  autonomie: 14.3
   recharge: 15.5
   espace: 15.0
   confort: 14.5
   conduite: 15.0
   techno: 13.1
-  prix: 13.2
+  prix: 14.0
   securite: null
-  globale: 14.3
+  globale: 14.6
 note_affiliation: false
 brouillon: false
 ---

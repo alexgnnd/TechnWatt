@@ -45,13 +45,13 @@ sources:
 note:
   categorie: SUV familial
   batterie: '71'
-  autonomie: 14.2
+  autonomie: 14
   recharge: 15.0
   espace: 12.0
   confort: 14.1
   conduite: 13.1
   techno: 13.4
-  prix: 14.5
+  prix: 14.9
   securite: null
   globale: 13.8
 note_affiliation: false

@@ -44,6 +44,11 @@
    "date": "2026-12-27",
    "note": 15.3,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 15.2,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-bmw-i3": [
@@ -86,6 +91,11 @@
    "date": "2026-12-27",
    "note": 14.5,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.4,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-tesla-model-y": [
@@ -242,6 +252,11 @@
    "date": "2026-12-27",
    "note": 14.6,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.4,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-audi-a2": [
@@ -299,6 +314,11 @@
    "date": "2026-12-27",
    "note": 14.5,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.3,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-kia-ev4": [
@@ -366,6 +386,11 @@
    "date": "2026-12-27",
    "note": 14.1,
    "raison": "Autonomie : consommation mesurée seule, sans correction manuelle"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.9,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-kia-ev3": [
@@ -428,6 +453,11 @@
    "date": "2026-12-27",
    "note": 14.3,
    "raison": "Autonomie : consommation mesurée seule, sans correction manuelle"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.1,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -480,6 +510,11 @@
    "date": "2026-12-27",
    "note": 14.2,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.0,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-cupra-raval": [
@@ -527,6 +562,11 @@
    "date": "2026-12-27",
    "note": 14.7,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.4,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-mg4-urban": [
@@ -584,6 +624,11 @@
    "date": "2026-12-27",
    "note": 14.3,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.9,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-ioniq-3": [
@@ -636,6 +681,11 @@
    "date": "2026-12-27",
    "note": 13.8,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.2,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-id-cross": [
@@ -693,6 +743,11 @@
    "date": "2026-12-27",
    "note": 14.4,
    "raison": "Autonomie : consommation mesurée seule, sans correction manuelle"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.2,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-id3-neo": [
@@ -745,6 +800,11 @@
    "date": "2026-12-27",
    "note": 14.2,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.4,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-xpeng-l03": [
@@ -896,6 +956,11 @@
    "date": "2026-12-27",
    "note": 14.2,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.1,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-dacia-spring": [
@@ -948,6 +1013,11 @@
    "date": "2026-12-26",
    "note": 14.0,
    "raison": "Recalibrage : consommation par catégorie, sécurité, échelle adoucie"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.1,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-twingo": [
@@ -1005,6 +1075,11 @@
    "date": "2026-12-27",
    "note": 14.5,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.6,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-tesla-model-y-premium": [
@@ -1037,6 +1112,11 @@
    "date": "2026-12-27",
    "note": 15.3,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 15.2,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-tesla-model-3": [
@@ -1079,6 +1159,11 @@
    "date": "2026-12-27",
    "note": 14.9,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.8,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ],
  "modele-skoda-elroq": [
@@ -1121,6 +1206,11 @@
    "date": "2026-12-27",
    "note": 14.3,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.6,
+   "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
   }
  ]
 }
