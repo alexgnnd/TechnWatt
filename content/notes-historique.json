@@ -395,6 +395,11 @@
    "date": "2026-12-26",
    "note": 14.0,
    "raison": "Prix jugé aussi au kWh de batterie utile"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.8,
+   "raison": "ID.3 Neo : malus d'un point sur le prix"
   }
  ],
  "modele-xpeng-l03": [
