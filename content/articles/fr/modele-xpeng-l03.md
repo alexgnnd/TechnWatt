@@ -47,13 +47,13 @@ note:
   batterie: '71'
   autonomie: 14
   recharge: 15.0
-  espace: 12.0
+  espace: 14.5
   confort: 14.1
   conduite: 13.1
   techno: 13.4
   prix: 14.9
   securite: null
-  globale: 13.8
+  globale: 14.3
 note_affiliation: false
 brouillon: false
 ---
