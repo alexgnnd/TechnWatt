@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-25T12:10:51.368Z",
+ "maj": "2026-12-26T11:39:23.748Z",
  "historique": [
   {
    "date": "2026-12-20",
@@ -24,20 +24,20 @@
   {
    "date": "2026-12-25",
    "vues": 729
+  },
+  {
+   "date": "2026-12-26",
+   "vues": 746
   }
  ],
  "ga": {
-  "vues": 729,
+  "vues": 746,
   "visiteurs": 25,
-  "vues_total": 3542,
-  "visiteurs_total": 97,
-  "vues_prec": 1892,
+  "vues_total": 3636,
+  "visiteurs_total": 99,
+  "vues_prec": 1984,
   "visiteurs_prec": 14,
   "jours": [
-   {
-    "date": "2026-12-18",
-    "vues": 102
-   },
    {
     "date": "2026-12-19",
     "vues": 21
@@ -61,6 +61,10 @@
    {
     "date": "2026-12-24",
     "vues": 60
+   },
+   {
+    "date": "2026-12-25",
+    "vues": 119
    }
   ]
  }
