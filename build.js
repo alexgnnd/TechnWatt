@@ -521,7 +521,8 @@ function loadNotes() {
 }
 const NOTES = loadNotes();
 const NOTE_DATA = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'donnees-notes.json'), 'utf8')); } catch (e) { return {}; } })();
-const NOTE_HIST = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'notes-historique.json'), 'utf8')); } catch (e) { return {}; } })();
+const NOTE_HIST_ON = false; // historique masqué tant que l'algorithme n'est pas définitif
+const NOTE_HIST = !NOTE_HIST_ON ? {} : (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'notes-historique.json'), 'utf8')); } catch (e) { return {}; } })();
 const noteVer = (slug) => (NOTE_DATA[slug] && NOTE_DATA[slug].version) || '';
 const noteTrend = (slug) => { const h = NOTE_HIST[slug] || []; if (h.length < 2) return ''; const a = h[h.length - 2].note, b = h[h.length - 1].note; if (a === b) return ''; return `<small class="cl-ev ${b > a ? 'up' : 'dn'}" title="Note précédente : ${noteFmt(a)} (${h[h.length - 2].date.split('-').reverse().join('/')})">${b > a ? '▲' : '▼'} ${noteFmt(a)}</small>`; };
 function noteHistBox(slug) {
