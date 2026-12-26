@@ -71,6 +71,8 @@ Plus petit SUV de la marque en Europe, le L03 mesure tout de même 4,65 m et ado
 
 La douceur domine, et les essayeurs saluent unanimement le silence de roulement, avec des bruits d’air très bien filtrés sur autoroute ! Les propulsions de 245 ch suffisent largement, avec un 0 à 100 km/h en 7,5 secondes sur la petite batterie et 6,6 secondes sur la grande, alors que la Performance à transmission intégrale abat l’exercice en 4,5 secondes. Le châssis privilégie clairement le confort, au prix d’un maintien un peu moins rigoureux sur les routes sinueuses.
 
+![Xpeng](img/xpeng-l03-roulant.jpg "© Xpeng")
+
 ## Autonomie et consommation
 
 ![droite:Xpeng](img/xpeng-l03-5.jpg "© Xpeng")
@@ -88,6 +90,8 @@ C’est le terrain de jeu favori de Xpeng, avec un écran central de 15,6 pouces
 ![droite:Xpeng](img/xpeng-l03-8.jpg "© Xpeng")
 
 Grâce à un empattement de 2,85 m, les passagers arrière profitent d’un bel espace aux jambes, mais le pavillon fuyant limite la garde au toit. Le vrai point faible se trouve derrière : le coffre plafonne à 367 litres, complété par un coffre avant de 89 litres sur les propulsions et de 44 litres sur la version à transmission intégrale.
+
+![Xpeng](img/xpeng-l03-coffre.jpg "© Xpeng")
 
 ## Recharge
 

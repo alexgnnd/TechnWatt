@@ -76,6 +76,8 @@ Jusqu'à 805 km annoncés : sur le papier, un Nantes-Lyon d'une traite. Premier 
 
 ## Au volant
 
+![droite:BMW](img/ix3-route.jpg "© BMW")
+
 469 chevaux, quatre roues motrices et 4,9 secondes de 0 à 100 km/h : l'iX3 a de quoi coller au siège. Mais le plus intéressant est ailleurs : le calculateur Heart of Joy, associé au logiciel BMW Dynamic Performance Control, pilote motorisation, freinage, récupération d'énergie et direction bien plus finement qu'avant, avec une fonction qui adoucit chaque arrêt jusqu'à l'immobilisation complète. Les essayeurs saluent un vrai plaisir de conduite, mais regrettent l'absence de suspension pilotée et relèvent des bruits de roulement sur autoroute.
 
 ## Consommation
@@ -111,6 +113,8 @@ L'empattement généreux profite aux passagers arrière, mieux installés que da
 Sur une borne de 400 kW, dix minutes suffisent pour regagner environ 372 km, et le passage de 10 à 80 % prend 21 minutes. Le hic : ces bornes restent rares en France. À la maison, le chargeur de 11 kW est de série, et un chargeur de 22 kW capable de rendre l'énergie est proposé en option.
 
 ## Prix
+
+![droite:BMW](img/ix3-statique.jpg "© BMW")
 
 L’iX3 démarre à 64 550 € en version 40, avec 320 ch et 635 km d’autonomie annoncés, et grimpe à 71 950 € en 50 xDrive, la version à quatre roues motrices et 469 ch qui atteint 805 km. C’est le prix d’un SUV premium, mais rapporté à son autonomie et à sa vitesse de recharge, l’iX3 n’a quasiment pas de concurrent à ce niveau, et il pourrait même faire de l’ombre à des modèles bien plus chers !
 

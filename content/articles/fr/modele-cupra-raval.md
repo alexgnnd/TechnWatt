@@ -79,6 +79,8 @@ Avec 446 km WLTP, la Raval Endurance fait partie des citadines les plus endurant
 
 C’est la grande surprise : en déplaçant les composants vers l’avant, Cupra a libéré un coffre de 441 litres, qui monte à 1 240 litres banquette rabattue, avec un plancher réglable sur deux hauteurs. La présentation intérieure est soignée et l’habitabilité arrière intéressante pour le gabarit.
 
+![Cupra](img/cupra-raval-planche.jpg "© Cupra")
+
 ## Recharge
 
 ![droite:Cupra](img/cupra-raval-recharge.jpg "© Cupra")
