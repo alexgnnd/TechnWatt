@@ -8,9 +8,9 @@ note:
   confort: 13.2
   conduite: 18.5
   techno: 16.0
-  prix: 15.0
+  prix: 14.1
   securite: null
-  globale: 14.2
+  globale: 14.1
 asin: ''
 brouillon: false
 categorie: Renault

@@ -8,7 +8,7 @@ note:
   confort: 15.6
   conduite: 15.4
   techno: 14.7
-  prix: 9.5
+  prix: 9.6
   securite: 11.8
   globale: 13.8
 categorie: Volkswagen

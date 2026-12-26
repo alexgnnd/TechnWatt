@@ -68,6 +68,11 @@
    "date": "2026-12-26",
    "note": 14.9,
    "raison": "Références familiales, prix milieu de gamme Spring et Megane"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.6,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ],
  "modele-skoda-epiq": [
@@ -171,6 +176,11 @@
    "date": "2026-12-26",
    "note": 13.1,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.5,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ],
  "modele-kia-ev3": [
@@ -198,6 +208,11 @@
    "date": "2026-12-26",
    "note": 13.2,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.6,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -225,6 +240,11 @@
    "date": "2026-12-26",
    "note": 14.2,
    "raison": "Références familiales, prix milieu de gamme Spring et Megane"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.1,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ],
  "modele-cupra-raval": [
@@ -279,6 +299,11 @@
    "date": "2026-12-26",
    "note": 12.8,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 12.7,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ],
  "modele-ioniq-3": [
@@ -301,6 +326,11 @@
    "date": "2026-12-26",
    "note": 13.7,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.3,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ],
  "modele-id-cross": [
@@ -360,6 +390,11 @@
    "date": "2026-12-26",
    "note": 14.5,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.0,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ],
  "modele-xpeng-l03": [
@@ -409,6 +444,11 @@
    "date": "2026-12-26",
    "note": 13.3,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.5,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ],
  "modele-leapmotor-b03x": [
@@ -502,6 +542,11 @@
    "date": "2026-12-26",
    "note": 15.7,
    "raison": "Efficience intégrée à l'autonomie, références de marché compactes"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 15.8,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ],
  "modele-tesla-model-3": [
@@ -514,6 +559,11 @@
    "date": "2026-12-26",
    "note": 14.6,
    "raison": "Algorithme par catégorie, références de marché et mesures d'autonomie"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 14.7,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ],
  "modele-skoda-elroq": [
@@ -521,6 +571,11 @@
    "date": "2026-12-26",
    "note": 13.6,
    "raison": "Ajout du Skoda Elroq"
+  },
+  {
+   "date": "2026-12-26",
+   "note": 13.1,
+   "raison": "Prix jugé aussi au kWh de batterie utile"
   }
  ]
 }
