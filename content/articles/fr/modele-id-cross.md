@@ -27,7 +27,7 @@ chiffres:
   - label: Coffre
     valeur: 475 L
 credit: Volkswagen
-date: 2026-12-20
+date: "2026-11-25"
 encadre_titre: Les chiffres
 galerie:
   - img/idcross-route.jpg

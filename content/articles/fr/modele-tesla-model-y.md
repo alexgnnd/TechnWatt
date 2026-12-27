@@ -2,7 +2,7 @@
 seo_description: "Tesla Model Y Standard : autonomie, recharge, coffre, équipement et prix. Ce que vaut vraiment le Model Y le moins cher."
 titre: "À bord du Tesla Model Y Standard : le SUV familial le plus sobre du marché sous les 41 000 €"
 rubrique: "watt-a-bord"
-date: "2026-11-24"
+date: "2025-11-26"
 heure: "09:00"
 categorie: "Tesla"
 infos: "SUV familial · Made in Allemagne"

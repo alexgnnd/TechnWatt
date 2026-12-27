@@ -30,7 +30,7 @@ chiffres:
   - label: Coffre
     valeur: jusqu'à 360 L
 credit: Renault
-date: 2026-11-10
+date: "2026-03-23"
 encadre_note: ''
 encadre_titre: Les chiffres
 galerie:

@@ -30,7 +30,7 @@ chiffres:
   - label: Coffre
     valeur: 441 L
 credit: Hyundai
-date: 2026-12-05
+date: "2026-10-07"
 encadre_note: ''
 encadre_titre: 'À bord de la Ioniq 3 : une citadine qui voit grand ?'
 galerie:

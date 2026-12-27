@@ -28,7 +28,7 @@ chiffres:
   - label: Places arrière
     valeur: adultes jusqu'à 1,90 m
 credit: Volkswagen
-date: 2026-11-16
+date: "2026-09-09"
 encadre_titre: Les chiffres
 galerie:
   - img/polo-calandre.jpg

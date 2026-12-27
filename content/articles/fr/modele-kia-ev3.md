@@ -2,7 +2,7 @@
 seo_description: "Kia EV3 : notre avis sur le SUV compact électrique. Autonomie jusqu'à 605 km, recharge, habitacle, coffre et prix en France."
 titre: "À bord du Kia EV3 : le petit SUV qui roule comme un grand"
 rubrique: "watt-a-bord"
-date: "2026-11-18"
+date: "2024-11-21"
 heure: "09:00"
 categorie: "Kia"
 infos: "SUV compact · 4,30 m"

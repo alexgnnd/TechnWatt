@@ -27,7 +27,7 @@ chiffres:
   - label: Places
     valeur: 4 ou 5
 credit: Kia
-date: 2026-11-12
+date: "2026-03-30"
 encadre_titre: Les chiffres
 galerie:
   - img/ev2-arriere.jpg

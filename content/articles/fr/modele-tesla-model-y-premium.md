@@ -2,7 +2,7 @@
 seo_description: "Tesla Model Y Premium Grande Autonomie Propulsion : autonomie, recharge, équipement, coffre et prix face au Model Y Standard."
 titre: "À bord du Tesla Model Y Premium : ce que 6 000 € de plus changent vraiment"
 rubrique: "watt-a-bord"
-date: "2026-11-24"
+date: "2025-03-03"
 heure: "09:05"
 categorie: "Tesla"
 infos: "SUV familial · Made in Allemagne"
