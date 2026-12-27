@@ -1189,6 +1189,11 @@
    "date": "2026-12-27",
    "note": 14.8,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.7,
+   "raison": "Euro NCAP CLA, ë-C5, Leaf"
   }
  ],
  "modele-skoda-elroq": [
@@ -1262,6 +1267,11 @@
    "date": "2026-12-27",
    "note": 13.9,
    "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.0,
+   "raison": "Euro NCAP CLA, ë-C5, Leaf"
   }
  ],
  "modele-nissan-leaf": [
@@ -1269,6 +1279,11 @@
    "date": "2026-12-27",
    "note": 13.4,
    "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.5,
+   "raison": "Euro NCAP CLA, ë-C5, Leaf"
   }
  ],
  "modele-volvo-ex60": [

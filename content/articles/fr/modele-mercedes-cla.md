@@ -93,7 +93,7 @@ Que les amateurs de sportivité se rassurent, la CLA 250+ n'a rien d'une paresse
 
 ## Consommation
 
-Mercedes annonce entre 12,2 et 14,1 kWh/100 km en cycle mixte pour la CLA 250+, des valeurs qui feraient pâlir bien des citadines, et la bonne surprise, c'est que la réalité ne s'en éloigne pas tant que ça. Les mesures relevées par la presse européenne s'étalent de 12,8 à 13,5 kWh/100 km sur des parcours tranquilles par beau temps, et un test d'efficience de référence a même mesuré 13,4 kWh/100 km, un record parmi toutes les électriques passées par ce protocole ! Sur des boucles plus variées et moins indulgentes, la moyenne grimpe autour de 17 à 18 kWh/100 km, et sur autoroute à 120 km/h, en hiver et en pneus neige, elle tourne autour de 19 kWh/100 km. Une conduite franchement sportive peut la faire monter au-delà de 22 kWh/100 km, mais même dans ce cas la CLA reste parmi les berlines électriques les plus sobres du marché.
+Mercedes annonce entre 12,2 et 14,1 kWh/100 km en cycle mixte pour la CLA 250+, des valeurs qui feraient pâlir bien des citadines, et la bonne surprise, c'est que la réalité ne s'en éloigne pas tant que ça. Les mesures relevées par la presse européenne s'étalent de 12,8 à 13,5 kWh/100 km sur des parcours tranquilles par beau temps, et un test d'efficience de référence a même mesuré 13,4 kWh/100 km ! Sur des boucles plus variées et moins indulgentes, la moyenne grimpe autour de 17 à 18 kWh/100 km, et sur autoroute à 120 km/h, en hiver et en pneus neige, elle tourne autour de 19 kWh/100 km. Une conduite franchement sportive peut la faire monter au-delà de 22 kWh/100 km, mais même dans ce cas la CLA reste parmi les berlines électriques les plus sobres du marché.
 
 ## Autonomie réelle
 
@@ -118,7 +118,7 @@ C'est là que la CLA déçoit un peu. À l'avant, les sièges sont jugés très 
 
 ## Aides à la conduite
 
-De série, la CLA embarque le freinage d'urgence, l'aide au maintien dans la voie, la surveillance des angles morts et un régulateur adaptatif DISTRONIC. En option, le pack MB.DRIVE ASSIST, facturé autour de 1 800 €, ajoute l'assistant de direction actif et le changement de voie automatique, pour une conduite semi-autonome sur autoroute. Et les premiers retours sont flatteurs : les aides se montrent douces, discrètes et sans erreur, et le stationnement automatique fonctionne très bien. Petit bémol tout de même, le changement de voie déclenché par le clignotant exige de garder les mains sur un volant qui semble vouloir s'en charger tout seul, une cohabitation pas toujours naturelle !
+Sacrée meilleure voiture testée en 2025 par Euro NCAP, avec cinq étoiles et 94 % en protection des adultes, la CLA embarque de série le freinage d'urgence, l'aide au maintien dans la voie, la surveillance des angles morts et un régulateur adaptatif DISTRONIC. En option, le pack MB.DRIVE ASSIST, facturé autour de 1 800 €, ajoute l'assistant de direction actif et le changement de voie automatique, pour une conduite semi-autonome sur autoroute. Et les premiers retours sont flatteurs : les aides se montrent douces, discrètes et sans erreur, et le stationnement automatique fonctionne très bien. Petit bémol tout de même, le changement de voie déclenché par le clignotant exige de garder les mains sur un volant qui semble vouloir s'en charger tout seul, une cohabitation pas toujours naturelle !
 
 ## Recharge
 

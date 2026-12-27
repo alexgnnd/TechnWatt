@@ -60,8 +60,8 @@ note:
   conduite: 13.3
   techno: 14.5
   prix: 12.8
-  securite: null
-  globale: 13.4
+  securite: 14.5
+  globale: 13.5
 ---
 
 ## L’essentiel en 30 secondes
@@ -71,7 +71,7 @@ note:
 - **Google intégré et ProPILOT** de série dès les finitions centrales, avec une caméra 360° pour tout le monde.
 - **Le hic, c'est la recharge** : 32 à 36 minutes de 10 à 80 %, et un prix qui dépasse vite les 42 000 €.
 
-Quinze ans après avoir ouvert la voie de la voiture électrique grand public, la Nissan Leaf revient pour sa troisième génération avec un profil totalement neuf, et autant le dire tout de suite, la petite compacte un peu sage d'autrefois a laissé place à un crossover profilé, au hayon très incliné et au Cx de 0,25 qui la place parmi les voitures les plus aérodynamiques de sa catégorie ! Sous la carrosserie, elle partage la plateforme CMF-EV de l'Alliance avec les Renault Mégane et Scénic E-Tech, abandonne enfin la vieille prise CHAdeMO au profit du CCS et, grande nouveauté, refroidit désormais sa batterie par liquide, ce qui manquait cruellement aux générations précédentes. Produite à Sunderland, en Angleterre, depuis décembre 2025, elle est proposée en France avec deux batteries, 52 et 75 kWh, et quatre finitions. Cet À bord s'intéresse à la version 75 kWh de 218 ch dans les deux finitions centrales, Engage+ et Advance, celles qui ont le plus de chances de finir dans les allées des concessions.
+Quinze ans après avoir ouvert la voie de la voiture électrique grand public, la Nissan Leaf revient pour sa troisième génération avec un profil totalement neuf, et autant le dire tout de suite, la petite compacte un peu sage d'autrefois a laissé place à un crossover profilé, au hayon très incliné et au Cx de 0,25 qui la place parmi les voitures les plus aérodynamiques de sa catégorie ! Sous la carrosserie, elle partage la plateforme CMF-EV de l'Alliance avec les Renault Megane et Scénic E-Tech, abandonne enfin la vieille prise CHAdeMO au profit du CCS et, grande nouveauté, refroidit désormais sa batterie par liquide, ce qui manquait cruellement aux générations précédentes. Produite à Sunderland, en Angleterre, depuis décembre 2025, elle est proposée en France avec deux batteries, 52 et 75 kWh, et quatre finitions. Cet À bord s'intéresse à la version 75 kWh de 218 ch dans les deux finitions centrales, Engage+ et Advance, celles qui ont le plus de chances de finir dans les allées des concessions.
 
 ## Au volant
 
@@ -82,7 +82,7 @@ C'est le grand point fort de la nouvelle Leaf, et les essayeurs sont presque una
 
 ## Consommation
 
-Nissan annonce 13,8 kWh/100 km en cycle mixte pour la version 75 kWh, une valeur flatteuse que la réalité nuance sans la trahir. Les premiers retours de la presse européenne vont de 15,4 kWh/100 km sur un long parcours mixte par une douceur de 15 °C à un peu plus de 18 kWh/100 km sur un rythme plus soutenu, ce qui donne une moyenne autour de 17 kWh/100 km. En ville et sur petites routes, la Leaf se montre très sobre, entre 12 et 14,5 kWh/100 km, tandis que sur autoroute la facture grimpe autour de 19,5 kWh/100 km, et jusqu'à 22,5 kWh/100 km à 130 km/h selon les chiffres de Nissan eux-mêmes. Un bilan honorable, sans être révolutionnaire, qui reste un cran derrière les références les plus efficientes du marché.
+Nissan annonce 13,8 kWh/100 km en cycle mixte pour la version 75 kWh, une valeur flatteuse que la réalité nuance sans la trahir. Les premiers retours de la presse européenne vont de 15,4 kWh/100 km sur un long parcours mixte par une douceur de 15 °C à un peu plus de 18 kWh/100 km sur un rythme plus soutenu, ce qui donne une moyenne autour de 17 kWh/100 km. En ville et sur petites routes, la Leaf se montre très sobre, entre 12 et 14,5 kWh/100 km, tandis que sur autoroute la facture grimpe autour de 19,5 kWh/100 km, et jusqu'à 22,5 kWh/100 km à 130 km/h selon Nissan lui-même. Un bilan honorable, sans être révolutionnaire, qui reste un cran derrière les références les plus efficientes du marché.
 
 ## Autonomie réelle
 
@@ -104,18 +104,18 @@ La finition et les ajustements sont jugés soignés, mais quelques plastiques du
 
 ## Aides à la conduite
 
-Sur ce point, Nissan se montre généreux : dès la finition Engage, la Leaf embarque le régulateur de vitesse adaptatif, le maintien dans la voie, l'éclairage full LED et surtout une caméra 360° en 3D, une rareté à ce niveau de gamme. Le ProPILOT, qui gère à la fois la vitesse, la distance avec le véhicule qui précède et le maintien dans la voie, est jugé efficace par les premiers retours, et il adapte automatiquement la vitesse aux limitations détectées, de quoi soulager le conducteur sur les longs trajets. L'Advance ajoute l'éclairage matriciel, et les caméras permettent même une vue à travers le capot, bien pratique pour se garer près d'un trottoir ou d'un obstacle bas. Seul regret, l'accès aux réglages de ces aides passe par des menus un peu laborieux, alors que des raccourcis directs auraient été bienvenus.
+Testée par Euro NCAP selon le protocole 2026, plus exigeant, la Leaf obtient quatre étoiles, pénalisée notamment par l'absence de radars d'angle avant et d'airbag central de série. Côté équipement, Nissan se montre généreux : dès la finition Engage, la Leaf embarque le régulateur de vitesse adaptatif, le maintien dans la voie, l'éclairage full LED et surtout une caméra 360° en 3D, une rareté à ce niveau de gamme. Le ProPILOT, qui gère à la fois la vitesse, la distance avec le véhicule qui précède et le maintien dans la voie, est jugé efficace par les premiers retours, et il adapte automatiquement la vitesse aux limitations détectées, de quoi soulager le conducteur sur les longs trajets. L'Advance ajoute l'éclairage matriciel, et les caméras permettent même une vue à travers le capot, bien pratique pour se garer près d'un trottoir ou d'un obstacle bas. Seul regret, l'accès aux réglages de ces aides passe par des menus un peu laborieux, alors que des raccourcis directs auraient été bienvenus.
 
 ## Recharge
 
 ![droite:Nissan](img/nissan-leaf-recharge.jpg "© Nissan")
 
 
-En courant continu, la Leaf 75 kWh accepte jusqu'à 150 kW, mais la courbe ne tient pas ses promesses très longtemps : la puissance maximale ne dure que jusqu'à environ 35 % de charge, avant de baisser progressivement, avec même des creux sévères relevés sur certaines bornes. Résultat, les temps mesurés de 10 à 80 % vont de 32 à environ 36 minutes, en ligne avec les 35 minutes annoncées par Nissan à 25 °C, mais un peu lents face aux meilleures concurrentes de 2026. À domicile, le chargeur embarqué de 11 kW refait le plein en courant alternatif en environ 7 h 30, et la voiture est compatible V2G, même si les premières offres françaises ne sont pas attendues avant plusieurs années. Attention, la pompe à chaleur, précieuse en hiver, reste une option facturée 1 000 €.
+En courant continu, la Leaf 75 kWh accepte jusqu'à 150 kW, mais la courbe ne tient pas ses promesses très longtemps : la puissance maximale ne dure que jusqu'à environ 35 % de charge, avant de baisser progressivement, avec même des creux sévères relevés sur certaines bornes. Résultat, les temps mesurés de 10 à 80 % vont de 32 à environ 36 minutes, en ligne avec les 35 minutes annoncées par Nissan à 25 °C, mais un peu lents face aux meilleures concurrentes de 2026. À domicile, le chargeur embarqué de 11 kW refait le plein en courant alternatif en environ 7 h 30, et la voiture est prévue pour pouvoir, à terme, renvoyer de l'énergie vers le réseau grâce au V2G.
 
 ## Prix
 
-En France, la Leaf démarre à 35 300 € avec la batterie de 52 kWh et 177 ch en finition Engage, mais la version 75 kWh et 218 ch commence à 40 300 € en Engage, puis passe à 42 100 € en Engage+ et 45 100 € en Advance, avant de culminer à 47 000 € en Evolve. Attention aux premières finitions, qui se passent de pompe à chaleur et de sièges chauffants, deux équipements pourtant précieux en hiver sur une électrique. Nissan indique que la voiture devrait pouvoir bénéficier de la prime énergie CEE d'environ 3 100 € pour les particuliers, ce qui adoucit un peu l'addition. Malgré tout, autour de 43 600 € pour une finition centrale bien équipée, la Leaf se situe dans le haut du panier face aux Renault Mégane E-Tech, Kia EV3 et autres concurrentes chinoises souvent mieux dotées en recharge rapide !
+En France, la Leaf démarre à 35 300 € avec la batterie de 52 kWh et 177 ch en finition Engage, mais la version 75 kWh et 218 ch commence à 40 300 € en Engage, puis passe à 42 100 € en Engage+ et 45 100 € en Advance, avant de culminer à 47 000 € en Evolve. Attention aux premières finitions, qui se passent de pompe à chaleur et de sièges chauffants, deux équipements pourtant précieux en hiver sur une électrique. Jusqu'à l'Advance, la Leaf reste sous le plafond de 47 000 € de la prime CEE, dont le montant dépend des revenus du ménage et du fournisseur choisi, ce qui adoucit un peu l'addition. Malgré tout, autour de 43 600 € pour une finition centrale bien équipée, la Leaf se situe dans le haut du panier face aux Renault Megane E-Tech, Kia EV3 et autres concurrentes chinoises souvent mieux dotées en recharge rapide !
 
 ## Le verdict
 

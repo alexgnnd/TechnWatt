@@ -42,8 +42,8 @@ note:
   conduite: 15.0
   techno: 15.2
   prix: 13.4
-  securite: 17.5
-  globale: 14.8
+  securite: 16.5
+  globale: 14.7
 note_affiliation: false
 brouillon: false
 ---
