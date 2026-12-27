@@ -128,6 +128,6 @@ La Rimac Nevera R, forte de 2 107 ch, reste l'une des voitures électriques les 
 
 ![Porsche](img/porsche-taycan-turbo-gt.jpg "© Porsche")
 
-Quant au nouveau Tesla Roadster, qui a littéralement décollé lors de sa présentation le 15 octobre 2026, il se réserve déjà en France avec 5 000 € puis 45 000 €, pour une production annoncée en 2028.
+Quant au nouveau Tesla Roadster, qui a littéralement décollé lors de sa présentation le 15 octobre 2026, il se réserve déjà en France avec 5 000 € puis 45 000 €, pour une production annoncée en 2028. Cependant, aucun prix annoncé pour le moment… Du grand Tesla !
 
 ![Tesla](img/tesla-roadster-2026.jpg "© Tesla")
