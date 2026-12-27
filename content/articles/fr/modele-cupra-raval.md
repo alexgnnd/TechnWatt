@@ -77,7 +77,7 @@ La Raval Endurance abat le 0 à 100 km/h en un peu plus de 7 secondes et invite 
 
 ## Autonomie et consommation
 
-Avec 446 km WLTP, la Raval Endurance fait partie des citadines les plus endurantes du marché, et les mesures relevées en conditions réelles tournent entre 16,6 et 17,4 kWh/100 km en usage mixte, ce qui laisse espérer une autonomie réelle d'environ 300 km au quotidien. L'autoroute reste son point faible, avec une consommation qui grimpe nettement à 130 km/h et une autonomie qui retombe alors autour de 250 km.
+Avec 446 km WLTP, la Raval Endurance fait partie des citadines les plus endurantes du marché, et les mesures relevées en conditions réelles tournent entre 16,6 et 17,4 kWh/100 km en usage mixte, ce qui laisse espérer une autonomie réelle d'environ 300 km au quotidien. L'autoroute reste son point faible, avec une consommation qui grimpe nettement à 130 km/h et une autonomie réelle qui chute nettement.
 
 ## Habitacle et finition
 
