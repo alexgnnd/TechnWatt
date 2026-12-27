@@ -64,36 +64,49 @@ brouillon: false
 
 Deuxième modèle de la famille Neue Klasse après l’iX3, la nouvelle i3 réinvente la Série 3, le modèle emblématique de BMW, en version 100 % électrique. Elle est produite à Munich depuis l’été 2026.
 
+
+## Une Série 3 réinventée
+
+Deuxième modèle de la Neue Klasse, l'i3 reprend les proportions classiques d'une berline à trois volumes, avec 4,76 m de long, une malle séparée et une face avant qui réinterprète la calandre en haricots et les phares dans un bandeau lumineux étiré, mais tout est nouveau sous la carrosserie, de la plateforme NCAR en 800 V aux moteurs sans terres rares à l'avant. Malgré une silhouette proche de celle d'une Série 3 thermique, elle ne partage avec elle que quelques éléments de style, ses panneaux de carrosserie, ses vitrages et son châssis étant spécifiques.
+
 ## Au volant
 
 ![droite:BMW](img/bmw-i3-3.jpg "© BMW")
 
-L’i3 50 xDrive associe deux moteurs pour 469 ch et 645 Nm, avec un 0 à 100 km/h en 4,7 secondes, alors que la 40 xDrive se contente de 374 ch et de 5,4 secondes. Les deux versions sont à transmission intégrale, et les premiers essais saluent un comportement très confortable, fidèle à l’esprit routier de la Série 3 !
+L'i3 50 xDrive associe deux moteurs pour 469 ch et 645 Nm, avec un 0 à 100 km/h en 4,7 secondes, alors que la 40 xDrive se contente de 374 ch et de 5,4 secondes. Les premiers essais saluent un comportement fidèle à l'esprit de la Série 3, avec une motricité remarquable en sortie de virage, une direction précise et une suspension en acier de série qui offre un bon compromis entre confort et maintien, et le silence de roulement impressionne, autour de 55 à 60 décibels à 90 km/h. La conduite à une pédale fait partie des plus douces du marché, et le freinage reste naturel et facile à doser, un point souvent délicat sur les électriques.
 
 ## Autonomie et consommation
 
 ![droite:BMW](img/bmw-i3-1.jpg "© BMW")
 
-Avec sa batterie de 108,7 kWh, l’i3 50 xDrive annonce entre 758 et 906 km WLTP selon les options, et la 40 xDrive, avec 82,6 kWh, jusqu’à 710 km. Des valeurs qui permettent de traverser la France presque sans s’arrêter.
+Avec sa batterie de 108,7 kWh utiles, l'i3 50 xDrive annonce jusqu'à 906 km WLTP selon les options, un record pour une voiture électrique en Europe, et la 40 xDrive, avec 82,6 kWh, jusqu'à 710 km. Sur autoroute à vitesse stabilisée, des consommations proches de 13 kWh/100 km ont été relevées, ce qui laisse entrevoir plus de 700 km réels entre deux recharges dans de bonnes conditions, mais les grandes jantes optionnelles et le froid réduisent nettement ces chiffres.
 
 ## Écrans et technologie
 
 ![droite:BMW](img/bmw-i3-7.jpg "© BMW")
 
-La Neue Klasse inaugure un nouvel affichage panoramique qui s’étend sur toute la largeur du pare-brise, et une architecture informatique centrale baptisée Heart of Joy, qui gère notamment la motricité et la récupération d’énergie. Un affichage tête haute complète l’ensemble.
+La Neue Klasse inaugure le système Panoramic iDrive, qui associe un affichage panoramique sur toute la largeur du bas du pare-brise, un écran tactile central de 17,9 pouces et un affichage tête haute en 3D en option, et l'ensemble se montre lisible et personnalisable, même si l'affichage panoramique réduit un peu le champ de vision vers l'avant. Quatre calculateurs haute performance se répartissent la conduite, l'aide au stationnement, le multimédia et le confort, et le système Heart of Joy gère notamment la motricité et la récupération d'énergie avec une rapidité inédite. Les commandes tactiles du volant et l'absence de molette iDrive divisent toutefois, certains regrettant les commandes physiques des anciennes BMW.
 
-## Habitacle et coffre
+## Habitacle et finition
+
+L'habitacle adopte une présentation épurée, presque minimaliste, avec des textiles recyclés et des matériaux soignés, et l'équipement comprend des sièges avant chauffants et à réglages électriques, des places arrière chauffantes, un volant chauffant, un système audio Harman Kardon et un chargeur sans fil magnétique. Les rangements sont nombreux et bien pensés.
+
+## Coffre
 
 ![droite:BMW](img/bmw-i3-6.jpg "© BMW")
 
-Avec 4,76 m de long, la berline offre une bonne habitabilité, mais son coffre classique de 420 litres reste modeste pour une familiale. Un break a déjà été confirmé par BMW pour ceux qui ont besoin de plus de volume.
+Avec 420 litres, le coffre reste celui d'une berline classique, modeste pour une familiale de 4,76 m, mais la banquette rabattable en trois parties 40/20/40 permet de transporter des objets longs, et un frunk sous le capot avant accueille les câbles de recharge. Un break a déjà été confirmé par BMW pour ceux qui ont besoin de plus de volume.
 
 ## Recharge
 
 ![droite:BMW](img/bmw-i3-recharge.jpg "© BMW")
 
-L’architecture 800 V permet d’atteindre 400 kW sur borne rapide pour la 50 xDrive, avec 423 km récupérés en seulement 10 minutes, et 300 kW pour la 40 xDrive. Un chargeur embarqué de 22 kW est proposé en option, ainsi que les fonctions permettant d’alimenter des appareils ou la maison.
+L'architecture 800 V permet d'atteindre 400 kW sur borne rapide pour la 50 xDrive, avec plus de 400 km récupérés en 10 minutes selon BMW et une pointe mesurée autour de 395 kW lors des premiers tests, et 300 kW pour la 40 xDrive. Un chargeur embarqué de 22 kW est proposé en option, ainsi que les fonctions permettant d'alimenter des appareils ou la maison.
+
+## Prix
+
+La gamme démarre à 59 900 € pour l'i3 40 xDrive de 374 ch et passe à 65 400 € pour la 50 xDrive de 469 ch, des tarifs de premium allemand qui la placent face aux Tesla Model 3 haut de gamme et Mercedes CLA, sans aide de l'État vu son prix.
 
 ## Verdict
 
-La nouvelle i3 repousse les limites de l’électrique avec une autonomie et une recharge qui effacent quasiment l’angoisse de la panne. Il faut toutefois accepter un prix digne du premium allemand !
+La nouvelle i3 repousse les limites de l'électrique avec une autonomie et une recharge qui effacent quasiment l'angoisse de la panne, et elle conserve le plaisir de conduite qui a fait la réputation de la Série 3, avec en prime un silence et un confort de haut niveau. Il faut toutefois accepter un coffre de berline classique, une interface très tactile et un prix digne du premium allemand !

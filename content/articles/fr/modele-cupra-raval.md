@@ -64,29 +64,46 @@ brouillon: false
 
 Première citadine électrique de Cupra, la Raval repose sur la nouvelle plateforme électrique des petits modèles du groupe Volkswagen, partagée avec la Volkswagen ID. Polo. La version Endurance, avec la grande batterie, représente le cœur de gamme.
 
+
+## Un look de petite sportive
+
+La Raval reprend le style des autres Cupra dans un format de 4,05 m, avec un capot nervuré qui évoque la gueule d'un requin, des arêtes saillantes sur les flancs et un toit qui se prolonge jusqu'à un large becquet arrière, tandis que la poupe reçoit un bandeau lumineux en triangles et un logo rétroéclairé. Avec ses jantes de 19 pouces en option, elle affiche une silhouette nettement plus agressive que sa cousine la Volkswagen ID. Polo, et elle assume pleinement son rôle de citadine plaisir.
+
 ## Au volant
 
 ![droite:Cupra](img/cupra-raval-rue.jpg "© Cupra")
 
-La Raval Endurance abat le 0 à 100 km/h en un peu plus de 7 secondes et invite clairement à conduire, avec un châssis vif et une direction précise. Le mode Comfort se montre idéal au quotidien, alors que la suspension reste ferme, surtout avec les jantes de 19 pouces proposées en option.
+La Raval Endurance abat le 0 à 100 km/h en un peu plus de 7 secondes et invite clairement à conduire, avec un châssis vif, une direction précise et un train arrière qui, dans le mode le plus engageant, se laisse légèrement enrouler en virage pour plus de plaisir. La suspension pilotée, disponible selon les versions, se montre souple sur la majorité des aspérités et l'insonorisation est soignée, mais l'amortissement reste ferme sur les petites irrégularités, surtout avec les jantes de 19 pouces. Le mode de récupération adaptatif, qui alterne roue libre et frein moteur selon le trafic, fonctionne bien mais se cache un peu trop loin dans les menus.
 
 ## Autonomie et consommation
 
-Avec 446 km WLTP, la Raval Endurance fait partie des citadines les plus endurantes du marché. Un essai a toutefois mesuré 17,4 kWh/100 km, et l’autoroute reste son point faible, avec une autonomie réelle qui chute nettement à 130 km/h.
+Avec 446 km WLTP, la Raval Endurance fait partie des citadines les plus endurantes du marché, et les mesures relevées en conditions réelles tournent entre 16,6 et 17,4 kWh/100 km en usage mixte, ce qui laisse espérer une autonomie réelle d'environ 300 km au quotidien. L'autoroute reste son point faible, avec une consommation qui grimpe nettement à 130 km/h et une autonomie qui retombe alors autour de 250 km.
 
-## Habitacle et coffre
+## Habitacle et finition
+
+![Cupra](img/cupra-raval-planche.jpg "© Cupra")
+
+La présentation intérieure fait partie des plus originales de la catégorie, avec une planche de bord en partie réalisée par impression 3D, des jeux de lumière projetés sur la planche de bord et les contre-portes, des sièges baquets enveloppants et des matériaux de bonne qualité au toucher. À l'arrière, l'empattement de 2,60 m offre une habitabilité étonnante pour le gabarit, avec une garde au toit appréciable, et deux prises USB-C et des aérateurs dédiés, ce qui reste rare dans le segment.
+
+## Écrans et système
+
+La Raval associe un combiné numérique de 10,25 pouces à un écran central de 12,9 pouces, et elle est le premier modèle du groupe Volkswagen à adopter un système d'exploitation basé sur Android, plus fluide que les précédents. L'ergonomie reste toutefois très dépendante de l'écran tactile, avec des réglettes tactiles non éclairées sous l'écran, alors que sa cousine l'ID. Polo est revenue à davantage de commandes physiques. Un système audio Sennheiser à 12 haut-parleurs est proposé selon les versions.
+
+## Aides à la conduite
+
+La Raval dispose de la caméra à 360°, des radars avant et arrière, du Travel Assist, qui combine régulateur adaptatif et maintien dans la voie, et de l'Emergency Assist, capable d'arrêter la voiture si le conducteur ne réagit plus, et un bandeau lumineux sur la planche de bord signale visuellement les alertes comme la surveillance des angles morts.
+
+## Coffre
 
 ![droite:Cupra](img/cupra-raval-coffre.jpg "© Cupra")
 
-C’est la grande surprise : en déplaçant les composants vers l’avant, Cupra a libéré un coffre de 441 litres, qui monte à 1 240 litres banquette rabattue, avec un plancher réglable sur deux hauteurs. La présentation intérieure est soignée et l’habitabilité arrière intéressante pour le gabarit.
-
-![Cupra](img/cupra-raval-planche.jpg "© Cupra")
+C'est la grande surprise : en déplaçant les composants vers l'avant, Cupra a libéré un coffre de 441 litres, qui monte à 1 240 litres banquette rabattue, avec un plancher réglable sur deux hauteurs, un volume plus grand que celui de bien des compactes.
 
 ## Recharge
 
 ![droite:Cupra](img/cupra-raval-recharge.jpg "© Cupra")
 
-La batterie de 52 kWh accepte jusqu’à 105 kW sur borne rapide, pour un 10 à 80 % en 24 minutes, et 11 kW en courant alternatif. C’est dans la moyenne de la catégorie.
+La batterie de 52 kWh accepte jusqu'à 105 kW sur borne rapide, pour un 10 à 80 % en 24 minutes, et 11 kW en courant alternatif, des valeurs dans la moyenne de la catégorie. La fonction V2L, qui permet d'alimenter un appareil électrique, est proposée selon les finitions.
 
 ## Prix
 
@@ -94,6 +111,6 @@ La gamme démarre à 25 995 € avec la petite batterie LFP de 37 kWh et 116 ch,
 
 ## Verdict
 
-![droite:Cupra](img/cupra-raval-profil.jpg "© Cupra")
+La Raval Endurance réussit le pari d'une citadine à la fois amusante, pratique et endurante, avec un coffre record, des places arrière accueillantes et une présentation qui sort de l'ordinaire. Elle se paie toutefois au prix d'une compacte et impose une ergonomie très tactile, et pour une utilisation surtout urbaine, la petite batterie peut suffire et fait économiser beaucoup d'argent !
 
-La Raval Endurance réussit le pari d’une citadine à la fois amusante, pratique et endurante, mais elle se paie au prix d’une compacte. Pour une utilisation surtout urbaine, la petite batterie peut suffire et fait économiser beaucoup d’argent !
+![droite:Cupra](img/cupra-raval-profil.jpg "© Cupra")
