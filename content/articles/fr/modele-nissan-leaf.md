@@ -53,15 +53,15 @@ titre: "À bord de la Nissan Leaf : la pionnière a-t-elle encore une longueur d
 note:
   categorie: SUV compact
   batterie: '75'
-  autonomie: 13.9
-  recharge: 12.9
-  espace: 12.3
-  confort: 14.3
-  conduite: 13.3
+  autonomie: 14.0
+  recharge: 13.0
+  espace: 12.5
+  confort: 14.5
+  conduite: 13.5
   techno: 14.5
-  prix: 12.8
+  prix: 13.0
   securite: 14.5
-  globale: 13.5
+  globale: 13.7
 ---
 
 ## L’essentiel en 30 secondes

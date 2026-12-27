@@ -2,12 +2,12 @@
 note:
   categorie: Citadine
   batterie: '52'
-  autonomie: 14.4
+  autonomie: 14.5
   recharge: 14.0
   espace: 15.5
   confort: 14.0
-  conduite: 13.8
-  techno: 14.2
+  conduite: 14.0
+  techno: 14.0
   prix: 13.0
   securite: 16.5
   globale: 14.4

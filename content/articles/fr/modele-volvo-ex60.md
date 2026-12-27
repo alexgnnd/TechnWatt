@@ -49,13 +49,13 @@ note_affiliation: false
 note:
   categorie: SUV familial
   batterie: '91'
-  autonomie: 14
-  recharge: 18
-  espace: 13.8
-  confort: 15.1
-  conduite: 14.6
-  techno: 14.8
-  prix: 8
+  autonomie: 14.0
+  recharge: 18.0
+  espace: 14.0
+  confort: 15.0
+  conduite: 14.5
+  techno: 15.0
+  prix: 8.0
   securite: null
   globale: 14.3
 ---

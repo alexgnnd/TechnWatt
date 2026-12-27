@@ -62,14 +62,14 @@ note:
   categorie: SUV familial
   batterie: '94'
   autonomie: 12.5
-  recharge: 13.3
-  espace: 14.2
-  confort: 15.1
-  conduite: 15.6
-  techno: 15.3
+  recharge: 13.5
+  espace: 14.5
+  confort: 15.0
+  conduite: 15.5
+  techno: 15.5
   prix: 14.0
   securite: null
-  globale: 14.0
+  globale: 14.1
 ---
 
 ## L’essentiel en 30 secondes

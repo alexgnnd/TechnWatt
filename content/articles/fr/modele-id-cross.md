@@ -2,15 +2,15 @@
 note:
   categorie: SUV urbain
   batterie: '52'
-  autonomie: 13.3
+  autonomie: 13.5
   recharge: 14.0
-  espace: 14.8
-  confort: 15.1
+  espace: 15.0
+  confort: 15.0
   conduite: 15.0
-  techno: 14.2
+  techno: 14.0
   prix: 12.0
   securite: 16.5
-  globale: 14.2
+  globale: 14.3
 categorie: Volkswagen
 chapo: Le T-Cross passe à l'électrique sans changer de recette, avec un vrai coffre, de vrais boutons et une batterie de 52 kWh qui promet plus de 400 km. Reste à digérer le prix !
 chiffres:

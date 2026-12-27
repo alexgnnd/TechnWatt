@@ -3,12 +3,12 @@ note:
   categorie: Petite citadine
   batterie: '27,5'
   autonomie: 15.0
-  recharge: 11.8
+  recharge: 12.0
   espace: 14.5
   confort: 15.0
   conduite: 16.5
-  techno: 15.6
-  prix: 15.1
+  techno: 15.5
+  prix: 15.0
   securite: 10.0
   globale: 14.6
 asin: ''

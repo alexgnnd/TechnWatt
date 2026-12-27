@@ -4,13 +4,13 @@ note:
   batterie: '108,7'
   autonomie: 14.5
   recharge: 17.0
-  espace: 13.8
-  confort: 15.6
-  conduite: 17.1
-  techno: 15.3
-  prix: 11.8
+  espace: 14.0
+  confort: 15.5
+  conduite: 17.0
+  techno: 15.5
+  prix: 12.0
   securite: 17.0
-  globale: 15.1
+  globale: 15.2
 asin: ''
 brouillon: false
 categorie: BMW
