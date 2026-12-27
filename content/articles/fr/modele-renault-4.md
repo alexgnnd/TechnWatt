@@ -62,15 +62,15 @@ une_titre: 'Renault 4 E-Tech : la 4L passe au courant'
 note:
   categorie: SUV urbain
   batterie: '52'
-  autonomie: 13.5
+  autonomie: 9.4
   recharge: 12.0
-  espace: 14.0
-  confort: 14.5
-  conduite: 15.0
+  espace: 13.8
+  confort: 14.6
+  conduite: 15.2
   techno: 15.0
-  prix: 14.0
-  securite: 14.5
-  globale: 14.1
+  prix: 12.4
+  securite: 14.6
+  globale: 12.8
 ---
 
 ## L’essentiel en 30 secondes

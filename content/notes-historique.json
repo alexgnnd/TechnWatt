@@ -59,6 +59,11 @@
    "date": "2026-12-27",
    "note": 15.2,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 15.0,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-bmw-i3": [
@@ -111,6 +116,11 @@
    "date": "2026-12-27",
    "note": 14.5,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.6,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-tesla-model-y": [
@@ -173,6 +183,11 @@
    "date": "2026-12-27",
    "note": 14.9,
    "raison": "Nouvelle méthode vérifiée (données auditées, presse, aides)"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.4,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-skoda-epiq": [
@@ -235,6 +250,11 @@
    "date": "2026-12-27",
    "note": 14.4,
    "raison": "Publication Renault 5 et Renault 4"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.0,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-id-polo": [
@@ -282,6 +302,11 @@
    "date": "2026-12-27",
    "note": 14.5,
    "raison": "Publication Renault 5 et Renault 4"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.6,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-audi-a2": [
@@ -344,6 +369,11 @@
    "date": "2026-12-27",
    "note": 14.3,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.4,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-kia-ev4": [
@@ -416,6 +446,11 @@
    "date": "2026-12-27",
    "note": 13.9,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.2,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-kia-ev3": [
@@ -550,6 +585,11 @@
    "date": "2026-12-27",
    "note": 14.1,
    "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.6,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-cupra-raval": [
@@ -602,6 +642,11 @@
    "date": "2026-12-27",
    "note": 14.4,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.0,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-mg4-urban": [
@@ -669,6 +714,11 @@
    "date": "2026-12-27",
    "note": 13.8,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.0,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-ioniq-3": [
@@ -726,6 +776,11 @@
    "date": "2026-12-27",
    "note": 14.2,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.2,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-id-cross": [
@@ -798,6 +853,11 @@
    "date": "2026-12-27",
    "note": 14.2,
    "raison": "Publication Renault 5 et Renault 4"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.8,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-id3-neo": [
@@ -855,6 +915,11 @@
    "date": "2026-12-27",
    "note": 14.4,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.8,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-xpeng-l03": [
@@ -979,6 +1044,11 @@
    "date": "2026-12-27",
    "note": 13.9,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.0,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-leapmotor-b03x": [
@@ -1041,6 +1111,11 @@
    "date": "2026-12-27",
    "note": 14.0,
    "raison": "Publication Renault 5 et Renault 4"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.2,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-dacia-spring": [
@@ -1103,6 +1178,11 @@
    "date": "2026-12-27",
    "note": 14.2,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.2,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-twingo": [
@@ -1165,6 +1245,11 @@
    "date": "2026-12-27",
    "note": 14.6,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.8,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-tesla-model-y-premium": [
@@ -1202,6 +1287,11 @@
    "date": "2026-12-27",
    "note": 15.2,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.8,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-tesla-model-3": [
@@ -1254,6 +1344,11 @@
    "date": "2026-12-27",
    "note": 14.7,
    "raison": "Euro NCAP CLA, ë-C5, Leaf"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 15.2,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-skoda-elroq": [
@@ -1311,6 +1406,11 @@
    "date": "2026-12-27",
    "note": 14.6,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.6,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-mercedes-cla": [
@@ -1318,6 +1418,11 @@
    "date": "2026-12-27",
    "note": 15.2,
    "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.8,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-mercedes-glc": [
@@ -1330,6 +1435,11 @@
    "date": "2026-12-27",
    "note": 14.1,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.4,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-citroen-e-c5-aircross": [
@@ -1347,6 +1457,11 @@
    "date": "2026-12-27",
    "note": 13.9,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.8,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-nissan-leaf": [
@@ -1364,6 +1479,11 @@
    "date": "2026-12-27",
    "note": 13.7,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.2,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-volvo-ex60": [
@@ -1376,6 +1496,11 @@
    "date": "2026-12-27",
    "note": 14.3,
    "raison": "Ajout Volvo EX60"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.2,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ],
  "modele-renault-4": [
@@ -1383,6 +1508,16 @@
    "date": "2026-12-27",
    "note": 14.1,
    "raison": "Publication Renault 5 et Renault 4"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.2,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 12.8,
+   "raison": "Départage en cascade"
   }
  ],
  "modele-renault-5": [
@@ -1390,6 +1525,11 @@
    "date": "2026-12-27",
    "note": 13.9,
    "raison": "Publication Renault 5 et Renault 4"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.0,
+   "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
   }
  ]
 }

@@ -64,15 +64,15 @@ titre: "À bord de la Mercedes CLA : la berline qui fait trembler la Model 3 !"
 note:
   categorie: Familiale
   batterie: '85'
-  autonomie: 16.0
+  autonomie: 16.4
   recharge: 18.0
-  espace: 12.5
+  espace: 12.4
   confort: 14.0
   conduite: 14.0
-  techno: 15.0
-  prix: 14.0
+  techno: 14.8
+  prix: 10.2
   securite: 17.0
-  globale: 15.2
+  globale: 14.8
 ---
 
 ## L’essentiel en 30 secondes

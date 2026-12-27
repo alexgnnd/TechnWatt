@@ -37,15 +37,15 @@ sources:
     url: "https://www.blogtesla.fr/2026/05/16/tesla-model-y-2026-comparatif-4-versions/"
 note:
   categorie: SUV familial
-  autonomie: 15.5
+  autonomie: 11.2
   recharge: 16.0
-  espace: 16.0
-  confort: 12.5
+  espace: 18.2
+  confort: 12.6
   conduite: 14.0
-  techno: 16.0
-  prix: 14.0
-  securite: 17.5
-  globale: 15.2
+  techno: 15.8
+  prix: 15.4
+  securite: 17.6
+  globale: 14.8
 note_affiliation: false
 brouillon: false
 ---

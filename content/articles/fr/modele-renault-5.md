@@ -62,15 +62,15 @@ une_titre: 'Renault 5 E-Tech : la légende rebranchée'
 note:
   categorie: Citadine
   batterie: '52'
-  autonomie: 14.0
-  recharge: 12.0
-  espace: 13.0
-  confort: 13.5
-  conduite: 15.5
-  techno: 15.0
-  prix: 14.5
-  securite: 14.5
-  globale: 13.9
+  autonomie: 11.8
+  recharge: 12.2
+  espace: 11.6
+  confort: 13.6
+  conduite: 15.4
+  techno: 15.2
+  prix: 10.8
+  securite: 14.6
+  globale: 13.0
 ---
 
 ## L’essentiel en 30 secondes
