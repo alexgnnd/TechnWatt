@@ -68,11 +68,15 @@ titre: "À bord du Xpeng L03 : le SUV chinois qui veut faire de l'ombre au Model
 
 Plus petit SUV de la marque en Europe, le L03 mesure tout de même 4,65 m et adopte une silhouette de SUV coupé, avec une seule ambition affichée : proposer la technologie Xpeng au prix d’une compacte, en France uniquement en version 100 % électrique.
 
+## Un SUV coupé au style fluide
+
+Le L03 matérialise le design Vital Flow de la marque, avec une silhouette de SUV coupé plutôt fluide, un pavillon fuyant, des portes sans encadrement et des surfaces de carrosserie très lisses, qui servent autant l'aérodynamique que l'élégance. Plus petit modèle de Xpeng en Europe, il devient la porte d'entrée de la gamme et la voiture la plus en vue de la marque.
+
 ## Au volant
 
 ![droite:Xpeng](img/xpeng-l03-2.jpg "© Xpeng")
 
-La douceur domine, et les essayeurs saluent unanimement le silence de roulement, avec des bruits d’air très bien filtrés sur autoroute ! Les propulsions de 245 ch suffisent largement, avec un 0 à 100 km/h en 7,5 secondes sur la petite batterie et 6,6 secondes sur la grande, alors que la Performance à transmission intégrale abat l’exercice en 4,5 secondes. Le châssis privilégie clairement le confort, au prix d’un maintien un peu moins rigoureux sur les routes sinueuses.
+La douceur domine, avec une suspension MacPherson à l'avant et un essieu arrière multibras qui privilégient nettement le confort sur le dynamisme, et un châssis qui manque un peu de précision quand le rythme augmente. Les essayeurs saluent unanimement le silence de roulement, avec des bruits d’air très bien filtrés sur autoroute ! Les propulsions de 245 ch suffisent largement, avec un 0 à 100 km/h en 7,5 secondes sur la petite batterie et 6,6 secondes sur la grande, alors que la Performance à transmission intégrale abat l’exercice en 4,5 secondes. Le châssis privilégie clairement le confort, au prix d’un maintien un peu moins rigoureux sur les routes sinueuses.
 
 ![Xpeng](img/xpeng-l03-roulant.jpg "© Xpeng")
 
@@ -87,6 +91,14 @@ Les essais relèvent des consommations comprises entre 15 et 17 kWh/100 km en us
 ![droite:Xpeng](img/xpeng-l03-9.jpg "© Xpeng")
 
 C’est le terrain de jeu favori de Xpeng, avec un écran central de 15,6 pouces et le nouveau système XOS 6, porté par les puces d’intelligence artificielle maison de la marque. L’ensemble est fluide et très complet, même si l’ergonomie demande un temps d’adaptation.
+
+## Finition et ambiance
+
+La présentation intérieure, au dessin arrondi et doux, mêle sellerie en simili-cuir, garnitures en velours et éclairage d'ambiance personnalisable sur 256 couleurs, et les essayeurs saluent des matériaux qualitatifs et agréables au toucher, même si l'ambiance reste un peu sombre. L'équipement est généreux dès l'entrée de gamme, avec notamment la pompe à chaleur de série et une fonction V2L capable de délivrer jusqu'à 6 kW pour alimenter des appareils électriques.
+
+## Aides à la conduite
+
+Le système XPILOT regroupe plus de 13 aides à la conduite, et les finitions Ultra ajoutent les puces d'intelligence artificielle Turing et une conduite assistée de nouvelle génération, appelée à évoluer par mises à jour lorsque la réglementation européenne le permettra. Pour l'instant, ces aides se montrent encore trop intrusives et manquent de fluidité dans leurs interventions, au point que plusieurs essayeurs conseillent de les désactiver, et le L03 n'a pas encore été évalué par l'Euro NCAP, contrairement aux G6 et X9 de la marque qui ont obtenu cinq étoiles.
 
 ## Habitacle et coffre
 

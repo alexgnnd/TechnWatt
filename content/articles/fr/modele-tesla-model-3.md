@@ -78,6 +78,14 @@ L’habitacle reste minimaliste et bien fini, avec un grand écran central, un �
 
 ![Tesla](img/tesla-model-3-3.jpg "© Tesla")
 
+## Écrans et système
+
+Tout passe par le grand écran central de 15,4 pouces, sans combiné d'instrumentation derrière le volant, et le système Tesla reste l'un des plus rapides et des plus complets du marché, avec des mises à jour à distance régulières, un planificateur d'itinéraire qui intègre les Superchargeurs et un écran de 8 pouces pour les passagers arrière sur les versions Premium. Les clignotants se commandent par des boutons au volant plutôt que par un commodo, une originalité qui demande un temps d'adaptation, notamment dans les ronds-points.
+
+## Sécurité
+
+La Model 3 a obtenu cinq étoiles à l'Euro NCAP, avec 90 % pour la protection des adultes, 93 % pour celle des enfants, 89 % pour les usagers vulnérables et 87 % pour les systèmes d'aide, et l'organisme l'a désignée meilleure de sa catégorie en 2025. Le régulateur adaptatif et le maintien dans la voie sont de série, et la surveillance par caméra des angles morts s'affiche directement à l'écran lors d'un changement de file.
+
 ## Recharge
 
 ![droite:Tesla](img/tesla-model-3-4.jpg "© Tesla")

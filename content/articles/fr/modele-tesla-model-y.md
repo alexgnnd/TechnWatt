@@ -79,6 +79,14 @@ Pour passer sous la barre des 41 000 €, Tesla a fait des choix visibles : pas 
 
 Avec 4,80 m de long, le Model Y offre un espace aux jambes généreux à l’arrière et un volume de chargement record, qui atteint 2 118 litres en cumulant coffre arrière, sous-plancher et coffre avant, une vraie voiture de famille capable d’avaler poussette, valises et courses sans broncher !
 
+## Écrans et système
+
+La Standard garde l'essentiel de l'expérience Tesla, avec le grand écran central de 15,4 pouces, des mises à jour à distance régulières et un planificateur d'itinéraire qui intègre les Superchargeurs, mais elle renonce à l'écran arrière du Premium. Presque toutes les commandes passent par l'écran central, ce qui demande un temps d'adaptation pour qui découvre la marque.
+
+## Sécurité
+
+Le Model Y a obtenu cinq étoiles à l'Euro NCAP en 2025, lors d'un test réalisé sur une version à transmission intégrale, avec 91 % pour la protection des adultes, 93 % pour celle des enfants, 86 % pour les usagers vulnérables et 92 % pour les systèmes d'aide, et le régulateur adaptatif comme le maintien dans la voie sont de série dès la Standard. Un système de détection de présence d'enfant alerte aussi si un enfant est oublié à bord.
+
 ## Recharge
 
 Le 10 à 80 % s’effectue en 22 minutes environ sur Superchargeur, une valeur qui rivalise avec les meilleures architectures 400 V du marché, d’autant que le planificateur d’itinéraire préchauffe automatiquement la batterie avant chaque arrêt sur un réseau de bornes nombreuses et fiables.

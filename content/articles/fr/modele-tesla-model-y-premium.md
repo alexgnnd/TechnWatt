@@ -79,6 +79,14 @@ Le volume de chargement reste record, en cumulant coffre arrière, sous-plancher
 
 ![Tesla](img/tesla-model-y-premium-7.jpg "© Tesla")
 
+## Écrans et système
+
+Le grand écran central de 15,4 pouces concentre presque toutes les commandes, et le système Tesla reste l'un des plus rapides et des plus complets du marché, avec des mises à jour à distance régulières, un planificateur d'itinéraire intégré aux Superchargeurs et, sur le Premium, l'écran de 8 pouces qui permet aux passagers arrière de régler la climatisation et de regarder des vidéos. Le Model Y conserve un commodo pour les clignotants, contrairement à la Model 3.
+
+## Sécurité
+
+Le Model Y a obtenu cinq étoiles à l'Euro NCAP en 2025, lors d'un test réalisé sur une version à transmission intégrale, avec 91 % pour la protection des adultes, 93 % pour celle des enfants, 86 % pour les usagers vulnérables et 92 % pour les systèmes d'aide, des scores qui l'ont fait désigner parmi les meilleurs de sa catégorie. Il est équipé d'un système de détection de présence d'enfant, qui alerte si un enfant est oublié à bord.
+
 ## Recharge
 
 ![droite:Tesla](img/tesla-model-y-premium-2.jpg "© Tesla")
