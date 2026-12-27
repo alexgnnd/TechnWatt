@@ -27,14 +27,14 @@ chiffres:
   - label: Coffre
     valeur: 475 L
 credit: Volkswagen
-date: "2026-11-25"
+date: "2026-12-27"
 encadre_titre: Les chiffres
 galerie:
   - img/idcross-route.jpg
   - img/idcross-arriere.jpg
   - img/idcross-coffre.jpg
   - img/idcross-planche.jpg
-heure: '16:30'
+heure: '12:00'
 image: img/idcross-hero.jpg
 infos: SUV urbain · Made in Espagne
 moins: Un design sans caractère, une R-Line réservée à la petite batterie, un planificateur de trajet peu fiable, trop cher en grande batterie bien équipé.

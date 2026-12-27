@@ -30,13 +30,13 @@ chiffres:
   - label: Coffre
     valeur: 440 L
 credit: Renault
-date: 2026-12-09
+date: "2026-12-27"
 encadre_note: ''
 encadre_titre: Les chiffres
 galerie:
   - /img/Nouvelle-Megane-E-Tech-electric-Techno-5.jpg
   - /img/Nouvelle-Megane-E-Tech-electric-Techno.jpg
-heure: '10:00'
+heure: '11:30'
 image: /img/Nouvelle-Megane-E-Tech-electric-Techno-4.jpg
 infos: Compacte électrique · Made in France
 lien_abord: ''
