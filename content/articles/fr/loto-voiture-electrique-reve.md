@@ -72,9 +72,16 @@ Pour les autres, le choix ne manque pas. La Ferrari Luce, première Ferrari 100 
 
 ![Ferrari](img/ferrari-luce-profil.jpg "© Ferrari")
 
-La Rimac Nevera R, forte de 2 107 ch, reste l'une des voitures électriques les plus rapides de la planète, mais sa production s'est arrêtée en décembre 2026 après seulement 20 exemplaires, il faudra donc la dénicher d'occasion ! La Lucid Air Sapphire combine 1 251 ch et 694 km d'autonomie WLTP pour 252 900 €, la Porsche Taycan Turbo GT s'affiche à partir de 248 000 € et la Rolls-Royce Spectre à partir de 340 000 €. Quant au nouveau Tesla Roadster, qui a littéralement décollé lors de sa présentation le 15 octobre 2026, il se réserve déjà en France avec 5 000 € puis 45 000 €, pour une production annoncée en 2028.
-
 ![Ferrari](img/ferrari-luce-interieur.jpg "© Ferrari")
+
+La Rimac Nevera R, forte de 2 107 ch, reste l'une des voitures électriques les plus rapides de la planète, mais sa production s'est arrêtée en décembre 2026 après seulement 20 exemplaires, il faudra donc la dénicher d'occasion ! La Lucid Air Sapphire combine 1 251 ch et 694 km d'autonomie WLTP pour 252 900 €, la Porsche Taycan Turbo GT s'affiche à partir de 248 000 € et la Rolls-Royce Spectre à partir de 340 000 €.
+
+![Porsche](img/porsche-taycan-turbo-gt.jpg "© Porsche")
+
+Quant au nouveau Tesla Roadster, qui a littéralement décollé lors de sa présentation le 15 octobre 2026, il se réserve déjà en France avec 5 000 € puis 45 000 €, pour une production annoncée en 2028.
+
+![Tesla](img/tesla-roadster-2026.jpg "© Tesla")
+
 
 ## Et vous, laquelle choisiriez-vous ?
 
