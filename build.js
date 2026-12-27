@@ -405,7 +405,7 @@ function buildLang(lang) {
   const latest = feed.filter((a) => !bento.some((s) => s.slug === a.slug)).slice(0, 8).map(miniOf).join('\n');
   page = page.replace('<!--LATEST-->', latest);
   page = page.replace('<!--CLASSEMENT-->', (function(){
-    if (!NOTES_ON || !NOTES.length) return '';
+    if (!HOME_CLASSEMENT_ON || !NOTES_ON || !NOTES.length) return '';
     const PL = { 'Petite citadine': 'Petites citadines', 'SUV familial': 'SUV familiaux' };
     const cards = NOTE_CATS.map((c) => NOTES.filter((n) => n.cat === c)[0]).filter(Boolean).map((n) => {
       const nom = (NOTE_DATA[n.slug] && NOTE_DATA[n.slug].nom) || n.titre || '';
@@ -529,6 +529,7 @@ function loadNotes() {
   }
   return out.sort((a, b) => b.global - a.global);
 }
+const HOME_CLASSEMENT_ON = false; // bloc classement de l'accueil masqué pour le moment
 const NOTES_ON = true; // notes masquées sur le site tant que l'algorithme n'est pas au point
 const NOTES = NOTES_ON ? loadNotes() : [];
 const NOTE_DATA = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'classement-infos.json'), 'utf8')); } catch (e) { return {}; } })();
