@@ -64,7 +64,7 @@ La sortie de GTA VI le 19 novembre 2026, exclusivement sur consoles, a provoqué
 
 ## Jusqu’à presque 2 000 € chez les revendeurs
 
-Cette rareté fait le bonheur des vendeurs tiers, qui passent par les places de marché des grandes enseignes et affichent leurs offres sur les mêmes pages que le stock officiel. Début décembre, une PS5 standard neuve s’affichait ainsi à 1 299,99 € sur la place de marché de la Fnac, soit le double du prix de Sony, une autre a même été repérée à 1 467,51 €, et la PS5 Pro se négociait entre 1 500 € et presque 2 000 €. Rien ne justifie ces prix, puisque la console est strictement la même que celle vendue 649,99 € ou 899,99 € en magasin, et c’est uniquement la spéculation sur la pénurie qui fait monter les enchères.
+Cette rareté fait le bonheur des vendeurs tiers, qui passent par les marketplaces des grandes enseignes et affichent leurs offres sur les mêmes pages que le stock officiel. Début décembre, une PS5 standard neuve s’affichait ainsi à 1 299,99 € sur la marketplace de la Fnac, soit le double du prix de Sony, une autre a même été repérée à 1 467,51 €, et la PS5 Pro se négociait entre 1 500 € et presque 2 000 €. Rien ne justifie ces prix, puisque la console est strictement la même que celle vendue 649,99 € ou 899,99 € en magasin, et c’est uniquement la spéculation sur la pénurie qui fait monter les enchères.
 
 ## Un prix officiel qui grimpe aussi
 
