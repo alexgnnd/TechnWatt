@@ -20,9 +20,10 @@ encadre_titre: Les chiffres
 heure: '09:00'
 image: img/nissan-leaf-hero.jpg
 galerie:
-  - img/nissan-leaf-route.jpg
-  - img/nissan-leaf-planche.jpg
-  - img/nissan-leaf-toit.jpg
+  - img/nissan-leaf-roulage.jpg
+  - img/nissan-leaf-interieur.jpg
+  - img/nissan-leaf-coffre.jpg
+  - img/nissan-leaf-arriere.jpg
 
 infos: Crossover compact · Made in Royaume-Uni
 moins: Une recharge rapide qui s'essouffle tôt, pas de frunk, une garde au toit juste à l'arrière, un freinage peu progressif, un e-Pedal qui ne va pas jusqu'à l'arrêt, des plastiques durs, un prix élevé.
@@ -74,7 +75,7 @@ Quinze ans après avoir ouvert la voie de la voiture électrique grand public, l
 
 ## Au volant
 
-![Nissan](img/nissan-leaf-route.jpg "© Nissan")
+![Nissan](img/nissan-leaf-roulage.jpg "© Nissan")
 
 
 C'est le grand point fort de la nouvelle Leaf, et les essayeurs sont presque unanimes : le confort de suspension est remarquable, avec des irrégularités filtrées en douceur, y compris sur les routes dégradées, grâce notamment à un train arrière multibras plutôt rare dans la catégorie. Seules les jantes de 19 pouces de la finition haute raffermissent un peu les choses sur les gros obstacles. Le moteur de 160 kW, soit 218 ch, et 355 Nm emmène sans peine les quelque 1 900 kg de la voiture, avec un 0 à 100 km/h en 7,6 secondes et une vitesse limitée à 160 km/h. L'insonorisation est jugée bonne à vitesse d'autoroute, même si quelques bruits d'air se font entendre vers 100 km/h selon certains retours. Le tableau se gâte un peu côté précision : la direction manque de rappel, la conduite est décrite comme sérieuse mais sans grand relief, et surtout la pédale de frein se montre peu progressive, avec une transition parfois inégale entre régénération et freins classiques. Quant au mode e-Pedal, il ne permet pas un véritable arrêt complet sur route dégagée, dommage pour les adeptes de la conduite à une pédale !
@@ -89,14 +90,14 @@ Avec 75 kWh utiles, la Leaf revendique jusqu'à 622 km en cycle WLTP, une valeur
 
 ## Écrans et système
 
-![droite:Nissan](img/nissan-leaf-planche.jpg "© Nissan")
+![droite:Nissan](img/nissan-leaf-interieur.jpg "© Nissan")
 
 
 À partir de la finition Engage+, la planche de bord accueille deux grands écrans de 14,3 pouces (36 cm) réunis dans une même dalle, avec le système Android Automotive et Google intégré : Google Maps, la commande vocale Google, le Play Store pour télécharger Spotify, Deezer, YouTube ou Waze, le tout animé par une puce Snapdragon dont la fluidité est saluée par les essayeurs. Le planificateur d'itinéraire avec arrêts recharge fait partie du lot, alors que la finition d'entrée se contente de deux écrans de 12,3 pouces et d'Android Auto et Apple CarPlay sans fil. L'Advance ajoute un affichage tête haute bien pratique. Le système n'est pas exempt de reproches pour autant : l'instrumentation est jugée un peu complexe, le volant regorge de boutons, les commandes de l'e-Pedal et des modes de conduite sont placées loin du conducteur, et les réglages des aides à la conduite se cachent dans un menu peu intuitif. Bonne nouvelle en revanche, la climatisation garde une rangée de touches physiques sous les aérateurs, même si leur dessin manque un peu d'harmonie.
 
 ## Habitacle et coffre
 
-![droite:Nissan](img/nissan-leaf-toit.jpg "© Nissan")
+![droite:Nissan](img/nissan-leaf-coffre.jpg "© Nissan")
 
 
 La finition et les ajustements sont jugés soignés, mais quelques plastiques durs et brillants subsistent, notamment sur la planche de bord et autour des commandes de vitres. À l'avant, les sièges se montrent très confortables, et l'Advance ajoute sièges et volant chauffants ainsi qu'un grand toit vitré à opacification électrique. À l'arrière, c'est plus mitigé : l'espace aux jambes est correct, la place centrale exploitable, mais le plancher est haut, ce qui relève les genoux, et la ligne de toit fuyante réduit la garde au toit, au point que les passagers de plus de 1,80 m frôlent le pavillon ! Le coffre affiche 437 litres en norme VDA, plus qu'une Volkswagen ID.3, et jusqu'à 1 293 litres une fois la banquette rabattue, avec un double plancher en deux parties et un hayon électrique dès l'Advance. Le seuil de chargement reste toutefois haut, l'ouverture moyenne, et il n'y a pas de frunk, le moteur occupant le dessous du capot. La visibilité arrière souffre aussi du hayon très incliné, heureusement compensée par la caméra 360°. La Leaf peut tracter 975 kg et alimenter des appareils électriques grâce à un adaptateur V2L proposé en option.
@@ -107,6 +108,9 @@ Sur ce point, Nissan se montre généreux : dès la finition Engage, la Leaf emb
 
 ## Recharge
 
+![droite:Nissan](img/nissan-leaf-recharge.jpg "© Nissan")
+
+
 En courant continu, la Leaf 75 kWh accepte jusqu'à 150 kW, mais la courbe ne tient pas ses promesses très longtemps : la puissance maximale ne dure que jusqu'à environ 35 % de charge, avant de baisser progressivement, avec même des creux sévères relevés sur certaines bornes. Résultat, les temps mesurés de 10 à 80 % vont de 32 à environ 36 minutes, en ligne avec les 35 minutes annoncées par Nissan à 25 °C, mais un peu lents face aux meilleures concurrentes de 2026. À domicile, le chargeur embarqué de 11 kW refait le plein en courant alternatif en environ 7 h 30, et la voiture est compatible V2G, même si les premières offres françaises ne sont pas attendues avant plusieurs années. Attention, la pompe à chaleur, précieuse en hiver, reste une option facturée 1 000 €.
 
 ## Prix
@@ -114,5 +118,8 @@ En courant continu, la Leaf 75 kWh accepte jusqu'à 150 kW, mais la courbe ne ti
 En France, la Leaf démarre à 35 300 € avec la batterie de 52 kWh et 177 ch en finition Engage, mais la version 75 kWh et 218 ch commence à 40 300 € en Engage, puis passe à 42 100 € en Engage+ et 45 100 € en Advance, avant de culminer à 47 000 € en Evolve. Attention aux premières finitions, qui se passent de pompe à chaleur et de sièges chauffants, deux équipements pourtant précieux en hiver sur une électrique. Nissan indique que la voiture devrait pouvoir bénéficier de la prime énergie CEE d'environ 3 100 € pour les particuliers, ce qui adoucit un peu l'addition. Malgré tout, autour de 43 600 € pour une finition centrale bien équipée, la Leaf se situe dans le haut du panier face aux Renault Mégane E-Tech, Kia EV3 et autres concurrentes chinoises souvent mieux dotées en recharge rapide !
 
 ## Le verdict
+
+![Nissan](img/nissan-leaf-arriere.jpg "© Nissan")
+
 
 Confortable, bien finie et dotée d'une autonomie qui la rend crédible sur les longs trajets, la nouvelle Leaf rattrape enfin son retard technique et offre un équipement très complet avec Google intégré, ProPILOT et caméra 360°. Sa recharge un peu lente, ses places arrière basses de plafond et un prix élevé l'empêchent toutefois de redevenir la référence qu'elle fut, mais pour une famille qui roule beaucoup sur route et privilégie le confort, elle mérite largement un détour en concession !

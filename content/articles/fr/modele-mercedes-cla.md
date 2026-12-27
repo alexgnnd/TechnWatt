@@ -24,6 +24,7 @@ galerie:
   - img/mercedes-cla-avant.jpg
   - img/mercedes-cla-planche.jpg
   - img/mercedes-cla-interieur.jpg
+  - img/mercedes-cla-frunk.jpg
 
 infos: Berline compacte · Made in Allemagne
 moins: Des places arrière étriquées, un coffre à petite ouverture, des commandes tactiles au volant peu pratiques, quelques matériaux légers, une politique d'options et de packs qui fait vite grimper la facture.
@@ -106,6 +107,9 @@ Avec ses 85 kWh utiles, la CLA 250+ promet de 694 à 791 km en cycle WLTP selon 
 C'est la grande nouveauté de cette CLA, et elle tient ses promesses ! La quatrième génération du MBUX tourne désormais sous MB.OS, développé en interne par Mercedes-Benz, avec des mises à jour à distance qui pourront corriger les petits défauts au fil du temps. Face au conducteur, un combiné numérique de 10,25 pouces, au centre, un écran tactile de 14 pouces, et en option, un second écran de 14 pouces pour le passager, l'ensemble formant le MBUX Superscreen. L'assistant vocal, nourri à l'intelligence artificielle générative de Microsoft et de Google, fait l'unanimité ou presque : il répond vite, comprend presque toutes les demandes, et ne livre que de temps en temps une réponse un peu farfelue ! La navigation s'appuie sur Google Maps, planifie les arrêts recharge et prévoit avec justesse le niveau de batterie à l'arrivée, un vrai plus sur les longs trajets. Les critiques visent surtout l'ergonomie tout numérique : la partie droite de l'écran central est loin de la main du conducteur, et les commandes tactiles du volant se révèlent peu pratiques à l'usage.
 
 ## Habitacle et coffre
+
+![droite:Mercedes](img/mercedes-cla-frunk.jpg "© Mercedes")
+
 
 ![Mercedes](img/mercedes-cla-interieur.jpg "© Mercedes")
 

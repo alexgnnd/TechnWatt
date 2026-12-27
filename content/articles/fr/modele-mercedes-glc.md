@@ -31,6 +31,8 @@ galerie:
   - img/mercedes-glc-route.jpg
   - img/mercedes-glc-arriere.jpg
   - img/mercedes-glc-planche.jpg
+  - img/mercedes-glc-coffre.jpg
+  - img/mercedes-glc-frunk.jpg
   - img/mercedes-glc-statique.jpg
 
 sources:
@@ -92,6 +94,9 @@ Mercedes annonce environ 15,8 kWh/100 km en cycle mixte pour le GLC 400 4MATIC, 
 
 ## Autonomie réelle
 
+![Mercedes](img/mercedes-glc-arriere.jpg "© Mercedes")
+
+
 L'homologation promet jusqu'à 715 km avec le pack optionnel dédié à l'autonomie, et environ 673 km dans la configuration standard, mais la réalité se situe plutôt entre 400 et 490 km selon le rythme, la saison et la part d'autoroute. Les relevés les plus favorables tournent autour de 490 km, et un protocole de mesure complet aboutit à 559 km dans de bonnes conditions, alors qu'un essai plus soutenu ramène le rayon d'action vers 450 km. Sur autoroute, avec une recharge de 10 à 80 %, le GLC parcourt environ 280 à 300 km entre deux arrêts, soit près de trois heures de route avant une pause d'une vingtaine de minutes, de quoi rallier Paris à Lyon avec un seul arrêt !
 
 ## Écrans et système
@@ -103,6 +108,9 @@ Le GLC inaugure MB.OS, le nouveau système d'exploitation maison, qui gère auss
 
 ## Habitacle et coffre
 
+![droite:Mercedes](img/mercedes-glc-coffre.jpg "© Mercedes")
+
+
 Avec un empattement de 2,89 mètres, le GLC électrique accueille à l'aise quatre adultes, et les passagers arrière profitent d'un espace généreux pour les jambes comme pour la tête, sous un toit panoramique livré de série dès la première finition. Les sièges avant, certifiés AGR pour le soin apporté au dos, se montrent très confortables. La finition est globalement bonne, mais quelques plastiques fins et une console centrale qui sonne creux détonnent à ce niveau de prix. Le coffre annonce 570 litres et jusqu'à 1 740 litres banquette rabattue, un volume que les mesures indépendantes ramènent à environ 470 litres sous la tablette, et le GLC ajoute un vrai coffre avant de 128 litres, parfait pour les câbles de recharge et même un sac de voyage ! Enfin, il peut tracter jusqu'à 2,4 tonnes, de quoi emmener une caravane sans trembler.
 
 ## Aides à la conduite
@@ -111,7 +119,8 @@ Dès la finition d'entrée, le GLC embarque l'assistant d'angle mort, l'aide au 
 
 ## Recharge
 
-![droite:Mercedes](img/mercedes-glc-arriere.jpg "© Mercedes")
+![droite:Mercedes](img/mercedes-glc-recharge.jpg "© Mercedes")
+
 
 
 En courant continu, le GLC 400 4MATIC accepte jusqu'à 330 kW, et Mercedes annonce 303 km récupérés en 10 minutes ainsi qu'un passage de 10 à 80 % en 22 minutes. Dans la pratique, les mesures donnent un pic autour de 296 kW et une puissance moyenne proche de 195 kW, pour un 10 à 80 % bouclé en 23 minutes, et jusqu'à 26 minutes dans des conditions moins favorables. C'est un excellent résultat, même si le BMW iX3, avec ses 400 kW, fait encore un peu mieux. Petit piège : la compatibilité avec les anciennes bornes en 400 V est facturée en option ! À domicile, le chargeur embarqué de série monte à 11 kW, et 22 kW en option.
