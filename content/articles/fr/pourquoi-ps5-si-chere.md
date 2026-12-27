@@ -44,7 +44,7 @@ encadre_note: ''
 une: false
 une_ordre: 1
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes
@@ -72,11 +72,13 @@ Cette rareté fait le bonheur des vendeurs tiers, qui passent par les places de 
 
 Indépendamment de la pénurie, Sony a augmenté trois fois le prix de sa console depuis 2020, la dernière fois le 2 avril 2026, avec 100 € de plus sur toute la gamme.
 
-| Modèle | Prix de lancement | Prix depuis le 2 avril 2026 | Hausse |
-|---|---|---|---|
-| PS5 édition numérique | 399,99 € | 599,99 € | +200 € |
-| PS5 avec lecteur | 499,99 € | 649,99 € | +150 € |
-| PS5 Pro | 799,99 € | 899,99 € | +100 € |
+| Modèle | Prix actuel |
+|---|---|
+| PS5 édition numérique | 599,99 € (+200 €) |
+| PS5 avec lecteur | 649,99 € (+150 €) |
+| PS5 Pro | 899,99 € (+100 €) |
+
+Hausses calculées par rapport aux prix de lancement de 399,99 €, 499,99 € et 799,99 €.
 
 L’édition numérique a donc pris 50 % depuis son lancement, et Sony n’a annoncé aucune baisse depuis.
 
