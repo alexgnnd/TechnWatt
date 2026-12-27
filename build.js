@@ -404,6 +404,16 @@ function buildLang(lang) {
   page = page.replace('<!--BENTO-->', bentoHtml);
   const latest = feed.filter((a) => !bento.some((s) => s.slug === a.slug)).slice(0, 8).map(miniOf).join('\n');
   page = page.replace('<!--LATEST-->', latest);
+  page = page.replace('<!--CLASSEMENT-->', (function(){
+    if (!NOTES_ON || !NOTES.length) return '';
+    const PL = { 'Petite citadine': 'Petites citadines', 'SUV familial': 'SUV familiaux' };
+    const cards = NOTE_CATS.map((c) => NOTES.filter((n) => n.cat === c)[0]).filter(Boolean).map((n) => {
+      const nom = (NOTE_DATA[n.slug] && NOTE_DATA[n.slug].nom) || n.titre || '';
+      const img = n.image ? `<img src="/${esc(String(n.image).replace(/^\//,''))}" alt="" loading="lazy">` : '';
+      return `<a class="hc-card" href="/${n.slug}"><figure>${img}</figure><div class="hc-b"><span class="hc-cat">${PL[n.cat] || n.cat + 's'}</span><b class="hc-nm">${esc(nom)}</b></div><span class="hc-nt"><small>Note</small>${noteFmt(n.global)}</span></a>`;
+    }).join('');
+    return `<section class="home-block hc-sec" id="classement-accueil" aria-label="Le classement Tech ⓝ Watt"><style>.hc-sec .hc-row{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(230px,1fr);gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:4px 2px 14px}.hc-card{scroll-snap-align:start;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:var(--bg2);color:inherit;text-decoration:none;position:relative;transition:transform .25s}.hc-card:hover{transform:translateY(-3px)}.hc-card figure{margin:0;aspect-ratio:16/10;overflow:hidden;background:var(--line)}.hc-card img{width:100%;height:100%;object-fit:cover;display:block}.hc-b{padding:14px 16px 18px;display:flex;flex-direction:column;gap:6px;padding-right:76px}.hc-cat{align-self:flex-start;font-size:12px;font-weight:700;padding:4px 10px;border-radius:999px;background:var(--vert);color:#fff}.hc-nm{font-size:16px;line-height:1.25}.hc-nt{position:absolute;right:14px;bottom:16px;display:flex;flex-direction:column;align-items:center;font-weight:800;font-size:22px;line-height:1}.hc-nt small{font-size:10px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;opacity:.7;margin-bottom:3px}.hc-intro{margin:-6px 0 14px;color:var(--muted)}@media (prefers-reduced-motion:reduce){.hc-card{transition:none}}</style><div class="wrap"><div class="block-head sh"><h2>Les mieux notées par catégorie</h2><a class="sh-more" href="/classement">Voir le classement</a></div><p class="hc-intro">Les électriques en tête de chaque catégorie, selon l’algorithme Tech ⓝ Watt.</p><div class="hc-row">${cards}</div></div></section>`;
+  })());
   page = page.replace('<!--GSDATA-->', GUIDE && lang === 'fr' ? '<script>window.GSDATA=' + JSON.stringify((GUIDE.sections || []).filter((s) => s.accueil !== false).map((s) => ({ id: s.id, tag: s.tag || '', titre: s.titre || '' }))).replace(/</g, '\\u003c') + ';</script>' : '');
   const allNews = feed.map((a) => {
     const R = RUBS[a.rubrique] || {};
@@ -505,7 +515,7 @@ function applyGuide(page, lang) {
 // ===== Notation des voitures (sur 20) =====
 const NOTE_CRIT = [['autonomie', 'Autonomie'], ['recharge', 'Recharge'], ['espace', 'Espace'], ['confort', 'Confort'], ['conduite', 'Conduite'], ['techno', 'Technologie'], ['prix', 'Prix'], ['securite', 'Sécurité']];
 const NOTE_CATS = ['Petite citadine', 'Citadine', 'SUV urbain', 'Compacte', 'SUV compact', 'Familiale', 'SUV familial'];
-const NOTE_W = {"Petite citadine": [10, 10, 10, 15, 10, 10, 25, 10],  "Citadine": [15, 15, 10, 10, 10, 10, 20, 10],  "SUV urbain": [20, 10, 15, 10, 10, 10, 15, 10],  "Compacte": [20, 10, 15, 10, 10, 10, 15, 10],  "SUV compact": [20, 10, 15, 10, 10, 10, 15, 10],  "Familiale": [15, 15, 20, 15, 5, 10, 10, 10],  "SUV familial": [15, 15, 20, 15, 5, 10, 10, 10]}; // pondération : utilisée pour le calcul, jamais affichée sur le site
+const NOTE_W = {"Petite citadine": [10, 5, 10, 15, 15, 10, 25, 10], "Citadine": [15, 10, 15, 15, 10, 10, 15, 10], "SUV urbain": [15, 10, 15, 15, 10, 10, 15, 10], "Compacte": [15, 15, 15, 15, 10, 10, 10, 10], "SUV compact": [15, 15, 15, 15, 10, 10, 10, 10], "Familiale": [20, 15, 15, 15, 5, 10, 10, 10], "SUV familial": [20, 15, 15, 15, 5, 10, 10, 10]}; // pondération : utilisée pour le calcul, jamais affichée sur le site
 const noteFmt = (n) => (Math.round(n * 10) / 10).toFixed(1).replace('.', ',');
 function loadNotes() {
   const AD = path.join(__dirname, 'content', 'articles', 'fr'); const out = [];
