@@ -5,12 +5,12 @@ note:
   autonomie: 13.9
   recharge: 15.0
   espace: 13.4
-  confort: 13.7
+  confort: 13.6
   conduite: 13.1
-  techno: 13.4
-  prix: 14.8
+  techno: 13.3
+  prix: 14.9
   securite: null
-  globale: 14.0
+  globale: 13.9
 brouillon: false
 categorie: Xpeng
 chapo: Avec un prix de départ à 34 990 € et 245 ch dès la première version, le Xpeng L03 vise directement le Tesla Model Y. Il a des arguments sérieux, et un vrai point faible !

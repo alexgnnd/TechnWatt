@@ -128,5 +128,10 @@
   "nom": "Mercedes GLC",
   "version": "400 4MATIC Business Line / AMG Line 94 kWh",
   "prix": 75225
+ },
+ "modele-volvo-ex60": {
+  "nom": "Volvo EX60",
+  "version": "P10 AWD 91 kWh",
+  "prix": 72300
  }
 }

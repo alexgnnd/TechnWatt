@@ -867,6 +867,11 @@
    "date": "2026-12-27",
    "note": 14.0,
    "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.9,
+   "raison": "Ajout Volvo EX60"
   }
  ],
  "modele-ev2": [
@@ -1264,6 +1269,18 @@
    "date": "2026-12-27",
    "note": 13.4,
    "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
+  }
+ ],
+ "modele-volvo-ex60": [
+  {
+   "date": "2026-12-27",
+   "note": 14.7,
+   "raison": "Ajout Volvo EX60"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.3,
+   "raison": "Ajout Volvo EX60"
   }
  ]
 }

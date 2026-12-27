@@ -26,8 +26,13 @@ chiffres:
 prix: 75 225 €
 prix_note: GLC 400 4MATIC, moyenne des finitions Business Line et AMG Line, avant options
 credit: Mercedes-Benz
-image: ""
-galerie: []
+image: img/mercedes-glc-hero.jpg
+galerie:
+  - img/mercedes-glc-route.jpg
+  - img/mercedes-glc-arriere.jpg
+  - img/mercedes-glc-planche.jpg
+  - img/mercedes-glc-statique.jpg
+
 sources:
   - nom: Mercedes-Benz France (presse)
     url: https://media.mercedes-benz.fr/le-tout-nouveau-glc-electrique-est-disponible-a-la-commande/
@@ -58,9 +63,9 @@ note:
   autonomie: 12.5
   recharge: 13.3
   espace: 14.2
-  confort: 15.2
+  confort: 15.1
   conduite: 15.6
-  techno: 15.4
+  techno: 15.3
   prix: 14.0
   securite: null
   globale: 14.0
@@ -77,6 +82,9 @@ Le GLC est tout simplement le modèle le plus vendu de Mercedes dans le monde, a
 
 ## Au volant
 
+![Mercedes](img/mercedes-glc-route.jpg "© Mercedes")
+
+
 Avec 489 ch et 800 Nm, le GLC 400 4MATIC abat le 0 à 100 km/h en 4,3 secondes, une performance qui ferait rougir bien des sportives, et ce malgré plus de 2,4 tonnes sur la balance ! Pourtant, les essayeurs sont unanimes, ce SUV n'est pas fait pour attaquer mais pour avaler les kilomètres dans un confort ouaté. La suspension pneumatique AIRMATIC, de série sur la Business Line avec les roues arrière directrices, récolte des louanges partout, et le silence à bord est remarquable, avec à peine 64 dB(A) relevés à 130 km/h. Une boîte à deux rapports sur le moteur arrière améliore l'efficience sur autoroute, et le passage du second rapport reste quasiment imperceptible. Les critiques portent plutôt sur la direction, jugée un peu déconnectée, et sur un toucher de pédale de frein assez artificiel, tandis que le mode de récupération automatique se montre parfois indécis, quand le mode une pédale paraît trop brutal à la plupart des essayeurs. Heureusement, les palettes au volant permettent de choisir soi-même parmi quatre niveaux de récupération.
 
 ## Consommation
@@ -88,6 +96,9 @@ Mercedes annonce environ 15,8 kWh/100 km en cycle mixte pour le GLC 400 4MATIC, 
 L'homologation promet jusqu'à 715 km avec le pack optionnel dédié à l'autonomie, et environ 673 km dans la configuration standard, mais la réalité se situe plutôt entre 400 et 490 km selon le rythme, la saison et la part d'autoroute. Les relevés les plus favorables tournent autour de 490 km, et un protocole de mesure complet aboutit à 559 km dans de bonnes conditions, alors qu'un essai plus soutenu ramène le rayon d'action vers 450 km. Sur autoroute, avec une recharge de 10 à 80 %, le GLC parcourt environ 280 à 300 km entre deux arrêts, soit près de trois heures de route avant une pause d'une vingtaine de minutes, de quoi rallier Paris à Lyon avec un seul arrêt !
 
 ## Écrans et système
+
+![droite:Mercedes](img/mercedes-glc-planche.jpg "© Mercedes")
+
 
 Le GLC inaugure MB.OS, le nouveau système d'exploitation maison, qui gère aussi bien l'info-divertissement que la conduite et les aides électroniques, avec des mises à jour à distance. De série, la planche de bord associe un combiné numérique de 10,3 pouces (26 cm) à un écran central de 14 pouces (35,6 cm), avec Apple CarPlay et Android Auto. En option, l'impressionnant Hyperscreen s'étire sur 99,3 cm d'une portière à l'autre, avec un écran passager, un spectacle technologique qui ne fait pas l'unanimité, certains le trouvant franchement envahissant ! L'assistant vocal, dopé à l'intelligence artificielle, est bien noté, et c'est tant mieux, car le reste de l'ergonomie agace : trop de fonctions sont rangées dans des sous-menus, et les surfaces tactiles du volant manquent de précision, au point de distraire le conducteur selon plusieurs essayeurs.
 
@@ -101,6 +112,9 @@ Dès la finition d'entrée, le GLC embarque l'assistant d'angle mort, l'aide au 
 
 ## Recharge
 
+![droite:Mercedes](img/mercedes-glc-arriere.jpg "© Mercedes")
+
+
 En courant continu, le GLC 400 4MATIC accepte jusqu'à 330 kW, et Mercedes annonce 303 km récupérés en 10 minutes ainsi qu'un passage de 10 à 80 % en 22 minutes. Dans la pratique, les mesures donnent un pic autour de 296 kW et une puissance moyenne proche de 195 kW, pour un 10 à 80 % bouclé en 23 minutes, et jusqu'à 26 minutes dans des conditions moins favorables. C'est un excellent résultat, même si le BMW iX3, avec ses 400 kW, fait encore un peu mieux. Petit piège : la compatibilité avec les anciennes bornes en 400 V est facturée en option ! À domicile, le chargeur embarqué de série monte à 11 kW, et 22 kW en option.
 
 ## Prix
@@ -108,5 +122,8 @@ En courant continu, le GLC 400 4MATIC accepte jusqu'à 330 kW, et Mercedes annon
 En France, le GLC 400 4MATIC démarre à 71 900 € en finition Avantgarde Line, déjà bien équipée avec ses jantes de 19 pouces, son toit panoramique, son hayon électrique et ses sièges avant électriques et chauffants. Les deux finitions centrales, Business Line et AMG Line, s'affichent respectivement à 73 900 € et 76 550 €, soit environ 75 200 € en moyenne, tandis que la Business Line Executive culmine à 81 750 €. Depuis juin 2026, Mercedes propose aussi un GLC 250 à propulsion de 354 ch et un GLC 300 4MATIC de 421 ch, avec une batterie de 85 kWh, respectivement à 64 900 € et 68 500 €. Face au BMW iX3, qui démarre à 71 950 € avec une meilleure autonomie et une recharge plus rapide, et au Volvo EX60, affiché à partir de 72 300 €, le GLC joue la carte du confort plutôt que celle des records, et les options font vite grimper la note au-delà de 90 000 € !
 
 ## Le verdict
+
+![Mercedes](img/mercedes-glc-statique.jpg "© Mercedes")
+
 
 Confortable comme une limousine, silencieux, spacieux et doté d'une recharge rapide très efficace, le GLC électrique réussit son passage au courant sans perdre son âme. Il lui manque seulement une ergonomie plus simple et quelques kilomètres d'autonomie pour égaler le BMW iX3, et il faut surtout accepter une facture qui dépasse allègrement les 75 000 € en milieu de gamme !

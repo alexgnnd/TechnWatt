@@ -17,9 +17,14 @@ chiffres:
 credit: Mercedes-Benz
 date: 2025-03-13
 encadre_titre: Les chiffres
-galerie: []
 heure: '09:30'
-image: ""
+image: img/mercedes-cla-hero.jpg
+galerie:
+  - img/mercedes-cla-route.jpg
+  - img/mercedes-cla-avant.jpg
+  - img/mercedes-cla-planche.jpg
+  - img/mercedes-cla-interieur.jpg
+
 infos: Berline compacte · Made in Allemagne
 moins: Des places arrière étriquées, un coffre à petite ouverture, des commandes tactiles au volant peu pratiques, quelques matériaux légers, une politique d'options et de packs qui fait vite grimper la facture.
 plus: Une sobriété record, une autonomie réelle de 500 km et plus, une recharge 800 V très rapide, un confort de grande routière, un MB.OS réactif avec une commande vocale efficace, des aides à la conduite douces et discrètes.
@@ -81,6 +86,9 @@ Première Mercedes à tourner sous MB.OS, le nouveau système d'exploitation mai
 
 ## Au volant
 
+![Mercedes](img/mercedes-cla-route.jpg "© Mercedes")
+
+
 Que les amateurs de sportivité se rassurent, la CLA 250+ n'a rien d'une paresseuse, avec ses 272 ch et ses 335 Nm qui l'emmènent de 0 à 100 km/h en 6,7 secondes et jusqu'à 210 km/h en pointe. Mais les premiers retours de la presse européenne décrivent surtout une grande routière posée, au comportement mûr plutôt que ludique, avec une suspension jugée habilement réglée et un silence de fonctionnement remarquable, les bruits d'air restant très discrets même à allure soutenue. Les essayeurs relèvent toutefois une direction un peu floue autour du point milieu et peu bavarde, une masse d'un peu plus de 2 tonnes qui se fait sentir quand le rythme s'accélère dans les virages, et des pneus larges qui génèrent un bruit de roulement audible sur certains revêtements. Rien de rédhibitoire pour une voiture pensée avant tout pour avaler les kilomètres dans le calme et la douceur !
 
 ## Consommation
@@ -93,9 +101,15 @@ Avec ses 85 kWh utiles, la CLA 250+ promet de 694 à 791 km en cycle WLTP selon 
 
 ## Écrans et système
 
+![droite:Mercedes](img/mercedes-cla-planche.jpg "© Mercedes")
+
+
 C'est la grande nouveauté de cette CLA, et elle tient ses promesses ! La quatrième génération du MBUX tourne désormais sous MB.OS, développé en interne par Mercedes-Benz, avec des mises à jour à distance qui pourront corriger les petits défauts au fil du temps. Face au conducteur, un combiné numérique de 10,25 pouces, au centre, un écran tactile de 14 pouces, et en option, un second écran de 14 pouces pour le passager, l'ensemble formant le MBUX Superscreen. L'assistant vocal, nourri à l'intelligence artificielle générative de Microsoft et de Google, fait l'unanimité ou presque : il répond vite, comprend presque toutes les demandes, et ne livre que de temps en temps une réponse un peu farfelue ! La navigation s'appuie sur Google Maps, planifie les arrêts recharge et prévoit avec justesse le niveau de batterie à l'arrivée, un vrai plus sur les longs trajets. Les critiques visent surtout l'ergonomie tout numérique : la partie droite de l'écran central est loin de la main du conducteur, et les commandes tactiles du volant se révèlent peu pratiques à l'usage.
 
 ## Habitacle et coffre
+
+![Mercedes](img/mercedes-cla-interieur.jpg "© Mercedes")
+
 
 C'est là que la CLA déçoit un peu. À l'avant, les sièges sont jugés très confortables et l'ambiance flatteuse, mais à l'arrière, la ligne de coupé se paie cher : la garde au toit est limitée, l'accès se fait par des portes étroites, et le plancher haut impose une position peu confortable aux adultes, même si la place aux jambes reste correcte. Les vitres arrière ne descendent pas complètement, et le grand toit en verre ne s'ouvre pas et ne dispose d'aucun rideau, ce qui risque de chauffer l'habitacle en plein été. Côté finition, plusieurs essayeurs regrettent des plastiques un peu légers autour des écrans et sur certaines garnitures, pas tout à fait dignes d'une Mercedes à ce prix. Le coffre affiche 405 litres, accessibles par une ouverture plutôt étroite, mais la CLA compense avec un coffre avant de 101 litres, idéal pour ranger les câbles et un ou deux sacs souples !
 
@@ -109,8 +123,14 @@ Grâce à son architecture 800 V, la CLA 250+ accepte jusqu'à 320 kW en courant
 
 ## Prix
 
+![droite:Mercedes](img/mercedes-cla-avant.jpg "© Mercedes")
+
+
 En France, la CLA électrique démarre à 48 050 € avec la petite batterie de 58 kWh et 224 ch, mais la CLA 250+ avec sa batterie de 85 kWh commence à 54 300 € en Progressive Line, puis passe à 55 500 € en Business Line et 59 050 € en AMG Line, avant de culminer à 62 050 € en Business Line Executive. Comme souvent chez Mercedes, la note s'alourdit vite avec les options et les packs : environ 950 € pour l'écran passager, autour de 1 800 € pour le pack MB.DRIVE ASSIST, et l'affichage tête haute ou le système audio réservés aux packs les plus chers. Bien équipée, une CLA 250+ approche facilement les 60 000 €, un tarif élevé face à une Tesla Model 3 Grande Autonomie, même si la Mercedes la dépasse en sobriété et en confort de roulement.
 
 ## Le verdict
+
+![Mercedes](img/mercedes-cla-statique.jpg "© Mercedes")
+
 
 Sobre comme aucune autre, rapide à recharger et d'un confort royal sur longs trajets, la CLA 250+ redéfinit ce qu'une berline électrique premium peut offrir, et son titre de Voiture de l'année n'a rien d'usurpé. Elle conviendra parfaitement aux gros rouleurs et aux couples, à condition d'accepter des places arrière étriquées, un coffre à l'ouverture étroite et une facture qui grimpe vite dès que les packs s'accumulent !

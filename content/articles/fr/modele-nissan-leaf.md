@@ -17,9 +17,13 @@ chiffres:
 credit: Nissan
 date: 2025-12-01
 encadre_titre: Les chiffres
-galerie: []
 heure: '09:00'
-image: ""
+image: img/nissan-leaf-hero.jpg
+galerie:
+  - img/nissan-leaf-route.jpg
+  - img/nissan-leaf-planche.jpg
+  - img/nissan-leaf-toit.jpg
+
 infos: Crossover compact · Made in Royaume-Uni
 moins: Une recharge rapide qui s'essouffle tôt, pas de frunk, une garde au toit juste à l'arrière, un freinage peu progressif, un e-Pedal qui ne va pas jusqu'à l'arrêt, des plastiques durs, un prix élevé.
 plus: Un confort de suspension remarquable, une vraie autonomie sur route, Google intégré fluide, la caméra 360° et le ProPILOT de série, une finition soignée.
@@ -71,6 +75,9 @@ Quinze ans après avoir ouvert la voie de la voiture électrique grand public, l
 
 ## Au volant
 
+![Nissan](img/nissan-leaf-route.jpg "© Nissan")
+
+
 C'est le grand point fort de la nouvelle Leaf, et les essayeurs sont presque unanimes : le confort de suspension est remarquable, avec des irrégularités filtrées en douceur, y compris sur les routes dégradées, grâce notamment à un train arrière multibras plutôt rare dans la catégorie. Seules les jantes de 19 pouces de la finition haute raffermissent un peu les choses sur les gros obstacles. Le moteur de 160 kW, soit 218 ch, et 355 Nm emmène sans peine les quelque 1 900 kg de la voiture, avec un 0 à 100 km/h en 7,6 secondes et une vitesse limitée à 160 km/h. L'insonorisation est jugée bonne à vitesse d'autoroute, même si quelques bruits d'air se font entendre vers 100 km/h selon certains retours. Le tableau se gâte un peu côté précision : la direction manque de rappel, la conduite est décrite comme sérieuse mais sans grand relief, et surtout la pédale de frein se montre peu progressive, avec une transition parfois inégale entre régénération et freins classiques. Quant au mode e-Pedal, il ne permet pas un véritable arrêt complet sur route dégagée, dommage pour les adeptes de la conduite à une pédale !
 
 ## Consommation
@@ -83,9 +90,15 @@ Avec 75 kWh utiles, la Leaf revendique jusqu'à 622 km en cycle WLTP, une valeur
 
 ## Écrans et système
 
+![droite:Nissan](img/nissan-leaf-planche.jpg "© Nissan")
+
+
 À partir de la finition Engage+, la planche de bord accueille deux grands écrans de 14,3 pouces (36 cm) réunis dans une même dalle, avec le système Android Automotive et Google intégré : Google Maps, la commande vocale Google, le Play Store pour télécharger Spotify, Deezer, YouTube ou Waze, le tout animé par une puce Snapdragon dont la fluidité est saluée par les essayeurs. Le planificateur d'itinéraire avec arrêts recharge fait partie du lot, alors que la finition d'entrée se contente de deux écrans de 12,3 pouces et d'Android Auto et Apple CarPlay sans fil. L'Advance ajoute un affichage tête haute bien pratique. Le système n'est pas exempt de reproches pour autant : l'instrumentation est jugée un peu complexe, le volant regorge de boutons, les commandes de l'e-Pedal et des modes de conduite sont placées loin du conducteur, et les réglages des aides à la conduite se cachent dans un menu peu intuitif. Bonne nouvelle en revanche, la climatisation garde une rangée de touches physiques sous les aérateurs, même si leur dessin manque un peu d'harmonie.
 
 ## Habitacle et coffre
+
+![droite:Nissan](img/nissan-leaf-toit.jpg "© Nissan")
+
 
 La finition et les ajustements sont jugés soignés, mais quelques plastiques durs et brillants subsistent, notamment sur la planche de bord et autour des commandes de vitres. À l'avant, les sièges se montrent très confortables, et l'Advance ajoute sièges et volant chauffants ainsi qu'un grand toit vitré à opacification électrique. À l'arrière, c'est plus mitigé : l'espace aux jambes est correct, la place centrale exploitable, mais le plancher est haut, ce qui relève les genoux, et la ligne de toit fuyante réduit la garde au toit, au point que les passagers de plus de 1,80 m frôlent le pavillon ! Le coffre affiche 437 litres en norme VDA, plus qu'une Volkswagen ID.3, et jusqu'à 1 293 litres une fois la banquette rabattue, avec un double plancher en deux parties et un hayon électrique dès l'Advance. Le seuil de chargement reste toutefois haut, l'ouverture moyenne, et il n'y a pas de frunk, le moteur occupant le dessous du capot. La visibilité arrière souffre aussi du hayon très incliné, heureusement compensée par la caméra 360°. La Leaf peut tracter 975 kg et alimenter des appareils électriques grâce à un adaptateur V2L proposé en option.
 
