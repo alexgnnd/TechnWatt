@@ -54,7 +54,7 @@ note:
   espace: 13.8
   confort: 15.2
   conduite: 14.6
-  techno: 14.8
+  techno: 14.6
   prix: 9.6
   securite: null
   globale: 14.2
