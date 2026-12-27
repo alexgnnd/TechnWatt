@@ -86,5 +86,21 @@
  "modele-skoda-elroq": {
   "nom": "Skoda Elroq",
   "version": "Clever 60 58 kWh"
+ },
+ "modele-mercedes-cla": {
+  "nom": "Mercedes CLA",
+  "version": "250+ Business Line / AMG Line 85 kWh"
+ },
+ "modele-nissan-leaf": {
+  "nom": "Nissan Leaf",
+  "version": "75 kWh Engage+ / Advance"
+ },
+ "modele-citroen-e-c5-aircross": {
+  "nom": "Citroën ë-C5 Aircross",
+  "version": "210 ch 73 kWh Plus / Max"
+ },
+ "modele-mercedes-glc": {
+  "nom": "Mercedes GLC",
+  "version": "400 4MATIC Business Line / AMG Line 94 kWh"
  }
 }

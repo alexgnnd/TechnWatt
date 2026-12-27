@@ -49,6 +49,11 @@
    "date": "2026-12-27",
    "note": 15.2,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 15.1,
+   "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
   }
  ],
  "modele-bmw-i3": [
@@ -515,6 +520,11 @@
    "date": "2026-12-27",
    "note": 14.0,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.1,
+   "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
   }
  ],
  "modele-cupra-raval": [
@@ -852,6 +862,11 @@
    "date": "2026-12-27",
    "note": 14.3,
    "raison": "Espace Xpeng L03 : frunk et place arrière"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.0,
+   "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
   }
  ],
  "modele-ev2": [
@@ -1216,6 +1231,39 @@
    "date": "2026-12-27",
    "note": 14.6,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.5,
+   "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
+  }
+ ],
+ "modele-mercedes-cla": [
+  {
+   "date": "2026-12-27",
+   "note": 15.2,
+   "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
+  }
+ ],
+ "modele-mercedes-glc": [
+  {
+   "date": "2026-12-27",
+   "note": 14.0,
+   "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
+  }
+ ],
+ "modele-citroen-e-c5-aircross": [
+  {
+   "date": "2026-12-27",
+   "note": 13.9,
+   "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
+  }
+ ],
+ "modele-nissan-leaf": [
+  {
+   "date": "2026-12-27",
+   "note": 13.4,
+   "raison": "Ajout CLA, Leaf, ë-C5 Aircross, GLC"
   }
  ]
 }

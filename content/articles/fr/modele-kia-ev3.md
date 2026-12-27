@@ -41,11 +41,11 @@ sources:
 note:
   categorie: SUV compact
   autonomie: 13.7
-  recharge: 13.9
-  espace: 15.0
-  confort: 14.7
+  recharge: 14.1
+  espace: 15.3
+  confort: 14.3
   conduite: 14.3
-  techno: 14.3
+  techno: 14.0
   prix: 11.3
   securite: 15.5
   globale: 14.1
