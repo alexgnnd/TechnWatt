@@ -1,106 +1,132 @@
 {
  "modele-id-cross": {
   "nom": "Volkswagen ID. Cross",
-  "version": "Life Edition / Style 52 kWh"
+  "version": "Life Edition / Style 52 kWh",
+  "prix": 36805
  },
  "modele-xpeng-l03": {
   "nom": "Xpeng L03",
-  "version": "Grande Autonomie 71 kWh"
+  "version": "Grande Autonomie 71 kWh",
+  "prix": 40490
  },
  "modele-kia-ev3": {
   "nom": "Kia EV3",
-  "version": "Earth 81,4 kWh"
+  "version": "Earth 81,4 kWh",
+  "prix": 43790
  },
  "modele-bmw-i3": {
   "nom": "BMW i3",
-  "version": "50 xDrive M Sport 108,7 kWh"
+  "version": "50 xDrive M Sport 108,7 kWh",
+  "prix": 69400
  },
  "modele-audi-a2": {
   "nom": "Audi A2 e-tron",
-  "version": "Advanced 52 kWh"
+  "version": "Advanced 52 kWh",
+  "prix": 35630
  },
  "modele-dacia-spring": {
   "nom": "Dacia Spring",
-  "version": "Expression / Journey 27,5 kWh"
+  "version": "Expression / Journey 27,5 kWh",
+  "prix": 15030
  },
  "modele-mg4-urban": {
   "nom": "MG4 Urban",
-  "version": "Premium 54 kWh"
+  "version": "Premium 54 kWh",
+  "prix": 30495
  },
  "modele-cupra-raval": {
   "nom": "Cupra Raval",
-  "version": "Endurance 52 kWh"
+  "version": "Endurance 52 kWh",
+  "prix": 32980
  },
  "modele-id-polo": {
   "nom": "Volkswagen ID. Polo",
-  "version": "Life Edition / Style 52 kWh"
+  "version": "Life Edition / Style 52 kWh",
+  "prix": 34420
  },
  "modele-twingo": {
   "nom": "Renault Twingo",
-  "version": "Evolution / Techno 27,5 kWh"
+  "version": "Evolution / Techno 27,5 kWh",
+  "prix": 16670
  },
  "modele-leapmotor-b03x": {
   "nom": "Leapmotor B03X",
-  "version": "Life 53 kWh"
+  "version": "Life 53 kWh",
+  "prix": 26400
  },
  "modele-ev2": {
   "nom": "Kia EV2",
-  "version": "Earth 61 kWh"
+  "version": "Earth 61 kWh",
+  "prix": 31700
  },
  "modele-id3-neo": {
   "nom": "Volkswagen ID.3 Neo",
-  "version": "Life / Style 58 kWh"
+  "version": "Life / Style 58 kWh",
+  "prix": 36770
  },
  "modele-ioniq-3": {
   "nom": "Hyundai Ioniq 3",
-  "version": "Trend / Vision 61 kWh"
+  "version": "Trend / Vision 61 kWh",
+  "prix": 34430
  },
  "modele-tesla-model-y": {
   "nom": "Tesla Model Y",
-  "version": "Standard Propulsion 62 kWh"
+  "version": "Standard Propulsion 62 kWh",
+  "prix": 37370
  },
  "modele-ix3": {
   "nom": "BMW iX3",
-  "version": "50 xDrive M Sport 108,7 kWh"
+  "version": "50 xDrive M Sport 108,7 kWh",
+  "prix": 78750
  },
  "modele-skoda-epiq": {
   "nom": "Skoda Epiq",
-  "version": "55 Element / Clever 52 kWh"
+  "version": "55 Element / Clever 52 kWh",
+  "prix": 31705
  },
  "modele-kia-ev4": {
   "nom": "Kia EV4",
-  "version": "Earth 81,4 kWh"
+  "version": "Earth 81,4 kWh",
+  "prix": 40760
  },
  "renault-megane-e-tech-2027": {
   "nom": "Renault Megane E-Tech",
-  "version": "Techno / Esprit Alpine 67 kWh"
+  "version": "Techno / Esprit Alpine 67 kWh",
+  "prix": 34170
  },
  "modele-tesla-model-y-premium": {
   "nom": "Tesla Model Y",
-  "version": "Premium Grande Autonomie Propulsion 79 kWh"
+  "version": "Premium Grande Autonomie Propulsion 79 kWh",
+  "prix": 43370
  },
  "modele-tesla-model-3": {
   "nom": "Tesla Model 3",
-  "version": "Premium Grande Autonomie Propulsion 81,5 kWh"
+  "version": "Premium Grande Autonomie Propulsion 81,5 kWh",
+  "prix": 44990
  },
  "modele-skoda-elroq": {
   "nom": "Skoda Elroq",
-  "version": "Clever 60 58 kWh"
+  "version": "Clever 60 58 kWh",
+  "prix": 36810
  },
  "modele-mercedes-cla": {
   "nom": "Mercedes CLA",
-  "version": "250+ Business Line / AMG Line 85 kWh"
+  "version": "250+ Business Line / AMG Line 85 kWh",
+  "prix": 57275
  },
  "modele-nissan-leaf": {
   "nom": "Nissan Leaf",
-  "version": "75 kWh Engage+ / Advance"
+  "version": "75 kWh Engage+ / Advance",
+  "prix": 39980
  },
  "modele-citroen-e-c5-aircross": {
   "nom": "Citroën ë-C5 Aircross",
-  "version": "210 ch 73 kWh Plus / Max"
+  "version": "210 ch 73 kWh Plus / Max",
+  "prix": 40660
  },
  "modele-mercedes-glc": {
   "nom": "Mercedes GLC",
-  "version": "400 4MATIC Business Line / AMG Line 94 kWh"
+  "version": "400 4MATIC Business Line / AMG Line 94 kWh",
+  "prix": 75225
  }
 }
