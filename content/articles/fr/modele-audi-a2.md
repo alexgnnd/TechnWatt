@@ -5,7 +5,7 @@ rubrique: "watt-a-bord"
 date: "2026-12-22"
 heure: "09:00"
 categorie: "Audi"
-infos: "Compacte · 4,32 m"
+infos: "Compacte · Made in Allemagne"
 image: "img/a2-route-avant.jpg"
 credit: "Audi"
 chapo: "Vingt-six ans après l'originale, l'A2 revient en électrique avec la même obsession de l'efficience, et une autonomie qui peut approcher les 650 km sans batterie démesurée !"
@@ -62,7 +62,7 @@ brouillon: false
 - **Un coffre de 396 litres**, qui monte à 1 336 litres banquette rabattue, complété par un petit frunk de 13 litres.
 - **Les limites** : un prix de départ de 38 600 €, bien au-dessus des A1 et Q2 qu'elle remplace.
 
-Présentée à Paris en septembre et produite à Ingolstadt, l'A2 e-tron abandonne l'aluminium et le petit diesel de son ancêtre, mais en garde l'idée fondatrice, celle d'une voiture qui consomme le moins possible, et elle devient avec l'A3 la porte d'entrée de l'univers Audi depuis l'arrêt des A1 et Q2 en juillet 2026.
+Produite à Ingolstadt, l'A2 e-tron abandonne l'aluminium et le petit diesel de son ancêtre, mais en garde l'idée fondatrice, celle d'une voiture qui consomme le moins possible, et elle devient avec l'A3 la porte d'entrée de l'univers Audi en remplaçant les A1 et Q2.
 
 ## Au volant
 
@@ -74,7 +74,7 @@ Toutes les versions sont des propulsions, avec quatre niveaux de puissance qui v
 
 ![droite:Audi](img/a2-route-arriere.jpg "© Audi")
 
-C'est son grand argument, car l'A2 e-tron annonce jusqu'à 649 km WLTP grâce à un gros travail sur l'aérodynamique et le rendement, mais en conduite réelle un essai a relevé au moins 18 kWh/100 km en roulant tranquillement, et la petite batterie se contente de 423 km.
+C'est son grand argument, car l'A2 e-tron annonce jusqu'à 649 km WLTP grâce à un gros travail sur l'aérodynamique et le rendement, mais en conduite réelle, un essai a relevé au moins 18 kWh/100 km même en roulant tranquillement, et la petite batterie se contente de 423 km.
 
 ## Habitacle et coffre
 

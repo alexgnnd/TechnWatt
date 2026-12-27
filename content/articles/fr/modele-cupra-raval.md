@@ -5,7 +5,7 @@ rubrique: "watt-a-bord"
 date: "2026-12-11"
 heure: "09:00"
 categorie: "Cupra"
-infos: "Citadine · 4,05 m"
+infos: "Citadine · Made in Espagne"
 image: "img/cupra-raval-hero.jpg"
 credit: "Cupra"
 chapo: "Avec son look acéré et ses 211 ch, la Cupra Raval veut remettre de l'émotion dans la citadine électrique. Et elle cache un coffre record pour sa taille !"
@@ -62,7 +62,7 @@ brouillon: false
 - **Une recharge de 10 à 80 % en 24 minutes** sur borne rapide.
 - **Les limites** : un prix de 36 100 € et une consommation qui grimpe nettement sur autoroute.
 
-Première citadine électrique de Cupra, la Raval repose sur la nouvelle plateforme électrique des petits modèles du groupe Volkswagen, partagée avec la future ID. Polo. La version Endurance, avec la grande batterie, représente le cœur de gamme.
+Première citadine électrique de Cupra, la Raval repose sur la nouvelle plateforme électrique des petits modèles du groupe Volkswagen, partagée avec la Volkswagen ID. Polo. La version Endurance, avec la grande batterie, représente le cœur de gamme.
 
 ## Au volant
 
@@ -90,7 +90,7 @@ La batterie de 52 kWh accepte jusqu’à 105 kW sur borne rapide, pour un 10 à 
 
 ## Prix
 
-La gamme démarre à 25 995 € avec la petite batterie LFP de 37 kWh et 116 ch, mais la Raval Endurance 52 kWh demande 36 100 €. Seule la version 52 kWh est concernée par la prime CEE mise en avant par Cupra, ce qui réduit la facture selon le profil de l’acheteur.
+La gamme démarre à 25 995 € avec la petite batterie LFP de 37 kWh et 116 ch, mais la Raval Endurance 52 kWh demande 36 100 €. La prime CEE, dont le montant dépend des revenus du ménage, peut ensuite alléger la facture.
 
 ## Verdict
 

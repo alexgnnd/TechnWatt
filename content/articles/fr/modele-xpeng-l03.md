@@ -32,7 +32,7 @@ date: 2026-12-25
 encadre_titre: Les chiffres
 heure: '11:45'
 image: img/xpeng-l03-1.jpg
-infos: SUV coupé · 4,65 m
+infos: SUV familial · Made in Chine
 moins: Coffre de 367 litres seulement, garde au toit limitée à l'arrière, autonomie réelle en retrait sur l'homologation.
 note_affiliation: false
 plus: Prix très agressif, silence de fonctionnement, recharge rapide jusqu'à 236 kW, place aux jambes à l'arrière, équipement généreux.

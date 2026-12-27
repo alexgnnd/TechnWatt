@@ -31,7 +31,7 @@ date: 2026-12-14
 encadre_titre: Les chiffres
 heure: '09:00'
 image: img/vw-id3-neo-1.jpg
-infos: Compacte · 4,26 m
+infos: Compacte · Made in Allemagne
 moins: Prix élevé, coffre de 385 litres avec seuil haut, pas de coffre avant, bruits d'air dès 80 km/h.
 note_affiliation: false
 plus: Consommation de citadine, recharge 10 à 80 % en 22 minutes mesurées, présentation intérieure en net progrès, habitabilité.

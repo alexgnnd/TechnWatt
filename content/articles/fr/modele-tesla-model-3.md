@@ -63,7 +63,7 @@ Plus basse et plus légère que le Model Y, la Model 3 se montre nettement plus 
 
 ## Autonomie et consommation
 
-C’est là que la Model 3 Grande Autonomie Propulsion impressionne, avec une consommation mesurée autour de 13,3 kWh/100 km sur route, soit plus de 600 km d’autonomie théorique, et environ 437 km sur autoroute, de quoi relier Paris à Lyon sans s’arrêter dans de bonnes conditions.
+C’est là que la Model 3 Grande Autonomie Propulsion impressionne, avec une consommation mesurée autour de 13,3 kWh/100 km sur route, soit plus de 600 km d’autonomie théorique, et environ 437 km sur autoroute, de quoi faire presque tout le trajet de Paris à Lyon d’une seule traite.
 
 ## Les versions
 

@@ -5,7 +5,7 @@ rubrique: "watt-a-bord"
 date: "2026-11-27"
 heure: "09:00"
 categorie: "Dacia"
-infos: "Citadine · 3,85 m"
+infos: "Petite citadine · Made in Slovénie"
 image: "img/dacia-spring-2.jpg"
 credit: "Dacia"
 chapo: "Pour sa deuxième génération, la Dacia Spring change tout sauf son nom. Plus grande, plus puissante et mieux finie, elle reste la voiture électrique la moins chère de France !"
@@ -62,7 +62,7 @@ brouillon: false
 - **Une nouvelle plateforme partagée avec la Renault Twingo**, avec un moteur de 80 ch.
 - **Les limites** : une recharge lente en série et une charge rapide réservée en option à la finition Journey.
 
-Fabriquée désormais en Europe, la nouvelle Spring partage sa base technique avec la Renault Twingo électrique, et elle grandit à 3,85 m de long pour 1,74 m de large. Elle se décline en deux finitions, Expression et Journey, avec un moteur unique.
+Fabriquée désormais en Slovénie, à Novo Mesto, sur les mêmes lignes que la Twingo, la nouvelle Spring partage sa base technique avec la Renault Twingo électrique, et elle grandit à 3,85 m de long pour 1,74 m de large. Elle se décline en deux finitions, Expression et Journey, avec un moteur unique.
 
 ## Au volant
 
