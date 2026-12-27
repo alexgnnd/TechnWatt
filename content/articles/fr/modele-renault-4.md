@@ -1,6 +1,6 @@
 ---
 asin: ''
-brouillon: true
+brouillon: false
 categorie: Renault
 chapo: La Renault 4 E-Tech ressuscite la 4L en petit SUV électrique, plus spacieuse que la R5 dont elle reprend la technique, avec un coffre de 420 litres et jusqu'à 415 km d'autonomie homologuée.
 chiffres:

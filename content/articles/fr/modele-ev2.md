@@ -3,10 +3,10 @@ note:
   categorie: SUV urbain
   batterie: '61'
   autonomie: 14.0
-  recharge: 13.0
+  recharge: 13.5
   espace: 13.0
   confort: 14.0
-  conduite: 14.5
+  conduite: 14.0
   techno: 13.5
   prix: 14.0
   securite: 16.0

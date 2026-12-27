@@ -133,5 +133,15 @@
   "nom": "Volvo EX60",
   "version": "P10 AWD 91 kWh",
   "prix": 72300
+ },
+ "modele-renault-5": {
+  "nom": "Renault 5",
+  "version": "Techno 150 ch 52 kWh",
+  "prix": 30370
+ },
+ "modele-renault-4": {
+  "nom": "Renault 4",
+  "version": "Techno 150 ch 52 kWh",
+  "prix": 31870
  }
 }

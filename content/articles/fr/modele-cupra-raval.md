@@ -43,11 +43,11 @@ sources:
 note:
   categorie: Citadine
   autonomie: 13.5
-  recharge: 14.0
-  espace: 15.5
+  recharge: 14.5
+  espace: 16.0
   confort: 13.0
-  conduite: 16.0
-  techno: 14.5
+  conduite: 15.5
+  techno: 14.0
   prix: 13.5
   securite: 16.5
   globale: 14.4

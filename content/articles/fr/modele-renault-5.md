@@ -1,6 +1,6 @@
 ---
 asin: ''
-brouillon: true
+brouillon: false
 categorie: Renault
 chapo: La Renault 5 E-Tech fait revivre la citadine la plus populaire de l'histoire du Losange, avec un look rétro irrésistible, une conduite vive et jusqu'à 430 km d'autonomie homologuée.
 chiffres:

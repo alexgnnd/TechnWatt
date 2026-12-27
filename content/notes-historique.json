@@ -230,6 +230,11 @@
    "date": "2026-12-27",
    "note": 14.5,
    "raison": "Autonomie : consommation mesurée seule, sans correction manuelle"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.4,
+   "raison": "Publication Renault 5 et Renault 4"
   }
  ],
  "modele-id-polo": [
@@ -272,6 +277,11 @@
    "date": "2026-12-27",
    "note": 14.4,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.5,
+   "raison": "Publication Renault 5 et Renault 4"
   }
  ],
  "modele-audi-a2": [
@@ -783,6 +793,11 @@
    "date": "2026-12-27",
    "note": 14.3,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.2,
+   "raison": "Publication Renault 5 et Renault 4"
   }
  ],
  "modele-id3-neo": [
@@ -1021,6 +1036,11 @@
    "date": "2026-12-27",
    "note": 14.1,
    "raison": "Conso moyenne de tous les essais, prix aide déduite, ADAS et multimédia"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.0,
+   "raison": "Publication Renault 5 et Renault 4"
   }
  ],
  "modele-dacia-spring": [
@@ -1356,6 +1376,20 @@
    "date": "2026-12-27",
    "note": 14.3,
    "raison": "Ajout Volvo EX60"
+  }
+ ],
+ "modele-renault-4": [
+  {
+   "date": "2026-12-27",
+   "note": 14.1,
+   "raison": "Publication Renault 5 et Renault 4"
+  }
+ ],
+ "modele-renault-5": [
+  {
+   "date": "2026-12-27",
+   "note": 13.9,
+   "raison": "Publication Renault 5 et Renault 4"
   }
  ]
 }
