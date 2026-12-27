@@ -36,7 +36,6 @@ encadre_titre: Les chiffres
 galerie:
   - img/twingo-planche-cote.jpg
   - img/twingo-planche-detail.jpg
-  - img/twingo-compteur.jpg
   - img/twingo-recharge.jpg
   - img/twingo-profil.jpg
   - img/twingo-arriere.jpg
@@ -123,7 +122,7 @@ Toutes les versions reçoivent deux écrans : 7 pouces derrière le volant, 10,1
 
 ## Aides à la conduite : jusqu'à 24 équipements
 
-La Renault Twingo électrique peut recevoir jusqu'à 24 aides à la conduite, selon la finition et les équipements choisis. On n'attendait pas autant dans une si petite voiture. Régulateur adaptatif capable de s'arrêter et de redémarrer dans les bouchons, maintien dans la voie, freinage d'urgence qui surveille aussi les carrefours, alerte avant d'ouvrir sa portière sur un cycliste, caméra à 360° et aide au stationnement. Le bouton My Safety Switch permet de désactiver d'un coup les aides jugées trop bavardes, et une caméra surveille la vigilance du conducteur.
+La Renault Twingo électrique peut recevoir jusqu'à 24 aides à la conduite, selon la finition et les équipements choisis. Une dotation rare dans une voiture aussi compacte. Régulateur adaptatif capable de s'arrêter et de redémarrer dans les bouchons, maintien dans la voie, freinage d'urgence qui surveille aussi les carrefours, alerte avant d'ouvrir sa portière sur un cycliste, caméra à 360° et aide au stationnement. Le bouton My Safety Switch permet de désactiver d'un coup les aides jugées trop bavardes, et une caméra surveille la vigilance du conducteur.
 
 ![](img/twingo-route-avant.jpg)
 

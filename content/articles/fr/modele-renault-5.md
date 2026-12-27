@@ -17,12 +17,11 @@ chiffres:
   - label: Coffre
     valeur: 326 L
 credit: Renault
-date: 2024-05-31
+date: 2024-10-07
 encadre_note: ''
 encadre_titre: Les chiffres
 galerie:
   - img/r5-profil.jpg
-  - img/r5-arriere.jpg
   - img/r5-detail.jpg
 heure: ''
 image: img/r5-statique.jpg
@@ -60,6 +59,18 @@ une_image: img/r5-roulage.jpg
 une_ordre: 3
 une_texte: Un look rétro, une conduite vive et jusqu'à 430 km d'autonomie homologuée.
 une_titre: 'Renault 5 E-Tech : la légende rebranchée'
+note:
+  categorie: Citadine
+  batterie: '52'
+  autonomie: 14.0
+  recharge: 12.0
+  espace: 13.0
+  confort: 13.5
+  conduite: 15.5
+  techno: 15.0
+  prix: 14.5
+  securite: 14.5
+  globale: 13.9
 ---
 
 ## L’essentiel en 30 secondes
@@ -76,7 +87,7 @@ Il y a des retours plus attendus que d'autres, et celui de la Renault 5 fait par
 
 La R5 E-Tech reprend les éléments qui ont fait le succès de l'originale de 1972 et de la Supercinq qui lui a succédé, avec des phares rectangulaires, des ailes arrière musclées, une prise d'air factice sur le capot qui abrite en réalité l'indicateur de charge et une poupe courte et verticale, mais tout est redessiné avec des proportions modernes, des jantes de 18 pouces et une signature lumineuse en LED qui lui donne une vraie présence dans la circulation. Longue de 3,92 m, elle reste compacte et facile à garer, tout en affichant une carrure plus affirmée que la plupart des citadines, et les teintes vives comme le jaune Pop ou le nouveau Rouge Flamme, associées au toit noir, renforcent encore ce côté jouet pour grands enfants qui explique une bonne part de son succès.
 
-![Renault](img/r5-statique.jpg "© Renault")
+![Renault](img/r5-ville.jpg "© Renault")
 
 ## Au volant
 
@@ -96,7 +107,7 @@ Les 430 km homologués, en hausse de 20 km depuis la mise à jour de l'été 202
 
 ## Écrans et système
 
-La planche de bord associe deux écrans de 10 pouces, l'un pour l'instrumentation et l'autre pour le multimédia OpenR Link, qui repose sur Android Automotive et intègre nativement les services Google, avec Google Maps capable de planifier les arrêts recharge en tenant compte du niveau de batterie et de préconditionner la batterie avant d'arriver sur la borne. Depuis la mise à jour de 2026, l'assistant Gemini remplace Google Assistant, y compris sur les voitures déjà livrées, ce qui permet de dialoguer de façon beaucoup plus naturelle avec la voiture,. Le système se met à jour à distance et se montre réactif, avec une interface claire et des raccourcis physiques pour la climatisation, un vrai plus au quotidien.
+La planche de bord associe deux écrans de 10 pouces, l'un pour l'instrumentation et l'autre pour le multimédia OpenR Link, qui repose sur Android Automotive et intègre nativement les services Google, avec Google Maps capable de planifier les arrêts recharge en tenant compte du niveau de batterie et de préconditionner la batterie avant d'arriver sur la borne. Depuis la mise à jour de 2026, l'assistant Gemini remplace Google Assistant, y compris sur les voitures déjà livrées, ce qui permet de dialoguer de façon beaucoup plus naturelle avec la voiture. Le système se met à jour à distance et se montre réactif, avec une interface claire et des raccourcis physiques pour la climatisation, un vrai plus au quotidien.
 
 ![](img/r5-poste.jpg)
 
@@ -116,7 +127,6 @@ L'habitacle fait la part belle aux matières recyclées, notamment sur la planch
 
 À l'avant, l'espace est généreux et la position de conduite se règle facilement, mais les places arrière se montrent plus justes, avec un espace aux jambes compté pour les grands gabarits et une banquette mieux adaptée à deux adultes qu'à trois sur un long trajet. Le coffre offre 326 litres, un volume correct pour la catégorie mais sans double fond très profond, et les câbles de recharge trouvent leur place sous le plancher.
 
-![](img/r5-coffre.jpg)
 
 ## Recharge
 
