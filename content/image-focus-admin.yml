@@ -1179,6 +1179,6 @@ images:
     zoom: 105
   - src: img/ferrari-luce-avant.jpg
     fit: cover
-    x: 81
+    x: 64
     'y': 47
     zoom: 100
