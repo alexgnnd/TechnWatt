@@ -56,32 +56,11 @@ brouillon: false
 - **157 606 502 €** : c'est le jackpot remporté par une seule grille validée en France le vendredi 11 décembre 2026, l'un des dix plus gros de l'histoire de l'EuroMillions.
 - **Sans limite de budget**, toutes les électriques deviennent possibles, de la petite citadine à l'hypercar à plus de 2 millions d'euros.
 - **Pas besoin de choisir la plus chère** : le rêve, c'est surtout la voiture qui vous fait envie !
-- **À vous de jouer** : indiquez votre électrique de rêve dans le formulaire en bas de l'article.
+- **À vous de jouer** : indiquez votre électrique de rêve dans le formulaire juste en dessous.
 
 ## Un jackpot hors norme
 
 Le 11 décembre 2026, une grille validée en France a coché les cinq bons numéros et les deux étoiles de l'EuroMillions, pour un gain de 157 606 502 €, le dixième plus gros jackpot depuis le lancement du jeu en 2004. De quoi s'offrir n'importe quelle voiture, et même tout un garage ! Alors, en se laissant rêver un instant, quelle électrique choisiriez-vous si cette somme tombait sur votre compte ?
-
-## Le rêve, ce n'est pas forcément la plus chère
-
-Avec 157 millions d'euros en poche, rien n'oblige à rouler en hypercar : le rêve, c'est avant tout la voiture qui vous fait envie, celle qui vous fait de l'œil depuis des mois, quel que soit son prix, et c'est exactement ce que cet article cherche à savoir !
-
-## Et pour ceux qui veulent vraiment se faire plaisir
-
-Pour les autres, le choix ne manque pas. La Ferrari Luce, première Ferrari 100 % électrique, aligne jusqu'à 1 050 ch, un 0 à 100 km/h en 2,5 secondes et 530 km d'autonomie annoncée, à partir de 550 000 €.
-
-![Ferrari](img/ferrari-luce-profil.jpg "© Ferrari")
-
-![Ferrari](img/ferrari-luce-interieur.jpg "© Ferrari")
-
-La Rimac Nevera R, forte de 2 107 ch, reste l'une des voitures électriques les plus rapides de la planète, mais sa production s'est arrêtée en décembre 2026 après seulement 20 exemplaires, il faudra donc la dénicher d'occasion ! La Lucid Air Sapphire combine 1 251 ch et 694 km d'autonomie WLTP pour 252 900 €, la Porsche Taycan Turbo GT s'affiche à partir de 248 000 € et la Rolls-Royce Spectre à partir de 340 000 €.
-
-![Porsche](img/porsche-taycan-turbo-gt.jpg "© Porsche")
-
-Quant au nouveau Tesla Roadster, qui a littéralement décollé lors de sa présentation le 15 octobre 2026, il se réserve déjà en France avec 5 000 € puis 45 000 €, pour une production annoncée en 2028.
-
-![Tesla](img/tesla-roadster-2026.jpg "© Tesla")
-
 
 ## Et vous, laquelle choisiriez-vous ?
 
@@ -128,3 +107,23 @@ h+='</div>';var D=R.slice(-5).reverse().map(function(x){return'<b>'+esc((x[2]||"
 h+='<p class="twv-last">Derniers votes : '+D+'</p>';B.innerHTML=h;
 setTimeout(function(){B.querySelectorAll(".twv-bar i").forEach(function(i){i.style.width=i.getAttribute("data-w")+"%"})},60)}).catch(function(){B.innerHTML='<p class="twv-load">Le classement n’a pas pu être chargé, réessayez dans un instant.</p>'})})();
 </script>
+
+## Le rêve, ce n'est pas forcément la plus chère
+
+Avec 157 millions d'euros en poche, rien n'oblige à rouler en hypercar : le rêve, c'est avant tout la voiture qui vous fait envie, celle qui vous fait de l'œil depuis des mois, quel que soit son prix, et c'est exactement ce que cet article cherche à savoir !
+
+## Et pour ceux qui veulent vraiment se faire plaisir
+
+Pour les autres, le choix ne manque pas. La Ferrari Luce, première Ferrari 100 % électrique, aligne jusqu'à 1 050 ch, un 0 à 100 km/h en 2,5 secondes et 530 km d'autonomie annoncée, à partir de 550 000 €.
+
+![Ferrari](img/ferrari-luce-profil.jpg "© Ferrari")
+
+![Ferrari](img/ferrari-luce-interieur.jpg "© Ferrari")
+
+La Rimac Nevera R, forte de 2 107 ch, reste l'une des voitures électriques les plus rapides de la planète, mais sa production s'est arrêtée en décembre 2026 après seulement 20 exemplaires, il faudra donc la dénicher d'occasion ! La Lucid Air Sapphire combine 1 251 ch et 694 km d'autonomie WLTP pour 252 900 €, la Porsche Taycan Turbo GT s'affiche à partir de 248 000 € et la Rolls-Royce Spectre à partir de 340 000 €.
+
+![Porsche](img/porsche-taycan-turbo-gt.jpg "© Porsche")
+
+Quant au nouveau Tesla Roadster, qui a littéralement décollé lors de sa présentation le 15 octobre 2026, il se réserve déjà en France avec 5 000 € puis 45 000 €, pour une production annoncée en 2028.
+
+![Tesla](img/tesla-roadster-2026.jpg "© Tesla")
