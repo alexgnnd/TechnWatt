@@ -42,8 +42,8 @@ note:
   conduite: 15.0
   techno: 12.8
   prix: 13.0
-  securite: null
-  globale: 13.6
+  securite: 17.0
+  globale: 14.0
 note_affiliation: false
 brouillon: false
 ---
@@ -84,6 +84,10 @@ L’habitabilité figure parmi les points forts de l’Elroq, avec un plancher p
 ![](img/skoda-elroq-coffre.jpg)
 
 Le coffre de 470 litres se situe dans le haut du segment, avec un seuil de chargement bas et une banquette rabattable qui libère jusqu’à 1 580 litres, auxquels s’ajoute un petit coffre avant pour ranger les câbles de recharge.
+
+## Sécurité
+
+L'Elroq a obtenu cinq étoiles à l'Euro NCAP en 2025, avec 90 % pour la protection des adultes, 87 % pour celle des enfants, 77 % pour les usagers vulnérables et 78 % pour les systèmes d'aide, et il dispose d'un système indirect de détection de présence d'enfant à bord. Sur autoroute, le régulateur adaptatif et le Travel Assist de la finition Clever facilitent les longs trajets, et le préconditionnement de la batterie, manuel ou automatique avec la navigation, prépare chaque arrêt recharge.
 
 ## Recharge
 

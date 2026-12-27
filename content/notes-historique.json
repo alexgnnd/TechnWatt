@@ -1411,6 +1411,11 @@
    "date": "2026-12-27",
    "note": 13.6,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.0,
+   "raison": "Elroq : ajout Euro NCAP 5 étoiles"
   }
  ],
  "modele-mercedes-cla": [
