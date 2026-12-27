@@ -99,7 +99,7 @@ En courant continu, la Leaf 75 kWh accepte jusqu'à 150 kW, mais la courbe ne ti
 
 ## Prix
 
-En France, la Leaf démarre à 35 300 € avec la batterie de 52 kWh et 177 ch en finition Engage, mais la version 75 kWh et 218 ch commence à 40 300 € en Engage, puis passe à 42 100 € en Engage+ et 45 100 € en Advance, avant de culminer à 47 000 € en Evolve. Les options font vite grimper la note : 1 000 € pour la pompe à chaleur, 450 € pour le pack hiver (volant et sièges chauffants) sur les finitions qui ne l'ont pas, 1 200 € pour la peinture bicolore et 400 € pour l'adaptateur V2L. Nissan indique que la voiture devrait pouvoir bénéficier de la prime énergie CEE d'environ 3 100 € pour les particuliers, ce qui adoucit un peu l'addition. Malgré tout, autour de 43 600 € pour une finition centrale bien équipée, la Leaf se situe dans le haut du panier face aux Renault Mégane E-Tech, Kia EV3 et autres concurrentes chinoises souvent mieux dotées en recharge rapide !
+En France, la Leaf démarre à 35 300 € avec la batterie de 52 kWh et 177 ch en finition Engage, mais la version 75 kWh et 218 ch commence à 40 300 € en Engage, puis passe à 42 100 € en Engage+ et 45 100 € en Advance, avant de culminer à 47 000 € en Evolve. Attention aux premières finitions, qui se passent de pompe à chaleur et de sièges chauffants, deux équipements pourtant précieux en hiver sur une électrique. Nissan indique que la voiture devrait pouvoir bénéficier de la prime énergie CEE d'environ 3 100 € pour les particuliers, ce qui adoucit un peu l'addition. Malgré tout, autour de 43 600 € pour une finition centrale bien équipée, la Leaf se situe dans le haut du panier face aux Renault Mégane E-Tech, Kia EV3 et autres concurrentes chinoises souvent mieux dotées en recharge rapide !
 
 ## Le verdict
 
