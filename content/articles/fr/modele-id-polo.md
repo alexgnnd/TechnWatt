@@ -10,7 +10,7 @@ note:
   conduite: 13.4
   techno: 14.0
   prix: 8.4
-  securite: 16.6
+  securite: 15.6
   globale: 13.6
 categorie: Volkswagen
 chapo: Le nom le plus connu de Volkswagen après la Golf passe à l'électrique. Et vient chatouiller la Renault 5, prix compris, avec un vrai bagage technologique !

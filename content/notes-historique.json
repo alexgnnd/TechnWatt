@@ -255,6 +255,11 @@
    "date": "2026-12-27",
    "note": 14.0,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.8,
+   "raison": "Euro NCAP décembre 2026 : B03X, ID. Polo, Raval"
   }
  ],
  "modele-id-polo": [
@@ -647,6 +652,11 @@
    "date": "2026-12-27",
    "note": 14.0,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.8,
+   "raison": "Euro NCAP décembre 2026 : B03X, ID. Polo, Raval"
   }
  ],
  "modele-mg4-urban": [
@@ -858,6 +868,11 @@
    "date": "2026-12-27",
    "note": 13.8,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 13.6,
+   "raison": "Euro NCAP décembre 2026 : B03X, ID. Polo, Raval"
   }
  ],
  "modele-id3-neo": [
