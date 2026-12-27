@@ -1,15 +1,15 @@
 ---
-seo_description: "Prix de la PS5 en hausse : pourquoi la console de Sony coûte 650 € en 2026 contre 499 € en 2020. Pénurie de mémoire, IA et hausses successives."
-titre: "Pourquoi la PS5 coûte-t-elle plus cher aujourd’hui qu’à sa sortie ?"
+seo_description: "PS5 introuvable et revendue jusqu’à 2 000 € : pénurie liée à GTA VI, flambée de la mémoire vive et bénéfices records de Sony. À qui profite la crise ?"
+titre: "PS5 hors de prix : à qui profite la crise ?"
 rubrique: "tech-objets"
-date: "2026-12-24"
+date: "2026-12-27"
 heure: "10:00"
 categorie: "Décryptage"
 infos: ""
-image: ""
-credit: ""
+image: "img/ps5-pro-hero.jpg"
+credit: "Sony Interactive Entertainment"
 picto: ""
-chapo: "Une console qui coûte plus cher six ans après sa sortie, c’est du jamais vu ! La PS5 est passée de 499 € à 650 €, et la faute en revient surtout à l’intelligence artificielle."
+chapo: "Introuvable depuis la sortie de GTA VI, revendue au double de son prix, la PS5 n’a jamais été aussi chère. Sony accuse la mémoire vive, mais ses bénéfices records racontent une autre histoire."
 plus: ""
 moins: ""
 reperes:
@@ -49,31 +49,54 @@ brouillon: true
 
 ## L’essentiel en 30 secondes
 
-- **La PS5 avec lecteur est passée de 499,99 € en 2020 à 649,99 €** depuis le 2 avril 2026, et l’édition numérique de 399,99 € à 599,99 €.
-- **La PS5 Pro coûte désormais 899,99 €**, contre 799,99 € auparavant.
-- **La cause principale** : la pénurie de mémoire vive, aspirée par les serveurs d’intelligence artificielle.
-- **Pénurie de Noël** : avec la sortie de GTA VI, la PS5 Pro s’arrache à près de 2 000 € chez certains vendeurs tiers, plus du double de son prix officiel !
+- **La PS5 est en rupture presque partout en France depuis la sortie de GTA VI**, le 19 novembre 2026.
+- **Des vendeurs tiers la proposent au double de son prix**, et la PS5 Pro s’affiche jusqu’à presque 2 000 €.
+- **Le prix officiel a lui aussi grimpé** : 649,99 € avec lecteur, 599,99 € en numérique et 899,99 € pour la Pro.
+- **Sony invoque la flambée de la mémoire vive**, mais sa branche PlayStation enchaîne pourtant les bénéfices records.
 
-## Une hausse sans précédent
+Six ans après sa sortie, la PS5 devrait être une console abordable et disponible partout, comme l’ont été avant elle toutes les PlayStation en fin de carrière. C’est tout l’inverse qui se produit en cette fin d’année 2026, puisque la console est à la fois plus chère qu’à son lancement et quasiment impossible à trouver, au point que certains revendeurs en demandent des sommes folles !
 
-Traditionnellement, une console baisse de prix au fil des années, à mesure que sa fabrication devient moins chère. La PS5 fait exactement l’inverse : après une première hausse en 2022 puis une deuxième au printemps 2025, Sony a ajouté 100 € sur toute la gamme le 2 avril 2026. La version sans lecteur a ainsi pris 50 % depuis son lancement !
+![Sony Interactive Entertainment](img/ps5-pro-produit.jpg "© Sony Interactive Entertainment")
 
-## La mémoire vive, grande coupable
+## GTA VI a vidé les rayons
 
-Les fabricants de mémoire comme Samsung et SK Hynix ont réorienté une grande partie de leur production vers la mémoire à haute bande passante destinée aux serveurs d’intelligence artificielle, plus rentable. Résultat, la mémoire grand public se fait rare et son prix s’envole, alors qu’elle est présente dans presque tous les appareils électroniques, consoles comprises. Le cabinet Gartner table même sur une hausse globale de 47 % du prix de la mémoire vive sur l’année 2026.
+La sortie de GTA VI le 19 novembre 2026, exclusivement sur consoles, a provoqué une ruée sur la PS5, et les trois modèles se sont retrouvés en rupture sur la boutique officielle de Sony comme chez les grandes enseignes. Le PDG de Fnac Darty a même prévenu qu’il n’y aurait pas ou très peu de PS5 d’ici la fin de l’année, et les quelques centaines de consoles remises en vente chaque jour partent en quelques minutes. Au lendemain de Noël, la seule offre au prix officiel repérée était une PS5 numérique à 599,99 € vendue sur invitation par Amazon, une situation qui rappelle les pires heures de la pénurie de 2020.
 
-## Toutes les consoles touchées
+## Jusqu’à presque 2 000 € chez les revendeurs
 
-Microsoft a annoncé une troisième hausse de prix de ses Xbox en un peu plus d’un an, effective au 1er août 2026, en expliquant que ses coûts de mémoire et de stockage avaient été multipliés par plus de 2,5. Nintendo a également relevé le prix de la Switch 2 à partir du 1er septembre 2026.
+Cette rareté fait le bonheur des vendeurs tiers, qui passent par les places de marché des grandes enseignes et affichent leurs offres sur les mêmes pages que le stock officiel. Début décembre, une PS5 standard neuve s’affichait ainsi à 1 299,99 € sur la place de marché de la Fnac, soit le double du prix de Sony, une autre a même été repérée à 1 467,51 €, et la PS5 Pro se négociait entre 1 500 € et presque 2 000 €. Rien ne justifie ces prix, puisque la console est strictement la même que celle vendue 649,99 € ou 899,99 € en magasin, et c’est uniquement la spéculation sur la pénurie qui fait monter les enchères.
 
-## Noël 2026 : la PS5 introuvable
+## Un prix officiel qui grimpe aussi
 
-La sortie de GTA VI a fait exploser la demande, et la console est en rupture de stock chez de nombreuses enseignes. Les vendeurs tiers en profitent : début décembre, une PS5 standard neuve était proposée à 1 299,99 € sur une place de marché, et la PS5 Pro à 1 979 €, soit plus du double de son prix officiel de 899,99 €. Ces prix changent d’un vendeur à l’autre, parfois d’une heure à l’autre, alors mieux vaut patienter que de céder à la panique !
+![Sony Interactive Entertainment](img/ps5-slim-hero.jpg "© Sony Interactive Entertainment")
 
-## Et la suite ?
+Indépendamment de la pénurie, Sony a augmenté trois fois le prix de sa console depuis 2020, la dernière fois le 2 avril 2026, avec 100 € de plus sur toute la gamme.
 
-Selon le fabricant Micron, la pénurie ne devrait pas se résorber avant 2027 au minimum, et le patron de Sony a lui-même prévenu que le prix de la mémoire resterait très élevé lors de l’exercice fiscal 2027. De quoi faire planer une menace sur le prix et la date de sortie de la future PS6 !
+| Modèle | Prix de lancement | Prix depuis le 2 avril 2026 | Hausse |
+|---|---|---|---|
+| PS5 édition numérique | 399,99 € | 599,99 € | +200 € |
+| PS5 avec lecteur | 499,99 € | 649,99 € | +150 € |
+| PS5 Pro | 799,99 € | 899,99 € | +100 € |
+
+L’édition numérique a donc pris 50 % depuis son lancement, et Sony n’a annoncé aucune baisse depuis.
+
+## La mémoire vive, vraie raison ou bon prétexte ?
+
+
+La justification officielle tient en deux mots : mémoire vive. Les fabricants de puces réservent désormais une grande partie de leur production aux serveurs d’intelligence artificielle, bien plus rentables, et la mémoire grand public que la PS5 embarque coûte environ trois fois plus cher qu’à la fin 2025. Microsoft et Nintendo ont d’ailleurs eux aussi augmenté leurs consoles en 2026, ce qui montre que le problème touche bien toute l’industrie.
+
+Les résultats de Sony nuancent pourtant fortement ce discours. Au printemps, le groupe estimait l’impact de la hausse de la mémoire à environ 30 milliards de yens sur l’ensemble de son exercice, une somme modeste pour un géant de cette taille, et la branche PlayStation a ensuite signé deux trimestres de bénéfices records, avec 220 milliards de yens de bénéfice opérationnel entre juillet et septembre 2026, en hausse de 83 % sur un an. Ces records ont été obtenus alors même que les ventes de PS5 reculaient, grâce aux jeux, aux abonnements, aux taux de change et à des remboursements de droits de douane américains.
+
+Sony a donc choisi de répercuter la hausse de ses coûts sur les acheteurs plutôt que de rogner sa marge. Parler d’arnaque serait exagéré, car la hausse de la mémoire est bien réelle, mais la crise sert aussi à maintenir des profits très confortables, sur le dos de joueurs qui n’ont guère d’autre choix pour jouer à GTA VI.
+
+![Sony Interactive Entertainment](img/ps5-pro-hero.jpg "© Sony Interactive Entertainment")
+
+## Faut-il acheter maintenant ?
+
+![Sony Interactive Entertainment](img/ps-portal.jpg "© Sony Interactive Entertainment")
+
+Payer une PS5 au double de son prix à un revendeur reste la pire des options, alors mieux vaut activer les alertes de stock des grandes enseignes et de la boutique de Sony, s’inscrire aux ventes sur invitation et patienter quelques semaines. Il faut aussi bien vérifier sur chaque fiche produit si l’offre vient de l’enseigne elle-même ou d’un vendeur tiers, car les deux cohabitent souvent sur la même page.
 
 ## Verdict
 
-La PS5 n’est pas devenue plus chère parce qu’elle a changé, mais parce que ses composants coûtent beaucoup plus cher à cause de l’explosion de l’intelligence artificielle. Pour ceux qui hésitent, il est peu probable que les prix redescendent rapidement, alors autant profiter des promotions ponctuelles !
+La PS5 est devenue chère et rare à cause d’un enchaînement de facteurs bien réels, entre la flambée de la mémoire vive et l’effet GTA VI, mais ni Sony ni les revendeurs ne se privent d’en profiter. Les joueurs paient la note deux fois, au prix officiel comme chez les spéculateurs, et une console qui prend de la valeur en vieillissant, personne n’aurait parié là-dessus !
