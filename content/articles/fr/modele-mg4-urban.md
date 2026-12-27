@@ -64,34 +64,47 @@ brouillon: false
 
 Alors que la MG4 classique mise sur le dynamisme, la MG4 Urban s’adresse à la raison, avec un format plus long de 11 cm, plus spacieux et nettement moins cher. Elle est couverte par une garantie de 7 ans ou 150 000 km.
 
+
 ## Au volant
 
 ![droite:MG](img/mg4-urban-profil.jpg "© MG")
 
-La version 43 kWh développe 149 ch et la 54 kWh 160 ch, avec un 0 à 100 km/h autour de 9,5 secondes et une vitesse limitée à 160 km/h, ce qui suffit largement au quotidien. Les essayeurs regrettent toutefois une position de conduite perfectible.
+La version 43 kWh développe 149 ch et la 54 kWh 160 ch, avec un 0 à 100 km/h autour de 9,5 secondes et une vitesse limitée à 160 km/h, ce qui suffit largement au quotidien. Contrairement à la MG4 classique, une propulsion tournée vers le plaisir de conduite, l'Urban est une traction qui mise sur la facilité et le confort, avec des sièges à la mousse moelleuse et une console centrale qui permet de bien se caler. Les essayeurs regrettent toutefois une position de conduite perfectible, et la conduite à une pédale se sélectionne depuis l'écran.
 
 ## Autonomie et consommation
 
 ![droite:MG](img/mg4-urban-interieur.jpg "© MG")
 
-Un essai a relevé une consommation comprise entre 12,8 et 14,9 kWh/100 km avec la batterie de 54 kWh, ce qui permet d’approcher les 400 km réels dans de bonnes conditions. La finition Premium perd un peu d’autonomie, avec 405 km WLTP, à cause de ses jantes de 17 pouces.
+C'est l'une des belles surprises de la MG4 Urban, avec des consommations relevées entre 12 et 14,9 kWh/100 km selon les essais avec la batterie de 54 kWh, ce qui permet d'approcher les 400 km réels dans de bonnes conditions. Sur autoroute, un test sur 500 km entre Lyon et Paris a mesuré 21,1 kWh/100 km, soit environ 260 km d'autonomie, ou 180 km de 80 à 10 % de charge. La finition Premium perd un peu d'autonomie, avec 405 km WLTP, à cause de ses jantes de 17 pouces.
 
 ## Habitacle et coffre
 
 ![droite:MG](img/mg4-urban-coffre.jpg "© MG")
 
-C’est le grand argument de la MG4 Urban : son coffre de 480 litres atteint 1 364 litres banquette rabattue, et la place à bord surclasse celle de bien des compactes. La finition reste en revanche basique, avec beaucoup de plastiques durs, comme chez la plupart des concurrentes de ce prix.
+C'est le grand argument de la MG4 Urban : plus longue de 10 centimètres que la MG4 classique, avec 4,5 centimètres d'empattement en plus, elle offre une place à bord qui surclasse celle de bien des compactes, et son coffre de 480 litres, bien carré et qui exploite toute la largeur de la voiture, atteint 1 364 litres banquette rabattue. La finition reste en revanche basique, avec beaucoup de plastiques durs et des sièges en PVC et tissu, comme chez la plupart des concurrentes de ce prix.
+
+## Écrans et système
+
+Le poste de conduite reprend l'ambiance habituelle des MG, avec un combiné numérique de 7 pouces derrière le volant, très lisible mais sans navigation, et un grand écran central, et les essayeurs saluent la simplicité du système multimédia.
 
 ## Équipement
 
-La finition Comfort est déjà bien dotée, alors que la Premium ajoute notamment le volant et les sièges avant chauffants, le siège conducteur électrique et une caméra plus complète, de quoi rendre la vie à bord plus agréable en hiver !
+La finition Comfort est déjà bien dotée, avec la climatisation automatique, la pompe à chaleur, la caméra de recul, le V2L et le chargeur de 11 kW, alors que la Premium ajoute notamment le volant et les sièges avant chauffants, le siège conducteur électrique et une caméra plus complète, de quoi rendre la vie à bord plus agréable en hiver !
+
+## Sécurité et aides à la conduite
+
+La MG4 Urban a obtenu cinq étoiles à l'Euro NCAP, avec notamment 87 % pour la protection des adultes, et elle reçoit de série sept airbags, dont un central, et la suite d'aides MG Pilot, qui comprend le freinage d'urgence, le régulateur adaptatif, le maintien dans la voie, la surveillance des angles morts et l'assistance dans les embouteillages. Bonne idée, ces aides se paramètrent une fois pour toutes en deux clics, ce qui évite les bips intempestifs à chaque démarrage.
 
 ## Recharge
 
-La MG4 Urban accepte 11 kW en courant alternatif et jusqu’à 82 kW sur la petite batterie et 87 kW sur la grande en courant continu, avec un 10 à 80 % en 28 à 30 minutes. C’est correct pour une voiture de ce prix.
+La MG4 Urban accepte 11 kW en courant alternatif et jusqu'à 82 kW sur la petite batterie et 87 kW sur la grande en courant continu, avec un 10 à 80 % en 28 à 30 minutes, une valeur correcte pour une voiture de ce prix.
+
+## Prix
+
+Affichée 24 995 € en finition Comfort 43 kWh, la MG4 Urban est régulièrement proposée sous les 20 000 € avec les offres de MG, soit environ 10 000 € de moins que la MG4 classique, et elle est couverte par une garantie de 7 ans ou 150 000 km.
 
 ## Verdict
 
-![droite:MG](img/mg4-urban-arriere.jpg "© MG")
+La MG4 Urban propose un rapport espace, autonomie et prix difficile à battre, avec en prime une sobriété remarquable et cinq étoiles à l'Euro NCAP, idéal pour une famille au budget serré. Sa finition basique et sa recharge un peu lente sont le prix à payer, et la version Comfort 54 kWh représente le meilleur compromis de la gamme !
 
-La MG4 Urban propose un rapport espace, autonomie et prix difficile à battre, idéal pour une famille au budget serré. La version Comfort 54 kWh représente le meilleur compromis de la gamme !
+![droite:MG](img/mg4-urban-arriere.jpg "© MG")

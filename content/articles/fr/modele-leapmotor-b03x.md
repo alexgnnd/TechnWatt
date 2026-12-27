@@ -62,36 +62,49 @@ brouillon: false
 
 Leapmotor profite de son partenariat avec Stellantis pour s’appuyer sur un réseau de 136 concessions en France, et le B03X, connu sous le nom de A10 en Chine, vise directement les petits SUV électriques européens avec un prix nettement plus bas.
 
+
+## Un petit SUV au style sobre
+
+Long de 4,27 m, le B03X affiche une silhouette de petit SUV robuste, avec une face avant lisse, des barres de toit et une allure globale sobre et moderne, relevée à l'arrière par des feux originaux en forme de visage souriant, que la marque appelle les « Haha Lights ». Connu sous le nom de A10 en Chine, il est le deuxième modèle européen de Leapmotor après le B10, et il profite du réseau Stellantis pour s'implanter.
+
 ## Au volant
 
 ![droite:Leapmotor](img/leapmotor-b03x-route.jpg "© Leapmotor")
 
-Le moteur avant développe 130 kW avec la petite batterie et 145 kW avec la grande, pour un 0 à 100 km/h en 8,6 secondes et une vitesse maximale de 160 km/h. De quoi se montrer à l’aise aussi bien en ville que sur voie rapide !
+Le moteur avant développe 130 kW avec la petite batterie et 145 kW avec la grande, pour un 0 à 100 km/h en 8,6 secondes et une vitesse maximale de 160 km/h, de quoi se montrer à l'aise aussi bien en ville que sur voie rapide. Sur la route, le B03X privilégie clairement le confort, avec un amortissement efficace, une suspension multibras à l'arrière et une insonorisation réussie, mais sa direction manque de consistance et son comportement de rigueur dès que le rythme augmente, avec une adhérence parfois délicate. Trois modes de conduite sont proposés, Comfort, Standard et Sport, mais la conduite à une pédale et les profils de conduite ne s'activent qu'à l'arrêt complet.
 
 ## Autonomie et consommation
 
 ![droite:Leapmotor](img/leapmotor-b03x-arriere.jpg "© Leapmotor")
 
-La grande batterie annonce 382 km WLTP pour une consommation homologuée de 15,5 kWh/100 km, pertes à la recharge comprises. C’est suffisant au quotidien, mais les longs trajets demanderont davantage d’arrêts que chez certains concurrents plus endurants.
+La grande batterie annonce 382 km WLTP pour une consommation homologuée de 15,5 kWh/100 km, pertes à la recharge comprises, et Leapmotor confirme son savoir-faire en matière de gestion de l'énergie, puisque plusieurs essais ont relevé des consommations inférieures à l'homologation, même sur des routes de montagne exigeantes. C'est suffisant au quotidien, mais les longs trajets demanderont davantage d'arrêts que chez certains concurrents plus endurants, surtout en hiver.
 
 ## Écrans et système
 
 ![droite:Leapmotor](img/leapmotor-b03x-interieur.jpg "© Leapmotor")
 
-L’habitacle mise sur le système maison Leap OS 4.0, avec la connectivité smartphone et le pilotage à distance de certaines fonctions. Le poste de conduite est toutefois jugé trop épuré, car presque toutes les commandes passent par l’écran central.
+L'habitacle mise sur le système maison Leap OS 4.0, avec la connectivité smartphone, le pilotage à distance de certaines fonctions et des mises à jour à distance régulières. Le poste de conduite est toutefois jugé trop épuré, car presque toutes les commandes passent par l'écran central, jusqu'au réglage des rétroviseurs extérieurs, et désactiver les aides à la conduite, souvent jugées intrusives, demande plusieurs manipulations.
 
-## Habitacle et coffre
+## Habitacle et équipement
+
+Grâce à son plancher plat et à ses 2,60 m d'empattement, le B03X offre une habitabilité de catégorie supérieure, avec beaucoup de place aux jambes et en hauteur à l'arrière, même si la banquette gagnerait à être un peu moins inclinée. La présentation, bi-ton sur la finition Design, se montre lumineuse et chaleureuse, et les sièges offrent une bonne assise. Dès la finition Life, la dotation comprend la climatisation automatique, les phares à LED, les barres de toit et sept airbags, et la Design ajoute les sièges avant et le volant chauffants, le siège conducteur électrique, les rétroviseurs rabattables électriquement et un système audio à 12 haut-parleurs.
+
+## Coffre
 
 ![droite:Leapmotor](img/leapmotor-b03x-coffre.jpg "© Leapmotor")
 
-Avec 4,27 m de long et 2,60 m d’empattement, le B03X offre une habitabilité correcte, et son coffre de 407 litres est dans la bonne moyenne. Seul bémol relevé lors d’un essai : une tablette de coffre qui ne tient pas vraiment en place.
+Le coffre de 407 litres est dans la bonne moyenne de la catégorie et se montre pratique au quotidien. Seul bémol relevé lors d'un essai : une tablette de coffre qui ne tient pas vraiment en place.
 
 ## Recharge
 
-La grande batterie accepte jusqu’à 133 kW, et un essai a mesuré un 10 à 80 % en 23 minutes avec une puissance moyenne de 107 kW, un très bon résultat pour la catégorie. La petite batterie se limite à 100 kW. Attention, le temps de 16 minutes parfois mis en avant correspond à une recharge de 30 à 80 %.
+La grande batterie accepte jusqu'à 133 kW, et un essai a mesuré un 10 à 80 % en 23 minutes avec une puissance moyenne de 107 kW, un très bon résultat pour la catégorie. La petite batterie se limite à 100 kW, et toutes les versions disposent d'un chargeur embarqué de 11 kW. Attention, le temps de 16 minutes parfois mis en avant correspond à une recharge de 30 à 80 %.
+
+## Prix
+
+Le B03X démarre à 23 400 € en finition Life avec la petite batterie, soit des milliers d'euros de moins que la plupart de ses concurrents européens, et il reste parmi les SUV électriques les plus abordables du marché avec la grande batterie ou la finition Design.
 
 ## Verdict
 
-![droite:Leapmotor](img/leapmotor-b03x-ville.jpg "© Leapmotor")
+Le B03X frappe fort avec un prix difficile à battre, une habitabilité généreuse, une grande sobriété et une recharge efficace, ce qui en fait une bonne affaire pour un usage quotidien. Il faut simplement accepter une autonomie moyenne, un comportement routier peu dynamique, des aides à la conduite agaçantes et une ergonomie entièrement numérique !
 
-Le B03X frappe fort avec un prix difficile à battre et une recharge efficace, ce qui en fait une bonne affaire pour un usage quotidien. Il faut simplement accepter une autonomie moyenne et une ergonomie entièrement numérique !
+![droite:Leapmotor](img/leapmotor-b03x-ville.jpg "© Leapmotor")
