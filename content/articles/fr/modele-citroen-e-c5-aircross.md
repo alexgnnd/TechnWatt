@@ -46,6 +46,18 @@ sources:
   - nom: Electrifying
     url: https://www.electrifying.com/reviews/citroen-reviews/e-c5-aircross/
 brouillon: true
+note:
+  categorie: SUV familial
+  batterie: '73'
+  autonomie: 14.7
+  recharge: 11.0
+  espace: 14.7
+  confort: 15.7
+  conduite: 12.6
+  techno: 12.4
+  prix: 14.7
+  securite: null
+  globale: 13.9
 ---
 
 ## L’essentiel en 30 secondes

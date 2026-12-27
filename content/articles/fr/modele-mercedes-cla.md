@@ -56,6 +56,18 @@ sources:
     url: https://mondial.paris/actualites/auto-news/mercedes-benz-cla-2025-jusqu-a-792-km-d-autonomie-de-luxe-et-de-technologie-43936.html
 titre: "À bord de la Mercedes CLA : la berline qui fait trembler la Model 3 !"
 brouillon: true
+note:
+  categorie: Familiale
+  batterie: '85'
+  autonomie: 16.2
+  recharge: 18.1
+  espace: 12.2
+  confort: 14.0
+  conduite: 14.0
+  techno: 14.8
+  prix: 13.9
+  securite: 17.0
+  globale: 15.2
 ---
 
 ## L’essentiel en 30 secondes

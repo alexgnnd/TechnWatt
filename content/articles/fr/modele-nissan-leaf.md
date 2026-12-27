@@ -46,6 +46,18 @@ sources:
     url: https://www.electrive.com/2025/10/30/first-drive-in-the-nissan-leaf-finally-ready-for-the-mass-market
 titre: "À bord de la Nissan Leaf : la pionnière a-t-elle encore une longueur d'avance ?"
 brouillon: true
+note:
+  categorie: SUV compact
+  batterie: '75'
+  autonomie: 13.9
+  recharge: 12.9
+  espace: 12.3
+  confort: 14.3
+  conduite: 13.3
+  techno: 14.5
+  prix: 12.8
+  securite: null
+  globale: 13.4
 ---
 
 ## L’essentiel en 30 secondes

@@ -52,6 +52,18 @@ sources:
   - nom: Fiches-Auto
     url: https://www.fiches-auto.fr/fiches-techniques/electriques/f-570-mercedes-glc-400-4matic-eq-489-ch-94-kwh.php
 brouillon: true
+note:
+  categorie: SUV familial
+  batterie: '94'
+  autonomie: 12.5
+  recharge: 13.3
+  espace: 14.2
+  confort: 15.2
+  conduite: 15.6
+  techno: 15.4
+  prix: 14.0
+  securite: null
+  globale: 14.0
 ---
 
 ## L’essentiel en 30 secondes
