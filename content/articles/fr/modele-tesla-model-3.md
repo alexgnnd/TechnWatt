@@ -45,6 +45,7 @@ note:
   securite: 16.5
   globale: 14.7
 note_affiliation: false
+choix: true
 brouillon: false
 ---
 

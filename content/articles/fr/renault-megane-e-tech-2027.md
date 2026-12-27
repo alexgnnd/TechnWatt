@@ -12,6 +12,7 @@ note:
   securite: null
   globale: 14.1
 asin: ''
+choix: true
 brouillon: false
 categorie: Renault
 chapo: "Batterie revue, Gemini à bord et recharge accélérée : la Megane E-Tech fait peau neuve. De quoi relancer l'intérêt pour cette compacte électrique ?"

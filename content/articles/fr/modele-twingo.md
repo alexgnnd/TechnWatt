@@ -12,6 +12,7 @@ note:
   securite: 10.0
   globale: 14.6
 asin: ''
+choix: true
 brouillon: false
 categorie: Renault
 chapo: Trente ans après la première, la Twingo retrouve sa bouille de grenouille et passe à l'électrique, avec un prix qui peut descendre sous les 16 000 € une fois la prime déduite !

@@ -1,4 +1,5 @@
 ---
+choix: true
 note:
   categorie: Citadine
   batterie: '52'

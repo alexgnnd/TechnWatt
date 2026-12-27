@@ -535,7 +535,7 @@ const NOTES = NOTES_ON ? loadNotes() : [];
 const NOTE_DATA = (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'classement-infos.json'), 'utf8')); } catch (e) { return {}; } })();
 // Voitures assemblées en France (usine vérifiée)
 const MADE_FR = new Set([]);
-const CHOIX = new Set(['modele-twingo','modele-id-polo','modele-skoda-epiq','renault-megane-e-tech-2027','modele-kia-ev3','modele-tesla-model-3','modele-xpeng-l03']);
+const CHOIX = new Set(fs.readdirSync(path.join(__dirname,'content','articles','fr')).filter((f) => f.endsWith('.md') && /^choix:\s*true\s*$/m.test(fs.readFileSync(path.join(__dirname,'content','articles','fr',f),'utf8').split(/^---\s*$/m)[1] || '')).map((f) => f.replace(/\.md$/, '')));
 // Rapport qualité-prix : note hors prix rapportée au prix aide déduite, comparée à la catégorie (indicateur affiché, n'entre pas dans la note)
 (function(){
   const byCat = {};
