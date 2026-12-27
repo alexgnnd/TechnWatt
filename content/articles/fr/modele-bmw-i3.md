@@ -1,47 +1,8 @@
 ---
-seo_description: "Nouvelle BMW i3 Neue Klasse : notre avis sur la Série 3 électrique. Autonomie jusqu'à 906 km, recharge 400 kW, habitacle et prix."
-titre: "À bord de la nouvelle BMW i3 : plus de 900 km sans recharger ?"
-rubrique: "watt-a-bord"
-date: "2026-10-31"
-heure: "09:00"
-categorie: "BMW"
-infos: "Berline · Made in Munich"
-image: "img/bmw-i3-4.jpg"
-credit: "BMW"
-chapo: "Oubliez le petit monospace d'autrefois : la nouvelle BMW i3 est la Série 3 électrique, avec une autonomie qui dépasse les 900 km. Un chiffre jamais vu en Europe !"
-plus: "Autonomie record, recharge jusqu'à 400 kW, performances, technologie Neue Klasse, plaisir de conduite."
-moins: "Prix très élevé, coffre de 420 litres seulement, transmission intégrale imposée."
-encadre_titre: "Les chiffres"
-chiffres:
-- label: "0 à 100 km/h"
-  valeur: "4,7 à 5,4 s"
-- label: "Puissance"
-  valeur: "374 à 469 ch"
-- label: "Autonomie WLTP"
-  valeur: "710 à 906 km"
-- label: "Recharge DC"
-  valeur: "jusqu'à 400 kW"
-- label: "Longueur"
-  valeur: "4,76 m"
-- label: "Coffre"
-  valeur: "420 L"
-prix: "69 400 €"
-prix_note: "i3 50 xDrive M Sport, avant aides"
-sources:
-  - nom: "BMW Group France"
-    url: "https://www.press.bmwgroup.com/france/article/attachment/T0458651FR/650739"
-  - nom: "Electra"
-    url: "https://www.go-electra.com/fr/newsroom/bmw-i3-electric-price-range-and-400-kw-charging/"
-  - nom: "Automobile Propre"
-    url: "https://www.automobile-propre.com/voitures/bmw-i3-berline/"
-  - nom: "L'argus"
-    url: "https://www.largus.fr/actualite-automobile/prix-bmw-i3-2026-serie-speciale-de-lancement-pour-la-berline-electrique-2207364.html"
-  - nom: "Journal de l’Automobile"
-    url: "https://journalauto.com/constructeurs/essai-bmw-i3-50-xdrive-electron-libre/"
-  - nom: "Caroom"
-    url: "https://www.caroom.fr/blog/la-nouvelle-gamme-de-la-bmw-serie-3-devoile-ses-tarifs-avec-une-version-electrique-annoncee-a-912-km-dautonomie-42879.html"
+choix: true
 note:
   categorie: Familiale
+  batterie: ''
   autonomie: 18.6
   recharge: 17.0
   espace: 11.2
@@ -51,8 +12,49 @@ note:
   prix: 8.0
   securite: null
   globale: 14.6
-note_affiliation: false
 brouillon: false
+categorie: BMW
+chapo: "Oubliez le petit monospace d'autrefois : la nouvelle BMW i3 est la Série 3 électrique, avec une autonomie qui dépasse les 900 km. Un chiffre jamais vu en Europe !"
+chiffres:
+  - label: 0 à 100 km/h
+    valeur: 4,7 à 5,4 s
+  - label: Puissance
+    valeur: 374 à 469 ch
+  - label: Autonomie WLTP
+    valeur: 710 à 906 km
+  - label: Recharge DC
+    valeur: jusqu'à 400 kW
+  - label: Longueur
+    valeur: 4,76 m
+  - label: Coffre
+    valeur: 420 L
+credit: BMW
+date: 2026-10-31
+encadre_titre: Les chiffres
+heure: '09:00'
+image: img/bmw-i3-4.jpg
+infos: Berline · Made in Munich
+moins: Prix très élevé, coffre de 420 litres seulement, transmission intégrale imposée.
+note_affiliation: false
+plus: Autonomie record, recharge jusqu'à 400 kW, performances, technologie Neue Klasse, plaisir de conduite.
+prix: 69 400 €
+prix_note: i3 50 xDrive M Sport, avant aides
+rubrique: watt-a-bord
+seo_description: "Nouvelle BMW i3 Neue Klasse : notre avis sur la Série 3 électrique. Autonomie jusqu'à 906 km, recharge 400 kW, habitacle et prix."
+sources:
+  - nom: BMW Group France
+    url: https://www.press.bmwgroup.com/france/article/attachment/T0458651FR/650739
+  - nom: Electra
+    url: https://www.go-electra.com/fr/newsroom/bmw-i3-electric-price-range-and-400-kw-charging/
+  - nom: Automobile Propre
+    url: https://www.automobile-propre.com/voitures/bmw-i3-berline/
+  - nom: L'argus
+    url: https://www.largus.fr/actualite-automobile/prix-bmw-i3-2026-serie-speciale-de-lancement-pour-la-berline-electrique-2207364.html
+  - nom: Journal de l’Automobile
+    url: https://journalauto.com/constructeurs/essai-bmw-i3-50-xdrive-electron-libre/
+  - nom: Caroom
+    url: https://www.caroom.fr/blog/la-nouvelle-gamme-de-la-bmw-serie-3-devoile-ses-tarifs-avec-une-version-electrique-annoncee-a-912-km-dautonomie-42879.html
+titre: 'À bord de la nouvelle BMW i3 : plus de 900 km sans recharger ?'
 ---
 
 ## L’essentiel en 30 secondes
