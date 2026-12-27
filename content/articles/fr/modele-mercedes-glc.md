@@ -56,7 +56,6 @@ sources:
     url: https://insideevs.de/reviews/817211/mercedes-glc400-elektrisch-test-reichweite-preis/
   - nom: Fiches-Auto
     url: https://www.fiches-auto.fr/fiches-techniques/electriques/f-570-mercedes-glc-400-4matic-eq-489-ch-94-kwh.php
-brouillon: true
 note:
   categorie: SUV familial
   batterie: '94'

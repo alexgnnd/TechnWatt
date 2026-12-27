@@ -49,7 +49,6 @@ sources:
   - nom: Electrive
     url: https://www.electrive.com/2025/10/30/first-drive-in-the-nissan-leaf-finally-ready-for-the-mass-market
 titre: "À bord de la Nissan Leaf : la pionnière a-t-elle encore une longueur d'avance ?"
-brouillon: true
 note:
   categorie: SUV compact
   batterie: '75'

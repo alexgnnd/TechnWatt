@@ -49,7 +49,6 @@ sources:
     url: https://www.autoexpress.co.uk/citroen/c5-aircross/369499/long-term-test-citroen-e-c5-aircross-max-comfort-range-richard-ingram
   - nom: Electrifying
     url: https://www.electrifying.com/reviews/citroen-reviews/e-c5-aircross/
-brouillon: true
 note:
   categorie: SUV familial
   batterie: '73'

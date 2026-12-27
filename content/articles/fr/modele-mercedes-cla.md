@@ -60,7 +60,6 @@ sources:
   - nom: Mondial de l'Auto
     url: https://mondial.paris/actualites/auto-news/mercedes-benz-cla-2025-jusqu-a-792-km-d-autonomie-de-luxe-et-de-technologie-43936.html
 titre: "À bord de la Mercedes CLA : la berline qui fait trembler la Model 3 !"
-brouillon: true
 note:
   categorie: Familiale
   batterie: '85'

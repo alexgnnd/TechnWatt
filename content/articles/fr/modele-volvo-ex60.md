@@ -46,7 +46,6 @@ sources:
   - nom: "Lesvoitures.fr"
     url: "https://lesvoitures.fr/essai-volvo-ex60-p10-awd-suv-electrique/amp/"
 note_affiliation: false
-brouillon: true
 note:
   categorie: SUV familial
   batterie: '91'
