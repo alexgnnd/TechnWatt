@@ -64,38 +64,49 @@ brouillon: false
 
 Fabriquée désormais en Slovénie, à Novo Mesto, sur les mêmes lignes que la Twingo, la nouvelle Spring partage sa base technique avec la Renault Twingo électrique, et elle grandit à 3,85 m de long pour 1,74 m de large. Elle se décline en deux finitions, Expression et Journey, avec un moteur unique.
 
+
+## Une nouvelle silhouette
+
+La Spring change complètement d'allure pour sa deuxième génération, avec une bouille plus affirmée, des feux à LED retravaillés et surtout une carrure bien plus large, puisqu'elle gagne 18 centimètres en largeur, ce qui la rend nettement mieux campée sur ses roues que l'ancienne. Longue de 3,85 m pour 1,74 m de large, elle reste une vraie citadine, facile à garer et à faufiler dans la circulation, mais elle ne ressemble plus à une voiture choisie uniquement pour son prix.
+
 ## Au volant
 
 ![droite:Dacia](img/dacia-spring-1.jpg "© Dacia")
 
-Le moteur de 80 ch et 175 Nm change complètement la donne par rapport à l’ancienne génération, et la Spring peut désormais affronter les voies rapides, avec une vitesse maximale limitée à 130 km/h. Le comportement routier progresse nettement grâce à la nouvelle plateforme !
+Le moteur de 80 ch et 175 Nm change complètement la donne par rapport à l'ancienne génération, et la Spring peut désormais affronter les voies rapides, avec une vitesse maximale limitée à 130 km/h. C'est sur la route que cette nouvelle génération progresse le plus, grâce à la plateforme partagée avec la Twingo et à des pneus de 15 ou 16 pouces qui améliorent à la fois le confort et la stabilité, et la Spring se montre désormais agréable, maniable et rassurante sur les routes secondaires. À vitesse élevée en revanche, les bruits d'air et de roulement deviennent assez présents dans l'habitacle, ce qui rappelle que l'autoroute n'est pas son terrain de prédilection.
 
 ## Autonomie et consommation
 
-Avec 250 km WLTP, la Spring ne promet pas de traverser la France, mais elle se montre remarquablement sobre, et une recharge par semaine suffira à la plupart des utilisateurs. Sa vocation reste clairement urbaine et périurbaine.
+Avec 250 km WLTP, la Spring ne promet pas de traverser la France, mais elle se montre remarquablement sobre en ville et sur route, et une recharge par semaine suffira à la plupart des utilisateurs. Sur autoroute à 130 km/h, la consommation grimpe toutefois près de 20 kWh/100 km, ce qui limite l'autonomie réelle à une centaine de kilomètres entre deux recharges dans ces conditions, et sa vocation reste clairement urbaine et périurbaine.
 
 ## Habitacle et équipement
 
 ![droite:Dacia](img/dacia-spring-planche.jpg "© Dacia")
 
-La présentation gagne en sérieux, même si les matériaux restent basiques. La finition Expression propose la climatisation, les radars de recul et un support de smartphone, alors que la Journey ajoute l’écran tactile de 10,1 pouces, la navigation connectée, l’accès sans clé et la caméra de recul.
+La présentation gagne en sérieux, même si les matériaux restent basiques et que la planche de bord comme les portières se passent d'habillage textile. L'ergonomie est en revanche un modèle de simplicité, avec des commandes de ventilation séparées, des commandes au volant pratiques pour régler l'affichage et un bouton qui coupe d'un geste les aides à la conduite jugées trop bavardes. L'habitabilité progresse aussi, avec une largeur aux épaules mesurée à 1,38 m, et la banquette accueille correctement deux adultes pour des trajets courts.
 
 ![Dacia](img/dacia-spring-habitacle.jpg "© Dacia")
+
+La finition Expression propose la climatisation, les radars de recul et un support de smartphone, alors que la Journey ajoute l'écran tactile de 10,1 pouces, la navigation connectée, Apple CarPlay et Android Auto, l'accès sans clé et la caméra de recul. Il n'y a pas de chargeur de smartphone à induction, et les aides à la conduite se limitent à l'essentiel, avec notamment la reconnaissance des panneaux et l'alerte de franchissement de ligne.
 
 ## Coffre
 
 ![droite:Dacia](img/dacia-spring-coffre.jpg "© Dacia")
 
-C’est l’une des bonnes surprises de cette nouvelle génération, avec un coffre qui atteint jusqu’à 337 litres et 1 283 litres banquette rabattue, une valeur généreuse pour une citadine de cette taille.
+C'est l'une des bonnes surprises de cette nouvelle génération, avec un coffre qui atteint jusqu'à 337 litres et 1 283 litres banquette rabattue, une valeur généreuse pour une citadine de cette taille.
 
 ## Recharge
 
 ![droite:Dacia](img/dacia-spring-6.jpg "© Dacia")
 
-De série, le chargeur embarqué de 6,6 kW permet de passer de 15 à 80 % en 2 h 55 sur une borne murale, et en 9 heures sur une prise classique. La charge rapide de 50 kW, qui ramène le 15 à 80 % à 28 minutes, n’est disponible qu’en option sur la finition Journey. La Spring sait aussi alimenter des appareils grâce à la fonction V2L.
+De série, le chargeur embarqué de 6,6 kW permet de passer de 15 à 80 % en 2 h 55 sur une borne murale, et en 9 heures sur une prise classique, le câble domestique étant proposé en option. La charge rapide de 50 kW, qui ramène le 15 à 80 % à 28 minutes, n'est disponible qu'en option sur la finition Journey, et la Spring sait aussi alimenter des appareils grâce à la fonction V2L.
+
+## Prix
+
+La Spring démarre à 17 900 € en finition Expression et passe à 19 400 € en Journey, des tarifs qui en font toujours l'électrique la moins chère du marché. Fabriquée en Europe, elle devient éligible aux aides à l'achat, et son prix peut descendre nettement sous les 15 000 € selon les revenus du foyer.
 
 ## Verdict
 
-![droite:Dacia](img/dacia-spring-5.jpg "© Dacia")
+La nouvelle Spring devient enfin une vraie voiture, plus large, plus confortable et capable de sortir de la ville, tout en restant l'électrique la moins chère de France. Son autonomie et sa recharge lente en série la cantonnent toutefois à la ville et à la périphérie, mais pour un usage quotidien et urbain, difficile de faire plus malin !
 
-La nouvelle Spring devient enfin une vraie voiture, capable de sortir de la ville, tout en restant l’électrique la moins chère de France. Pour un usage quotidien et urbain, difficile de faire plus malin !
+![droite:Dacia](img/dacia-spring-5.jpg "© Dacia")
