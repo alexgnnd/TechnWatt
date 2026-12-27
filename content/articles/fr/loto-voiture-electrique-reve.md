@@ -1,8 +1,8 @@
 ---
 seo_description: "157 millions d'euros gagnés à l'EuroMillions : sans limite de budget, quelle voiture électrique choisiriez-vous ? De la citadine à l’hypercar, laquelle choisiriez-vous ? Votez !"
-titre: "Si vous gagniez à l'EuroMillions, quelle voiture électrique achèteriez-vous ?"
+titre: "Vous gagnez le jackpot : vous prenez quelle voiture ?"
 rubrique: "watt-actualites"
-date: "2026-12-26"
+date: "2026-12-27"
 heure: "10:00"
 categorie: "Actualités"
 infos: ""
@@ -48,7 +48,7 @@ encadre_note: ''
 une: false
 une_ordre: 1
 note_affiliation: false
-brouillon: true
+brouillon: false
 ---
 
 ## L’essentiel en 30 secondes
@@ -64,7 +64,7 @@ Le 11 décembre 2026, une grille validée en France a coché les cinq bons numé
 
 ## Le rêve, ce n'est pas forcément la plus chère
 
-Avec 157 millions d'euros en poche, rien n'oblige à rouler en hypercar, et beaucoup choisiraient sans doute la voiture qui leur fait de l'œil depuis des mois, mais qu'ils n'osaient pas s'offrir. Une Renault 5 E-Tech pour son look rétro, une Twingo pour la ville, une Tesla Model 3 pour avaler les kilomètres ou un Volvo EX60 pour toute la famille : le rêve se cache parfois dans une voiture tout à fait accessible, et c'est exactement ce que cet article cherche à savoir !
+Avec 157 millions d'euros en poche, rien n'oblige à rouler en hypercar : le rêve, c'est avant tout la voiture qui vous fait envie, celle qui vous fait de l'œil depuis des mois, quel que soit son prix, et c'est exactement ce que cet article cherche à savoir !
 
 ## Et pour ceux qui veulent vraiment se faire plaisir
 
