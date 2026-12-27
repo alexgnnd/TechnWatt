@@ -2,7 +2,7 @@
 seo_description: "Nouvelle Dacia Spring 2027 : notre avis sur la citadine électrique la moins chère. Autonomie, recharge, habitacle, coffre et prix."
 titre: "À bord de la nouvelle Dacia Spring : enfin une vraie voiture ?"
 rubrique: "watt-a-bord"
-date: "2026-11-27"
+date: "2026-11-13"
 heure: "09:00"
 categorie: "Dacia"
 infos: "Petite citadine · Made in Slovénie"

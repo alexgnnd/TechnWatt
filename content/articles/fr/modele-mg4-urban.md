@@ -2,7 +2,7 @@
 seo_description: "MG4 Urban : notre avis sur la compacte électrique à petit prix. Autonomie jusqu'à 416 km, recharge, coffre de 480 litres et prix."
 titre: "À bord de la MG4 Urban : une compacte au prix d'une citadine"
 rubrique: "watt-a-bord"
-date: "2026-11-30"
+date: "2026-05-28"
 heure: "09:00"
 categorie: "MG"
 infos: "Compacte · Made in Chine"

@@ -2,7 +2,7 @@
 seo_description: "Leapmotor B03X : notre avis sur le SUV urbain électrique vendu par Stellantis. Autonomie, recharge, habitacle, coffre et prix."
 titre: "À bord du Leapmotor B03X : le SUV à 23 400 € qui cache bien son jeu"
 rubrique: "watt-a-bord"
-date: "2026-12-03"
+date: "2026-09-11"
 heure: "09:00"
 categorie: "Leapmotor"
 infos: "SUV urbain · 4,27 m"

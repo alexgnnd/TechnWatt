@@ -2,7 +2,7 @@
 seo_description: "Cupra Raval Endurance 52 kWh : notre avis sur la citadine électrique sportive. Autonomie 446 km, recharge, coffre de 441 litres et prix."
 titre: "À bord de la Cupra Raval 52 kWh : la citadine qui se prend pour une GTI"
 rubrique: "watt-a-bord"
-date: "2026-12-11"
+date: "2026-05-13"
 heure: "09:00"
 categorie: "Cupra"
 infos: "Citadine · Made in Espagne"

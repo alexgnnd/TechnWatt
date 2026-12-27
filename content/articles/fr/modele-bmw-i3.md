@@ -2,7 +2,7 @@
 seo_description: "Nouvelle BMW i3 Neue Klasse : notre avis sur la Série 3 électrique. Autonomie jusqu'à 906 km, recharge 400 kW, habitacle et prix."
 titre: "À bord de la nouvelle BMW i3 : plus de 900 km sans recharger ?"
 rubrique: "watt-a-bord"
-date: "2026-12-17"
+date: "2026-10-31"
 heure: "09:00"
 categorie: "BMW"
 infos: "Berline · Made in Munich"

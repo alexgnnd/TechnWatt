@@ -29,7 +29,7 @@ chiffres:
   - label: Places
     valeur: '5'
 credit: Xpeng
-date: 2026-12-25
+date: "2026-11-12"
 encadre_titre: Les chiffres
 heure: '11:45'
 image: img/xpeng-l03-1.jpg

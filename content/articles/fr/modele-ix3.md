@@ -29,7 +29,7 @@ chiffres:
   - label: Coffre
     valeur: 520 L + 58 L
 credit: BMW Group
-date: 2026-11-14
+date: "2026-03-27"
 encadre_note: ''
 encadre_titre: Les chiffres
 galerie: []

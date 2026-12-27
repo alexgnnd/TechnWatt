@@ -2,7 +2,7 @@
 seo_description: "Audi A2 e-tron : notre avis sur la compacte électrique d'Audi. Autonomie jusqu'à 649 km, coffre de 396 litres, recharge, finitions et prix dès 38 600 €."
 titre: "À bord de l'Audi A2 e-tron : la petite Audi qui ne fait rien comme les autres"
 rubrique: "watt-a-bord"
-date: "2026-12-22"
+date: "2026-11-16"
 heure: "09:00"
 categorie: "Audi"
 infos: "Compacte · Made in Allemagne"

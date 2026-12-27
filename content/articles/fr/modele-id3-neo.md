@@ -27,7 +27,7 @@ chiffres:
   - label: Places
     valeur: '5'
 credit: Volkswagen
-date: 2026-12-14
+date: "2026-07-27"
 encadre_titre: Les chiffres
 heure: '09:00'
 image: img/vw-id3-neo-1.jpg

@@ -2,7 +2,7 @@
 seo_description: "Skoda Epiq 55 : notre avis sur le petit SUV électrique. Autonomie 441 km, recharge, habitacle, coffre de 475 litres et prix."
 titre: "À bord du Skoda Epiq 55 : plus de place qu'un SUV plus grand ?"
 rubrique: "watt-a-bord"
-date: "2026-12-07"
+date: "2026-09-13"
 heure: "09:00"
 categorie: "Skoda"
 infos: "SUV urbain · Made in Espagne"
