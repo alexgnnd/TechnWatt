@@ -552,12 +552,12 @@ const CHOIX = new Set(fs.readdirSync(path.join(__dirname,'content','articles','f
     L.reduce((a, n) => (n.qp > a.qp ? n : a)).qpBest = true;
   }
 })();
-const NOTE_HIST_ON = false; // historique masqué tant que l'algorithme n'est pas définitif
-const NOTE_HIST = !NOTE_HIST_ON ? {} : (() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'notes-historique.json'), 'utf8')); } catch (e) { return {}; } })();
+const NOTE_HIST_ON = true; // seules les évolutions dues à l'arrivée de nouvelles entrées sont affichées
+const NOTE_HIST = !NOTE_HIST_ON ? {} : (() => { try { const R = JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'notes-historique.json'), 'utf8')), O = {}; for (const [k, h] of Object.entries(R)) { const i = h.findIndex((e) => e.public); if (i < 1) continue; O[k] = [Object.assign({}, h[i - 1], { raison: 'Note de départ' })].concat(h.slice(i).filter((e) => e.public)); } return O; } catch (e) { return {}; } })();
 const noteVer = (slug) => (NOTE_DATA[slug] && NOTE_DATA[slug].version) || '';
 const noteTrend = (slug) => { const h = NOTE_HIST[slug] || []; if (h.length < 2) return ''; const a = h[h.length - 2].note, b = h[h.length - 1].note; if (a === b) return ''; return `<small class="cl-ev ${b > a ? 'up' : 'dn'}" title="Note précédente : ${noteFmt(a)} (${h[h.length - 2].date.split('-').reverse().join('/')})">${b > a ? '▲' : '▼'} ${noteFmt(a)}</small>`; };
 function noteHistBox(slug) {
-  const h = NOTE_HIST[slug] || []; if (!h.length) return '';
+  const h = NOTE_HIST[slug] || []; if (h.length < 2) return '';
   const mx = 20, pts = h.map((e, i) => [h.length === 1 ? 50 : 8 + i * (84 / (h.length - 1)), 92 - (e.note - 8) / (mx - 8) * 80]);
   const svg = `<svg viewBox="0 0 100 100" preserveAspectRatio="none" class="nh-svg" aria-hidden="true"><polyline points="${pts.map((p) => p.join(',')).join(' ')}" fill="none" stroke="currentColor" stroke-width="2.5" vector-effect="non-scaling-stroke"/>${pts.map((p) => `<circle cx="${p[0]}" cy="${p[1]}" r="2.6"/>`).join('')}</svg>`;
   const rows = h.slice().reverse().map((e, i) => `<li${i === 0 ? ' class="nh-now"' : ''}><b>${noteFmt(e.note)}</b><span>${e.date.split('-').reverse().join('/')}</span><em>${esc(e.raison)}</em></li>`).join('');
