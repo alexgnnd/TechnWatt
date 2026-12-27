@@ -1,42 +1,44 @@
 ---
-seo_description: "157 millions d'euros gagnés à l'EuroMillions : sans limite de budget, quelle voiture électrique choisiriez-vous ? De la citadine à l’hypercar, laquelle choisiriez-vous ? Votez !"
-titre: "Vous gagnez le jackpot : vous prenez quelle voiture ?"
-rubrique: "watt-actualites"
-date: "2026-12-27"
-heure: "10:00"
-categorie: "Actualités"
-infos: ""
-image: "img/ferrari-luce-avant.jpg"
-credit: "Ferrari"
-picto: ""
+une: false
+a_cote: false
+une_ordre: 1
+titre: 'Vous gagnez le jackpot : vous prenez quelle voiture ?!'
+date: 2026-12-27
+heure: '10:00'
+rubrique: watt-actualites
+categorie: Actualités
+infos: ''
+image: img/ferrari-luce-avant.jpg
+credit: Ferrari
+picto: ''
 chapo: "Un Français vient de remporter plus de 157 millions d'euros à l'EuroMillions. Et si c'était vous ? Sans aucune limite de budget, quelle électrique choisiriez-vous ? La plus chère, la plus folle ou tout simplement celle qui vous fait envie depuis longtemps : c'est à vous de voter !"
-plus: ""
-moins: ""
+plus: ''
+moins: ''
 reperes:
-- "157 millions d'euros gagnés en France"
-- "De la citadine à l’hypercar"
-- "Votez pour la vôtre"
+  - 157 millions d'euros gagnés en France
+  - De la citadine à l’hypercar
+  - Votez pour la vôtre
 sources:
-- nom: "FDJ"
-  url: "https://www.fdj.fr/mag/euromillions-un-francais-remporte-157-millions-d-euros"
-- nom: "Tirage-Gagnant"
-  url: "https://tirage-gagnant.com/126193/euromillions-gagnant-157-millions-france-11-decembre-2026/"
-- nom: "Electrive"
-  url: "https://www.electrive.com/2026/11/12/mission-accomplished-rimac-discontinues-nevera-ahead-of-schedule/"
-- nom: "Motorious"
-  url: "https://www.motorious.com/articles/news/rimac-limits-nevera-r-founders-edition-to-ten-ultra-bespoke-hypercars"
-- nom: "Italpassion"
-  url: "https://www.italpassion.fr/voitures/ferrari-luce/"
-- nom: "Automobile Propre (Spectre)"
-  url: "https://www.automobile-propre.com/voitures/rolls-royce-spectre/fiche-technique"
-- nom: "Porsche France"
-  url: "https://www.porsche.com/france/models/taycan/taycan-models/taycan-turbo-gt/"
-- nom: "Automobile Propre (Lucid)"
-  url: "https://www.automobile-propre.com/articles/lucid-air-et-gravity-voici-les-prix-en-france-pour-ces-deux-voitures-electriques-aux-autonomies-xxl/"
-- nom: "Journal de l'Automobile"
-  url: "https://journalauto.com/constructeurs/tesla-fait-decoller-son-roadster/"
-- nom: "Drohnen.de"
-  url: "https://www.drohnen.de/93386/tesla-roadster-voiture-volante-fr/"
+  - nom: FDJ
+    url: https://www.fdj.fr/mag/euromillions-un-francais-remporte-157-millions-d-euros
+  - nom: Tirage-Gagnant
+    url: https://tirage-gagnant.com/126193/euromillions-gagnant-157-millions-france-11-decembre-2026/
+  - nom: Electrive
+    url: https://www.electrive.com/2026/11/12/mission-accomplished-rimac-discontinues-nevera-ahead-of-schedule/
+  - nom: Motorious
+    url: https://www.motorious.com/articles/news/rimac-limits-nevera-r-founders-edition-to-ten-ultra-bespoke-hypercars
+  - nom: Italpassion
+    url: https://www.italpassion.fr/voitures/ferrari-luce/
+  - nom: Automobile Propre (Spectre)
+    url: https://www.automobile-propre.com/voitures/rolls-royce-spectre/fiche-technique
+  - nom: Porsche France
+    url: https://www.porsche.com/france/models/taycan/taycan-models/taycan-turbo-gt/
+  - nom: Automobile Propre (Lucid)
+    url: https://www.automobile-propre.com/articles/lucid-air-et-gravity-voici-les-prix-en-france-pour-ces-deux-voitures-electriques-aux-autonomies-xxl/
+  - nom: Journal de l'Automobile
+    url: https://journalauto.com/constructeurs/tesla-fait-decoller-son-roadster/
+  - nom: Drohnen.de
+    url: https://www.drohnen.de/93386/tesla-roadster-voiture-volante-fr/
 asin: ''
 lien_abord: ''
 galerie: []
@@ -45,10 +47,14 @@ encadre_titre: Les chiffres
 prix: ''
 prix_note: ''
 encadre_note: ''
-une: false
-une_ordre: 1
+une_titre: ''
+une_texte: ''
+une_image: ''
+une_image_ordi: ''
 note_affiliation: false
+note: null
 brouillon: false
+seo_description: "157 millions d'euros gagnés à l'EuroMillions : sans limite de budget, quelle voiture électrique choisiriez-vous ? De la citadine à l’hypercar, laquelle choisiriez-vous ? Votez !"
 ---
 
 ## L’essentiel en 30 secondes
