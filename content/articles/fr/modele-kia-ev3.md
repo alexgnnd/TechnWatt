@@ -48,7 +48,7 @@ note:
   techno: 14.0
   prix: 9.8
   securite: 15.6
-  globale: 14.2
+  globale: 14.0
 note_affiliation: false
 choix: true
 brouillon: false

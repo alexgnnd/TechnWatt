@@ -528,6 +528,11 @@
    "date": "2026-12-27",
    "note": 14.2,
    "raison": "Critères au demi-point"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.0,
+   "raison": "Skoda Elroq : version de référence passée en 85 Plus (77 kWh)"
   }
  ],
  "renault-megane-e-tech-2027": [
@@ -1431,6 +1436,11 @@
    "date": "2026-12-27",
    "note": 14.0,
    "raison": "Elroq : ajout Euro NCAP 5 étoiles"
+  },
+  {
+   "date": "2026-12-27",
+   "note": 14.2,
+   "raison": "Skoda Elroq : version de référence passée en 85 Plus (77 kWh)"
   }
  ],
  "modele-mercedes-cla": [
