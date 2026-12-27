@@ -1,0 +1,85 @@
+// Passe SEO/GEO après la construction du site : un H1 par page, pages article allégées, auteur, alt des images.
+const fs = require('fs'), path = require('path');
+const OUT = path.join(__dirname, 'public'), ART = path.join(__dirname, 'content', 'articles', 'fr');
+const fm = (t) => { const m = t.match(/^---\n([\s\S]*?)\n---/); return m ? m[1] : ''; };
+const val = (f, k) => { const m = f.match(new RegExp('^' + k + ":\\s*['\"]?(.*?)['\"]?\\s*$", 'm')); return m ? m[1] : ''; };
+const slugs = new Map();
+for (const f of fs.readdirSync(ART).filter((x) => x.endsWith('.md'))) {
+  const F = fm(fs.readFileSync(path.join(ART, f), 'utf8'));
+  if (/^brouillon:\s*true/m.test(F)) continue;
+  slugs.set(f.replace(/\.md$/, ''), { choix: /^choix:\s*true/m.test(F), titre: val(F, 'titre').replace(/\\'/g, "'"), chapo: val(F, 'chapo') });
+}
+const escA = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;');
+const H1CSS = (h) => {
+  const css = [...h.matchAll(/<style[^>]*>([\s\S]*?)<\/style>/g)].map((m) => m[1]).join('');
+  const out = [];
+  for (const m of css.matchAll(/([^{}]*\bh3\b[^{}]*)\{([^{}]*)\}/g)) {
+    const sel = m[1].split(',').filter((s) => /\bh3\b/.test(s) && !/@/.test(s)).map((s) => s.replace(/\bh3\b/g, 'h1.a-h1')).join(',');
+    if (sel.trim()) out.push(sel + '{' + m[2] + '}');
+  }
+  return '<style id="seo-h1">' + out.join('') + '</style>';
+};
+
+// Repère l'élément qui porte id="slug" et renvoie [début, fin] en équilibrant ses balises.
+function block(h, id) {
+  const m = new RegExp('<(article|div|section)\\b[^>]*\\bid="' + id + '"[^>]*>').exec(h); if (!m) return null;
+  const tag = m[1], re = new RegExp('<(/?)' + tag + '\\b[^>]*>', 'g'); re.lastIndex = m.index; let d = 0, x;
+  while ((x = re.exec(h))) { d += x[1] ? -1 : 1; if (d === 0) return [m.index, re.lastIndex]; }
+  return null;
+}
+function dropEssais(h, keep) {
+  const ids = [...h.matchAll(/<div class="essai" id="([^"]+)"/g)].map((x) => x[1]).filter((i) => i !== keep);
+  for (const i of ids) { const b = block(h, i); if (b) h = h.slice(0, b[0]) + h.slice(b[1]); }
+  return h;
+}
+let n = 0, gain = 0;
+for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.html'))) {
+  const F = path.join(OUT, f), slug = f.replace(/\.html$/, '');
+  let h = fs.readFileSync(F, 'utf8'); const before = h.length;
+  h = h.replace(/querySelector\('h3'\)/g, "querySelector('h1,h3')");
+  const a = slugs.get(slug);
+  if (a && h.includes(`id="${slug}"`)) {
+    // 1. Pages article : on retire les autres articles complets (le lien vers eux recharge leur propre page).
+    h = h.replace(/<article\b[^>]*\bid="([^"]+)"[^>]*>[\s\S]*?<\/article>/g, (m, id) => (id === slug ? m : ''));
+    // 2. Le titre de l'article devient le H1 (actualités : <article id>, À bord : <div class="essai" id>).
+    const blk = block(h, slug);
+    if (blk) {
+      let inner = h.slice(blk[0], blk[1]);
+      inner = inner.replace(/<h3>([\s\S]*?)<\/h3>/, (a.choix && !inner.includes('class="ch-k"') ? '<span class="ch-k"><i>★</i>Le choix Tech ⓝ Watt</span>' : '') + '<h1 class="a-h1">$1</h1>');
+      // 3. Images de l'article sans texte descriptif : on reprend le titre.
+      inner = inner.replace(/<img alt=""/g, `<img alt="${escA(a.titre)}"`);
+      h = h.slice(0, blk[0]) + inner + h.slice(blk[1]);
+      // Pages À bord : on retire les autres fiches complètes.
+      h = dropEssais(h, slug);
+    }
+    // 4. Auteur identifié dans les données structurées.
+    h = h.replace(/"author":\{"@type":"Organization","name":"TechnWatt","url":"https:\/\/technwatt\.com\/"\}/, '"author":{"@type":"Person","name":"Alex","url":"https://technwatt.com/apropos","worksFor":{"@type":"Organization","name":"Tech ⓝ Watt","url":"https://technwatt.com/"}}');
+    if (h.includes('class="a-h1"')) { h = h.replace('</head>', H1CSS(h) + '</head>'); n++; }
+    // Navigation : depuis une page article allégée, les listes et rubriques s'ouvrent sur l'accueil complet.
+    h = h.replace('</body>', `<script>document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||a.target==='_blank')return;var art=document.getElementById(${JSON.stringify(slug)});if(art&&art.contains(a))return;var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;var self=location.pathname.replace(/\\.html$/,'');var p=u.pathname.replace(/\\.html$/,'');if(p===self&&!u.hash)return;e.preventDefault();e.stopImmediatePropagation();location.href=(p===self?'/':u.pathname)+u.hash;},true);</script></body>`);
+  } else if (!/<h1\b/.test(h)) {
+    // Autres pages : un H1 lisible par Google, discret à l'écran.
+    const t = (h.match(/<title>([^<|]*)/) || [, 'Tech ⓝ Watt'])[1].trim();
+    h = h.replace(/<main\b[^>]*>|<body\b[^>]*>/, (m) => m + `<h1 class="sr-h1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">${t === 'TechnWatt' ? 'Tech ⓝ Watt : la voiture électrique et les nouvelles technologies' : t}</h1>`);
+  }
+  gain += before - h.length;
+  fs.writeFileSync(F, h);
+}
+// 5. Sitemap : date de dernière modification (date de publication à défaut).
+const SM = path.join(OUT, 'sitemap.xml');
+if (fs.existsSync(SM)) {
+  let s = fs.readFileSync(SM, 'utf8');
+  s = s.replace(/<url><loc>https:\/\/technwatt\.com\/([^<]+)<\/loc><\/url>/g, (m, sl) => {
+    const p = path.join(ART, sl + '.md'); if (!fs.existsSync(p)) return m;
+    const d = val(fm(fs.readFileSync(p, 'utf8')), 'date'); return d ? m.replace('</url>', `<lastmod>${d.slice(0, 10)}</lastmod></url>`) : m;
+  });
+  fs.writeFileSync(SM, s);
+}
+// 6. llms.txt : une phrase de résumé par article.
+const LL = path.join(OUT, 'llms.txt');
+if (fs.existsSync(LL)) {
+  let l = fs.readFileSync(LL, 'utf8');
+  l = l.replace(/^- \[([^\]]+)\]\(https:\/\/technwatt\.com\/([^)]+)\)$/gm, (m, t, sl) => { const a = slugs.get(sl); return a && a.chapo ? `${m} : ${a.chapo.replace(/\s+/g, ' ').slice(0, 220)}` : m; });
+  fs.writeFileSync(LL, l);
+}
+console.log(`SEO : ${n} pages article avec H1, ${Math.round(gain / 1024)} Ko retirés au total.`);

@@ -10,44 +10,44 @@
 ## Pages
 - [Toutes les actualités](https://technwatt.com/actualites)
 - [TechnWatt, accueil](https://technwatt.com/)
-- [Vous gagnez le jackpot : vous prenez quelle voiture ?!](https://technwatt.com/loto-voiture-electrique-reve)
-- [PS5 hors de prix : à qui profite la crise ?](https://technwatt.com/pourquoi-ps5-si-chere)
-- [La bague connectée : l’outil santé parfait ?](https://technwatt.com/meilleures-bagues-connectees)
-- [Peut-on acheter une Tesla et détester Elon Musk ?](https://technwatt.com/tesla-elon-musk-acheter)
-- [Fitbit Air : le cadeau santé de dernière minute !](https://technwatt.com/google-fitbit-air)
-- [Voiture électrique d’occasion : ne signez rien avant d’avoir lu ça !](https://technwatt.com/voiture-electrique-occasion)
-- [À bord de l'ID. Cross : le futur best-seller de Volkswagen !](https://technwatt.com/modele-id-cross)
-- [Perdu dans la gamme Roborock ? Suivez le guide !](https://technwatt.com/roborock-gamme)
-- [Les 5 meilleurs écouteurs sans fil à réduction de bruit !](https://technwatt.com/meilleurs-ecouteurs-reduction-de-bruit)
-- [Cadeau de Noël : quel smartphone offrir à moins de 300 € ?](https://technwatt.com/smartphone-moins-de-300-euros)
-- [Voiture électrique en hiver : combien d’autonomie perd-on vraiment ?](https://technwatt.com/voiture-electrique-hiver-autonomie)
-- [L’année Tech 2026 : tout ce qu’il faut retenir !](https://technwatt.com/annee-tech-2026)
-- [L’année Watt 2026 : l’électrique change de dimension !](https://technwatt.com/annee-watt-2026)
-- [À bord de la Megane E-Tech : plus affûtée, mais toujours perfectible](https://technwatt.com/renault-megane-e-tech-2027)
-- [Muse, Dots, Tâches : la guerre des agents IA est lancée !](https://technwatt.com/guerre-agents-ia)
-- [Xiaomi YU7 : le SUV électrique le plus attendu de 2027 !](https://technwatt.com/xiaomi-yu7)
-- [OpenDisplay : un écran e-paper connecté pour piloter toute la maison](https://technwatt.com/opendisplay-domotique)
-- [Votre voiture électrique peut-elle vraiment réduire votre facture d’électricité ?](https://technwatt.com/v2g-renault-edf)
-- [2027, l'année des lunettes connectées !](https://technwatt.com/lunettes-connectees-2027)
-- [Citroën ë-C3 : deux ans de galères… et une révélation !](https://technwatt.com/citroen-e-c3-deux-ans)
-- [Muse Charm : l'IA de Meta dans la poche](https://technwatt.com/muse-charm)
-- [Des lunettes Meta pour conduire sa Mercedes](https://technwatt.com/mercedes-lunettes-meta)
-- [FSD de Tesla : la France dit oui](https://technwatt.com/tesla-conduite-assistee-france)
-- [Switch 2 : la nouvelle version en promo !](https://technwatt.com/switch-2-promo)
-- [Recharger sur une prise 220 V](https://technwatt.com/cable-220v)
-- [Top 10 des nouveautés 2027](https://technwatt.com/modeles-attendus-2027)
-- [Apple voit rouge !](https://technwatt.com/apple-red-2026)
-- [Un cadre photo de poche !](https://technwatt.com/insta360-toast)
-- [Galaxy A18 : fait pour durer](https://technwatt.com/samsung-galaxy-a18)
-- [Rouler au soleil : panneaux, batterie domestique et recharge, le vrai calcul](https://technwatt.com/solaire-batterie-recharge)
-- [XPeng P7 : la berline électrique arrive en Europe en 2027 !](https://technwatt.com/actu-xpeng-p7)
-- [Android recule : sa plus faible part de marché pour un troisième trimestre](https://technwatt.com/android-t3-2026)
-- [Siri AI absent des iPhone en France : le DMA expliqué simplement](https://technwatt.com/dma-siri-ai-apple)
-- [JMGO PicoFlix : le vidéoprojecteur portable qui fait presque tout bien](https://technwatt.com/essai-jmgo-picoflix)
-- [À bord de la Kia EV4 : la compacte qui dépasse les 600 km](https://technwatt.com/modele-kia-ev4)
-- [GTA VI : des électriques partout à Vice City, et des bornes de recharge](https://technwatt.com/gta-vi)
-- [ID. Polo GTI Clubsport : 2 baquets, 1 arceau, 0 compromis !](https://technwatt.com/id-polo-gti-clubsport)
-- [Audi A2 e-tron : le retour de la compacte culte !](https://technwatt.com/actu-audi-a2)
+- [Vous gagnez le jackpot : vous prenez quelle voiture ?!](https://technwatt.com/loto-voiture-electrique-reve) : Un Français vient de remporter plus de 157 millions d'euros à l'EuroMillions. Et si c'était vous ? Sans aucune limite de budget, quelle électrique choisiriez-vous ? La plus chère, la plus folle ou tout simplement celle q
+- [PS5 hors de prix : à qui profite la crise ?](https://technwatt.com/pourquoi-ps5-si-chere) : Introuvable depuis la sortie de GTA VI, revendue au double de son prix, la PS5 n’a jamais été aussi chère. Sony accuse la mémoire vive, mais ses bénéfices records racontent une autre histoire.
+- [La bague connectée : l’outil santé parfait ?](https://technwatt.com/meilleures-bagues-connectees) : Plus discrets qu’une montre et faciles à garder jour et nuit, la bague et le bracelet sans écran veulent devenir vos meilleurs alliés santé. Mais lesquels sont vraiment fiables, et faut-il payer un abonnement ?
+- [Peut-on acheter une Tesla et détester Elon Musk ?](https://technwatt.com/tesla-elon-musk-acheter) : Les Tesla restent parmi les électriques les plus efficientes du marché, mais leur patron divise comme jamais. Entre admiration, malaise et rancœur, que pèse vraiment l’homme dans le choix de la voiture ?
+- [Fitbit Air : le cadeau santé de dernière minute !](https://technwatt.com/google-fitbit-air) : Encore un cadeau à trouver avant Noël ? Pas d’écran, à peine 12 grammes au poignet et moins de 100 € : le Fitbit Air de Google ressemble davantage à un « bijou » qu’à un gadget, sans rien sacrifier au suivi de la santé. 
+- [Voiture électrique d’occasion : ne signez rien avant d’avoir lu ça !](https://technwatt.com/voiture-electrique-occasion) : Une électrique d’occasion peut être une affaire en or… ou un vrai piège, et tout se joue sur quelques vérifications que la plupart des acheteurs oublient. État de la batterie, garantie, câbles, nouvelle prime : les bons 
+- [À bord de l'ID. Cross : le futur best-seller de Volkswagen !](https://technwatt.com/modele-id-cross) : Le T-Cross passe à l'électrique sans changer de recette, avec un vrai coffre, de vrais boutons et une batterie de 52 kWh qui promet plus de 400 km. Reste à digérer le prix !
+- [Perdu dans la gamme Roborock ? Suivez le guide !](https://technwatt.com/roborock-gamme) : Saros, Qrevo, Curv, Edge, Flow… impossible de s'y retrouver dans la gamme Roborock ! Voici enfin un guide clair pour choisir le bon robot aspirateur laveur selon son logement et son budget.
+- [Les 5 meilleurs écouteurs sans fil à réduction de bruit !](https://technwatt.com/meilleurs-ecouteurs-reduction-de-bruit) : Couper le bruit du métro, de l’open space ou de l’avion d’une simple pression : les écouteurs à réduction de bruit active sont devenus incontournables ! AirPods Pro 3, Sony, Bose, Samsung et une alternative à moins de 10
+- [Cadeau de Noël : quel smartphone offrir à moins de 300 € ?](https://technwatt.com/smartphone-moins-de-300-euros) : Un smartphone sous le sapin sans faire exploser le budget ? Bonne nouvelle, à moins de 300 € les modèles actuels ont des écrans fluides, des batteries énormes et des mises à jour pour des années ! Les critères qui compte
+- [Voiture électrique en hiver : combien d’autonomie perd-on vraiment ?](https://technwatt.com/voiture-electrique-hiver-autonomie) : Dès que le thermomètre descend, l’autonomie d’une voiture électrique fond. Mais de combien exactement, et pourquoi ? Les chiffres des grands tests d’hiver, et les bons réflexes pour garder un maximum de kilomètres !
+- [L’année Tech 2026 : tout ce qu’il faut retenir !](https://technwatt.com/annee-tech-2026) : Un iPhone qui se plie, des lunettes qui deviennent intelligentes, des agents IA qui agissent à notre place, des PC qui coûtent plus cher… 2026 a secoué nos habitudes ! Le bilan complet, thème par thème.
+- [L’année Watt 2026 : l’électrique change de dimension !](https://technwatt.com/annee-watt-2026) : Essence à plus de 2 euros, ventes records, Twingo électrique, bornes partout… et une Europe qui assouplit ses règles. En 2026, la voiture électrique est devenue le choix de presque un acheteur sur deux en France ! Le bil
+- [À bord de la Megane E-Tech : plus affûtée, mais toujours perfectible](https://technwatt.com/renault-megane-e-tech-2027) : Batterie revue, Gemini à bord et recharge accélérée : la Megane E-Tech fait peau neuve. De quoi relancer l'intérêt pour cette compacte électrique ?
+- [Muse, Dots, Tâches : la guerre des agents IA est lancée !](https://technwatt.com/guerre-agents-ia) : Un Jarvis personnel qui fait les courses, trie les mails et réserve les vacances : en une semaine, OpenAI puis Meta ont lancé leurs agents IA en France. Une vraie révolution, qui mérite aussi un peu de recul.
+- [Xiaomi YU7 : le SUV électrique le plus attendu de 2027 !](https://technwatt.com/xiaomi-yu7) : 240 000 commandes en 18 heures, jusqu’à 690 ch, un look de Ferrari et un habitacle bourré de technologie. Après avoir affolé la Chine, le SUV électrique de Xiaomi se prépare pour l’Europe. Voici tout ce qu’il faut savoir
+- [OpenDisplay : un écran e-paper connecté pour piloter toute la maison](https://technwatt.com/opendisplay-domotique) : Agenda, météo, température, consommation électrique ou rappels : un écran à encre électronique peut afficher les informations utiles de la maison sans allumer une tablette. Avec OpenDisplay, ce type de panneau gagne un s
+- [Votre voiture électrique peut-elle vraiment réduire votre facture d’électricité ?](https://technwatt.com/v2g-renault-edf) : Et si la batterie de votre voiture ne servait pas seulement à rouler ? Avec la recharge bidirectionnelle, elle peut aussi renvoyer de l’électricité au réseau et générer des économies. Renault et EDF veulent accélérer cet
+- [2027, l'année des lunettes connectées !](https://technwatt.com/lunettes-connectees-2027) : Meta, Apple, Google, Samsung et Nothing préparent tous leurs lunettes connectées pour 2027 ! Avec ou sans écran, elles veulent remplacer une partie de ce que fait le smartphone. Tour d'horizon des modèles attendus.
+- [Citroën ë-C3 : deux ans de galères… et une révélation !](https://technwatt.com/citroen-e-c3-deux-ans) : Leasing social, une seule voiture pour toute la famille… et une ë-C3 bourrée de bugs. Récit de deux ans au volant d'une citadine attachante mais exaspérante.
+- [Muse Charm : l'IA de Meta dans la poche](https://technwatt.com/muse-charm) : Un petit boîtier à écran, à accrocher à son sac ou à ses clés, entièrement dédié à son assistant IA : Meta lance Muse Charm aux États-Unis. Un Tamagotchi version 2026 ?
+- [Des lunettes Meta pour conduire sa Mercedes](https://technwatt.com/mercedes-lunettes-meta) : Le GPS et les appels dans les lunettes, la musique dans les haut-parleurs : Mercedes devient le premier constructeur à intégrer les lunettes connectées de Meta à ses voitures. Début prévu en 2027, mais pas encore en Fran
+- [FSD de Tesla : la France dit oui](https://technwatt.com/tesla-conduite-assistee-france) : Revirement ! Après des mois de refus, la France votera le 15 décembre en faveur du FSD de Tesla, rebaptisé « Conduite Assistée » en Europe. Une étape décisive, mais pas encore le feu vert définitif.
+- [Switch 2 : la nouvelle version en promo !](https://technwatt.com/switch-2-promo) : La nouvelle Switch 2, celle avec batterie remplaçable, passe à 429,99 € sur Amazon au lieu de 499,99 €. Bon timing avant Noël !
+- [Recharger sur une prise 220 V](https://technwatt.com/cable-220v) : Pas de borne à la maison ? Pas de panique : un simple câble branché sur une prise 220 V suffit pour recharger une voiture électrique. Lentement, mais sûrement ! Voici tout ce qu'il faut savoir avant de se lancer.
+- [Top 10 des nouveautés 2027](https://technwatt.com/modeles-attendus-2027) : La future 208, une citadine à 20 000 €, l'arrivée de Xiaomi, une petite bombe de 540 ch... L'année 2027 s'annonce riche en nouveautés électriques ! Voici notre top 10 des modèles les plus attendus, avec ce qui est déjà o
+- [Apple voit rouge !](https://technwatt.com/apple-red-2026) : Le rouge revient chez Apple ! Pour les 20 ans de son partenariat avec (RED) et la Journée mondiale de lutte contre le sida, la marque sort cinq éditions spéciales, de l'AirTag au casque AirPods Max 2. Une partie de chaqu
+- [Un cadre photo de poche !](https://technwatt.com/insta360-toast) : Insta360, connu pour ses caméras 360°, lance un mini cadre photo à peine plus grand qu'une carte à jouer ! Écran couleur à encre électronique, jusqu'à 195 jours d'autonomie, il se pose sur un bureau, se colle sur le frig
+- [Galaxy A18 : fait pour durer](https://technwatt.com/samsung-galaxy-a18) : Un grand écran, trois appareils photo et six ans de mises à jour pour moins de 300 € : le Galaxy A18 est le nouveau Samsung d'entrée de gamme. Idéal pour un premier smartphone ou un parent qui veut un téléphone simple et
+- [Rouler au soleil : panneaux, batterie domestique et recharge, le vrai calcul](https://technwatt.com/solaire-batterie-recharge) : Faire le plein avec ses propres panneaux solaires, c'est le rêve de beaucoup de conducteurs. Depuis juin 2026, revendre son surplus ne rapporte presque plus rien : autant le mettre dans la voiture ! Mais faut-il une batt
+- [XPeng P7 : la berline électrique arrive en Europe en 2027 !](https://technwatt.com/actu-xpeng-p7) : XPeng a choisi l'Europe comme premier marché hors de Chine pour sa nouvelle P7. La berline au look de coupé est attendue au deuxième trimestre 2027, dans une version adaptée au continent !
+- [Android recule : sa plus faible part de marché pour un troisième trimestre](https://technwatt.com/android-t3-2026) : Entre juillet et septembre, Android n'a représenté que 74 % des smartphones vendus dans le monde. Un record à la baisse pour un troisième trimestre, pendant que l'iPhone signe un record à la hausse !
+- [Siri AI absent des iPhone en France : le DMA expliqué simplement](https://technwatt.com/dma-siri-ai-apple) : Siri AI fonctionne aux États-Unis, mais pas sur les iPhone français. En cause, selon Apple : le DMA, une loi européenne. Ce qu'elle dit, ce qui manque et ce qui marche quand même !
+- [JMGO PicoFlix : le vidéoprojecteur portable qui fait presque tout bien](https://technwatt.com/essai-jmgo-picoflix) : >-
+- [À bord de la Kia EV4 : la compacte qui dépasse les 600 km](https://technwatt.com/modele-kia-ev4) : Première compacte 100 % électrique de Kia, l'EV4 mise tout sur l'efficience et promet jusqu'à 625 km d'autonomie. Une promesse que les essais ne contredisent pas !
+- [GTA VI : des électriques partout à Vice City, et des bornes de recharge](https://technwatt.com/gta-vi) : Le jeu est sorti jeudi, et la réponse est tombée avec lui : il y a bien des voitures électriques dans le trafic de Vice City, et même tout un réseau de bornes de recharge.
+- [ID. Polo GTI Clubsport : 2 baquets, 1 arceau, 0 compromis !](https://technwatt.com/id-polo-gti-clubsport) : Volkswagen dévoile l'ID. Polo GTI Clubsport Concept : deux places, un
+- [Audi A2 e-tron : le retour de la compacte culte !](https://technwatt.com/actu-audi-a2) : Vingt-six ans après l'originale, l'A2 revient en 100 % électrique. Avec un Cx de 0,24 et 12,8 kWh/100 km, c'est l'Audi la plus sobre jamais produite !
 
 ## Contact
 https://technwatt.com/#contact

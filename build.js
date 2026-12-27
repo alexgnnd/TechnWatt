@@ -973,3 +973,4 @@ ${SITE}/#contact
   console.log(`TechnWatt : ${out.fr.arts.length} articles, ${out.fr.cmps.length} comparatif(s), ${urls.length} pages, pub ${ADS ? 'active' : 'en attente'}, GA ${GA ? 'actif' : 'en attente'}.`);
 }
 build();
+require('./seo.js');
