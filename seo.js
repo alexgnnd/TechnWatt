@@ -53,14 +53,14 @@ for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.html'))) {
       h = dropEssais(h, slug);
     }
     // 4. Auteur identifié dans les données structurées.
-    h = h.replace(/"author":\{"@type":"Organization","name":"TechnWatt","url":"https:\/\/technwatt\.com\/"\}/, '"author":{"@type":"Person","name":"Alex","url":"https://technwatt.com/apropos","worksFor":{"@type":"Organization","name":"Tech ⓝ Watt","url":"https://technwatt.com/"}}');
+    h = h.replace(/"author":\{"@type":"Organization","name":"Tech ⓝ Watt","url":"https:\/\/technwatt\.com\/"\}/, '"author":{"@type":"Person","name":"Alex","url":"https://technwatt.com/apropos","worksFor":{"@type":"Organization","name":"Tech ⓝ Watt","url":"https://technwatt.com/"}}');
     if (h.includes('class="a-h1"')) { h = h.replace('</head>', H1CSS(h) + '</head>'); n++; }
     // Navigation : depuis une page article allégée, les listes et rubriques s'ouvrent sur l'accueil complet.
     h = h.replace('</body>', `<script>document.addEventListener('click',function(e){var a=e.target.closest('a[href]');if(!a||e.metaKey||e.ctrlKey||e.shiftKey||a.target==='_blank')return;var art=document.getElementById(${JSON.stringify(slug)});if(art&&art.contains(a))return;var u=new URL(a.href,location.href);if(u.origin!==location.origin)return;var self=location.pathname.replace(/\\.html$/,'');var p=u.pathname.replace(/\\.html$/,'');if(p===self&&!u.hash)return;e.preventDefault();e.stopImmediatePropagation();location.href=(p===self?'/':u.pathname)+u.hash;},true);</script></body>`);
   } else if (!/<h1\b/.test(h)) {
     // Autres pages : un H1 lisible par Google, discret à l'écran.
     const t = (h.match(/<title>([^<|]*)/) || [, 'Tech ⓝ Watt'])[1].trim();
-    h = h.replace(/<main\b[^>]*>|<body\b[^>]*>/, (m) => m + `<h1 class="sr-h1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">${t === 'TechnWatt' ? 'Tech ⓝ Watt : la voiture électrique et les nouvelles technologies' : t}</h1>`);
+    h = h.replace(/<main\b[^>]*>|<body\b[^>]*>/, (m) => m + `<h1 class="sr-h1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">${t === 'Tech ⓝ Watt' ? 'Tech ⓝ Watt : la voiture électrique et les nouvelles technologies' : t}</h1>`);
   }
   // Vignettes : chaque image d'une carte reçoit le titre de l'article auquel elle mène.
   h = h.replace(/(<a\b[^>]*\bhref="\/([^"#?]+?)(?:\.html)?"[^>]*>)([\s\S]*?)(<\/a>)/g, (m, o, sl, inner, c) => { const t = slugs.get(sl); return t && inner.includes('<img alt=""') ? o + inner.replace(/<img alt=""/g, `<img alt="${escA(t.titre)}"`) + c : m; });

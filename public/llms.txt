@@ -1,4 +1,4 @@
-# TechnWatt
+# Tech ⓝ Watt
 
 > Site éditorial français indépendant sur la voiture électrique et les nouvelles technologies. Auteur unique : Alex. Chaque chiffre est vérifié auprès des communiqués constructeurs et de la presse spécialisée avant publication.
 
@@ -9,7 +9,7 @@
 
 ## Pages
 - [Toutes les actualités](https://technwatt.com/actualites)
-- [TechnWatt, accueil](https://technwatt.com/)
+- [Tech ⓝ Watt, accueil](https://technwatt.com/)
 - [Vous gagnez le jackpot : vous prenez quelle voiture ?!](https://technwatt.com/loto-voiture-electrique-reve) : Un Français vient de remporter plus de 157 millions d'euros à l'EuroMillions. Et si c'était vous ? Sans aucune limite de budget, quelle électrique choisiriez-vous ? La plus chère, la plus folle ou tout simplement celle q
 - [PS5 hors de prix : à qui profite la crise ?](https://technwatt.com/pourquoi-ps5-si-chere) : Introuvable depuis la sortie de GTA VI, revendue au double de son prix, la PS5 n’a jamais été aussi chère. Sony accuse la mémoire vive, mais ses bénéfices records racontent une autre histoire.
 - [La bague connectée : l’outil santé parfait ?](https://technwatt.com/meilleures-bagues-connectees) : Plus discrets qu’une montre et faciles à garder jour et nuit, la bague et le bracelet sans écran veulent devenir vos meilleurs alliés santé. Mais lesquels sont vraiment fiables, et faut-il payer un abonnement ?
