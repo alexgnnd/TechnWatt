@@ -25,8 +25,8 @@ chiffres:
   valeur: "4,76 m"
 - label: "Coffre"
   valeur: "420 L"
-prix: "59 900 €"
-prix_note: "i3 40 xDrive, avant aides"
+prix: "69 400 €"
+prix_note: "i3 50 xDrive M Sport, avant aides"
 sources:
   - nom: "BMW Group France"
     url: "https://www.press.bmwgroup.com/france/article/attachment/T0458651FR/650739"
