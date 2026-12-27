@@ -62,6 +62,9 @@ for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.html'))) {
     const t = (h.match(/<title>([^<|]*)/) || [, 'Tech ⓝ Watt'])[1].trim();
     h = h.replace(/<main\b[^>]*>|<body\b[^>]*>/, (m) => m + `<h1 class="sr-h1" style="position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap">${t === 'TechnWatt' ? 'Tech ⓝ Watt : la voiture électrique et les nouvelles technologies' : t}</h1>`);
   }
+  // Vignettes : chaque image d'une carte reçoit le titre de l'article auquel elle mène.
+  h = h.replace(/(<a\b[^>]*\bhref="\/([^"#?]+?)(?:\.html)?"[^>]*>)([\s\S]*?)(<\/a>)/g, (m, o, sl, inner, c) => { const t = slugs.get(sl); return t && inner.includes('<img alt=""') ? o + inner.replace(/<img alt=""/g, `<img alt="${escA(t.titre)}"`) + c : m; });
+  h = h.replace(/(<(article|div)\b[^>]*\bid="([^"]+)"[^>]*>)([\s\S]*?<\/\2>)/g, (m, o, tg, id, rest) => { const t = slugs.get(id); return t && rest.includes('<img alt=""') ? o + rest.replace(/<img alt=""/g, `<img alt="${escA(t.titre)}"`) : m; });
   gain += before - h.length;
   fs.writeFileSync(F, h);
 }
