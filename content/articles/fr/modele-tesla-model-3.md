@@ -1,37 +1,5 @@
 ---
-seo_description: "Tesla Model 3 : autonomie réelle, recharge, versions, coffre et prix. Notre avis sur la berline électrique la plus endurante de sa catégorie."
-titre: "À bord de la Tesla Model 3 : 750 km d’autonomie, mais un détail qui coûte cher"
-rubrique: "watt-a-bord"
-date: "2026-11-15"
-heure: "09:00"
-categorie: "Tesla"
-infos: "Berline familiale · Made in Chine"
-image: "img/tesla-model-3-1.jpg"
-credit: "Tesla"
-chapo: "Berline la plus endurante de sa catégorie, la Model 3 Grande Autonomie Propulsion repousse les limites de l’électrique sur long trajet. Mais sa fabrication en Chine la prive des aides françaises, ce qui change la donne au moment de signer !"
-plus: "Autonomie record sur autoroute, consommation très basse, comportement routier agile, réseau Superchargeur."
-moins: "Non éligible aux aides, habitabilité arrière moins généreuse que le Model Y, ergonomie tout tactile."
-encadre_titre: "Les chiffres"
-chiffres:
-- label: "Autonomie WLTP"
-  valeur: "572 à 750 km"
-- label: "Autonomie autoroute"
-  valeur: "437 km"
-- label: "Coffres cumulés"
-  valeur: "682 L"
-- label: "Places"
-  valeur: "5"
-- label: "Fabrication"
-  valeur: "Shanghai"
-prix: "44 990 €"
-prix_note: "Premium Grande Autonomie Propulsion, non éligible aux aides"
-sources:
-  - nom: "Tesla France"
-    url: "https://www.tesla.com/fr_fr/model3"
-  - nom: "L’argus"
-    url: "https://www.largus.fr/actualite-automobile/essai-tesla-model-3-2026-quelle-autonomie-reelle-pour-la-nouvelle-batterie-30045239.html"
-  - nom: "Tesla Mag"
-    url: "https://www.tesla-mag.com/prix-tesla-france/"
+choix: false
 note:
   categorie: Familiale
   batterie: '81,5'
@@ -44,9 +12,41 @@ note:
   prix: 14.0
   securite: 16.6
   globale: 15.2
-note_affiliation: false
-choix: true
 brouillon: false
+categorie: Tesla
+chapo: Berline la plus endurante de sa catégorie, la Model 3 Grande Autonomie Propulsion repousse les limites de l’électrique sur long trajet. Mais sa fabrication en Chine la prive des aides françaises, ce qui change la donne au moment de signer !
+chiffres:
+  - label: Autonomie WLTP
+    valeur: 572 à 750 km
+  - label: Autonomie autoroute
+    valeur: 437 km
+  - label: Coffres cumulés
+    valeur: 682 L
+  - label: Places
+    valeur: '5'
+  - label: Fabrication
+    valeur: Shanghai
+credit: Tesla
+date: 2026-11-15
+encadre_titre: Les chiffres
+heure: '09:00'
+image: img/tesla-model-3-1.jpg
+infos: Berline familiale · Made in Chine
+moins: Non éligible aux aides, habitabilité arrière moins généreuse que le Model Y, ergonomie tout tactile.
+note_affiliation: false
+plus: Autonomie record sur autoroute, consommation très basse, comportement routier agile, réseau Superchargeur.
+prix: 44 990 €
+prix_note: Premium Grande Autonomie Propulsion, non éligible aux aides
+rubrique: watt-a-bord
+seo_description: 'Tesla Model 3 : autonomie réelle, recharge, versions, coffre et prix. Notre avis sur la berline électrique la plus endurante de sa catégorie.'
+sources:
+  - nom: Tesla France
+    url: https://www.tesla.com/fr_fr/model3
+  - nom: L’argus
+    url: https://www.largus.fr/actualite-automobile/essai-tesla-model-3-2026-quelle-autonomie-reelle-pour-la-nouvelle-batterie-30045239.html
+  - nom: Tesla Mag
+    url: https://www.tesla-mag.com/prix-tesla-france/
+titre: 'À bord de la Tesla Model 3 : 750 km d’autonomie, mais un détail qui coûte cher'
 ---
 
 ## L’essentiel en 30 secondes
@@ -103,4 +103,3 @@ Produite à Shanghai, la Model 3 n’est pas éligible à la prime Coup de pouce
 ![droite:Tesla](img/tesla-model-3-7.jpg "© Tesla")
 
 La Model 3 Grande Autonomie Propulsion est l’une des meilleures routières électriques du marché pour qui avale beaucoup d’autoroute, avec une autonomie réelle exceptionnelle et une conduite plus agréable qu’un SUV. Les familles qui comptent sur les aides ou qui veulent plus d’espace à l’arrière trouveront toutefois leur bonheur dans le Model Y.
-
