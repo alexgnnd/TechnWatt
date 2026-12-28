@@ -1,22 +1,41 @@
 ---
-seo_description: 'Test du JMGO PicoFlix : qualité d''image, son, autonomie de la batterie et installation. Notre avis complet sur ce vidéoprojecteur portable, et son point faible.'
+une: false
+a_cote: false
+une_ordre: null
 titre: 'JMGO PicoFlix : le vidéoprojecteur portable qui fait presque tout bien'
-picto: videoprojecteur
+date: 2026-11-22
+heure: ''
 rubrique: tech-videoprojecteurs
-date: '2026-11-22'
-modified: '2026-12-27'
 categorie: Essai · Vidéoprojecteur
+infos: ''
 image: img/picoflix-avant.jpg
 credit: JMGO
-asin: B0HC6SDTXR
+picto: videoprojecteur
+chapo: 'Image juste, son surprenant, batterie sérieuse, installation en dix secondes. Le « presque » tient en un mot : ventilateur.'
+plus: ''
+moins: ''
+reperes: []
 sources:
-  - { nom: "JMGO", url: "https://www.jmgo.com/" }
-chapo: >-
-  Image juste, son surprenant, batterie sérieuse, installation en dix secondes.
-  Le « presque » tient en un mot : ventilateur.
+  - nom: JMGO
+    url: https://www.jmgo.com/
+asin: B0HC6SDTXR
+lien_abord: ''
+galerie: []
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une_titre: ''
+une_texte: ''
+une_image: ''
+une_image_ordi: ''
+note_affiliation: true
+note: null
+brouillon: false
+modified: 2026-12-27
+seo_description: "Test du JMGO PicoFlix : qualité d'image, son, autonomie de la batterie et installation. Notre avis complet sur ce vidéoprojecteur portable, et son point faible."
 ---
-
-<div style="margin:0 0 22px;padding:14px 16px;border-radius:14px;background:rgba(10,132,255,.10);border-left:4px solid #0a84ff;font-size:.95rem;line-height:1.5"><strong>Mise à jour du 27 décembre 2026 :</strong> une mise à jour logicielle a supprimé le bruit du ventilateur en veille.</div>
 
 ## L’essentiel en 30 secondes
 
@@ -85,8 +104,8 @@ Un mot sur le lien ci-dessous : le PicoFlix neuf n'est plus référencé sur Ama
 
 ## Fiche technique
 
-| | |
-|---|---|
+|  |  |
+| --- | --- |
 | Définition | 1 920 x 1 080 (Full HD) |
 | Technologie | DLP, source LED |
 | Luminosité | 450 lumens ANSI |
