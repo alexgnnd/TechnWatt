@@ -525,9 +525,10 @@ function loadNotes() {
     if (d.brouillon || !d.note || !NOTE_CATS.includes(d.note.categorie) || !NOTE_W[d.note.categorie]) continue;
     const vals = NOTE_CRIT.map(([k]) => (d.note[k] === undefined || d.note[k] === null || d.note[k] === '' ? null : Number(d.note[k])));
     const w = NOTE_W[d.note.categorie]; const ws = vals.reduce((s, v, i) => s + (v === null ? 0 : w[i]), 0); const g = vals.reduce((s, v, i) => s + (v === null ? 0 : v * w[i]), 0) / ws;
-    out.push({ slug: f.replace(/\.md$/, ''), titre: d.titre, image: d.image, cat: d.note.categorie, bat: d.note.batterie, vals, global: Math.round(g * 10) / 10 });
+    out.push({ slug: f.replace(/\.md$/, ''), titre: d.titre, image: d.image, cat: d.note.categorie, bat: d.note.batterie, vals, global: Math.round(g * 10) / 10, choix: d.choix === true });
   }
-  return out.sort((a, b) => b.global - a.global);
+  // À note affichée égale, « Le choix Tech ⓝ Watt » passe devant
+  return out.sort((a, b) => (Math.round(b.global * 5) - Math.round(a.global * 5)) || ((b.choix ? 1 : 0) - (a.choix ? 1 : 0)) || (b.global - a.global));
 }
 const HOME_CLASSEMENT_ON = false; // bloc classement de l'accueil masqué pour le moment
 const NOTES_ON = true; // notes masquées sur le site tant que l'algorithme n'est pas au point
