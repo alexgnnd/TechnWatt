@@ -89,7 +89,7 @@ Quelques réflexes évitent bien des mauvaises surprises :
 
 Avant de signer une LOA, additionnez le premier loyer, tous les loyers et l’option d’achat, puis comparez le total au prix de la voiture négocié comptant ! Pour une électrique affichée 35 000 €, avec 3 500 € de premier loyer, 36 loyers de 399 € et une option de 21 000 €, le total atteint 38 864 €, soit près de 3 900 € de plus que le prix de la voiture !
 
-![](img/ev3-route-avant.jpg "Kia")
+![](/img/a2-route-avant.jpg "Kia")
 
 ## Le cas rare où la LOA devient une bonne affaire
 
