@@ -86,3 +86,20 @@ if (fs.existsSync(LL)) {
   fs.writeFileSync(LL, l);
 }
 console.log(`SEO : ${n} pages article avec H1, ${Math.round(gain / 1024)} Ko retirés au total.`);
+
+// Tuiles de l'accueil : liste déroulante de tous les articles publiés, À bord compris
+// (Sveltia retire des « Articles » les fiches À bord déclarées dans « Classement »).
+try {
+  const fsT = require('fs'), pT = require('path'), mT = require('gray-matter');
+  const dir = pT.join(__dirname, 'content', 'articles', 'fr'), cfg = pT.join(__dirname, 'public', 'admin', 'config.yml');
+  if (fsT.existsSync(cfg)) {
+    const L = fsT.readdirSync(dir).filter((f) => f.endsWith('.md')).map((f) => { const d = mT(fsT.readFileSync(pT.join(dir, f), 'utf8')).data || {}; return { s: f.replace(/\.md$/, ''), t: String(d.titre || f), d: String(d.date || ''), b: d.brouillon === true }; })
+      .filter((a) => !a.b).sort((a, b) => b.d.localeCompare(a.d));
+    const q = (x) => JSON.stringify(x);
+    const opts = '[' + L.map((a) => `{ label: ${q(a.t)}, value: ${q(a.s)} }`).join(', ') + ']';
+    let c = fsT.readFileSync(cfg, 'utf8'), n = 0;
+    c = c.replace(/\{ label: "Article affiché", name: article, widget: relation, collection: articles, value_field: "\{\{slug\}\}", search_fields: \[titre\], display_fields: \[titre\], options_length: 300, /g, () => { n++; return `{ label: "Article affiché", name: article, widget: select, options: ${opts}, `; });
+    fsT.writeFileSync(cfg, c);
+    console.log('Admin : ' + n + ' tuiles avec ' + L.length + ' articles au choix.');
+  }
+} catch (e) { console.warn('Liste des tuiles non générée :', e.message); }
