@@ -4,6 +4,7 @@ titre: 'JMGO PicoFlix : le vidéoprojecteur portable qui fait presque tout bien'
 picto: videoprojecteur
 rubrique: tech-videoprojecteurs
 date: '2026-11-22'
+modified: '2026-12-27'
 categorie: Essai · Vidéoprojecteur
 image: img/picoflix-avant.jpg
 credit: JMGO
@@ -14,6 +15,8 @@ chapo: >-
   Image juste, son surprenant, batterie sérieuse, installation en dix secondes.
   Le « presque » tient en un mot : ventilateur.
 ---
+
+<div style="margin:0 0 22px;padding:14px 16px;border-radius:14px;background:rgba(52,209,99,.12);border-left:4px solid #34d163;font-size:.95rem;line-height:1.5"><strong>Mise à jour du 27 décembre 2026 :</strong> une mise à jour logicielle a supprimé le bruit du ventilateur en veille. Le PicoFlix peut désormais rester branché dans une chambre.</div>
 
 ## L’essentiel en 30 secondes
 

@@ -1,10 +1,10 @@
 ---
 titre: 'LOA, LLD : la grande arnaque des constructeurs ?'
 rubrique: watt-actualites
-date: 2026-12-23
+date: 2026-12-28
 heure: '08:00'
 categorie: Décryptage
-brouillon: true
+brouillon: false
 image: img/Nouvelle-Megane-E-Tech-electric-Techno-3.jpg
 credit: Renault
 une_titre: 'LOA, LLD : la grande arnaque des constructeurs ?'
@@ -63,6 +63,8 @@ Quelques réflexes évitent bien des mauvaises surprises :
 - Assister à l’état des lieux et noter ses réserves avant de signer.
 - Demander une contre-expertise en cas de désaccord.
 - Renégocier le forfait kilométrique en cours de contrat si besoin.
+
+![Une voiture rendue en fin de contrat finit souvent sur un parc d'occasions](img/occasion-zoe-concession.jpg "Renault")
 
 ## Le seul calcul qui compte
 
