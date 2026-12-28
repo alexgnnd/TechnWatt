@@ -717,12 +717,35 @@ const FOCUS = (() => {
         if (!src) return;
         const x = Math.max(0, Math.min(100, Number(item.x == null ? 50 : item.x)));
         const y = Math.max(0, Math.min(100, Number(item.y == null ? 50 : item.y)));
-        if (item.fit === 'contain') out[src] = { ...(out[src] || {}), fit: 'contain', bg: item.bg || (out[src] || {}).bg || '#ffffff' };
-        else out[src] = { ...(out[src] || {}), fit: 'cover', pos: x + '% ' + y + '%' };
+        const zoom = Math.max(100, Math.min(300, Number(item.zoom) || 100));
+        if (item.fit === 'contain') out[src] = { ...(out[src] || {}), fit: 'contain', bg: item.bg || (out[src] || {}).bg || '#ffffff', zoom: 100 };
+        else out[src] = { ...(out[src] || {}), fit: 'cover', pos: x + '% ' + y + '%', zoom };
+        if (item.v && typeof item.v === 'object') out[src].v = item.v;
       });
     }
   } catch (e) { console.warn('Lecture des cadrages administrables impossible :', e.message); }
   return out;
+})();
+// Cadrages par contexte : accueil / article × PC / mobile (réglés dans l'admin)
+const FOCUS_CLS = {};
+const FOCUS_CSS = (() => {
+  const css = { home_pc: [], home_mobile: [], article_pc: [], article_mobile: [] };
+  let n = 0;
+  const decl = (v) => {
+    if (!v) return '';
+    if (v.fit === 'contain') return 'object-fit:contain!important;object-position:50% 50%!important;scale:1!important;background:' + (v.bg || '#ffffff') + '!important';
+    const cl = (k, d) => Math.max(0, Math.min(100, Number(v[k] == null ? d : v[k])));
+    return 'object-fit:cover!important;object-position:' + cl('x', 50) + '% ' + cl('y', 50) + '%!important;scale:' + (Math.max(100, Math.min(300, Number(v.zoom) || 100)) / 100) + '!important';
+  };
+  Object.entries(FOCUS).forEach(([src, f]) => {
+    if (!f.v) return;
+    const c = 'tf' + (++n); FOCUS_CLS[src] = c;
+    const base = f.fit === 'contain' ? { fit: 'contain', bg: f.bg } : { fit: 'cover', x: parseFloat(f.pos || '50'), y: parseFloat(String(f.pos || '50% 50%').split(' ')[1] || '50'), zoom: f.zoom };
+    const v = Object.assign({}, f.v, { article_pc: f.v.article_pc || base });
+    ['home_pc', 'home_mobile', 'article_pc', 'article_mobile'].forEach((k) => { const d = decl(v[k]); if (d) css[k].push('.' + c + '{' + d + '}'); });
+  });
+  const art = (a) => a.map((r) => '.is-open ' + r).join('');
+  return (css.home_pc.join('') + art(css.article_pc) + '@media (max-width:700px){' + css.home_mobile.join('') + art(css.article_mobile) + '}').replace('@media (max-width:700px){}', '');
 })();
 function focusImgs(html) {
   return html.replace(/<img([^>]*?) src="(\/?)(img\/[^"]+)"([^>]*)>/g, (m, a, sl, src, b) => {
@@ -749,6 +772,11 @@ function focusImgs(html) {
       setCss('object-fit', 'cover');
       if (f.pos) setCss('object-position', f.pos);
     }
+    if (f.v && FOCUS_CLS[src]) {
+      const cm = (before + after).match(/\sclass="([^"]*)"/);
+      if (cm) { before = before.replace(/\sclass="([^"]*)"/, ' class="$1 ' + FOCUS_CLS[src] + '"'); after = after.replace(/\sclass="([^"]*)"/, ' class="$1 ' + FOCUS_CLS[src] + '"'); }
+      else after = ' class="' + FOCUS_CLS[src] + '"' + after;
+    }
     return '<img' + before + ' src="' + sl + src + '" style="' + esc(style) + '"' + after + '>';
   });
 }
@@ -757,6 +785,7 @@ function finalize(page, lang, o) {
   page = page.replace(/<!--FULL:([^>]+)-->[\s\S]*?<!--\/FULL:\1-->/g, (m, id) => (id === o.slug ? m : `<i class="stub-flag" data-for="${id}" data-ids="${[...m.matchAll(/ id="([^"]+)"/g)].map((x) => x[1]).join(' ')}" hidden></i>`));
   page = page.replace(/<section class="alt cmp-unlisted" id="([^"]+)">[\s\S]*?<\/section>/g, (m, id) => id === o.slug ? m : '');
   page = focusImgs(page);
+  if (FOCUS_CSS) page = page.replace('</head>', '<style id="tw-focus">' + FOCUS_CSS + '</style></head>');
   page = page.replace(/<title>[^<]*<\/title>/, headTags(lang, o));
   page = page.replace(/<html lang="(fr|en)"[^>]*>/, `<html lang="${lang}"${o.slug ? ` data-open="${esc(o.slug)}"` : ''} data-base="${lang === 'en' ? '/en/' : '/'}">`);
   page = page.replace(/class="lang-sw" href="[^"]*"/, `class="lang-sw" href="${lang === 'en' ? '/' : '/en/'}${esc(o.slug || '')}"`);
