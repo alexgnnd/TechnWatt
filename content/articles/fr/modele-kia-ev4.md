@@ -71,7 +71,7 @@ Longue de 4,43 m, l'EV4 adopte une silhouette basse et étirée, avec une face a
 
 ## Au volant
 
-![droite:Kia](img/kia-ev4-route.jpg "© Kia")
+![droite:Kia](img/kia-ev4-roulant.jpg "© Kia")
 
 Avec 204 ch transmis aux roues avant, l'EV4 abat le 0 à 100 km/h en 7,7 secondes et privilégie la douceur plutôt que le dynamisme, avec un diamètre de braquage de 10,8 m qui la rend facile à manœuvrer en ville. Les essayeurs saluent surtout son insonorisation et un confort de suspension bien calibré pour les longs trajets, et le conducteur peut choisir entre trois niveaux de freinage régénératif selon ses envies et le type de route.
 
