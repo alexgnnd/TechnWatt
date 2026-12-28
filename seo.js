@@ -103,3 +103,23 @@ try {
     console.log('Admin : ' + n + ' tuiles avec ' + L.length + ' articles au choix.');
   }
 } catch (e) { console.warn('Liste des tuiles non générée :', e.message); }
+
+// Label « Le choix Tech ⓝ Watt » : ⓝ et étoile dessinés (rendu identique sur tous les navigateurs)
+try {
+  const fsC = require('fs'), pC = require('path'), out = pC.join(__dirname, 'public');
+  const STAR = '<svg class="ch-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="currentColor"/></svg>';
+  const NEW = '<span class="ch-k">' + STAR + '<span>Le choix Tech <span class="ch-n">n</span> Watt</span></span>';
+  const CSS = '<style id="ch-k2">.ch-k .ch-s{width:1.15em;height:1.15em;flex:none;display:block}.ch-k>span{display:inline-flex;align-items:center;gap:.35em;line-height:1}.ch-k .ch-n{display:inline-grid;place-items:center;width:1.45em;height:1.45em;border:1.5px solid currentColor;border-radius:50%;font-size:.85em;letter-spacing:0;text-transform:none;line-height:1;padding-bottom:.08em;box-sizing:border-box}</style>';
+  let n = 0;
+  const walk = (d) => fsC.readdirSync(d, { withFileTypes: true }).forEach((e) => {
+    const f = pC.join(d, e.name);
+    if (e.isDirectory()) { if (!['img', 'webp', 'admin'].includes(e.name)) walk(f); return; }
+    if (!e.name.endsWith('.html')) return;
+    let h = fsC.readFileSync(f, 'utf8');
+    if (!h.includes('class="ch-k"')) return;
+    const h2 = h.replace(/<span class="ch-k"><i>★<\/i>Le choix Tech ⓝ Watt<\/span>/g, NEW);
+    if (h2 !== h) { fsC.writeFileSync(f, h2.replace('</head>', CSS + '</head>')); n++; }
+  });
+  walk(out);
+  console.log('Label choix redessiné sur ' + n + ' pages.');
+} catch (e) { console.warn('Label choix :', e.message); }
