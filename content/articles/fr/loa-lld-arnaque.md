@@ -8,7 +8,7 @@ heure: '08:00'
 rubrique: watt-actualites
 categorie: Décryptage
 infos: ''
-image: /img/a2-arriere-vert.jpg
+image: /img/ev3-route-avant.jpg
 credit: Renault
 picto: ''
 chapo: Six voitures neuves sur dix achetées par des particuliers sont aujourd’hui louées plutôt qu’achetées, avec à chaque fois la même promesse d’une petite mensualité qui donne l’impression de faire une excellente affaire, alors que la facture finale se révèle bien souvent plus lourde qu’avec un simple crédit ! L’arnaque est là, dans ce sentiment de bien acheter savamment entretenu par des constructeurs dont les filiales financières encaissent au passage des marges bien plus confortables que sur la simple vente d’une voiture, même s’il existe encore quelques vraies bonnes affaires pour qui sait faire le bon calcul !
