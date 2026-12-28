@@ -1,16 +1,19 @@
 ---
+une: false
+a_cote: false
+une_ordre: null
 titre: 'LOA, LLD : la grande arnaque des constructeurs ?'
-rubrique: watt-actualites
 date: 2026-12-28
 heure: '08:00'
+rubrique: watt-actualites
 categorie: Décryptage
-brouillon: false
-image: img/Nouvelle-Megane-E-Tech-electric-Techno-3.jpg
+infos: ''
+image: /img/a2-arriere-vert.jpg
 credit: Renault
-une_titre: 'LOA, LLD : la grande arnaque des constructeurs ?'
-une_texte: 'Petite mensualité, grosse facture : le vrai coût de la location et la solution pour ne pas se faire avoir.'
-chapo: 'Six voitures neuves sur dix achetées par des particuliers sont aujourd’hui louées plutôt qu’achetées, avec à chaque fois la même promesse d’une petite mensualité qui donne l’impression de faire une excellente affaire, alors que la facture finale se révèle bien souvent plus lourde qu’avec un simple crédit ! L’arnaque est là, dans ce sentiment de bien acheter savamment entretenu par des constructeurs dont les filiales financières encaissent au passage des marges bien plus confortables que sur la simple vente d’une voiture, même s’il existe encore quelques vraies bonnes affaires pour qui sait faire le bon calcul !'
-seo_description: 'LOA et LLD : vrai coût, frais de restitution, pièges des contrats et comparaison avec un crédit auto. Le calcul à faire avant de signer et la solution pour ne pas payer trop cher.'
+picto: ''
+chapo: Six voitures neuves sur dix achetées par des particuliers sont aujourd’hui louées plutôt qu’achetées, avec à chaque fois la même promesse d’une petite mensualité qui donne l’impression de faire une excellente affaire, alors que la facture finale se révèle bien souvent plus lourde qu’avec un simple crédit ! L’arnaque est là, dans ce sentiment de bien acheter savamment entretenu par des constructeurs dont les filiales financières encaissent au passage des marges bien plus confortables que sur la simple vente d’une voiture, même s’il existe encore quelques vraies bonnes affaires pour qui sait faire le bon calcul !
+plus: ''
+moins: ''
 reperes:
   - En novembre 2026, 62 % des voitures neuves des particuliers ont été louées, en LLD ou en LOA
   - Un locataire sur quatre se voit réclamer des frais de restitution qu’il conteste
@@ -28,6 +31,22 @@ sources:
     url: https://www.moneyvox.fr/credit/actualites/94768/loa-credit-auto-lld-ce-que-les-vendeurs-de-voitures-ne-vous-disent-pas
   - nom: Idéal Investisseur – le leasing représente plus de 60 % du marché des particuliers
     url: https://www.ideal-investisseur.fr/eco-politique/automobile-le-leasing-represente-plus-de-60-du-marche-des-voitures-neuves-aupres-des-particuliers-34162.html
+asin: ''
+lien_abord: ''
+galerie: []
+chiffres: []
+encadre_titre: Les chiffres
+prix: ''
+prix_note: ''
+encadre_note: ''
+une_titre: 'LOA, LLD : la grande arnaque des constructeurs ?'
+une_texte: 'Petite mensualité, grosse facture : le vrai coût de la location et la solution pour ne pas se faire avoir.'
+une_image: ''
+une_image_ordi: ''
+note_affiliation: true
+note: null
+brouillon: false
+seo_description: 'LOA et LLD : vrai coût, frais de restitution, pièges des contrats et comparaison avec un crédit auto. Le calcul à faire avant de signer et la solution pour ne pas payer trop cher.'
 ---
 
 ## L’essentiel en 30 secondes
