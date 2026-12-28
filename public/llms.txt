@@ -12,7 +12,6 @@
 - [Tech ⓝ Watt, accueil](https://technwatt.com/)
 - [LOA, LLD : la grande arnaque des constructeurs ?](https://technwatt.com/loa-lld-arnaque) : Six voitures neuves sur dix achetées par des particuliers sont aujourd’hui louées plutôt qu’achetées, avec à chaque fois la même promesse d’une petite mensualité qui donne l’impression de faire une excellente affaire, al
 - [Les 10 produits tech les plus attendus en 2027](https://technwatt.com/produits-tech-attendus-2027) : Apple, Google, Samsung, Meta et Nothing misent tous sur les lunettes connectées ! Avec les iPhone des 20 ans et de nouveaux pliants, 2027 s'annonce comme une année record pour la tech. Tour d'horizon des dix produits tec
-- [Vous gagnez le jackpot : vous prenez quelle voiture ?!](https://technwatt.com/loto-voiture-electrique-reve) : Un Français vient de remporter plus de 157 millions d'euros à l'EuroMillions. Et si c'était vous ? Sans aucune limite de budget, quelle électrique choisiriez-vous ? La plus chère, la plus folle ou tout simplement celle q
 - [PS5 hors de prix : à qui profite la crise ?](https://technwatt.com/pourquoi-ps5-si-chere) : Introuvable depuis la sortie de GTA VI, revendue au double de son prix, la PS5 n’a jamais été aussi chère. Sony accuse la mémoire vive, mais ses bénéfices records racontent une autre histoire.
 - [La bague connectée : l’outil santé parfait ?](https://technwatt.com/meilleures-bagues-connectees) : Plus discrets qu’une montre et faciles à garder jour et nuit, la bague et le bracelet sans écran veulent devenir vos meilleurs alliés santé. Mais lesquels sont vraiment fiables, et faut-il payer un abonnement ?
 - [Peut-on acheter une Tesla et détester Elon Musk ?](https://technwatt.com/tesla-elon-musk-acheter) : Les Tesla restent parmi les électriques les plus efficientes du marché, mais leur patron divise comme jamais. Entre admiration, malaise et rancœur, que pèse vraiment l’homme dans le choix de la voiture ?
@@ -48,6 +47,7 @@
 - [JMGO PicoFlix : le vidéoprojecteur portable qui fait presque tout bien](https://technwatt.com/essai-jmgo-picoflix) : >-
 - [À bord de la Kia EV4 : la compacte qui dépasse les 600 km](https://technwatt.com/modele-kia-ev4) : Première compacte 100 % électrique de Kia, l'EV4 mise tout sur l'efficience et promet jusqu'à 625 km d'autonomie. Une promesse que les essais ne contredisent pas !
 - [GTA VI : des électriques partout à Vice City, et des bornes de recharge](https://technwatt.com/gta-vi) : Le jeu est sorti jeudi, et la réponse est tombée avec lui : il y a bien des voitures électriques dans le trafic de Vice City, et même tout un réseau de bornes de recharge.
+- [ID. Polo GTI Clubsport : 2 baquets, 1 arceau, 0 compromis !](https://technwatt.com/id-polo-gti-clubsport) : Volkswagen dévoile l'ID. Polo GTI Clubsport Concept : deux places, un
 
 ## Contact
 https://technwatt.com/#contact
