@@ -3,14 +3,14 @@ note:
   categorie: Compacte
   batterie: '61'
   autonomie: 12.6
-  recharge: 13.6
+  recharge: 13.8
   espace: 10.6
   confort: 14.0
   conduite: 13.6
   techno: 13.2
   prix: 13.0
   securite: 16.8
-  globale: 13.2
+  globale: 13.4
 a_cote: false
 asin: ''
 brouillon: false

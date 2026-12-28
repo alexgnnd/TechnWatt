@@ -379,6 +379,11 @@
    "date": "2026-12-27",
    "note": 13.4,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-28",
+   "note": 13.2,
+   "raison": "Changement de version de référence (EV4 Earth 58,3 kWh, ë-C5 Aircross 97 kWh)"
   }
  ],
  "modele-kia-ev4": [
@@ -456,6 +461,11 @@
    "date": "2026-12-27",
    "note": 14.2,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-28",
+   "note": 13.0,
+   "raison": "Changement de version de référence (EV4 Earth 58,3 kWh, ë-C5 Aircross 97 kWh)"
   }
  ],
  "modele-kia-ev3": [
@@ -600,6 +610,11 @@
    "date": "2026-12-27",
    "note": 13.6,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-28",
+   "note": 13.8,
+   "raison": "Changement de version de référence (EV4 Earth 58,3 kWh, ë-C5 Aircross 97 kWh)"
   }
  ],
  "modele-cupra-raval": [
@@ -734,6 +749,11 @@
    "date": "2026-12-27",
    "note": 13.0,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-28",
+   "note": 12.8,
+   "raison": "Changement de version de référence (EV4 Earth 58,3 kWh, ë-C5 Aircross 97 kWh)"
   }
  ],
  "modele-ioniq-3": [
@@ -796,6 +816,11 @@
    "date": "2026-12-27",
    "note": 13.2,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-28",
+   "note": 13.4,
+   "raison": "Changement de version de référence (EV4 Earth 58,3 kWh, ë-C5 Aircross 97 kWh)"
   }
  ],
  "modele-id-cross": [
@@ -940,6 +965,11 @@
    "date": "2026-12-27",
    "note": 13.8,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-28",
+   "note": 13.6,
+   "raison": "Changement de version de référence (EV4 Earth 58,3 kWh, ë-C5 Aircross 97 kWh)"
   }
  ],
  "modele-xpeng-l03": [
@@ -1492,6 +1522,11 @@
    "date": "2026-12-27",
    "note": 13.8,
    "raison": "Barème par catégorie (bornes 40-80), critères au point sur 100, départage par le prix"
+  },
+  {
+   "date": "2026-12-28",
+   "note": 13.6,
+   "raison": "Changement de version de référence (EV4 Earth 58,3 kWh, ë-C5 Aircross 97 kWh)"
   }
  ],
  "modele-nissan-leaf": [

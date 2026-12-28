@@ -2,7 +2,6 @@
 choix: true
 note:
   categorie: Familiale
-  batterie: ''
   autonomie: 18.6
   recharge: 17.0
   espace: 11.2

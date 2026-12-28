@@ -54,7 +54,7 @@ note:
   categorie: SUV compact
   batterie: '75'
   autonomie: 13.2
-  recharge: 12.8
+  recharge: 13.0
   espace: 11.4
   confort: 14.4
   conduite: 13.4

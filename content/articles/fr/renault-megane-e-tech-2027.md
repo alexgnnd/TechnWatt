@@ -3,14 +3,14 @@ note:
   categorie: Compacte
   batterie: '67'
   autonomie: 12.2
-  recharge: 14.8
+  recharge: 15.2
   espace: 13.0
   confort: 13.0
   conduite: 15.6
   techno: 14.8
   prix: 13.0
   securite: null
-  globale: 13.6
+  globale: 13.8
 asin: ''
 choix: true
 brouillon: false

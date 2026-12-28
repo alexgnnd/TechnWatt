@@ -65,7 +65,7 @@ note:
   categorie: Familiale
   batterie: '85'
   autonomie: 16.4
-  recharge: 18.0
+  recharge: 17.8
   espace: 12.4
   confort: 14.0
   conduite: 14.0

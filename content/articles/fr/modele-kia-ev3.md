@@ -41,7 +41,7 @@ sources:
 note:
   categorie: SUV compact
   autonomie: 15.6
-  recharge: 14.0
+  recharge: 13.2
   espace: 14.2
   confort: 14.4
   conduite: 14.4

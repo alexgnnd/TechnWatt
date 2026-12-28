@@ -43,14 +43,14 @@ sources:
 note:
   categorie: Compacte
   autonomie: 9.4
-  recharge: 12.2
+  recharge: 12.4
   espace: 15.6
   confort: 13.0
   conduite: 12.6
   techno: 12.6
   prix: 14.8
   securite: 14.6
-  globale: 13.0
+  globale: 12.8
 note_affiliation: false
 brouillon: false
 ---

@@ -61,8 +61,8 @@ sources:
 note:
   categorie: SUV familial
   batterie: '94'
-  autonomie: 12.6
-  recharge: 13.2
+  autonomie: 12.4
+  recharge: 13.0
   espace: 14.2
   confort: 15.2
   conduite: 15.6

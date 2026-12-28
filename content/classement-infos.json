@@ -86,8 +86,8 @@
  },
  "modele-kia-ev4": {
   "nom": "Kia EV4",
-  "version": "Earth 81,4 kWh",
-  "prix": 40760
+  "version": "Earth 58,3 kWh",
+  "prix": 36160
  },
  "renault-megane-e-tech-2027": {
   "nom": "Renault Megane E-Tech",
@@ -121,8 +121,8 @@
  },
  "modele-citroen-e-c5-aircross": {
   "nom": "Citroën ë-C5 Aircross",
-  "version": "210 ch 73 kWh Plus / Max",
-  "prix": 40660
+  "version": "230 ch 97 kWh Plus / Max",
+  "prix": 46575
  },
  "modele-mercedes-glc": {
   "nom": "Mercedes GLC",

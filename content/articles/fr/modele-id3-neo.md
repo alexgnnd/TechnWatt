@@ -2,14 +2,14 @@
 note:
   categorie: Compacte
   autonomie: 12.0
-  recharge: 16.0
+  recharge: 16.4
   espace: 13.0
   confort: 15.0
   conduite: 14.6
   techno: 14.0
   prix: 10.8
   securite: null
-  globale: 13.8
+  globale: 13.6
 brouillon: false
 categorie: Volkswagen
 chapo: Troisième version de la compacte électrique de Volkswagen, l'ID.3 Neo corrige enfin la plupart des défauts de ses aînées. Et la batterie de 58 kWh se montre étonnamment sobre !
