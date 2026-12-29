@@ -1,27 +1,32 @@
 ---
-seo_description: "Nothing Phone (4a) : prix en France, téléobjectif 3,5x, design Glyph, Snapdragon 7s Gen 4. Le choix Tech ⓝ Watt des smartphones à moins de 500 €."
-titre: "Nothing Phone (4a) : le smartphone le plus original à moins de 400 €"
-rubrique: tech-smartphones
-date: '2026-03-13'
+choix: false
 categorie: Smartphone
-image: img/classement-nothing-phone-4a.jpg
+chapo: 'Un design qui ne ressemble à aucun autre, un vrai téléobjectif et une interface soignée : le Nothing Phone (4a) est le choix Tech ⓝ Watt des smartphones à moins de 500 € !'
 credit: Nothing
-chapo: "Un design qui ne ressemble à aucun autre, un vrai téléobjectif et une interface soignée : le Nothing Phone (4a) est le choix Tech ⓝ Watt des smartphones à moins de 500 € !"
-plus: Design unique, téléobjectif 3,5x, interface soignée, prix.
+date: 2026-03-13
+image: img/classement-nothing-phone-4a.jpg
 moins: Seulement IP64, trois ans de mises à jour d'Android.
+plus: Design unique, téléobjectif 3,5x, interface soignée, prix.
+prix: 369 €
+prix_note: Version 8 + 128 Go
 reperes:
-- Dès 369 €
-- Téléobjectif 3,5x
-- Nothing OS 4.1
-prix: "369 €"
-prix_note: "Version 8 + 128 Go"
+  - Dès 369 €
+  - Téléobjectif 3,5x
+  - Nothing OS 4.1
+rubrique: tech-smartphones
+seo_description: 'Nothing Phone (4a) : prix en France, téléobjectif 3,5x, design Glyph, Snapdragon 7s Gen 4. Le choix Tech ⓝ Watt des smartphones à moins de 500 €.'
 sources:
-  - { nom: "Journal du Geek", url: "https://www.journaldugeek.com/test/test-du-nothing-phone-4a-rien-ne-manque-a-ce-milieu-de-gamme/" }
-  - { nom: "KultureGeek", url: "https://kulturegeek.fr/news-348312/phone-4a-4a-pro-nothing-devoile-nouveaux-smartphones-milieu-gamme" }
-  - { nom: "L'Éclaireur Fnac", url: "https://leclaireur.fnac.com/test/662312-nothing-phone-4a-notre-prise-en-main/" }
-  - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/675851-test-labo-du-nothing-phone-4a-un-nouveau-roi-sur-le-milieu-de-gamme/" }
-choix: true
+  - nom: Journal du Geek
+    url: https://www.journaldugeek.com/test/test-du-nothing-phone-4a-rien-ne-manque-a-ce-milieu-de-gamme/
+  - nom: KultureGeek
+    url: https://kulturegeek.fr/news-348312/phone-4a-4a-pro-nothing-devoile-nouveaux-smartphones-milieu-gamme
+  - nom: L'Éclaireur Fnac
+    url: https://leclaireur.fnac.com/test/662312-nothing-phone-4a-notre-prise-en-main/
+  - nom: Labo Fnac
+    url: https://leclaireur.fnac.com/test/675851-test-labo-du-nothing-phone-4a-un-nouveau-roi-sur-le-milieu-de-gamme/
+titre: 'Nothing Phone (4a) : le smartphone le plus original à moins de 400 €'
 ---
+
 Le Nothing Phone (4a) est sorti en France le 13 mars 2026, à partir de 369 € en 8 Go de mémoire vive et 128 Go de stockage. Il termine cinquième des smartphones à moins de 500 € du classement Tech, avec 69 sur 100, mais il en est le choix Tech ⓝ Watt.
 
 ## Pourquoi ce choix
