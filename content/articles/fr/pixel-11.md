@@ -21,6 +21,7 @@ galerie:
 sources:
   - { nom: "Google", url: "https://blog.google/intl/fr-fr/" }
   - { nom: "Les Numériques", url: "https://www.lesnumeriques.com/" }
+choix: false
 ---
 Google a présenté la gamme Pixel 11 le 12 août 2026. Elle compte quatre modèles : Pixel 11, Pixel 11 Pro, Pixel 11 Pro XL et Pixel 11 Pro Fold. Tous partagent la même nouvelle puce maison, la Google Tensor G6, et démarrent désormais avec 256 Go de stockage.
 

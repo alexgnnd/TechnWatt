@@ -21,6 +21,7 @@ sources:
   - { nom: "Oppo", url: "https://www.oppo.com/fr/smartphones/series-find-x/find-x9-ultra/" }
   - { nom: "Clubic", url: "https://www.clubic.com/test-produit-616780-test-oppo-find-x9-ultra.html" }
   - { nom: "Phonandroid", url: "https://www.phonandroid.com/test-oppo-find-x9-ultra.html" }
+choix: false
 ---
 Après les Find X7 Ultra et X8 Ultra réservés à la Chine, Oppo vend enfin un modèle Ultra en France. Le Find X9 Ultra est proposé à 1 699 €, dans une seule configuration de 12 Go de mémoire vive et 512 Go de stockage. Avec 88 sur 100, il se classe deuxième des smartphones à plus de 1 000 € du classement Tech, juste derrière l'iPhone 18 Pro.
 

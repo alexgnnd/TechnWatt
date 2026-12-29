@@ -19,6 +19,7 @@ sources:
   - { nom: "DXOMARK", url: "https://www.dxomark.com/apple-iphone-18-pro-camera-test/" }
   - { nom: "iPhoneSoft", url: "https://iphonesoft.fr/2026/09/21/iphone-18-pro-meilleur-smartphone-monde-video-dxomark" }
   - { nom: "Notebookcheck", url: "https://www.notebookcheck.net/iPhone-18-Pro-misses-out-on-Dxomark-s-top-spot.1403577.0.html" }
+choix: true
 ---
 L'iPhone 18 Pro est disponible depuis le 18 septembre 2026, à partir de 1 479 €. Avec 89 sur 100, il prend la tête des smartphones à plus de 1 000 € du classement Tech, devant l'Oppo Find X9 Ultra, et en est le choix Tech ⓝ Watt.
 

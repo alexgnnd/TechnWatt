@@ -20,6 +20,7 @@ sources:
   - { nom: "KultureGeek", url: "https://kulturegeek.fr/news-348312/phone-4a-4a-pro-nothing-devoile-nouveaux-smartphones-milieu-gamme" }
   - { nom: "L'Éclaireur Fnac", url: "https://leclaireur.fnac.com/test/662312-nothing-phone-4a-notre-prise-en-main/" }
   - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/675851-test-labo-du-nothing-phone-4a-un-nouveau-roi-sur-le-milieu-de-gamme/" }
+choix: true
 ---
 Le Nothing Phone (4a) est sorti en France le 13 mars 2026, à partir de 369 € en 8 Go de mémoire vive et 128 Go de stockage. Il termine cinquième des smartphones à moins de 500 € du classement Tech, avec 69 sur 100, mais il en est le choix Tech ⓝ Watt.
 

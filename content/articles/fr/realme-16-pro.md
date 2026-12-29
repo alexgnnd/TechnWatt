@@ -21,6 +21,7 @@ sources:
   - { nom: "Phonandroid", url: "https://www.phonandroid.com/?p=2687736" }
   - { nom: "L'Éclaireur Fnac (Labo Fnac)", url: "https://leclaireur.fnac.com/test/679694-test-labo-du-realme-16-pro-5g-une-autonomie-remarquable-pour-un-smartphone-abordable/" }
   - { nom: "Les Mobiles", url: "https://www.lesmobiles.com/telephones/realme-16-pro.html" }
+choix: false
 ---
 Le realme 16 Pro est arrivé en France le 17 mars 2026. Il démarre à 429,99 € en 8 Go de mémoire vive et 256 Go de stockage, et à 479,99 € en 512 Go. Dans sa gamme de prix, il occupe la première place du classement Tech avec 85 sur 100.
 

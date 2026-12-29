@@ -19,6 +19,7 @@ sources:
   - { nom: "L'Éclaireur Fnac", url: "https://leclaireur.fnac.com/article/cp71148-xiaomi-17t-et-17t-pro-le-zoom-leica-5x-pour-tous-2/" }
   - { nom: "Notebookcheck", url: "https://www.notebookcheck.net/Xiaomi-s-EUR899-flagship-phone-is-so-good-it-s-hard-to-ignore.1308594.0.html" }
   - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/679478-test-labo-du-xiaomi-17t-pro-un-grand-frere-encore-plus-impressionnant/" }
+choix: false
 ---
 Le Xiaomi 17T Pro est arrivé en France le 28 mai 2026. Il démarre à 899 € en 256 Go et coûte 999 € en 512 Go. Avec 86 sur 100, il prend la première place des smartphones de 500 à 1 000 € du classement Tech.
 

@@ -17,6 +17,7 @@ prix: "449 €"
 sources:
   - { nom: "Samsung", url: "https://news.samsung.com/fr/commercialisation_galaxy_a57_a37" }
   - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/667467-test-labo-du-samsung-galaxy-a37-5g-un-milieu-de-gamme-brillant-mais-plus-cher-que-lan-passe/" }
+choix: false
 ---
 Samsung a lancé le Galaxy A37 en France le 10 avril 2026, à 449 €. Avec 78 sur 100, il se classe troisième des smartphones à moins de 500 € du classement Tech.
 

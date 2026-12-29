@@ -20,6 +20,7 @@ sources:
   - { nom: "Mac4ever", url: "https://www.mac4ever.com/iphone/195128-realme-ouvre-les-precommandes-de-la-serie-16-pro-en-france-a-partir-de-399-euros" }
   - { nom: "Clubic", url: "https://www.clubic.com/604891-realme-16-pro.html" }
   - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/681539-test-labo-du-realme-16-pro-5g-un-tour-de-force-sur-le-milieu-de-gamme/" }
+choix: false
 ---
 Le realme 16 Pro+ est disponible en France depuis le 17 mars 2026. Il démarre à 529,99 € en 8 Go de mémoire vive et 256 Go de stockage, et coûte 599,99 € en 12 + 512 Go. Avec 70 sur 100, il se classe cinquième des smartphones de 500 à 1 000 € du classement Tech.
 

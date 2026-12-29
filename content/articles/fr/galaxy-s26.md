@@ -20,6 +20,7 @@ sources:
   - { nom: "TechRadar", url: "https://global.techradar.com/fr-fr/phones/samsung-galaxy-phones/test-du-samsung-galaxy-s26-un-excellent-smartphone-mais-ses-compromis-deviennent-difficiles-a-pardonner" }
   - { nom: "Journal du Geek", url: "https://www.journaldugeek.com/test/test-du-samsung-galaxy-s26-tres-bon-mais-a-quel-prix/" }
   - { nom: "iPhoneSoft", url: "https://iphonesoft.fr/2026/02/25/samsung-galaxy-s26-rival-iphone-17-officiel" }
+choix: true
 ---
 Le Galaxy S26 est disponible en France depuis le 11 mars 2026. Il démarre à 999 € avec 12 Go de mémoire vive et 256 Go de stockage, et coûte 1 199 € en 512 Go. Avec 83 sur 100, il se classe deuxième des smartphones de 500 à 1 000 €, et il est le choix Tech ⓝ Watt de cette gamme.
 

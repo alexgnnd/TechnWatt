@@ -19,6 +19,7 @@ sources:
   - { nom: "L'Éclaireur Fnac", url: "https://leclaireur.fnac.com/article/649314-xiaomi-combien-coutent-les-tout-nouveaux-redmi-note-15/" }
   - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/660692-test-labo-du-xiaomi-redmi-note-15-pro-5g-un-milieu-de-gamme-solide/" }
   - { nom: "Les Mobiles", url: "https://www.lesmobiles.com/actualite/xiaomi-lance-la-serie-redmi-note-15-en-france-avec-batteries-au-silicium-carbone-et-durabilite-renforcee" }
+choix: false
 ---
 Le Redmi Note 15 Pro est arrivé en France le 15 janvier 2026, à 399 € en 8 Go de mémoire vive et 256 Go de stockage. Avec 78 sur 100, il se classe quatrième des smartphones à moins de 500 € du classement Tech, au coude-à-coude avec le Galaxy A37.
 

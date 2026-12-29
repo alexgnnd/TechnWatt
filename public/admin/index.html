@@ -146,7 +146,7 @@ html.dark .logo-svg path[fill="#1d1d1f"]{fill:#f5f5f7}
  <button class="nav" data-view="icons"><i class="ti ti-icons"></i><span>Pictos</span></button>
  <a class="nav" href="/admin/cms/#/collections/guide"><i class="ti ti-book"></i><span>Guide</span></a>
  <a class="nav" href="/admin/cms/#/collections/comparatifs"><i class="ti ti-scale"></i><span>Comparatifs</span></a>
- <a class="nav" href="/admin/cms/#/collections/classement"><i class="ti ti-trophy"></i><span>Classement</span></a>
+ <button class="nav" data-view="clas"><i class="ti ti-trophy"></i><span>Classement</span></button>
  <div class="sp"></div>
  <a class="nav" href="/" target="_blank" rel="noopener"><i class="ti ti-external-link"></i><span>Voir le site</span></a>
  <a class="nav" href="/admin/cms/#/collections/reglages"><i class="ti ti-settings"></i><span>Réglages</span></a>
@@ -172,7 +172,7 @@ html.dark .logo-svg path[fill="#1d1d1f"]{fill:#f5f5f7}
    <a class="card tile" href="#crop" data-go="crop"><div class="ico" style="background:#FAEEDA;color:#854F0B"><i class="ti ti-crop"></i></div><b>Recadrage des photos</b><div class="mu">Avec aperçu PC et mobile du site</div></a>
    <a class="card tile" href="/admin/cms/#/collections/guide"><div class="ico" style="background:#EEEDFE;color:#534AB7"><i class="ti ti-book"></i></div><b>Guide de l’électrique</b><div class="mu" id="c-guide">…</div></a>
    <a class="card tile" href="/admin/cms/#/collections/comparatifs"><div class="ico" style="background:#FAECE7;color:#993C1D"><i class="ti ti-scale"></i></div><b>Comparatifs</b><div class="mu" id="c-cmp">…</div></a>
-   <a class="card tile" href="/admin/cms/#/collections/classement"><div class="ico" style="background:#E3F5EA;color:#0a7d3b"><i class="ti ti-trophy"></i></div><b>Classement</b><div class="mu">Modifier les notes des voitures</div></a>
+   <a class="card tile" href="#clas" data-go="clas"><div class="ico" style="background:#E3F5EA;color:#0a7d3b"><i class="ti ti-trophy"></i></div><b>Classements</b><div class="mu">Watt et Tech, par catégorie</div></a>
    <a class="card tile" href="#media" data-go="media"><div class="ico" style="background:#E1F5EE;color:#0F6E56"><i class="ti ti-photo"></i></div><b>Médiathèque</b><div class="mu" id="c-ph">…</div></a>
    <a class="card tile" href="#icons" data-go="icons"><div class="ico" style="background:#EFEFEF;color:#5E5E5E"><i class="ti ti-icons"></i></div><b>Pictos</b><div class="mu">Tous les pictos du site</div></a>
    <div class="card tile" id="t-rev"><div class="ico" style="background:#FAEEDA;color:#854F0B"><i class="ti ti-coin-euro"></i></div><b>Revenus</b><div class="mu">AdSense et Amazon, bientôt connectés</div></div>
@@ -259,6 +259,13 @@ html.dark .logo-svg path[fill="#1d1d1f"]{fill:#f5f5f7}
   <h2 style="margin:6px 0 12px">Icônes de l’interface du site</h2>
   <div class="mgrid" id="isvg"></div>
  </section>
+ <section id="v-clas" hidden>
+  <div class="mu" style="margin-bottom:14px">Choisis une catégorie pour modifier les notes et le label « Le choix Tech ⓝ Watt ».</div>
+  <h2 style="margin:6px 0 12px;color:#1d4ed8">Classement Tech</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-bottom:26px"><a class="card tile" href="/admin/cms/#/collections/classement_tech_smartphones_moins_500"><div class="ico" style="background:#E6EEFD;color:#1d4ed8"><i class="ti ti-device-mobile"></i></div><b>Smartphones à moins de 500 €</b><div class="mu">Le choix Tech ⓝ Watt</div></a><a class="card tile" href="/admin/cms/#/collections/classement_tech_smartphones_500_1000"><div class="ico" style="background:#E6EEFD;color:#1d4ed8"><i class="ti ti-device-mobile"></i></div><b>Smartphones de 500 à 1 000 €</b><div class="mu">Le choix Tech ⓝ Watt</div></a><a class="card tile" href="/admin/cms/#/collections/classement_tech_smartphones_plus_1000"><div class="ico" style="background:#E6EEFD;color:#1d4ed8"><i class="ti ti-device-mobile"></i></div><b>Smartphones à plus de 1 000 €</b><div class="mu">Le choix Tech ⓝ Watt</div></a></div>
+  <h2 style="margin:6px 0 12px;color:#0a7d3b">Classement Watt</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px"><a class="card tile" href="/admin/cms/#/collections/classement_watt_petite_citadine"><div class="ico" style="background:#E3F5EA;color:#0a7d3b"><i class="ti ti-car"></i></div><b>Petites citadines</b><div class="mu">Notes et Le choix Tech ⓝ Watt</div></a><a class="card tile" href="/admin/cms/#/collections/classement_watt_citadine"><div class="ico" style="background:#E3F5EA;color:#0a7d3b"><i class="ti ti-car"></i></div><b>Citadines</b><div class="mu">Notes et Le choix Tech ⓝ Watt</div></a><a class="card tile" href="/admin/cms/#/collections/classement_watt_suv_urbain"><div class="ico" style="background:#E3F5EA;color:#0a7d3b"><i class="ti ti-car"></i></div><b>SUV urbains</b><div class="mu">Notes et Le choix Tech ⓝ Watt</div></a><a class="card tile" href="/admin/cms/#/collections/classement_watt_compacte"><div class="ico" style="background:#E3F5EA;color:#0a7d3b"><i class="ti ti-car"></i></div><b>Compactes</b><div class="mu">Notes et Le choix Tech ⓝ Watt</div></a><a class="card tile" href="/admin/cms/#/collections/classement_watt_suv_compact"><div class="ico" style="background:#E3F5EA;color:#0a7d3b"><i class="ti ti-car"></i></div><b>SUV compacts</b><div class="mu">Notes et Le choix Tech ⓝ Watt</div></a><a class="card tile" href="/admin/cms/#/collections/classement_watt_familiale"><div class="ico" style="background:#E3F5EA;color:#0a7d3b"><i class="ti ti-car"></i></div><b>Familiales</b><div class="mu">Notes et Le choix Tech ⓝ Watt</div></a><a class="card tile" href="/admin/cms/#/collections/classement_watt_suv_familial"><div class="ico" style="background:#E3F5EA;color:#0a7d3b"><i class="ti ti-car"></i></div><b>SUV familiaux</b><div class="mu">Notes et Le choix Tech ⓝ Watt</div></a></div>
+ </section>
  <section id="v-arts" hidden>
   <div class="card" style="padding:14px;margin-bottom:16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center">
    <input class="field" id="aq" type="search" placeholder="Rechercher un article…" style="max-width:340px">
@@ -287,7 +294,7 @@ function setTheme(t){try{localStorage.setItem('tw-admin-theme',t);const p=JSON.p
  $$('#theme button').forEach(b=>b.classList.toggle('on',b.dataset.t===t))}
 $$('#theme button').forEach(b=>b.onclick=()=>setTheme(b.dataset.t));
 setTheme((()=>{try{return localStorage.getItem('tw-admin-theme')||'auto'}catch(e){return 'auto'}})());
-function show(v){['home','crop','media','icons','arts','tiles'].forEach(k=>$('#v-'+k).hidden=v!==k);
+function show(v){['home','crop','media','icons','arts','tiles','clas'].forEach(k=>$('#v-'+k).hidden=v!==k);
  $$('.nav[data-view]').forEach(n=>n.classList.toggle('on',n.dataset.view===v));
  history.replaceState(null,'',v==='home'?'#':'#'+v);if(v==='crop')initCrop();if(v==='media')renderMedia();if(v==='icons')renderIcons();if(v==='arts')renderArts();if(v==='tiles')initTiles()}
 $$('.nav[data-view]').forEach(n=>n.onclick=()=>show(n.dataset.view));

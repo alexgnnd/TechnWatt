@@ -21,6 +21,7 @@ sources:
   - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/664715-test-labo-xiaomi-redmi-note-15-pro-5g/" }
   - { nom: "Notebookcheck", url: "https://notebookcheck.net/redmi-note-15-pro-plus-now-available-globally-with-3-200-nit-amoled-display-and-6-500-mah-battery.1205006.0.html" }
   - { nom: "GSMArena", url: "https://www.gsmarena.com/redmi_note_pro_plus-review-2913p2.php" }
+choix: false
 ---
 Le Redmi Note 15 Pro+ est sorti en France le 15 janvier 2026, à 499 € en 8 Go de mémoire vive et 256 Go de stockage. Avec 78 sur 100, il se classe deuxième des smartphones à moins de 500 € du classement Tech.
 

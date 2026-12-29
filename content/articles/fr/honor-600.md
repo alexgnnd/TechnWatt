@@ -20,6 +20,7 @@ sources:
   - { nom: "Clubic", url: "https://www.clubic.com/actualite-610003-annonce-honor-600.html" }
   - { nom: "L'Éclaireur Fnac", url: "https://leclaireur.fnac.com/article/670168-honor-600-et-600-pro-que-sait-on-des-nouveaux-smartphones-abordables/" }
   - { nom: "Phonandroid", url: "https://www.phonandroid.com/test-honor-600.html" }
+choix: false
 ---
 L'Honor 600 est disponible en France depuis le 23 avril 2026. Il démarre à 549 € en 8 Go de mémoire vive et 128 Go de stockage, et coûte 649 € en 256 Go. Avec 73 sur 100, il se classe quatrième des smartphones de 500 à 1 000 € du classement Tech.
 
