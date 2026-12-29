@@ -823,6 +823,9 @@ function focusImgs(html) {
   });
 }
 function finalize(page, lang, o) {
+  if (o && o.slug === 'classement-tech') o = Object.assign({}, o, { title: 'Meilleurs smartphones 2026 : le classement Tech ⓝ Watt' });
+  if (o && o.slug === 'classement') o = Object.assign({}, o, { title: 'Meilleures voitures électriques 2026 : le classement Watt' });
+  if (o && o.title && o.title.length > 65 && / \| Tech ⓝ Watt$/.test(o.title)) o = Object.assign({}, o, { title: o.title.replace(/ \| Tech ⓝ Watt$/, '') });
   page = page.replace(/href="\/#(apropos|mentions|cgu|confidentialite|contact)"/g, 'href="/$1"');
   page = page.replace(/<!--FULL:([^>]+)-->[\s\S]*?<!--\/FULL:\1-->/g, (m, id) => (id === o.slug ? m : `<i class="stub-flag" data-for="${id}" data-ids="${[...m.matchAll(/ id="([^"]+)"/g)].map((x) => x[1]).join(' ')}" hidden></i>`));
   page = page.replace(/<section class="alt cmp-unlisted" id="([^"]+)">[\s\S]*?<\/section>/g, (m, id) => id === o.slug ? m : '');

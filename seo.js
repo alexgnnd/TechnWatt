@@ -47,7 +47,7 @@ for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.html'))) {
     if (blk) {
       let inner = h.slice(blk[0], blk[1]);
       const tch = TCHOIX.has(slug);
-      inner = inner.replace(/<h3>([\s\S]*?)<\/h3>/, ((a.choix || tch) && !inner.includes('class="ch-k') ? '<span class="ch-k' + (tch ? ' t' : '') + '"><i>★</i>Le choix Tech ⓝ Watt</span>' : '') + '<h1 class="a-h1">$1</h1>');
+      if (!inner.includes('class="a-h1"')) inner = inner.replace(/<h3>([\s\S]*?)<\/h3>/, ((a.choix || tch) && !inner.includes('class="ch-k') ? '<span class="ch-k' + (tch ? ' t' : '') + '"><i>★</i>Le choix Tech ⓝ Watt</span>' : '') + '<h1 class="a-h1">$1</h1>');
       // 3. Images de l'article sans texte descriptif : on reprend le titre.
       inner = inner.replace(/<img alt=""/g, `<img alt="${escA(a.titre)}"`);
       h = h.slice(0, blk[0]) + inner + h.slice(blk[1]);
