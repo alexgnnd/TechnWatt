@@ -1,0 +1,270 @@
+{
+ "maj": "2026-12-29",
+ "criteres": {
+  "photo": "Photo / vidéo",
+  "autonomie": "Autonomie",
+  "os": "OS",
+  "ecran": "Finition",
+  "perf": "Performances"
+ },
+ "categories": [
+  {
+   "id": "smartphones_moins_500",
+   "titre": "Smartphones à moins de 500 €",
+   "produits": [
+    {
+     "id": "realme-16-pro",
+     "nom": "realme 16 Pro",
+     "slug": "realme-16-pro",
+     "image": "img/classement-realme-16-pro.jpg",
+     "note": 84.7,
+     "prix": 429.99,
+     "criteres": {
+      "photo": 88,
+      "autonomie": 100,
+      "os": 83,
+      "ecran": 67,
+      "perf": 82
+     },
+     "choix": false
+    },
+    {
+     "id": "redmi-note-15-pro-plus",
+     "nom": "Redmi Note 15 Pro+",
+     "slug": "redmi-note-15-pro-plus",
+     "image": "img/classement-redmi-note-15-pro-plus.jpg",
+     "note": 78.0,
+     "prix": 499,
+     "criteres": {
+      "photo": 84,
+      "autonomie": 90,
+      "os": 67,
+      "ecran": 62,
+      "perf": 92
+     },
+     "choix": false
+    },
+    {
+     "id": "galaxy-a37",
+     "nom": "Samsung Galaxy A37",
+     "slug": "galaxy-a37",
+     "image": "img/classement-galaxy-a37.jpg",
+     "note": 78.0,
+     "prix": 449,
+     "criteres": {
+      "photo": 69,
+      "autonomie": 60,
+      "os": 100,
+      "ecran": 64,
+      "perf": 100
+     },
+     "choix": false
+    },
+    {
+     "id": "redmi-note-15-pro",
+     "nom": "Redmi Note 15 Pro",
+     "slug": "redmi-note-15-pro",
+     "image": "img/classement-redmi-note-15-pro.jpg",
+     "note": 77.7,
+     "prix": 399,
+     "criteres": {
+      "photo": 75,
+      "autonomie": 90,
+      "os": 67,
+      "ecran": 67,
+      "perf": 93
+     },
+     "choix": false
+    },
+    {
+     "id": "nothing-phone-4a",
+     "nom": "Nothing Phone (4a)",
+     "slug": "nothing-phone-4a",
+     "image": "img/classement-nothing-phone-4a.jpg",
+     "note": 69.1,
+     "prix": 369,
+     "criteres": {
+      "photo": 78,
+      "autonomie": 70,
+      "os": 50,
+      "ecran": 68,
+      "perf": 92
+     },
+     "choix": true
+    }
+   ]
+  },
+  {
+   "id": "smartphones_500_1000",
+   "titre": "Smartphones de 500 à 1 000 €",
+   "produits": [
+    {
+     "id": "xiaomi-17t-pro",
+     "nom": "Xiaomi 17T Pro",
+     "slug": "xiaomi-17t-pro",
+     "image": "img/classement-xiaomi-17t-pro.jpg",
+     "note": 85.5,
+     "prix": 899,
+     "criteres": {
+      "photo": 80,
+      "autonomie": 100,
+      "os": 86,
+      "ecran": 67,
+      "perf": 100
+     },
+     "choix": false
+    },
+    {
+     "id": "galaxy-s26",
+     "nom": "Samsung Galaxy S26",
+     "slug": "galaxy-s26",
+     "image": "img/classement-galaxy-s26.jpg",
+     "note": 82.6,
+     "prix": 999,
+     "criteres": {
+      "photo": 80,
+      "autonomie": 75,
+      "os": 100,
+      "ecran": 63,
+      "perf": 100
+     },
+     "choix": true
+    },
+    {
+     "id": "pixel-11",
+     "nom": "Google Pixel 11",
+     "slug": "pixel-11",
+     "image": "img/pixel11-couleurs.jpg",
+     "note": 78.2,
+     "prix": 999,
+     "criteres": {
+      "photo": 80,
+      "autonomie": 70,
+      "os": 100,
+      "ecran": 69,
+      "perf": 69
+     },
+     "choix": false
+    },
+    {
+     "id": "honor-600",
+     "nom": "Honor 600",
+     "slug": "honor-600",
+     "image": "img/classement-honor-600.jpg",
+     "note": 73.0,
+     "prix": 549,
+     "criteres": {
+      "photo": 60,
+      "autonomie": 85,
+      "os": 86,
+      "ecran": 91,
+      "perf": 38
+     },
+     "choix": false
+    },
+    {
+     "id": "realme-16-pro-plus",
+     "nom": "realme 16 Pro+",
+     "slug": "realme-16-pro-plus",
+     "image": "img/classement-realme-16-pro-plus.jpg",
+     "note": 69.9,
+     "prix": 529.99,
+     "criteres": {
+      "photo": 60,
+      "autonomie": 90,
+      "os": 71,
+      "ecran": 85,
+      "perf": 38
+     },
+     "choix": false
+    }
+   ]
+  },
+  {
+   "id": "smartphones_plus_1000",
+   "titre": "Smartphones à plus de 1 000 €",
+   "produits": [
+    {
+     "id": "iphone-18-pro",
+     "nom": "Apple iPhone 18 Pro",
+     "slug": "iphone-18-pro",
+     "image": "img/classement-iphone-18-pro.jpg",
+     "note": 89.6,
+     "prix": 1479,
+     "criteres": {
+      "photo": 100,
+      "autonomie": 80,
+      "os": 71,
+      "ecran": 85,
+      "perf": 100
+     },
+     "choix": true
+    },
+    {
+     "id": "oppo-find-x9-ultra",
+     "nom": "Oppo Find X9 Ultra",
+     "slug": "oppo-find-x9-ultra",
+     "image": "img/classement-oppo-find-x9-ultra.jpg",
+     "note": 89.1,
+     "prix": 1699,
+     "criteres": {
+      "photo": 99,
+      "autonomie": 100,
+      "os": 71,
+      "ecran": 82,
+      "perf": 86
+     },
+     "choix": false
+    },
+    {
+     "id": "galaxy-s26-ultra",
+     "nom": "Samsung Galaxy S26 Ultra",
+     "slug": "galaxy-s26-ultra",
+     "image": "img/classement-galaxy-s26-ultra.jpg",
+     "note": 87.0,
+     "prix": 1469,
+     "criteres": {
+      "photo": 91,
+      "autonomie": 80,
+      "os": 100,
+      "ecran": 77,
+      "perf": 86
+     },
+     "choix": false
+    },
+    {
+     "id": "xiaomi-17-ultra",
+     "nom": "Xiaomi 17 Ultra",
+     "slug": "xiaomi-17-ultra",
+     "image": "img/classement-xiaomi-17-ultra.jpg",
+     "note": 85.7,
+     "prix": 1499,
+     "criteres": {
+      "photo": 97,
+      "autonomie": 80,
+      "os": 57,
+      "ecran": 95,
+      "perf": 86
+     },
+     "choix": false
+    },
+    {
+     "id": "pixel-11-pro",
+     "nom": "Google Pixel 11 Pro",
+     "slug": "pixel-11",
+     "image": "img/classement-pixel-11-pro.jpg",
+     "note": 82.6,
+     "prix": 1199,
+     "criteres": {
+      "photo": 98,
+      "autonomie": 60,
+      "os": 100,
+      "ecran": 88,
+      "perf": 59
+     },
+     "choix": false
+    }
+   ]
+  }
+ ]
+}

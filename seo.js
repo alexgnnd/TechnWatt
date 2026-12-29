@@ -33,6 +33,7 @@ function dropEssais(h, keep) {
   return h;
 }
 let n = 0, gain = 0;
+const TCHOIX = new Set((() => { try { return JSON.parse(fs.readFileSync(path.join(__dirname, 'content', 'classement-tech.json'), 'utf8')).categories.flatMap((c) => c.produits.filter((p) => p.choix).map((p) => p.slug)); } catch (e) { return []; } })());
 for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.html'))) {
   const F = path.join(OUT, f), slug = f.replace(/\.html$/, '');
   let h = fs.readFileSync(F, 'utf8'); const before = h.length;
@@ -45,7 +46,8 @@ for (const f of fs.readdirSync(OUT).filter((x) => x.endsWith('.html'))) {
     const blk = block(h, slug);
     if (blk) {
       let inner = h.slice(blk[0], blk[1]);
-      inner = inner.replace(/<h3>([\s\S]*?)<\/h3>/, (a.choix && !inner.includes('class="ch-k"') ? '<span class="ch-k"><i>★</i>Le choix Tech ⓝ Watt</span>' : '') + '<h1 class="a-h1">$1</h1>');
+      const tch = TCHOIX.has(slug);
+      inner = inner.replace(/<h3>([\s\S]*?)<\/h3>/, ((a.choix || tch) && !inner.includes('class="ch-k') ? '<span class="ch-k' + (tch ? ' t' : '') + '"><i>★</i>Le choix Tech ⓝ Watt</span>' : '') + '<h1 class="a-h1">$1</h1>');
       // 3. Images de l'article sans texte descriptif : on reprend le titre.
       inner = inner.replace(/<img alt=""/g, `<img alt="${escA(a.titre)}"`);
       h = h.slice(0, blk[0]) + inner + h.slice(blk[1]);
@@ -109,7 +111,7 @@ try {
   const fsC = require('fs'), pC = require('path'), out = pC.join(__dirname, 'public');
   const STAR = '<svg class="ch-s" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.6L12 17.3l-5.9 3.3 1.3-6.6L2.5 9.4l6.6-.8z" fill="currentColor"/></svg>';
   const NSVG = '<svg class="ch-n" viewBox="274.7 23.14 56.56 56.56" aria-label="ⓝ" role="img"><circle cx="302.98" cy="51.42" r="26.78" fill="none" stroke="currentColor" stroke-width="3"/><path d="M297.22763671875 49.1755859375V65.678515625H290.67685546875V37.51015625H296.87490234374997L296.97568359375 44.4640625H296.44658203124993Q297.63076171874997 40.8107421875 299.92353515624995 38.98408203125Q302.21630859374994 37.157421875 305.66806640625 37.157421875Q308.56552734375 37.157421875 310.73232421874997 38.3919921875Q312.89912109374995 39.626562500000006 314.09589843749995 41.994921875Q315.29267578124995 44.36328125 315.29267578124995 47.7646484375V65.678515625H308.74189453124995V48.7724609375Q308.74189453124995 45.9505859375 307.28056640624993 44.3380859375Q305.81923828124997 42.7255859375 303.24931640624993 42.7255859375Q301.51083984375 42.7255859375 300.15029296874997 43.4814453125Q298.78974609374995 44.2373046875 298.00869140624997 45.68603515625Q297.22763671875 47.134765625 297.22763671875 49.1755859375Z" fill="currentColor"/></svg>';
-  const NEW = '<span class="ch-k">' + STAR + '<span>Le choix Tech ' + NSVG + ' Watt</span></span>';
+  const NEW = (c) => '<span class="ch-k' + (c || '') + '">' + STAR + '<span>Le choix Tech ' + NSVG + ' Watt</span></span>';
   const CSS = '<style id="ch-k2">.ch-k .ch-s{width:1.15em;height:1.15em;flex:none;display:block}.ch-k>span{display:inline-flex;align-items:center;gap:.35em;line-height:1}.ch-k .ch-n{width:.94em;height:.94em;flex:none;display:block;position:relative;top:.06em}</style>';
   let n = 0;
   const walk = (d) => fsC.readdirSync(d, { withFileTypes: true }).forEach((e) => {
@@ -117,8 +119,8 @@ try {
     if (e.isDirectory()) { if (!['img', 'webp', 'admin'].includes(e.name)) walk(f); return; }
     if (!e.name.endsWith('.html')) return;
     let h = fsC.readFileSync(f, 'utf8');
-    if (!h.includes('class="ch-k"')) return;
-    const h2 = h.replace(/<span class="ch-k"><i>★<\/i>Le choix Tech ⓝ Watt<\/span>/g, NEW);
+    if (!h.includes('class="ch-k')) return;
+    const h2 = h.replace(/<span class="ch-k( t)?"><i>★<\/i>Le choix Tech ⓝ Watt<\/span>/g, (m, c) => NEW(c));
     if (h2 !== h) { fsC.writeFileSync(f, h2.replace('</head>', CSS + '</head>')); n++; }
   });
   walk(out);
