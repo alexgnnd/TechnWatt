@@ -464,6 +464,12 @@ collections:
         file: content/articles/fr/xiaomi-17-ultra.md
         fields:
           - { label: "Le choix Tech ⓝ Watt", name: choix, widget: boolean, required: false, default: false, hint: "Affiche le label « Le choix Tech ⓝ Watt » sur l’article et dans le classement Tech. La note est calculée par l’algorithme Tech ⓝ Watt." }
+      - name: tech_pixel_11_pro
+        label: "Google Pixel 11 Pro · 82/100"
+        file: content/articles/fr/pixel-11-pro.md
+        fields:
+          - { label: "Le choix Tech ⓝ Watt", name: choix, widget: boolean, required: false, default: false, hint: "Affiche le label « Le choix Tech ⓝ Watt » sur l’article et dans le classement Tech. La note est calculée par l’algorithme Tech ⓝ Watt." }
+
   - name: guide
     label: "Le guide de la voiture électrique"
     icon: menu_book
