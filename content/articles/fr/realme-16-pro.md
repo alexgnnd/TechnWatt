@@ -1,28 +1,34 @@
 ---
-seo_description: "realme 16 Pro : prix en France, autonomie, photo 200 Mpx, écran 144 Hz. Le meilleur smartphone à moins de 500 € du classement Tech."
-titre: "realme 16 Pro : le smartphone à moins de 500 € qui tient presque 22 heures"
-rubrique: tech-smartphones
-date: '2026-03-17'
+choix: true
 categorie: Smartphone
-image: img/classement-realme-16-pro.jpg
+chapo: 'Photo 200 Mpx, étanchéité IP69 et une endurance hors norme : le realme 16 Pro prend la tête du classement Tech des smartphones à moins de 500 € !'
 credit: realme
-chapo: "Photo 200 Mpx, étanchéité IP69 et une endurance hors norme : le realme 16 Pro prend la tête du classement Tech des smartphones à moins de 500 € !"
-plus: Autonomie record, photo très réussie, cinq ans de mises à jour Android.
+date: 2026-03-17
+image: img/classement-realme-16-pro.jpg
 moins: Puce modeste en jeu, écran correct sans plus.
+plus: Autonomie record, photo très réussie, cinq ans de mises à jour Android.
+prix: 429,99 €
+prix_note: Version 8 + 256 Go
 reperes:
-- Dès 429,99 €
-- Photo 200 Mpx
-- Batterie 6 500 mAh
-prix: "429,99 €"
-prix_note: "Version 8 + 256 Go"
+  - Dès 429,99 €
+  - Photo 200 Mpx
+  - Batterie 6 500 mAh
+rubrique: tech-smartphones
+seo_description: 'realme 16 Pro : prix en France, autonomie, photo 200 Mpx, écran 144 Hz. Le meilleur smartphone à moins de 500 € du classement Tech.'
 sources:
-  - { nom: "realme", url: "https://www.realme.com/fr/realme-16-pro-5g" }
-  - { nom: "Mac4ever", url: "https://www.mac4ever.com/iphone/195128-realme-ouvre-les-precommandes-de-la-serie-16-pro-en-france-a-partir-de-399-euros" }
-  - { nom: "Phonandroid", url: "https://www.phonandroid.com/?p=2687736" }
-  - { nom: "L'Éclaireur Fnac (Labo Fnac)", url: "https://leclaireur.fnac.com/test/679694-test-labo-du-realme-16-pro-5g-une-autonomie-remarquable-pour-un-smartphone-abordable/" }
-  - { nom: "Les Mobiles", url: "https://www.lesmobiles.com/telephones/realme-16-pro.html" }
-choix: false
+  - nom: realme
+    url: https://www.realme.com/fr/realme-16-pro-5g
+  - nom: Mac4ever
+    url: https://www.mac4ever.com/iphone/195128-realme-ouvre-les-precommandes-de-la-serie-16-pro-en-france-a-partir-de-399-euros
+  - nom: Phonandroid
+    url: https://www.phonandroid.com/?p=2687736
+  - nom: L'Éclaireur Fnac (Labo Fnac)
+    url: https://leclaireur.fnac.com/test/679694-test-labo-du-realme-16-pro-5g-une-autonomie-remarquable-pour-un-smartphone-abordable/
+  - nom: Les Mobiles
+    url: https://www.lesmobiles.com/telephones/realme-16-pro.html
+titre: 'realme 16 Pro : le smartphone à moins de 500 € qui tient presque 22 heures'
 ---
+
 Le realme 16 Pro est arrivé en France le 17 mars 2026. Il démarre à 429,99 € en 8 Go de mémoire vive et 256 Go de stockage, et à 479,99 € en 512 Go. Dans sa gamme de prix, il occupe la première place du classement Tech avec 85 sur 100.
 
 ## Une autonomie hors norme
