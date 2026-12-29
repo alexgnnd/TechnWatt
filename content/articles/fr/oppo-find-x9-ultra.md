@@ -16,15 +16,17 @@ reperes:
 prix: "1 699 €"
 prix_note: "Configuration unique 12 + 512 Go"
 sources:
+  - { nom: "Notebookcheck", url: "https://www.notebookcheck.net/Oppo-Find-X9-Ultra-fails-to-top-DxOMark-camera-charts-despite-two-200-MP-Hasselblad-cameras.1353802.0.html" }
+  - { nom: "DXOMARK", url: "https://www.dxomark.com/oppo-find-x9-ultra-camera-test/" }
   - { nom: "Oppo", url: "https://www.oppo.com/fr/smartphones/series-find-x/find-x9-ultra/" }
   - { nom: "Clubic", url: "https://www.clubic.com/test-produit-616780-test-oppo-find-x9-ultra.html" }
   - { nom: "Phonandroid", url: "https://www.phonandroid.com/test-oppo-find-x9-ultra.html" }
 ---
-Après les Find X7 Ultra et X8 Ultra réservés à la Chine, Oppo vend enfin un modèle Ultra en France. Le Find X9 Ultra est proposé à 1 699 €, dans une seule configuration de 12 Go de mémoire vive et 512 Go de stockage. Avec 89 sur 100, il se classe deuxième des smartphones à plus de 1 000 € du classement Tech, juste derrière l'iPhone 18 Pro.
+Après les Find X7 Ultra et X8 Ultra réservés à la Chine, Oppo vend enfin un modèle Ultra en France. Le Find X9 Ultra est proposé à 1 699 €, dans une seule configuration de 12 Go de mémoire vive et 512 Go de stockage. Avec 88 sur 100, il se classe deuxième des smartphones à plus de 1 000 € du classement Tech, juste derrière l'iPhone 18 Pro.
 
 ## Un vrai appareil photo
 
-Développé avec Hasselblad, son module photo associe deux capteurs de 200 Mpx et un téléobjectif de 50 Mpx à zoom optique 10x. Il filme en 8K. Avec un score de 170 en laboratoire, il se place parmi les tout meilleurs smartphones mesurés en photo.
+Développé avec Hasselblad, son module photo associe deux capteurs de 200 Mpx et un téléobjectif de 50 Mpx à zoom optique 10x. Il filme en 8K. Avec un score de 170 en laboratoire, il se place parmi les tout meilleurs smartphones mesurés en photo. La vidéo est un peu en retrait, surtout en basse lumière.
 
 ## Écran et puissance
 

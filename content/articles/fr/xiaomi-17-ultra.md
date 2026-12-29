@@ -15,14 +15,15 @@ reperes:
 - Snapdragon 8 Elite Gen 5
 prix: "1 499 €"
 sources:
+  - { nom: "Phandroid", url: "https://phandroid.com/2026/02/27/dxomark-finally-tested-the-xiaomi-17-ultra-camera-and-it-almost-cracked-the-top-5/" }
   - { nom: "DXOMARK", url: "https://www.dxomark.com/xiaomi-17-ultra-camera-test/" }
   - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/672603-test-labo-du-xiaomi-17-ultra-lun-des-meilleurs-smartphones-du-marche/" }
 ---
-Le Xiaomi 17 Ultra est disponible en France depuis le 28 février 2026, au prix de 1 499 €. Avec 86 sur 100, il se classe quatrième des smartphones à plus de 1 000 € du classement Tech.
+Le Xiaomi 17 Ultra est disponible en France depuis le 28 février 2026, au prix de 1 499 €. Avec 85 sur 100, il se classe quatrième des smartphones à plus de 1 000 € du classement Tech.
 
 ## Un photophone de haut vol
 
-Sa partie photo figure parmi les meilleures du marché, juste derrière l'iPhone 18 Pro et l'Oppo Find X9 Ultra dans ce classement.
+Sa partie photo figure parmi les meilleures du marché. En vidéo, il reste en retrait face à l'iPhone 18 Pro, avec des transitions de mise au point moins fluides.
 
 ## Une finition très réussie
 

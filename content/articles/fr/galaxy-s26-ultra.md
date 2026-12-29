@@ -21,7 +21,7 @@ sources:
   - { nom: "Presse-citron", url: "https://www.presse-citron.net/galaxy-s26-prix-date-de-sortie-fonctionnalites-tout-savoir/" }
   - { nom: "DXOMARK", url: "https://www.dxomark.com/samsung-galaxy-s26-ultra-camera-test/" }
 ---
-Le Galaxy S26 Ultra est disponible en France depuis le 11 mars 2026. Il démarre à 1 469 € en 256 Go, puis 1 669 € en 512 Go et 1 969 € en 1 To. Avec 87 sur 100, il se classe troisième des smartphones à plus de 1 000 € du classement Tech.
+Le Galaxy S26 Ultra est disponible en France depuis le 11 mars 2026. Il démarre à 1 469 € en 256 Go, puis 1 669 € en 512 Go et 1 969 € en 1 To. Avec 86 sur 100, il se classe troisième des smartphones à plus de 1 000 € du classement Tech.
 
 ## Sept ans de suivi
 
