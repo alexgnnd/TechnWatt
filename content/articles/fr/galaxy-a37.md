@@ -1,24 +1,27 @@
 ---
-seo_description: "Samsung Galaxy A37 : prix en France, Exynos 1480, six ans de mises à jour, IP68. Troisième du classement Tech des smartphones à moins de 500 €."
-titre: "Samsung Galaxy A37 : six ans de mises à jour à moins de 500 €"
-rubrique: tech-smartphones
-date: '2026-04-10'
+choix: true
 categorie: Smartphone
-image: img/classement-galaxy-a37.jpg
-credit: Samsung
 chapo: "Six générations d'Android promises, une puce efficace et l'étanchéité IP68 : le Galaxy A37 joue la carte de la durée, et se classe troisième des smartphones à moins de 500 € !"
-plus: Suivi logiciel exemplaire, bonnes performances, étanche IP68.
+credit: Samsung
+date: 2026-04-10
+image: img/classement-galaxy-a37.jpg
 moins: Autonomie moyenne, photo correcte sans plus.
+plus: Suivi logiciel exemplaire, bonnes performances, étanche IP68.
+prix: 449 €
 reperes:
-- 449 €
-- 6 ans de mises à jour
-- IP68
-prix: "449 €"
+  - 449 €
+  - 6 ans de mises à jour
+  - IP68
+rubrique: tech-smartphones
+seo_description: 'Samsung Galaxy A37 : prix en France, Exynos 1480, six ans de mises à jour, IP68. Troisième du classement Tech des smartphones à moins de 500 €.'
 sources:
-  - { nom: "Samsung", url: "https://news.samsung.com/fr/commercialisation_galaxy_a57_a37" }
-  - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/667467-test-labo-du-samsung-galaxy-a37-5g-un-milieu-de-gamme-brillant-mais-plus-cher-que-lan-passe/" }
-choix: false
+  - nom: Samsung
+    url: https://news.samsung.com/fr/commercialisation_galaxy_a57_a37
+  - nom: Labo Fnac
+    url: https://leclaireur.fnac.com/test/667467-test-labo-du-samsung-galaxy-a37-5g-un-milieu-de-gamme-brillant-mais-plus-cher-que-lan-passe/
+titre: 'Samsung Galaxy A37 : six ans de mises à jour à moins de 500 €'
 ---
+
 Samsung a lancé le Galaxy A37 en France le 10 avril 2026, à 449 €. Avec 78 sur 100, il se classe troisième des smartphones à moins de 500 € du classement Tech.
 
 ## Le suivi le plus long de sa gamme
