@@ -1,5 +1,5 @@
 ---
-choix: true
+choix: false
 categorie: Smartphone
 chapo: "Six générations d'Android promises, une puce efficace et l'étanchéité IP68 : le Galaxy A37 joue la carte de la durée, et se classe troisième des smartphones à moins de 500 € !"
 credit: Samsung
