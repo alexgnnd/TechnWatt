@@ -1,5 +1,5 @@
 ---
-choix: true
+choix: false
 categorie: Smartphone
 chapo: 'Un design qui ne ressemble à aucun autre, un vrai téléobjectif et une interface soignée : le Nothing Phone (4a) est le choix Tech ⓝ Watt des smartphones à moins de 500 € !'
 credit: Nothing
