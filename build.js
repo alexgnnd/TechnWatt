@@ -619,9 +619,9 @@ function classementTechHtml() {
   const K = TECH_CL.criteres;
   let h = `<div class="cl-hero cl-tech"><span class="cl-kick">Tech · Classement</span><h2>Le classement Tech</h2><p>Les meilleurs produits tech du moment, classés par catégorie et par gamme de prix, et notés sur 100.</p></div>`;
   const FAM = [{ id: 'smartphones', titre: 'Smartphones', cats: TECH_CL.categories.filter((c) => /^smartphones/.test(c.id)) }].filter((x) => x.cats.length);
-  h += '<nav class="tcl-sub" aria-label="Catégories">' + FAM.map((x, i) => `<a href="#${x.id}"${i === 0 ? ' aria-current="true"' : ''}>${x.titre}</a>`).join('') + '</nav>';
+  h += '<nav class="tcl-sub" aria-label="Catégories">' + FAM.map((x, i) => `<a href="#cl-${x.id}"${i === 0 ? ' aria-current="true"' : ''}>${x.titre}</a>`).join('') + '</nav>';
   for (const x of FAM) {
-  h += `<section class="tcl-fam" id="${x.id}"><h2 class="tcl-ft">${x.titre}</h2>` + HOWT[x.id];
+  h += `<section class="tcl-fam" id="cl-${x.id}"><h2 class="tcl-ft">${x.titre}</h2>` + HOWT[x.id];
   for (const c of x.cats) {
     h += `<h3 class="cl-cat">${esc(c.titre)}<span>${c.produits.length} modèles</span></h3><ol class="cl-list">` + c.produits.map((n, i) => `<li><a href="/${esc(n.slug)}" class="cl-card${i === 0 ? ' cl-top' : ''}"><figure><img src="/${esc(n.image)}" alt="" loading="lazy" style="object-fit:contain;background:#fff"><span class="cl-rk">${i + 1}</span></figure><div class="cl-body">${n.choix ? '<span class="ch-k"><i>★</i>Le choix Tech ⓝ Watt</span>' : ''}<b class="cl-nm">${esc(n.nom)}<small class="cl-bat cl-px">${prixFmt(n.prix)}</small></b>${noteRing(n.note / 5, 'nt-cl')}<span class="cl-crit cl-c5">${Object.entries(K).map(([k, l]) => { const v = n.criteres[k]; return `<span>${l}<em>${v === null ? 'n.c.' : v}</em><i style="--p:${v || 0}%"></i></span>`; }).join('')}</span></div></a></li>`).join('') + '</ol>';
   }
