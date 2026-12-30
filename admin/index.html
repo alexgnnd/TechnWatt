@@ -162,8 +162,8 @@ html.dark .logo-svg path[fill="#1d1d1f"]{fill:#f5f5f7}
   <div class="grid4">
    <div class="card stat"><div class="lab"><span class="ico" style="background:#EAF3DE;color:#3B6D11"><i class="ti ti-eye"></i></span>Vues · 7 jours</div><div class="val">–</div><div class="tot"></div><div class="soon">Google Analytics, bientôt connecté</div></div>
    <div class="card stat"><div class="lab"><span class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-users"></i></span>Visiteurs · 7 jours</div><div class="val">–</div><div class="tot"></div><div class="soon">Google Analytics, bientôt connecté</div></div>
-   <div class="card stat"><div class="lab"><span class="ico" style="background:#FBEAF0;color:#993556"><i class="ti ti-brand-instagram"></i></span>Abonnés Instagram</div><div class="val">–</div><div class="soon">À saisir</div><div class="rsr"><input id="rs-ig" type="number" min="0" inputmode="numeric" placeholder="Nouveau chiffre"><button type="button" class="rs-ok" title="Enregistrer"><i class="ti ti-check"></i></button></div></div>
-   <div class="card stat"><div class="lab"><span class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-brand-facebook"></i></span>Abonnés Facebook</div><div class="val">–</div><div class="soon">À saisir</div><div class="rsr"><input id="rs-fb" type="number" min="0" inputmode="numeric" placeholder="Nouveau chiffre"><button type="button" class="rs-ok" title="Enregistrer"><i class="ti ti-check"></i></button></div></div>
+   <div class="card stat"><div class="lab"><span class="ico" style="background:#FBEAF0;color:#993556"><i class="ti ti-brand-instagram"></i></span>Abonnés Instagram</div><div class="val">–</div><div class="soon">À saisir</div></div>
+   <div class="card stat"><div class="lab"><span class="ico" style="background:#E6F1FB;color:#185FA5"><i class="ti ti-brand-facebook"></i></span>Abonnés Facebook</div><div class="val">–</div><div class="soon">À saisir</div></div>
   </div>
   <div class="grid3">
    <a class="card tile" href="/admin/cms/#/collections/articles/new" style="background:var(--green);color:var(--on-green)"><div class="ico" style="background:rgba(255,255,255,.18);color:inherit"><i class="ti ti-pencil-plus"></i></div><b>Écrire un article</b><div style="opacity:.85">Tech ou Watt</div></a>
@@ -508,13 +508,13 @@ function renderArts(){if(!DATA)return;const q=$('#aq').value.trim().toLowerCase(
 $('#aq').oninput=renderArts;
 $$('#aflt .chip').forEach(c=>c.onclick=()=>{AF=c.dataset.f;$$('#aflt .chip').forEach(x=>x.classList.toggle('on',x===c));renderArts()});
 $$('#asrt .chip').forEach(c=>c.onclick=()=>{AS=c.dataset.s;$$('#asrt .chip').forEach(x=>x.classList.toggle('on',x===c));renderArts()});
-/* abonnés saisis à la main */
+/* abonnés relevés par Claude dans Meta Business Suite */
 const RS='content/reseaux.json';let RSD={historique:[]};
 function rsShow(){const h=RSD.historique||[];const cards=$$('#v-home .stat');if(!h.length)return;const last=h[h.length-1];
  const ref=h.filter(x=>Date.parse(last.date)-Date.parse(x.date)>=6.5*864e5).pop();
  [['instagram',2],['facebook',3]].forEach(([k,i])=>{const c=cards[i];if(!c||last[k]==null)return;c.querySelector('.val').textContent=Number(last[k]).toLocaleString('fr-FR');
   const d=ref&&ref[k]!=null?last[k]-ref[k]:null;c.querySelector('.soon').textContent=d==null?'saisi le '+new Date(last.date).toLocaleDateString('fr-FR',{day:'numeric',month:'long'}):(d>=0?'+':'')+d+' en une semaine'});
- $('#rs-ig').value=last.instagram??'';$('#rs-fb').value=last.facebook??''}
+ if($('#rs-ig'))$('#rs-ig').value=last.instagram??'';if($('#rs-fb'))$('#rs-fb').value=last.facebook??''}
 fetch('/admin/reseaux.json?'+Date.now()).then(r=>r.ok?r.json():null).then(j=>{if(j){RSD=j;rsShow()}}).catch(()=>{});
 const rsSave=async()=>{const t=token();if(!t){$('#login').hidden=false;toast('Connecte-toi d’abord à l’édition.');return}
  const ig=$('#rs-ig').value===''?null:+$('#rs-ig').value,fb=$('#rs-fb').value===''?null:+$('#rs-fb').value;if(ig==null&&fb==null){toast('Saisis au moins un chiffre.');return}
