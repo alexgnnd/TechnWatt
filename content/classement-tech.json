@@ -26,14 +26,14 @@
       "ecran": 67,
       "perf": 82
      },
-     "choix": false
+     "choix": true
     },
     {
      "id": "redmi-note-15-pro-plus",
      "nom": "Redmi Note 15 Pro+",
      "slug": "redmi-note-15-pro-plus",
      "image": "img/classement-redmi-note-15-pro-plus.jpg",
-     "note": 78.0,
+     "note": 78,
      "prix": 499,
      "criteres": {
       "photo": 84,
@@ -49,7 +49,7 @@
      "nom": "Samsung Galaxy A37",
      "slug": "galaxy-a37",
      "image": "img/classement-galaxy-a37.jpg",
-     "note": 78.0,
+     "note": 78,
      "prix": 449,
      "criteres": {
       "photo": 69,
@@ -90,7 +90,7 @@
       "ecran": 68,
       "perf": 92
      },
-     "choix": true
+     "choix": false
     }
    ]
   },
@@ -151,7 +151,7 @@
      "nom": "Honor 600",
      "slug": "honor-600",
      "image": "img/classement-honor-600.jpg",
-     "note": 73.0,
+     "note": 73,
      "prix": 549,
      "criteres": {
       "photo": 60,
