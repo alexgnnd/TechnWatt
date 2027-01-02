@@ -1,0 +1,53 @@
+{
+  "id": "montres",
+  "titre": "Montres connectées",
+  "produits": [
+    {
+      "slug": "oppo-watch-x3",
+      "nom": "Oppo Watch X3",
+      "prix": 379,
+      "image": "img/classement-oppo-watch-x3.jpg",
+      "points": [
+        "Boîtier titane 47 mm",
+        "Plusieurs jours d'autonomie",
+        "Android"
+      ],
+      "choix": false
+    },
+    {
+      "slug": "galaxy-watch-9",
+      "nom": "Samsung Galaxy Watch 9",
+      "prix": 409,
+      "image": "img/classement-galaxy-watch-9.jpg",
+      "points": [
+        "40 ou 44 mm",
+        "Wear OS 7",
+        "Android"
+      ],
+      "choix": false
+    },
+    {
+      "slug": "pixel-watch-5",
+      "nom": "Google Pixel Watch 5",
+      "prix": 419,
+      "image": "img/pixel-watch-5-duo.jpg",
+      "points": [
+        "41 ou 45 mm",
+        "Android"
+      ],
+      "choix": false
+    },
+    {
+      "slug": "apple-watch-12",
+      "nom": "Apple Watch Series 12",
+      "prix": 449,
+      "image": "img/aw12-titane.jpg",
+      "points": [
+        "42 ou 46 mm",
+        "24 h d'autonomie",
+        "iPhone"
+      ],
+      "choix": false
+    }
+  ]
+}

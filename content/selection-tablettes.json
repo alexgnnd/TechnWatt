@@ -1,0 +1,39 @@
+{
+  "id": "tablettes",
+  "titre": "Tablettes",
+  "produits": [
+    {
+      "slug": "ipad-air-m4",
+      "nom": "Apple iPad Air M4",
+      "prix": 669,
+      "image": "img/classement-ipad-air-m4.jpg",
+      "points": [
+        "11 ou 13 pouces",
+        "Puce M4"
+      ],
+      "choix": false
+    },
+    {
+      "slug": "honor-magicpad-4",
+      "nom": "Honor MagicPad 4",
+      "prix": 699,
+      "image": "img/classement-honor-magicpad-4.jpg",
+      "points": [
+        "OLED 12,3 pouces",
+        "4,8 mm et 450 g"
+      ],
+      "choix": false
+    },
+    {
+      "slug": "galaxy-tab-s12-ultra",
+      "nom": "Samsung Galaxy Tab S12 Ultra",
+      "prix": 1539,
+      "image": "img/classement-galaxy-tab-s12-ultra.jpg",
+      "points": [
+        "OLED 14,6 pouces",
+        "7 ans de mises à jour"
+      ],
+      "choix": false
+    }
+  ]
+}

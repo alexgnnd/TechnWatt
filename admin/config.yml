@@ -470,6 +470,87 @@ collections:
         fields:
           - { label: "Le choix Tech ⓝ Watt", name: choix, widget: boolean, required: false, default: false, hint: "Affiche le label « Le choix Tech ⓝ Watt » sur l’article et dans le classement Tech. La note est calculée par l’algorithme Tech ⓝ Watt." }
 
+  - name: classement_tech_montres
+    label: "Classement Tech · Montres connectées"
+    icon: leaderboard
+    description: "Modèles affichés sur la page Classement Tech et sur l’accueil. Ils sont rangés automatiquement du moins cher au plus cher."
+    editor: { preview: false }
+    files:
+      - name: selection_montres
+        label: "Montres connectées"
+        file: content/selection-montres.json
+        format: json
+        fields:
+          - { name: id, widget: hidden, default: montres }
+          - { label: "Titre de la catégorie", name: titre, widget: string }
+          - label: "Modèles"
+            name: produits
+            label_singular: modèle
+            widget: list
+            collapsed: true
+            summary: "{{fields.nom}} · {{fields.prix}} €"
+            fields:
+              - { label: "Nom", name: nom, widget: string }
+              - { label: "Article lié", name: slug, widget: relation, collection: articles, search_fields: [titre], value_field: "{{slug}}", display_fields: [titre], hint: "Le modèle ne s’affiche que si l’article existe." }
+              - { label: "Prix (€)", name: prix, widget: number, value_type: float, min: 0 }
+              - { label: "Photo", name: image, widget: image }
+              - { label: "Points clés (3 maximum)", name: points, widget: list, max: 3, required: false }
+              - { label: "ASIN Amazon (facultatif)", name: asin, widget: string, required: false, hint: "Code à 10 caractères. Sans lui, le lien ouvre une recherche Amazon." }
+              - { label: "Le choix Tech ⓝ Watt", name: choix, widget: boolean, required: false, default: false }
+  - name: classement_tech_tablettes
+    label: "Classement Tech · Tablettes"
+    icon: leaderboard
+    description: "Modèles affichés sur la page Classement Tech et sur l’accueil. Ils sont rangés automatiquement du moins cher au plus cher."
+    editor: { preview: false }
+    files:
+      - name: selection_tablettes
+        label: "Tablettes"
+        file: content/selection-tablettes.json
+        format: json
+        fields:
+          - { name: id, widget: hidden, default: tablettes }
+          - { label: "Titre de la catégorie", name: titre, widget: string }
+          - label: "Modèles"
+            name: produits
+            label_singular: modèle
+            widget: list
+            collapsed: true
+            summary: "{{fields.nom}} · {{fields.prix}} €"
+            fields:
+              - { label: "Nom", name: nom, widget: string }
+              - { label: "Article lié", name: slug, widget: relation, collection: articles, search_fields: [titre], value_field: "{{slug}}", display_fields: [titre], hint: "Le modèle ne s’affiche que si l’article existe." }
+              - { label: "Prix (€)", name: prix, widget: number, value_type: float, min: 0 }
+              - { label: "Photo", name: image, widget: image }
+              - { label: "Points clés (3 maximum)", name: points, widget: list, max: 3, required: false }
+              - { label: "ASIN Amazon (facultatif)", name: asin, widget: string, required: false, hint: "Code à 10 caractères. Sans lui, le lien ouvre une recherche Amazon." }
+              - { label: "Le choix Tech ⓝ Watt", name: choix, widget: boolean, required: false, default: false }
+  - name: classement_tech_videoprojecteurs
+    label: "Classement Tech · Vidéoprojecteurs"
+    icon: leaderboard
+    description: "Modèles affichés sur la page Classement Tech et sur l’accueil. Ils sont rangés automatiquement du moins cher au plus cher."
+    editor: { preview: false }
+    files:
+      - name: selection_videoprojecteurs
+        label: "Vidéoprojecteurs"
+        file: content/selection-videoprojecteurs.json
+        format: json
+        fields:
+          - { name: id, widget: hidden, default: videoprojecteurs }
+          - { label: "Titre de la catégorie", name: titre, widget: string }
+          - label: "Modèles"
+            name: produits
+            label_singular: modèle
+            widget: list
+            collapsed: true
+            summary: "{{fields.nom}} · {{fields.prix}} €"
+            fields:
+              - { label: "Nom", name: nom, widget: string }
+              - { label: "Article lié", name: slug, widget: relation, collection: articles, search_fields: [titre], value_field: "{{slug}}", display_fields: [titre], hint: "Le modèle ne s’affiche que si l’article existe." }
+              - { label: "Prix (€)", name: prix, widget: number, value_type: float, min: 0 }
+              - { label: "Photo", name: image, widget: image }
+              - { label: "Points clés (3 maximum)", name: points, widget: list, max: 3, required: false }
+              - { label: "ASIN Amazon (facultatif)", name: asin, widget: string, required: false, hint: "Code à 10 caractères. Sans lui, le lien ouvre une recherche Amazon." }
+              - { label: "Le choix Tech ⓝ Watt", name: choix, widget: boolean, required: false, default: false }
   - name: guide
     label: "Le guide de la voiture électrique"
     icon: menu_book
