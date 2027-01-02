@@ -7,33 +7,67 @@
       "nom": "Apple iPad Air M4",
       "prix": 669,
       "image": "img/classement-ipad-air-m4.jpg",
-      "points": [
-        "11 ou 13 pouces",
-        "Puce M4"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "oled": false,
+        "hz": 60,
+        "nits": 489,
+        "score_3dmark": 6672,
+        "autonomie_h": 10,
+        "autonomie_ue_h": 62,
+        "annees_maj": 5,
+        "epaisseur": 6.1,
+        "poids_g": 464,
+        "diagonale": 11,
+        "etanche": false
+      }
     },
     {
       "slug": "honor-magicpad-4",
       "nom": "Honor MagicPad 4",
       "prix": 699,
       "image": "img/classement-honor-magicpad-4.jpg",
-      "points": [
-        "OLED 12,3 pouces",
-        "4,8 mm et 450 g"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "oled": true,
+        "hz": 165,
+        "nits": 833,
+        "score_3dmark": 5598,
+        "autonomie_h": 9,
+        "autonomie_ue_h": 90,
+        "annees_maj": 6,
+        "epaisseur": 4.8,
+        "poids_g": 450,
+        "diagonale": 12.3,
+        "etanche": false
+      }
     },
     {
       "slug": "galaxy-tab-s12-ultra",
       "nom": "Samsung Galaxy Tab S12 Ultra",
       "prix": 1539,
       "image": "img/classement-galaxy-tab-s12-ultra.jpg",
-      "points": [
-        "OLED 14,6 pouces",
-        "7 ans de mises à jour"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "oled": true,
+        "hz": 120,
+        "nits": 862,
+        "score_3dmark": 6911,
+        "autonomie_h": 13,
+        "autonomie_ue_h": 89,
+        "annees_maj": 7,
+        "epaisseur": 5.1,
+        "poids_g": 692,
+        "diagonale": 14.6,
+        "etanche": true
+      }
     }
-  ]
+  ],
+  "poids": {
+    "ecran": 30,
+    "perf": 25,
+    "autonomie": 20,
+    "os": 15,
+    "finition": 10
+  }
 }

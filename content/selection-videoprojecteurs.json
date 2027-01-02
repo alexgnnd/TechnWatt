@@ -7,117 +7,227 @@
       "nom": "Xming Page Two",
       "prix": 399,
       "image": "img/classement-xming-page-two.jpg",
-      "points": [
-        "Full HD",
-        "500 lumens ISO",
-        "Google TV"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "lumens_iso": 500,
+        "definition": "Full HD",
+        "source": "LED",
+        "dolby_vision": false,
+        "hz120": false,
+        "watts": 10,
+        "bruit_db": 30,
+        "pied_orientable": false,
+        "batterie": false,
+        "zoom_optique": false,
+        "decalage_image": false,
+        "sans_recul": false,
+        "moins_2kg": true
+      }
     },
     {
       "slug": "dangbei-n3-max",
       "nom": "Dangbei N3 Max",
       "prix": 499,
       "image": "img/classement-dangbei-n3-max.jpg",
-      "points": [
-        "Full HD",
-        "1 000 lumens ISO",
-        "VIDAA"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "lumens_iso": 1000,
+        "definition": "Full HD",
+        "source": "LED",
+        "dolby_vision": false,
+        "hz120": false,
+        "watts": 12,
+        "bruit_db": 26,
+        "pied_orientable": true,
+        "batterie": false,
+        "zoom_optique": false,
+        "decalage_image": false,
+        "sans_recul": false,
+        "moins_2kg": false
+      }
     },
     {
       "slug": "essai-jmgo-picoflix",
       "nom": "JMGO PicoFlix",
       "prix": 599,
       "image": "img/picoflix-avant.jpg",
-      "points": [
-        "Full HD",
-        "450 lumens ANSI",
-        "Batterie"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "lumens_iso": 560,
+        "definition": "Full HD",
+        "source": "LED",
+        "dolby_vision": false,
+        "hz120": false,
+        "watts": 10,
+        "bruit_db": 28,
+        "pied_orientable": true,
+        "batterie": true,
+        "zoom_optique": false,
+        "decalage_image": false,
+        "sans_recul": false,
+        "moins_2kg": true
+      }
     },
     {
       "slug": "xgimi-mogo-4",
       "nom": "XGIMI MoGo 4",
       "prix": 599,
       "image": "img/classement-xgimi-mogo-4.jpg",
-      "points": [
-        "Full HD",
-        "450 lumens ISO",
-        "Batterie"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "lumens_iso": 450,
+        "definition": "Full HD",
+        "source": "LED",
+        "dolby_vision": false,
+        "hz120": false,
+        "watts": 12,
+        "bruit_db": 28,
+        "pied_orientable": true,
+        "batterie": true,
+        "zoom_optique": false,
+        "decalage_image": false,
+        "sans_recul": false,
+        "moins_2kg": true
+      }
     },
     {
       "slug": "dangbei-atom",
       "nom": "Dangbei Atom",
       "prix": 729,
       "image": "img/classement-dangbei-atom.jpg",
-      "points": [
-        "Full HD laser",
-        "1 200 lumens ISO",
-        "Google TV"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "lumens_iso": 1200,
+        "definition": "Full HD",
+        "source": "Laser",
+        "dolby_vision": false,
+        "hz120": false,
+        "watts": 10,
+        "bruit_db": 24,
+        "pied_orientable": false,
+        "batterie": false,
+        "zoom_optique": false,
+        "decalage_image": false,
+        "sans_recul": false,
+        "moins_2kg": true
+      }
     },
     {
       "slug": "xgimi-elfin-flip-4k",
       "nom": "XGIMI Elfin Flip 4K",
       "prix": 999,
       "image": "img/classement-xgimi-elfin-flip-4k.jpg",
-      "points": [
-        "4K triple laser",
-        "1 600 lumens ISO",
-        "1,55 kg"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "lumens_iso": 1600,
+        "definition": "4K",
+        "source": "Triple laser",
+        "dolby_vision": false,
+        "hz120": false,
+        "watts": 7,
+        "bruit_db": 28,
+        "pied_orientable": true,
+        "batterie": false,
+        "zoom_optique": true,
+        "decalage_image": false,
+        "sans_recul": false,
+        "moins_2kg": true
+      }
     },
     {
       "slug": "dangbei-mp1-max",
       "nom": "Dangbei MP1 Max",
       "prix": 1899,
       "image": "img/classement-dangbei-mp1-max.jpg",
-      "points": [
-        "4K laser et LED",
-        "3 100 lumens ISO",
-        "Google TV"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "lumens_iso": 3100,
+        "definition": "4K",
+        "source": "Triple laser",
+        "dolby_vision": false,
+        "hz120": false,
+        "watts": 24,
+        "bruit_db": 24,
+        "pied_orientable": true,
+        "batterie": false,
+        "zoom_optique": false,
+        "decalage_image": false,
+        "sans_recul": false,
+        "moins_2kg": false
+      }
     },
     {
       "slug": "xgimi-mira-pro",
       "nom": "XGIMI Mira Pro",
       "prix": 1999,
       "image": "img/classement-xgimi-mira-pro.jpg",
-      "points": [
-        "4K ultra-courte focale",
-        "3 000 lumens ISO"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "lumens_iso": 3000,
+        "definition": "4K",
+        "source": "Triple laser",
+        "dolby_vision": true,
+        "hz120": false,
+        "watts": 36,
+        "bruit_db": 28,
+        "pied_orientable": false,
+        "batterie": false,
+        "zoom_optique": false,
+        "decalage_image": false,
+        "sans_recul": true,
+        "moins_2kg": false
+      }
     },
     {
       "slug": "jmgo-iris-ultra",
       "nom": "JMGO Iris Ultra",
       "prix": 2499,
       "image": "img/classement-jmgo-iris-ultra.jpg",
-      "points": [
-        "4K à 120 Hz",
-        "4 500 lumens ISO"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "lumens_iso": 4500,
+        "definition": "4K",
+        "source": "Triple laser",
+        "dolby_vision": false,
+        "hz120": true,
+        "watts": 25,
+        "bruit_db": 26,
+        "pied_orientable": true,
+        "batterie": false,
+        "zoom_optique": true,
+        "decalage_image": true,
+        "sans_recul": false,
+        "moins_2kg": false
+      }
     },
     {
       "slug": "xgimi-horizon-30",
       "nom": "XGIMI Horizon 30 Pro",
       "prix": 2499,
       "image": "img/xgimi-horizon-30-salon.jpg",
-      "points": [
-        "4K à 120 Hz",
-        "4 800 lumens ISO"
-      ],
-      "choix": false
+      "choix": false,
+      "mesures": {
+        "lumens_iso": 4800,
+        "definition": "4K",
+        "source": "Triple laser",
+        "dolby_vision": true,
+        "hz120": true,
+        "watts": 24,
+        "bruit_db": 28,
+        "pied_orientable": false,
+        "batterie": false,
+        "zoom_optique": true,
+        "decalage_image": true,
+        "sans_recul": false,
+        "moins_2kg": false
+      }
     }
-  ]
+  ],
+  "poids": {
+    "luminosite": 30,
+    "image": 30,
+    "son": 15,
+    "silence": 10,
+    "installation": 15
+  }
 }

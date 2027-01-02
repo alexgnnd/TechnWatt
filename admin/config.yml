@@ -473,7 +473,7 @@ collections:
   - name: classement_tech_montres
     label: "Classement Tech · Montres connectées"
     icon: leaderboard
-    description: "Modèles affichés sur la page Classement Tech et sur l’accueil. Ils sont rangés automatiquement du moins cher au plus cher."
+    description: "Modèles affichés sur la page Classement Tech et sur l’accueil. La note et le rang se calculent seuls à partir des mesures et du poids de chaque critère."
     editor: { preview: false }
     files:
       - name: selection_montres
@@ -483,6 +483,16 @@ collections:
         fields:
           - { name: id, widget: hidden, default: montres }
           - { label: "Titre de la catégorie", name: titre, widget: string }
+          - label: "Poids des critères (en %)"
+            name: poids
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Autonomie", name: autonomie, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Santé", name: sante, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Écran", name: ecran, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Finition", name: finition, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Équipement", name: equipement, widget: number, value_type: float, min: 0, required: false }
           - label: "Modèles"
             name: produits
             label_singular: modèle
@@ -494,13 +504,22 @@ collections:
               - { label: "Article lié", name: slug, widget: relation, collection: articles, search_fields: [titre], value_field: "{{slug}}", display_fields: [titre], hint: "Le modèle ne s’affiche que si l’article existe." }
               - { label: "Prix (€)", name: prix, widget: number, value_type: float, min: 0 }
               - { label: "Photo", name: image, widget: image }
-              - { label: "Points clés (3 maximum)", name: points, widget: list, max: 3, required: false }
+              - label: "Mesures (servent à la note)"
+                name: mesures
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: "Autonomie (heures)", name: autonomie_h, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Fonctions santé (sur 6)", name: sante, widget: number, value_type: float, min: 0, required: false, hint: "ECG, oxygène, température, tension, apnée, perte de pouls. Compter 0,5 si réservé à une marque de téléphone." }
+                  - { label: "Luminosité (nits)", name: nits, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Finition (sur 5)", name: finition, widget: number, value_type: float, min: 0, required: false, hint: "Saphir, titane, moins de 40 g, deux tailles, IP68." }
+                  - { label: "Équipement (sur 5)", name: equipement, widget: number, value_type: float, min: 0, required: false, hint: "GPS double fréquence, 4G en France, paiement, recharge rapide, boutique d’applications." }
               - { label: "ASIN Amazon (facultatif)", name: asin, widget: string, required: false, hint: "Code à 10 caractères. Sans lui, le lien ouvre une recherche Amazon." }
               - { label: "Le choix Tech ⓝ Watt", name: choix, widget: boolean, required: false, default: false }
   - name: classement_tech_tablettes
     label: "Classement Tech · Tablettes"
     icon: leaderboard
-    description: "Modèles affichés sur la page Classement Tech et sur l’accueil. Ils sont rangés automatiquement du moins cher au plus cher."
+    description: "Modèles affichés sur la page Classement Tech et sur l’accueil. La note et le rang se calculent seuls à partir des mesures et du poids de chaque critère."
     editor: { preview: false }
     files:
       - name: selection_tablettes
@@ -510,6 +529,16 @@ collections:
         fields:
           - { name: id, widget: hidden, default: tablettes }
           - { label: "Titre de la catégorie", name: titre, widget: string }
+          - label: "Poids des critères (en %)"
+            name: poids
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Écran", name: ecran, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Performances", name: perf, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Autonomie", name: autonomie, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Mises à jour", name: os, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Finition", name: finition, widget: number, value_type: float, min: 0, required: false }
           - label: "Modèles"
             name: produits
             label_singular: modèle
@@ -521,13 +550,28 @@ collections:
               - { label: "Article lié", name: slug, widget: relation, collection: articles, search_fields: [titre], value_field: "{{slug}}", display_fields: [titre], hint: "Le modèle ne s’affiche que si l’article existe." }
               - { label: "Prix (€)", name: prix, widget: number, value_type: float, min: 0 }
               - { label: "Photo", name: image, widget: image }
-              - { label: "Points clés (3 maximum)", name: points, widget: list, max: 3, required: false }
+              - label: "Mesures (servent à la note)"
+                name: mesures
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: "Écran OLED", name: oled, widget: boolean, required: false, default: false }
+                  - { label: "Fluidité (Hz)", name: hz, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Luminosité mesurée (nits)", name: nits, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Score 3DMark Wild Life Extreme", name: score_3dmark, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Autonomie des tests (heures)", name: autonomie_h, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Autonomie étiquette européenne (heures)", name: autonomie_ue_h, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Années de mises à jour garanties", name: annees_maj, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Épaisseur (mm)", name: epaisseur, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Poids (g)", name: poids_g, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Diagonale (pouces)", name: diagonale, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Étanche (IP67 ou plus)", name: etanche, widget: boolean, required: false, default: false }
               - { label: "ASIN Amazon (facultatif)", name: asin, widget: string, required: false, hint: "Code à 10 caractères. Sans lui, le lien ouvre une recherche Amazon." }
               - { label: "Le choix Tech ⓝ Watt", name: choix, widget: boolean, required: false, default: false }
   - name: classement_tech_videoprojecteurs
     label: "Classement Tech · Vidéoprojecteurs"
     icon: leaderboard
-    description: "Modèles affichés sur la page Classement Tech et sur l’accueil. Ils sont rangés automatiquement du moins cher au plus cher."
+    description: "Modèles affichés sur la page Classement Tech et sur l’accueil. La note et le rang se calculent seuls à partir des mesures et du poids de chaque critère."
     editor: { preview: false }
     files:
       - name: selection_videoprojecteurs
@@ -537,6 +581,16 @@ collections:
         fields:
           - { name: id, widget: hidden, default: videoprojecteurs }
           - { label: "Titre de la catégorie", name: titre, widget: string }
+          - label: "Poids des critères (en %)"
+            name: poids
+            widget: object
+            collapsed: true
+            fields:
+              - { label: "Luminosité", name: luminosite, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Image", name: image, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Son", name: son, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Silence", name: silence, widget: number, value_type: float, min: 0, required: false }
+              - { label: "Installation", name: installation, widget: number, value_type: float, min: 0, required: false }
           - label: "Modèles"
             name: produits
             label_singular: modèle
@@ -548,7 +602,24 @@ collections:
               - { label: "Article lié", name: slug, widget: relation, collection: articles, search_fields: [titre], value_field: "{{slug}}", display_fields: [titre], hint: "Le modèle ne s’affiche que si l’article existe." }
               - { label: "Prix (€)", name: prix, widget: number, value_type: float, min: 0 }
               - { label: "Photo", name: image, widget: image }
-              - { label: "Points clés (3 maximum)", name: points, widget: list, max: 3, required: false }
+              - label: "Mesures (servent à la note)"
+                name: mesures
+                widget: object
+                collapsed: true
+                fields:
+                  - { label: "Luminosité (lumens ISO)", name: lumens_iso, widget: number, value_type: float, min: 0, required: false, hint: "Si la marque annonce des lumens ANSI, multiplier par 1,25." }
+                  - { label: "Définition", name: definition, widget: select, options: ["Full HD", "4K"] }
+                  - { label: "Source lumineuse", name: source, widget: select, options: ["LED", "Laser", "Triple laser"] }
+                  - { label: "Dolby Vision", name: dolby_vision, widget: boolean, required: false, default: false }
+                  - { label: "4K à 120 Hz", name: hz120, widget: boolean, required: false, default: false }
+                  - { label: "Haut-parleurs (watts au total)", name: watts, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Bruit annoncé (dB)", name: bruit_db, widget: number, value_type: float, min: 0, required: false }
+                  - { label: "Pied orientable", name: pied_orientable, widget: boolean, required: false, default: false }
+                  - { label: "Batterie intégrée", name: batterie, widget: boolean, required: false, default: false }
+                  - { label: "Zoom optique", name: zoom_optique, widget: boolean, required: false, default: false }
+                  - { label: "Décalage de l’image (lens shift)", name: decalage_image, widget: boolean, required: false, default: false }
+                  - { label: "Se pose près du mur", name: sans_recul, widget: boolean, required: false, default: false }
+                  - { label: "2 kg ou moins", name: moins_2kg, widget: boolean, required: false, default: false }
               - { label: "ASIN Amazon (facultatif)", name: asin, widget: string, required: false, hint: "Code à 10 caractères. Sans lui, le lien ouvre une recherche Amazon." }
               - { label: "Le choix Tech ⓝ Watt", name: choix, widget: boolean, required: false, default: false }
   - name: guide
