@@ -18,6 +18,8 @@ sources:
   - { nom: "Phandroid", url: "https://phandroid.com/2026/02/27/dxomark-finally-tested-the-xiaomi-17-ultra-camera-and-it-almost-cracked-the-top-5/" }
   - { nom: "DXOMARK", url: "https://www.dxomark.com/xiaomi-17-ultra-camera-test/" }
   - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/672603-test-labo-du-xiaomi-17-ultra-lun-des-meilleurs-smartphones-du-marche/" }
+  - { nom: "Clubic", url: "https://clubic.com//test-produit-607132-test-du-xiaomi-17-ultra-l-appareil-photo-qui-se-prenait-pour-un-smartphone.html" }
+  - { nom: "GSMArena", url: "https://m.gsmarena.com/xiaomi_17-review-2934p4.php" }
 choix: false
 ---
 Le Xiaomi 17 Ultra est disponible en France depuis le 28 février 2026, au prix de 1 499 €. Avec 85 sur 100, il se classe quatrième des smartphones à plus de 1 000 € du classement Tech.
@@ -36,4 +38,4 @@ La puce Snapdragon 8 Elite Gen 5 et la batterie de 6 000 mAh assurent des perfor
 
 ## Sa limite
 
-Le suivi d'Android, de quatre à cinq versions selon les sources, est plus court que les sept ans promis par Samsung et Google.
+Xiaomi promet cinq versions majeures d'Android et six ans de correctifs de sécurité. C'est moins que les sept ans promis par Samsung et Google.

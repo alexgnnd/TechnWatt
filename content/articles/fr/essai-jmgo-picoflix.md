@@ -18,7 +18,6 @@ reperes: []
 sources:
   - nom: JMGO
     url: https://www.jmgo.com/
-asin: B0HC6SDTXR
 lien_abord: ''
 galerie: []
 chiffres: []
@@ -122,3 +121,5 @@ Un mot sur le lien ci-dessous : le PicoFlix neuf n'est plus référencé sur Ama
 **Les plus :** nacelle rotative pratique, son étonnant pour la taille, colorimétrie juste en mode cinéma, vraiment transportable.
 
 **Les moins :** ventilateur audible dans les silences et en veille, processeur poussif, bords de l'image un peu flous.
+
+[Voir le JMGO PicoFlix sur Amazon](https://www.amazon.fr/dp/B0HC6SDTXR?tag=technwatt-21)

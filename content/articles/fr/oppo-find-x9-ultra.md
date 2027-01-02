@@ -21,6 +21,8 @@ sources:
   - { nom: "Oppo", url: "https://www.oppo.com/fr/smartphones/series-find-x/find-x9-ultra/" }
   - { nom: "Clubic", url: "https://www.clubic.com/test-produit-616780-test-oppo-find-x9-ultra.html" }
   - { nom: "Phonandroid", url: "https://www.phonandroid.com/test-oppo-find-x9-ultra.html" }
+  - { nom: "TechRadar", url: "https://global.techradar.com/fr-fr/phones/oppo-phones/test-du-oppo-find-x9-ultra-un-smartphone-taille-pour-regner-sur-la-photo-mobile" }
+  - { nom: "Meilleure Innovation (ColorOS 16)", url: "https://meilleure-innovation.com/high-tech/smartphone/avis-oppo-find-x9-pro/" }
 choix: false
 ---
 Après les Find X7 Ultra et X8 Ultra réservés à la Chine, Oppo vend enfin un modèle Ultra en France. Le Find X9 Ultra est proposé à 1 699 €, dans une seule configuration de 12 Go de mémoire vive et 512 Go de stockage. Avec 88 sur 100, il se classe deuxième des smartphones à plus de 1 000 € du classement Tech, juste derrière l'iPhone 18 Pro.
@@ -32,6 +34,10 @@ Développé avec Hasselblad, son module photo associe deux capteurs de 200 Mpx e
 ## Écran et puissance
 
 L'écran LTPO AMOLED rafraîchi jusqu'à 144 Hz grimpe à 3 600 nits en pointe. La puce Snapdragon 8 Elite Gen 5 place le Find X9 Ultra au sommet des performances, et son autonomie figure parmi les meilleures de la catégorie.
+
+## Un OS riche, mais dense
+
+ColorOS 16, basé sur Android 16, est fluide et regorge de fonctions. Revers de la médaille : les menus sont nombreux et demandent un temps d'adaptation, surtout en venant d'un iPhone.
 
 ## Les compromis
 

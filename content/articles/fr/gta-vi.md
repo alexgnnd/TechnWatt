@@ -17,7 +17,6 @@ sources:
     url: https://www.rockstargames.com/newswire
   - nom: Les Numériques
     url: https://www.lesnumeriques.com/
-asin: B0GZW5D8YF
 lien_abord: ''
 galerie:
   - img/gta-roadster.jpg
@@ -86,3 +85,5 @@ C'était la grande question avant la sortie, et la réponse est oui. L'électriq
 Mieux : Rockstar a intégré un vrai système d'énergie. Les thermiques font le plein en station-service, les électriques ont leur propre niveau de charge et doivent passer par une borne. Le réseau public s'appelle ReVolt America, parodie à peine déguisée d'Electrify America, et un immense hub de recharge a été installé près de la centrale électrique. Détail savoureux pour qui roule à l'électron : on tombe sur des places de recharge squattées par des thermiques, ce que les conducteurs appellent se faire « ICEr ».
 
 Le réalisme s'arrête tout de même à la porte du jeu. Un journaliste a roulé 20 minutes et 23 secondes avant de vider complètement sa batterie, et dix secondes suffisent à la remplir. Si seulement.
+
+[Voir GTA VI sur Amazon](https://www.amazon.fr/dp/B0GZW5D8YF?tag=technwatt-21)

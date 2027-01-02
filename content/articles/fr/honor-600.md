@@ -20,6 +20,8 @@ sources:
   - { nom: "Clubic", url: "https://www.clubic.com/actualite-610003-annonce-honor-600.html" }
   - { nom: "L'Éclaireur Fnac", url: "https://leclaireur.fnac.com/article/670168-honor-600-et-600-pro-que-sait-on-des-nouveaux-smartphones-abordables/" }
   - { nom: "Phonandroid", url: "https://www.phonandroid.com/test-honor-600.html" }
+  - { nom: "TechRadar", url: "https://global.techradar.com/fr-fr/phones/android/test-du-honor-600-un-smartphone-qui-impressionne-par-son-ecran-ultra-fluide-son-endurance-redoutable-et-son-ia-parfois-troublante" }
+  - { nom: "Notebookcheck", url: "https://notebookcheck.net/Between-iPhone-inspiration-and-its-own-identity-Honor-600.1331774.0.html" }
 choix: false
 ---
 L'Honor 600 est disponible en France depuis le 23 avril 2026. Il démarre à 549 € en 8 Go de mémoire vive et 128 Go de stockage, et coûte 649 € en 256 Go. Avec 73 sur 100, il se classe quatrième des smartphones de 500 à 1 000 € du classement Tech.
@@ -30,7 +32,11 @@ C'est sa meilleure note. Son écran AMOLED de 6,57 pouces est annoncé jusqu'à 
 
 ## Une grosse batterie et six ans de mises à jour
 
-Sa batterie de 6 400 mAh assure une très bonne autonomie. Honor promet six ans de mises à jour d'Android et de sécurité, un record à ce prix.
+Sa batterie de 6 400 mAh assure une très bonne autonomie. Honor promet six ans de mises à jour d'Android et de sécurité, un très bon suivi à ce prix.
+
+## Un OS fluide, inspiré d'Apple
+
+MagicOS 10, basé sur Android 16, est fluide et intuitif, avec un multitâche bien pensé et des effets de transparence qui rappellent l'iPhone. Petit bémol : quelques applications inutiles sont installées d'office.
 
 ## Ses limites
 

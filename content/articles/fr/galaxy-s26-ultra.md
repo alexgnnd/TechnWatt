@@ -28,6 +28,8 @@ Le Galaxy S26 Ultra est disponible en France depuis le 11 mars 2026. Il démarre
 
 Comme toute la gamme Galaxy S26, il profitera de sept ans de mises à jour d'Android et de sécurité, le suivi le plus long de sa catégorie avec les Pixel.
 
+![Les Galaxy S26 Ultra, S26+ et S26](img/galaxy-s26-gamme.jpg)
+
 ## Un écran qui protège des regards
 
 Son grand écran de 6,9 pouces intègre un mode confidentiel qui limite la lecture de côté. Le S Pen reste logé dans le châssis, un atout unique dans ce classement.

@@ -20,6 +20,8 @@ sources:
   - { nom: "Mac4ever", url: "https://www.mac4ever.com/iphone/195128-realme-ouvre-les-precommandes-de-la-serie-16-pro-en-france-a-partir-de-399-euros" }
   - { nom: "Clubic", url: "https://www.clubic.com/604891-realme-16-pro.html" }
   - { nom: "Labo Fnac", url: "https://leclaireur.fnac.com/test/681539-test-labo-du-realme-16-pro-5g-un-tour-de-force-sur-le-milieu-de-gamme/" }
+  - { nom: "L'Éclaireur Fnac (prise en main)", url: "https://leclaireur.fnac.com/test/667853-test-realme-16-pro-plus/" }
+  - { nom: "Journal du Geek", url: "https://www.journaldugeek.com/test/test-du-realme-16-pro-une-excellente-surprise/" }
 choix: false
 ---
 Le realme 16 Pro+ est disponible en France depuis le 17 mars 2026. Il démarre à 529,99 € en 8 Go de mémoire vive et 256 Go de stockage, et coûte 599,99 € en 12 + 512 Go. Avec 70 sur 100, il se classe cinquième des smartphones de 500 à 1 000 € du classement Tech.
@@ -30,7 +32,11 @@ L'autonomie est son grand point fort, avec une batterie de 7 000 mAh parmi les p
 
 ## Un écran éblouissant
 
-Son écran AMOLED est annoncé jusqu'à 6 500 nits en pointe, la valeur la plus élevée de sa gamme de prix dans ce classement. Le smartphone est certifié IP68 et IP69.
+Son écran AMOLED est annoncé jusqu'à 6 500 nits en pointe. Dans sa gamme de prix, seul l'Honor 600 annonce mieux, avec 8 000 nits. Le smartphone est certifié IP68 et IP69.
+
+## Un OS fluide, mais chargé
+
+realme UI 7.0 est fluide et très personnalisable. Le premier démarrage demande toutefois un bon ménage : de nombreuses applications, dont certaines sponsorisées, sont déjà installées !
 
 ## Ses limites
 

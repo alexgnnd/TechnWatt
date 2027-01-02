@@ -20,7 +20,6 @@ sources:
     url: https://www.apple.com/fr/newsroom/
   - nom: Les Numériques
     url: https://www.lesnumeriques.com/
-asin: B0HJB2742X
 lien_abord: ''
 galerie:
   - img/aw12-bronze.jpg
@@ -77,3 +76,5 @@ La Series 12 existe en 42 et 46 mm, en aluminium, en titane et, grand retour, en
 Il faut compter 120 € de plus pour la version GPS + Cellular. Pour les sportifs de l'extrême, l'Apple Watch Ultra 4 démarre à 899 € et tient jusqu'à 50 heures.
 
 ![](img/aw12-blanc.jpg)
+
+[Voir l'Apple Watch Series 12 sur Amazon](https://www.amazon.fr/dp/B0HJB2742X?tag=technwatt-21)

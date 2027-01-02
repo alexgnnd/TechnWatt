@@ -28,6 +28,8 @@ Le Galaxy S26 est disponible en France depuis le 11 mars 2026. Il démarre à 99
 
 C'est la raison de ce choix. Samsung garantit sept ans de mises à jour d'Android et de sécurité. Un Galaxy S26 acheté en 2026 restera à jour jusqu'en 2033, sans avoir à changer de téléphone pour suivre les nouveautés.
 
+![Les Galaxy S26 Ultra, S26+ et S26](img/galaxy-s26-gamme.jpg)
+
 ## Un vrai compact
 
 Avec son écran de 6,3 pouces, ses 7,2 mm d'épaisseur et ses 167 g, le Galaxy S26 tient dans une main et se glisse dans toutes les poches. Il est certifié IP68 contre l'eau et la poussière.

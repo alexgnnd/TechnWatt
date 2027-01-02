@@ -21,7 +21,6 @@ sources:
     url: https://www.xgimi.com/
   - nom: Les Numériques
     url: https://www.lesnumeriques.com/
-asin: B0HJGC6KRD
 lien_abord: ''
 galerie: []
 chiffres: []
@@ -64,3 +63,5 @@ Le plus puissant peut s'utiliser sans plonger la pièce dans le noir complet.
 ## Disponibilité
 
 Les Horizon 30 Pro et Max sont annoncés pour le 1er novembre 2026, l'Ultra Max pour le 11 novembre. Des prix de précommande ont été proposés au lancement.
+
+[Voir le XGIMI Horizon 30 sur Amazon](https://www.amazon.fr/dp/B0HJGC6KRD?tag=technwatt-21)

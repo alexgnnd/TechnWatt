@@ -26,10 +26,13 @@ sources:
     url: https://leclaireur.fnac.com/test/679694-test-labo-du-realme-16-pro-5g-une-autonomie-remarquable-pour-un-smartphone-abordable/
   - nom: Les Mobiles
     url: https://www.lesmobiles.com/telephones/realme-16-pro.html
+  - { nom: "JustGeek", url: "https://www.justgeek.fr/test-realme-16-pro-148050/" }
+  - { nom: "Digit", url: "https://www.digit.in/?p=1229731" }
+  - { nom: "Notebookcheck", url: "https://www.notebookcheck.net/Impressive-figures-the-reality-of-the-bargain-smartphone-realme-16-Pro-review.1297939.0.html" }
 titre: 'realme 16 Pro : le smartphone à moins de 500 € qui tient presque 22 heures'
 ---
 
-Le realme 16 Pro est arrivé en France le 17 mars 2026. Il démarre à 429,99 € en 8 Go de mémoire vive et 256 Go de stockage, et à 479,99 € en 512 Go. Dans sa gamme de prix, il occupe la première place du classement Tech avec 85 sur 100.
+Le realme 16 Pro est arrivé en France le 17 mars 2026. Il démarre à 429,99 € en 8 Go de mémoire vive et 256 Go de stockage, et à 479,99 € en 512 Go. Dans sa gamme de prix, il occupe la première place du classement Tech avec 85 sur 100, et il en est le choix Tech ⓝ Watt.
 
 ## Une autonomie hors norme
 
@@ -41,7 +44,11 @@ Le module principal de 200 Mpx est stabilisé optiquement. Il est épaulé par u
 
 ## Étanche, avec six ans de mises à jour de sécurité
 
-Le realme 16 Pro est certifié IP68 et IP69 : il résiste à l'immersion comme aux jets d'eau sous pression. Côté logiciel, la marque promet cinq versions majeures d'Android et six ans de mises à jour de sécurité, un engagement rare à ce prix.
+Le realme 16 Pro est certifié IP68 et IP69 : il résiste à l'immersion comme aux jets d'eau sous pression. Côté logiciel, la marque promet cinq versions majeures d'Android et six ans de mises à jour de sécurité. Dans sa gamme, seul le Galaxy A37 promet davantage de versions d'Android.
+
+## Un OS complet, à nettoyer au départ
+
+realme UI 7.0, basée sur Android 16, se montre fluide et reste proche d'un Android classique. Seul vrai défaut : plusieurs applications sont installées d'office, mais la plupart se suppriment facilement !
 
 ## Ses limites
 

@@ -19,6 +19,8 @@ sources:
     url: https://news.samsung.com/fr/commercialisation_galaxy_a57_a37
   - nom: Labo Fnac
     url: https://leclaireur.fnac.com/test/667467-test-labo-du-samsung-galaxy-a37-5g-un-milieu-de-gamme-brillant-mais-plus-cher-que-lan-passe/
+  - { nom: "Phonandroid", url: "https://www.phonandroid.com/test-samsung-galaxy-a37.html" }
+  - { nom: "Presse-citron", url: "https://www.presse-citron.net/jai-teste-le-samsung-galaxy-a37-une-valeur-sure-a-pas-cher/" }
 titre: 'Samsung Galaxy A37 : six ans de mises à jour à moins de 500 €'
 ---
 
@@ -31,6 +33,10 @@ C'est son atout majeur. Samsung promet jusqu'à six générations de mises à jo
 ## Performant et étanche
 
 Sa puce Exynos 1480 offre les meilleures performances de sa gamme de prix dans ce classement. Le Galaxy A37 est certifié IP68 contre l'eau et la poussière.
+
+## Un OS épuré
+
+One UI 8.5, basée sur Android 16, offre un environnement dépouillé, sans applications publicitaires imposées. Un conseil : bien décocher celles qui sont proposées lors de la première mise en route !
 
 ## Autonomie et photo dans la moyenne
 

@@ -22,6 +22,8 @@ sources:
   - { nom: "Phototrend", url: "https://phototrend.fr/2026/08/google-pixel-11-nouveautes-photo/" }
   - { nom: "Clubic", url: "https://clubic.com/actualite-624289-annonce-google-pixel-11-series.html" }
   - { nom: "DXOMARK", url: "https://dxomark.com/google-pixel-11-pro-xl-camera-test/" }
+  - { nom: "Les Mobiles", url: "https://www.lesmobiles.com/test/test-du-google-pixel-11-pro-xl-la-formule-google-poussee-a-son-maximum" }
+  - { nom: "M3", url: "https://www.m3.se/article/3215561/google-pixel-11-pro-test.html" }
 ---
 Le Pixel 11 Pro est disponible en France depuis le 20 août 2026. Il démarre à 1 199 € en 256 Go, puis 1 329 € en 512 Go et 1 589 € en 1 To. Avec 82 sur 100, il se classe cinquième des smartphones à plus de 1 000 € du classement Tech.
 
@@ -35,7 +37,7 @@ Son écran OLED LTPO de 6,3 pouces grimpe jusqu'à 3 600 nits en pointe, de quoi
 
 ## Sept ans de suivi
 
-Comme toute la gamme Pixel 11, il profitera de sept ans de mises à jour d'Android, le suivi le plus long de sa catégorie avec le Galaxy S26 Ultra.
+Comme toute la gamme Pixel 11, il profitera de sept ans de mises à jour d'Android, le suivi le plus long de sa catégorie avec le Galaxy S26 Ultra. À l'usage, Android 17 conserve l'interface épurée et fluide qui fait la réputation des Pixel.
 
 ## Ses limites
 

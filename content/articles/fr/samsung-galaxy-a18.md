@@ -7,7 +7,6 @@ heure: '12:21'
 categorie: Smartphone
 image: img/galaxy-a18-bleu.jpg
 credit: Samsung
-asin: B0HGP9FL3D
 note_affiliation: false
 chapo: "Un grand écran, trois appareils photo et six ans de mises à jour pour moins de 300 € : le Galaxy A18 est le nouveau Samsung d'entrée de gamme. Idéal pour un premier smartphone ou un parent qui veut un téléphone simple et durable !"
 plus: "Grand écran AMOLED, six ans de mises à jour, bonne batterie, prix contenu."
@@ -52,3 +51,5 @@ En France, le Galaxy A18 est vendu 279 € en version 128 Go, en noir, gris ou b
 ## Pour qui ?
 
 Pour un premier smartphone, un ado ou un proche qui veut un téléphone simple, avec un bel écran, et qui le gardera longtemps.
+
+[Voir le Galaxy A18 sur Amazon](https://www.amazon.fr/dp/B0HGP9FL3D?tag=technwatt-21)
