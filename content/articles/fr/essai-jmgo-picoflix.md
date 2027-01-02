@@ -63,7 +63,7 @@ C'est sa vraie singularité : le corps de l'appareil pivote sur 127 degrés dans
 
 Le PicoFlix embarque Google TV sous licence, avec Netflix installé nativement. C'est un détail qui n'en est pas un : beaucoup de projecteurs portables obligent à brancher une clé HDMI parce que Netflix refuse de tourner dessus. Ici, rien à ajouter.
 
-Le son est confié à deux haut-parleurs de 10 W, et l'appareil se recharge en USB-C jusqu'à 65 W.
+Le son est confié à deux haut-parleurs de 5 W, et l'appareil se recharge en USB-C jusqu'à 65 W.
 
 ![](img/picoflix-connectique.jpg)
 
@@ -113,7 +113,7 @@ Un mot sur le lien ci-dessous : le PicoFlix neuf n'est plus référencé sur Ama
 | Durée de vie de la source | 25 000 heures |
 | Automatismes | mise au point et trapèze en temps réel, alignement d'écran, protection oculaire |
 | Système | Google TV, Netflix natif |
-| Audio | 2 haut-parleurs de 10 W |
+| Audio | 2 haut-parleurs de 5 W |
 | Autonomie | jusqu'à 4,5 heures |
 | Recharge | USB-C 65 W |
 | Prix | moins de 300 € (599 € au lancement) |
