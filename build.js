@@ -646,11 +646,11 @@ function legalView(lang) {
 
   const mentions = L ? `<h2>Legal notice</h2>
 <h4>Publisher</h4><p>Tech ⓝ Watt is an independent news website about electric cars and new technology, published on a non-commercial basis by a private individual. In line with French law, the publisher's identity is held by the host and can be disclosed to the judicial authorities on request. Any request may be sent through the <a href="#contact">contact form</a>.</p>
-<h4>Hosting</h4><p>Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, United States · netlify.com</p>
+<h4>Hosting</h4><p>GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, United States · pages.github.com</p>
 <h4>Content</h4><p>The texts and page layouts belong to Tech ⓝ Watt and may not be reproduced without permission. Photos remain the property of the brands or photographers named in the credits.</p>
 <h4>Liability</h4><p>Figures, prices and availability are given for information only and reflect the sources available when the article was written. They may change at any time.</p>` : `<h2>Mentions légales</h2>
 <h4>Éditeur</h4><p>Tech ⓝ Watt est un site d'information indépendant consacré à la voiture électrique et aux nouvelles technologies, édité à titre non professionnel par une personne physique. Conformément à la loi pour la confiance dans l'économie numérique, l'identité de l'éditeur est conservée par l'hébergeur et peut être communiquée à l'autorité judiciaire sur demande. Toute demande peut être adressée via le <a href="#contact">formulaire de contact</a>.</p>
-<h4>Hébergement</h4><p>Netlify, Inc., 512 2nd Street, Suite 200, San Francisco, CA 94107, États-Unis · netlify.com</p>
+<h4>Hébergement</h4><p>GitHub Pages, GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis · pages.github.com</p>
 <h4>Contenus</h4><p>Les textes et la mise en page sont la propriété de Tech ⓝ Watt et ne peuvent être reproduits sans autorisation. Les photos restent la propriété des marques ou des photographes mentionnés en crédit.</p>
 <h4>Responsabilité</h4><p>Les chiffres, prix et disponibilités sont donnés à titre indicatif, d'après les sources disponibles au moment de la rédaction. Ils peuvent évoluer à tout moment.</p>`;
 
@@ -674,37 +674,21 @@ function legalView(lang) {
 <h4>Principle</h4><p>Tech ⓝ Watt asks for no account and no sign-up. No personal data is collected to read the site.</p>
 <h4>Audience measurement</h4><p>The site uses Google Analytics to count visits and see which pages are read. Measurement only starts once you have accepted it in the consent banner; until then no analytics cookie is placed.</p>
 <h4>Advertising</h4><p>The site may display ads served by Google AdSense. Google and its partners may use cookies to show ads suited to your interests, again only after you have given consent. You can change your mind at any time through the <a href="#" class="tw-consent">cookie settings</a> link in the footer.</p>
-<h4>Contact form</h4><p>Messages sent through the contact form are processed by Netlify Forms and forwarded to the publisher's mailbox. The name, email address and message are used solely to reply, and are kept for a maximum of twelve months.</p>
+<h4>Contact by email</h4><p>Messages sent to contact@technwatt.com are received in a Zoho Mail mailbox. The name, email address and message are used solely to reply, and are kept for a maximum of twelve months.</p>
 <h4>Your rights</h4><p>You may ask to access, correct or erase data about you, or object to its use, through the <a href="#contact">contact form</a>. You may also lodge a complaint with the CNIL, the French data protection authority.</p>
-<h4>Hosting</h4><p>The site is hosted by Netlify, Inc., in the United States. Netlify keeps technical connection logs for its own security needs.</p>` : `<h2>Politique de confidentialité</h2>
+<h4>Hosting</h4><p>The site is hosted by GitHub Pages (GitHub, Inc.), in the United States. GitHub keeps technical connection logs, including IP addresses, for its own security needs.</p>` : `<h2>Politique de confidentialité</h2>
 <h4>Principe</h4><p>Tech ⓝ Watt ne demande ni compte ni inscription. Aucune donnée personnelle n'est collectée pour lire le site.</p>
 <h4>Mesure d'audience</h4><p>Le site utilise Google Analytics pour compter les visites et savoir quelles pages sont lues. La mesure ne démarre qu'après votre accord dans le bandeau de consentement : tant que vous n'avez pas accepté, aucun cookie de mesure n'est déposé.</p>
 <h4>Publicité</h4><p>Le site peut afficher des publicités fournies par Google AdSense. Google et ses partenaires peuvent utiliser des cookies pour proposer des annonces adaptées à vos centres d'intérêt, là encore uniquement après votre consentement. Vous pouvez changer d'avis à tout moment via le lien <a href="#" class="tw-consent">Gérer les cookies</a> en bas de page.</p>
-<h4>Formulaire de contact</h4><p>Les messages envoyés via le formulaire de contact sont traités par Netlify Forms et transmis à la boîte de l'éditeur. Le nom, l'adresse e-mail et le message servent uniquement à vous répondre et sont conservés douze mois au maximum.</p>
+<h4>Contact par e-mail</h4><p>Les messages envoyés à contact@technwatt.com sont reçus dans une messagerie Zoho Mail. Le nom, l'adresse e-mail et le message servent uniquement à vous répondre et sont conservés douze mois au maximum.</p>
 <h4>Vos droits</h4><p>Vous pouvez demander l'accès, la rectification ou l'effacement des données vous concernant, ou vous opposer à leur utilisation, via le <a href="#contact">formulaire de contact</a>. Vous pouvez également introduire une réclamation auprès de la CNIL.</p>
-<h4>Hébergement</h4><p>Le site est hébergé par Netlify, Inc., aux États-Unis. Netlify conserve des journaux techniques de connexion pour ses propres besoins de sécurité.</p>`;
+<h4>Hébergement</h4><p>Le site est hébergé par GitHub Pages (GitHub, Inc.), aux États-Unis. GitHub conserve des journaux techniques de connexion, dont les adresses IP, pour ses propres besoins de sécurité.</p>`;
 
   const contact = L ? `<h2>Contact</h2>
-<p>A question, a correction, a press release to pass on? Write to us here, we answer every message.</p>
-<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="tw-form">
-<input type="hidden" name="form-name" value="contact"/>
-<p class="hp"><label>Leave this field empty <input name="bot-field"/></label></p>
-<label>Your name<input type="text" name="nom" required=""/></label>
-<label>Your email<input type="email" name="email" required=""/></label>
-<label>Subject<input type="text" name="sujet"/></label>
-<label>Your message<textarea name="message" rows="6" required=""></textarea></label>
-<button type="submit" class="cta">Send</button>
-</form>` : `<h2>Contact</h2>
-<p>Une question, une correction à signaler, un communiqué à me transmettre ? Écrivez-moi ici : je lis tout et je réponds à tous les messages !</p>
-<form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="tw-form">
-<input type="hidden" name="form-name" value="contact"/>
-<p class="hp"><label>Ne remplissez pas ce champ <input name="bot-field"/></label></p>
-<label>Votre nom<input type="text" name="nom" required=""/></label>
-<label>Votre e-mail<input type="email" name="email" required=""/></label>
-<label>Sujet<input type="text" name="sujet"/></label>
-<label>Votre message<textarea name="message" rows="6" required=""></textarea></label>
-<button type="submit" class="cta">Envoyer</button>
-</form>`;
+<p>A question, a correction, a press release to pass on? Write to Tech&nbsp;ⓝ&nbsp;Watt: every message gets an answer.</p>
+<p class="tw-mail" style="margin:26px 0 14px"><a class="cta" style="display:inline-block" href="mailto:contact@technwatt.com">Send an email</a></p><p class="tw-mail-a" style="margin:0;color:var(--muted,#6e6e73)">Or copy the address: <a href="mailto:contact@technwatt.com">contact@technwatt.com</a></p>` : `<h2>Contact</h2>
+<p>Une question, une correction à signaler, un communiqué à transmettre ? Écrivez à Tech&nbsp;ⓝ&nbsp;Watt : chaque message reçoit une réponse !</p>
+<p class="tw-mail" style="margin:26px 0 14px"><a class="cta" style="display:inline-block" href="mailto:contact@technwatt.com">Écrire un e-mail</a></p><p class="tw-mail-a" style="margin:0;color:var(--muted,#6e6e73)">Ou copiez l’adresse : <a href="mailto:contact@technwatt.com">contact@technwatt.com</a></p>`;
 
 
   const apropos = `<h2>À propos</h2>
