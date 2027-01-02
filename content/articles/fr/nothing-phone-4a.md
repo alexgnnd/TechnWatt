@@ -35,6 +35,8 @@ Le Nothing Phone (4a) est sorti en France le 13 mars 2026, à partir de 369 € 
 
 Il ne ressemble à aucun autre. Son dos transparent et sa Glyph Bar lumineuse en font un objet à part. C'est aussi le moins cher des cinq modèles de sa gamme.
 
+![Le Nothing Phone (4a) rose et son dos transparent](img/nothing-phone-4a-1.jpg)
+
 ## Un vrai téléobjectif
 
 Rare à ce prix, il embarque un téléobjectif périscopique 3,5x. En laboratoire, il obtient 7,8 sur 10 en photo, et son téléobjectif décroche 8,8 sur 10.

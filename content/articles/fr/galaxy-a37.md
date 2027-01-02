@@ -30,6 +30,8 @@ Samsung a lancé le Galaxy A37 en France le 10 avril 2026, à 449 €. Avec 78 s
 
 C'est son atout majeur. Samsung promet jusqu'à six générations de mises à jour d'Android et de One UI, et jusqu'à six ans de correctifs de sécurité. Aucun concurrent de ce classement ne fait mieux à moins de 500 €.
 
+![Le Galaxy A37 de dos et de face](img/galaxy-a37-4.jpg)
+
 ## Performant et étanche
 
 Sa puce Exynos 1480 offre les meilleures performances de sa gamme de prix dans ce classement. Le Galaxy A37 est certifié IP68 contre l'eau et la poussière.

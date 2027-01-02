@@ -34,6 +34,8 @@ Comme toute la gamme Galaxy S26, il profitera de sept ans de mises à jour d'And
 
 Son grand écran de 6,9 pouces intègre un mode confidentiel qui limite la lecture de côté. Le S Pen reste logé dans le châssis, un atout unique dans ce classement.
 
+![Les quatre couleurs du Galaxy S26 Ultra](img/galaxy-s26-ultra-3.jpg)
+
 ## Puissance et recharge
 
 En France comme ailleurs, il embarque la puce Snapdragon 8 Elite Gen 5 for Galaxy. La recharge filaire grimpe à 60 W.
