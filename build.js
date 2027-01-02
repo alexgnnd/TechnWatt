@@ -134,7 +134,7 @@ function affLinks(html) {
 function affNote(lang) {
   return `<p class="aff-note">${lang === 'en'
     ? 'Some links in this article are affiliate links. If you buy through them, Tech ⓝ Watt earns a commission, at no extra cost to you. This never influences our editorial choices.'
-    : 'Certains liens de cet article sont des liens affiliés. Si vous achetez via ces liens, Tech ⓝ Watt touche une commission, sans surcoût pour vous. Cela n’influence jamais nos choix éditoriaux.'}</p>`;
+    : 'Certains liens de cet article sont des liens affiliés. Si vous achetez via ces liens, Tech ⓝ Watt touche une commission, sans surcoût pour vous. Cela n’influence jamais les choix éditoriaux.'}</p>`;
 }
 function bodyHtml(md, cr, note = true) {
   const pre = String(md || '').replace(/^!\[([^\]]*)\]\(([^)\s]+)(?:\s+"([^"]*)")?[^)]*\)\s*$/gm, (_, alt, src, t) => { let half = false; if (t !== undefined && /^droite\s*:?/i.test(t)) { half = true; t = t.replace(/^droite\s*:?\s*/i, ''); if (!t) t = undefined; } else if (/^droite\s*:/i.test(alt)) { half = true; alt = alt.replace(/^droite\s*:\s*/i, ''); } return '\n' + figInl(src, t === undefined ? cr : (t === '-' ? '' : t), alt, half) + '\n'; });
