@@ -28,7 +28,7 @@ L'Honor 600 est disponible en France depuis le 23 avril 2026. Il démarre à 549
 
 C'est sa meilleure note. Son écran AMOLED de 6,57 pouces est annoncé jusqu'à 8 000 nits en pointe, et ses bordures ne dépassent pas 0,98 mm. Son design soigné lui vaut aussi une très bonne note.
 
-## Endurant et suivi longtemps
+## Une grosse batterie et six ans de mises à jour
 
 Sa batterie de 6 400 mAh assure une très bonne autonomie. Honor promet six ans de mises à jour d'Android et de sécurité, un record à ce prix.
 

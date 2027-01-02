@@ -39,7 +39,7 @@ C'est son grand point fort. Sa batterie de 6 500 mAh a tenu 21 h 58 en laboratoi
 
 Le module principal de 200 Mpx est stabilisé optiquement. Il est épaulé par un ultra grand-angle de 8 Mpx. En laboratoire, il obtient 8,8 sur 10 en photo, la meilleure note des smartphones à moins de 500 € de ce classement.
 
-## Étanche, et suivi longtemps
+## Étanche, avec six ans de mises à jour de sécurité
 
 Le realme 16 Pro est certifié IP68 et IP69 : il résiste à l'immersion comme aux jets d'eau sous pression. Côté logiciel, la marque promet cinq versions majeures d'Android et six ans de mises à jour de sécurité, un engagement rare à ce prix.
 

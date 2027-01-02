@@ -50,7 +50,7 @@ Livré sous iOS 27, le Duo profite d'un multitâche à la manière de l'iPad : e
 
 ## Autonomie et recharge
 
-Chaque moitié du téléphone cache sa propre batterie. Apple annonce jusqu'à 24 heures d'autonomie, la recharge filaire jusqu'à 60 W par le port USB-C, ainsi que la recharge sans fil MagSafe et Qi2.
+Chaque moitié du téléphone cache sa propre batterie. Apple annonce jusqu'à 24 heures d'autonomie. Côté recharge, comptez environ 20 minutes pour atteindre 50 %, à condition d'utiliser un adaptateur USB-C d'au moins 60 W, vendu séparément ! La recharge sans fil MagSafe et Qi2 est aussi de la partie, jusqu'à 25 W.
 
 ![](img/iphone-duo-visio.jpg)
 
