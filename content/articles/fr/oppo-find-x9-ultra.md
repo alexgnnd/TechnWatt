@@ -1,6 +1,6 @@
 ---
 seo_description: "Oppo Find X9 Ultra : prix en France, photo Hasselblad, zoom optique 10x, écran 144 Hz. Deuxième du classement Tech des smartphones à plus de 1 000 €."
-titre: "Oppo Find X9 Ultra : le meilleur photophone du moment arrive enfin en France"
+titre: "Oppo Find X9 Ultra : le photophone au zoom 10x arrive enfin en France"
 rubrique: tech-smartphones
 date: '2026-04-21'
 categorie: Smartphone
