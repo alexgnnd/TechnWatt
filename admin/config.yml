@@ -46,7 +46,7 @@ collections:
       - { label: "Watt · Témoignage", field: rubrique, pattern: watt-temoignages }
       - { label: "Tech · Smartphones", field: rubrique, pattern: tech-smartphones }
       - { label: "Tech · Objets connectés", field: rubrique, pattern: tech-objets }
-      - { label: "Tech · Vidéoprojecteurs", field: rubrique, pattern: tech-videoprojecteurs }
+      - { label: "Tech · Audio/Vidéo", field: rubrique, pattern: tech-videoprojecteurs }
       - { label: "À la une", field: une, pattern: true }
       - { label: "Brouillons", field: brouillon, pattern: true }
     fields:
@@ -65,7 +65,7 @@ collections:
           - { label: "Watt · Témoignage", value: watt-temoignages }
           - { label: "Tech · Smartphones", value: tech-smartphones }
           - { label: "Tech · Objets connectés", value: tech-objets }
-          - { label: "Tech · Vidéoprojecteurs", value: tech-videoprojecteurs }
+          - { label: "Tech · Audio/Vidéo", value: tech-videoprojecteurs }
       - { label: "Catégorie (ou marque pour À bord)", name: categorie, widget: string, required: false, hint: "Ex. : Nouveau modèle, Smartphone, Renault…" }
       - { label: "Infos sous le titre (À bord)", name: infos, widget: string, required: false, hint: "Ex. : Citadine · Made in Slovénie" }
       - { label: "Photo principale", name: image, widget: image, required: false }
